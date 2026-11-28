@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-28T10:59:34.775737+00:00",
+  "generated_at": "2026-11-28T18:51:59.660564+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 665,
+      "total_mentions": 668,
       "sentiment_breakdown": {
         "positivo": 50,
-        "negativo": 60,
-        "neutral": 555
+        "negativo": 62,
+        "neutral": 556
       },
       "sentiment_by_day": {
-        "2026-11-28": {
-          "total": 2,
-          "score_sum": 0
-        },
         "2026-11-27": {
-          "total": 24,
-          "score_sum": 0
+          "total": 25,
+          "score_sum": -2
+        },
+        "2026-11-28": {
+          "total": 4,
+          "score_sum": -2
         },
         "2026-11-26": {
           "total": 19,
@@ -388,7 +388,7 @@
         },
         {
           "term": "tribuno",
-          "count": 71
+          "count": 73
         },
         {
           "term": "intransigente",
@@ -396,7 +396,7 @@
         },
         {
           "term": "informate",
-          "count": 42
+          "count": 39
         },
         {
           "term": "pasa",
@@ -518,6 +518,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Crece la polémica por la ley que busca derogar la Caja Interprofesional de Salta - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazZKQ18xczNVUDU0ZjRNbjRUcEdrRU9KMWNjM2poV0hsZGR5aHN1NlVFSkZVUGJwQm1KV1NzcjdDWWxjOENTZXFBU1ZGRldrc0F4ODdOMTE1NmtFYnk1eU1RSEloTEdsc1VIUWVMVTBjTVppT2xOeEdwbmJQUUlGT1RTSVREWEpnTDhTNVRENUFTbGdHTDk0MDJwZmJMdnlhT2h4N2M0Z2Rod1piYlFtaE5sMjVDWkxZZkxXdDE0QWdNeThjbnlEWnFyQdIB0AFBVV95cUxPVmNyVWZmakpkd3puMEI5UUJoOWtXdFhOYXdRaVBGTC0waUJXYzg1MzY4NGw4VFNIUHdZY2trZVRuWDRqc2RDTlBvSTVzdnk2YzM5cVlsOWUydDZOWV92d1prR25GVGR4VTMybnFZLTZCVzRna3FIZkdYS3FxVVlHc3JTOW54NHJMZXIxU3R5Qk12RDU4N1pMTlVjaVJNYXhPbGdoSWtGNDBGY1pDUEZzaGJkeFJmYS1RcEtzazFZemNETWFvd0xtZkJVNnViRGVx?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 27 Nov 2026 22:44:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Caso Gauffín: Un escándalo con cifras multimillonarias y una pretendida impunidad - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM1BQOENBakZWQzNNcER2RXRKTVpXNG9CYlUtSTQyN1hsU3A3cVZBdkhvRlVjZ251MW1MdTBGSzdQdFFnbmROeG03c0s0bl9HTWZRR25uX3dJV0FJVnVtUHRGeUtnRW0xWFItbDE3TDBRcGd1c0c3RE9kUnBTVnJJWldjcGFTRVZ4UnhNRm5kbmk5QmVzTU1PNk12bVF5Y1l2d1NDT1l3UVozMnpvNGEwWFdiRVczb0YyQy1VWmZwVVh3VEFZbXYyU9IBzgFBVV95cUxNRExod1Y2WWVLOXhacVNvLWRaMDFMLVN4c2JzeXZJZ0wwQ2ZEblFTaFVreWN3Yk1RQTA1NXhXSkN5dWtEQlFLS2lLeG9ra3lQZzNDRzRDRUVIUE42MXJtM1hfaUJFWkhZc3pvNjQ0TDZHWFlXb1BicnkxR1VlYlpGSW14MTNHUTRDNEh6WU9oTEVveElBbTlLRWF6aFpkbE9kZ3lwWmJURjZiRWptTDhVZ3JmbTRRcUhGdjhYNm5nT0p1dE81d0Y0b1pzSFVSZw?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 05:16:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "El Gobierno oficializó el llamado a Sesiones Extraordinarias para tratar el Presupuesto 2027 y las PASO - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNODZDZ0JGbGpZbkdxQ09QcXg1OFRoNENfY2thZ2g1MEpJb2NfV0d6aG9SSEVQUDFhV3NScU1kTXZZdjhMVkFLZjVZOW1lcVd3MmxpOU9xdVpFanA5YzlUTjlCejJ4M2c4OUhOdVJwRVJmNGJKb1pTQjBfcVd3cElmM0tKdHJTZmJfMExjRjlmLThNY1NwRXdLZy1rS2o3d1BqVHBwYzZQamM1T2xkTUxYcC1sUEsyVHhGS1JBZzcwZl9Ka0pVWkk4OXExVm51RDVObjc4VmhvYnhlWkw1ZU95NHN0NEE2Qm9PV0lGUm1aQWvSAfYBQVVfeXFMUFNRUG9NdUwySm5UZThDamRVaE90cExLOFZlUUY5Vlc2ZW9hYl9RWE5yb2xwQlZXbUhxRVBNaklxZG9fZ3FCa2NSQzFHYjlZSkRjUWNNbU5kSHI4bWl0VEJRMHVuRVdMYTkzdGpjVXh1SmhKYm4ydExlelpjMkZ0RDRBaWxzd0tDZ00yQ0JWN3JZbTNJY3ZLMzBuVWt6S1lHdFBoLXpaR3kwbk5IZTQyRUc2Tk1pTmI5Zi1mcTZ0Wmdmb2V5LW50NlZUQTR5NjZ3eFlZTTRSYWVhZDlpMk00Z1pKaDdpVXd6TXMyYUVkQ01XdWViV3RR?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 15:10:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Milei fijó prioridades para extraordinarias - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQem02MnBOSlRwRDZ5V3NDMFA5ajhjMWJqYmNseXIxOVRoejQ5V1Ewc1VGUmNmVk5yeThCek9QZFNUaUg0RTMzc2JBSUJ3MmdMMHRqV1JjVVREN3NUQUxIS3FES2ExajlONGYySEszZ0Vka0ZUZVR4VmxNMDlaTXVRWU5WM3haZnRjQ21WMmpyQU9qMVhZTmFaOXNjY05YQdIBowFBVV95cUxQV2NQX0owSm1tWXFVLVkyUEtoZ1k4ck1vRHNJaUtBajBpZ1JUdF9HNkJ1QTFpcWhBYmFUZEg3b0oxMzJaMnJnaTJLQ0tuTWxWdzJKN0VOeWllR0I5VTNtZ3UxUFZDcjd1NzlFeFNlU2lYTVdxbTNHLWpfOEVVR0I2djZYU2lKTWhMTXZiLUdoMUtPOVlEd1pPQ2tLNkRRMnhReGpJ?oc=5",
@@ -706,27 +727,6 @@
           "source": "El Intransigente",
           "date": "Fri, 27 Nov 2026 04:31:33 GMT",
           "sentiment_label": "negativo"
-        },
-        {
-          "title": "Silvana Giudici anticipó una votación contundente del Presupuesto 2027 en Diputados - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWctbnJpNmk3cnNyNG1lYUR0MkY0dGsyekZnUTVuVVNPYS1leWVjLXEtMC1RRUU1em9HeVBvMC01SWhSX2tjTmJVNFkydUx0dWtKbHJNaUVhMWpsS29FMFlWY1lxWkNVYU1VMmpXV012ZUVVcVFnY2RYSGpYeVVYR1o2Tzd3NnJhOW55ajh5WEtneUE2RG5VNk5KQzl6TC1NRTRGR0paeWdDWTdNQzJ0bTFB?oc=5",
-          "source": "El Intransigente",
-          "date": "Fri, 27 Nov 2026 05:35:44 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: la Cámara de Diputados aprobó el proyecto en general con 137 votos - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGt3N1lXVUJuSDBJLTdnVkJmcGRBLVR5Vkc0V2pONTVPN2N0WHRkMmVkTmVoTVdSbjJzM3I2d3FsUEVsYWU3QlFqdkZubDZqTkRQTU0xZW9BQzRoWlVtMkJZWVc3VFUxeUdLSW1oZTBvdVN5Mlh3LURvUmJXTWtRWDlJTkgwaTlJdngwX3A2OTBUMHdJVTBrUm1jX3IycXVVajFVaFR5cmwxZW8?oc=5",
-          "source": "El Intransigente",
-          "date": "Fri, 27 Nov 2026 07:23:32 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Con cruces, Diputados se encaminaba a dar media sanción al Presupuesto 2027 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWlhtYnBYMjh6OXhNalBRSE93X3c0S2ZWNlRROE56cWNpdUVhblRRYmEwOUZKQldtTG9IWkdkSHBLZWZlZWF5TUoxMWgwY21lY0JkVkpEa05LaEt3U2RsQ2ZiZVRVZW1Ma0MyejdSakg2cGZkdDNXRWlNbEZqMFAtMGZIUUxSNU5tZE5MNWU0eFRhV2p0MmpaNGh0Ylg5SGZJamVYUllzWkFqQVlXVk9qUnpnTnVVY1d1R01pendoQ25YUU9OeVdHbtIBzgFBVV95cUxPdFpIQUJYSGU1THZNaHlVWk9BV3d0bnBRYk51d1FmSHhwbDFPZkloRkdaTDltdzlhMXdoUDVZWk56WmlZWUdSOWNaR19YZzhqUU9kRTZlcmVzX1RzNWhFVVZjbjdwWFhiOWEzU1hHVTVIX1ZMbWJxTllXRFJDOWFQTGJfYW9lMDJwSWJpVFJQel90U3JzNXg5MHQyTjRUYUNOc0xaQzFvWWN1c2trUDNwSUxXbVJUUVIxRDJJVE9ZVEQ0YlliZzlIQzZqMUxoUQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 05:02:00 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },
