@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-29T16:31:13.211670+00:00",
+  "generated_at": "2026-11-29T22:53:25.313123+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 681,
+      "total_mentions": 683,
       "sentiment_breakdown": {
         "positivo": 50,
         "negativo": 64,
-        "neutral": 567
+        "neutral": 569
       },
       "sentiment_by_day": {
+        "2026-11-29": {
+          "total": 4,
+          "score_sum": 0
+        },
         "2026-11-28": {
           "total": 13,
           "score_sum": -6
-        },
-        "2026-11-29": {
-          "total": 2,
-          "score_sum": 0
         },
         "2026-11-26": {
           "total": 20,
@@ -388,11 +388,11 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 85
+          "count": 86
         },
         {
           "term": "presupuesto",
-          "count": 80
+          "count": 79
         },
         {
           "term": "intransigente",
@@ -400,7 +400,7 @@
         },
         {
           "term": "informate",
-          "count": 38
+          "count": 39
         },
         {
           "term": "pasa",
@@ -412,11 +412,11 @@
         },
         {
           "term": "elintra",
-          "count": 21
+          "count": 20
         },
         {
           "term": "milei",
-          "count": 17
+          "count": 18
         }
       ],
       "politicians_involved": [
@@ -522,6 +522,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "La estabilidad monetaria debe ser un objetivo nacional - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUURiOWtwYy1aVHM2SXAyU0RMNnloMkV3bjRGQVRwQ21UVUNON0FFcDlpTzFIcjNXaUNUbW5BS29rc0o1WE9tVXJCcTJoTGNIdW0xZFM3czVJWENnRlF1dVFvZGNPazA3aDdGVnlFZS1SZmZRenBMOXpmOXZWVkp6R193SlFKVExHU01JbjAzWVZYYTNkNTIxY1hiNFJtSXVMcm5LQ3VCN295WDNt0gGyAUFVX3lxTE9oekVCdUt5SUhwa1Q0T3Q0MldpUzdBN2xGajVtcnNQV3RkQ2RyX3NBVEF6X3dhVHRCRF9kaFJFdS1SbVZNRTRyZkFDMlpvUm1DYnNJeU1tQXRaT2QwOFJBdUpneVV3Ulhlc2lfVXlPcXJEeXMwbUNYbjloMVowUzlnTWtzdHBIOEFRc2ZZVWVveHhjQ3phRG5xbC1HUi1KUXRRVGR4UklBODlUQUdjeEVsQUE?oc=5",
+          "source": "El Tribuno",
+          "date": "Sun, 29 Nov 2026 05:29:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Batalla total en el Congreso: Milei suspendió el gabinete y soltó a su mesa política para aprobar un megaplan de leyes - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMkJFb0R3cFFQQmw3M3RmU3hFTE5tbHhMS2JodHN2ekU5cEc2bWJkNE9Fc3FTY3VCRkZSS0dUUFRwV0JybmlGV1p6UVdkWjB0WXUzbWRMdENjUWhQaFhUSWJzblhJcWxVc0FnV2ZQcnBhampva3Q2SW9kYUI5U3RLZG9jUUhYdENkN3ZteWVLZ09tay1WQUs0N1dmOGtwRVJ1Q3h6Y3FMNDRYV3dGYjRpc2I5MEZiMFZQSW1YR2N3akVBR1FmMXVBdVdJbU1rUGxXZDQ0Vm5PejQ0clV0UXV5Z3pweXl5LWp3ZHpMeWtBMVNSOHdQaWpwRjVxamItLWlYQ1NrQjlub2gyaTBqdmJpcNIBnwJBVV95cUxNX0pqWXVDTFd4cl9yTExLVmNkZHlNQXpzTEo5dW1IOUJOaHZiNUVzUHcyQTdKbHo5V0J6THpCSnhPRjhwZUljMmFPb3JCN1U3X0JsMURlcTNXRXhWa3AzSEFTQVdsdFE2cmhOa0JXQ3FuNjNEQzczaGkyaGxIaHQyUlVfRmVZQ1g1WUlLT3JMMGJyVlZkaHhFMFVVZXpBWnRGa3R6WGM1R2h4YjVkLVoybE9MUWRhazNfRzZwVnltYjNUT21FRHJxV2dFdkdTdXlkSm5idWdCd3prbG9HVE9oZVdSbUJ6Njl6N2JDblhYMkdraC10Q1IzRE1oUFp4aGRPOTJ6dmhzeHhpQTkxb3RYV2dKbHlxZU9JalRYeXdDUQ?oc=5",
+          "source": "Informate Salta",
+          "date": "Sun, 29 Nov 2026 02:21:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Belisario Saravia Olmos, distinguido como el mejor periodista agropecuario del país - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSjhzdWVBTFJhb093Ti1vdEZKeWctTW91WUdXbkhya1I0Qm5YVDJFWERfLWlfMzMzTkZHSmlhV2dQTjZjTGhtWHV5TG82UjBGVUdISE90MElIbkNFWTBJcG1NYjl6TzVkNnZWaU9icXJnTlJWcjZkMlh5U1BfMi1MRGR4cmt6Sy1MWU01OElTSEE0Y2JhTGlzVFpxbTRBN0U3VzNVdVNnWHlkQ0tXU1JXMm9KWVRFSTNydVFYUkZleDU4TmdsTm1KcmNYTGVwZjNZazhzaXAyUmhJeWvSAeABQVVfeXFMTXB5NUFKYmdBN1ZtVUlmSDNrdUt6MmpZWVE0SkpUREViTEd6YlVqdmJ2bjV1b253bmlsckRGdERoU0JlcnQta1FEZk1iZ0plNU1TRG91X2hwUGlWYmdzcGU2bVU3LTFxbVlBT1Rqb2dwbGFQM00wb1BhVzAwS2FxVkw5ei01Q1JseXp2aWZpdURic1phdVZ4cFUyS0hVY2ljS3pSUEk1S1VZeEZ4Rld6cC1vU0p5Z051NzdwSklJMmRjekFMZW1DaG1ybUxpaWg4TDc2dUpJRzJXNmxSOG0yVzc?oc=5",
@@ -717,20 +731,6 @@
           "source": "Informate Salta",
           "date": "Fri, 27 Nov 2026 11:17:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Presupuesto 2027 obtuvo media sanción: qué pasará con el dólar y la inflación - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdE9hellueTY1ZEZBRmthbmZzVXg2SGRLZTRvTGo4eExYVWxVR1lEZGFsWFF2Y3ZJVUFDN1JBM0pXaXc1TWhDTkFKRzV0ajVRdHF2Z2U1ZnV0SUY1cEFmRjlWSFgwelQ4b3R3WjNDVjh3MUxYWmxLRFBRazNQWnRlVdIBgAFBVV95cUxQdE9hellueTY1ZEZBRmthbmZzVXg2SGRLZTRvTGo4eExYVWxVR1lEZGFsWFF2Y3ZJVUFDN1JBM0pXaXc1TWhDTkFKRzV0ajVRdHF2Z2U1ZnV0SUY1cEFmRjlWSFgwelQ4b3R3WjNDVjh3MUxYWmxLRFBRazNQWnRlVQ?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Fri, 27 Nov 2026 11:32:41 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diputados aprobó el Presupuesto 2027, pero la oposición le torció el brazo al Gobierno por las universidades - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOejVPMzg2YVZuaXJMbWJyYjNUa01yZmZaSkRkNXI3Yjd5YjY3N0RxNmYyV0h2VDlyU2wxMXl3ajF6U2FaZXM5M3ZxekY2S0dWODd2TTFBSjVwVmJxTmpoY1k3bjBGMW9vU1JXM25LenVOakkyVzgxeGVYS0hDZy15dGdIaHFnVUdoMTJnVDRReG44V1MzaDI1UFRTNk92ZjN5Q3gzMTBvMnZFTXFhSWQ3M2xGaEo3QTJTVkEtS2hlRGM1R3NMdDR2bk1rS2JaOWpSeWV1UVVMSHRxcjdwNTJKWXZsdkk3ZThGYXVGQ1dpSEZvdFF5Mlh4ZXpfV0lCNzZ5elY00gGSAkFVX3lxTE9PWDBqX1U2VXF2Yll2aFVyYlhLTVU4Z19YSXhOQWl4VWFiV1Z4OHFvV05LUlJZR3FHSkVIYlVIdXVQSkEwR0lOdlN6VWc3WVJBMlhnRVhzUURPaS0zNEdaMWo0cWZPVk50cnJyUHhYWmNYUTVwUjhSRG42UE1Fb2txSTJxQkdaVzVKOGlKRTRrTERWdXJ4bjdHdEJWWHdUYllqbEg5RGNONXoySkFtQXd0eDMyZ0VITDF3WXlDNEwyeUtLaURlUkZWcXNqLXA0eks0NUVUTDZaSnZJSlpJYl9iT0RFR2YxMG9fcmkwU0F2UHEtTERjNjZYRUhZTy1tN0lhU0I0RVdPUndEdWJvYm95UEE?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 27 Nov 2026 10:41:00 GMT",
-          "sentiment_label": "positivo"
         }
       ]
     },

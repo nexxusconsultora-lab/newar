@@ -1,5 +1,37 @@
 [
   {
+    "id": "dc1924bffece6b53",
+    "match_in": "titulo",
+    "politician_id": "snac-emilia-orozco",
+    "politician_name": "Emilia Orozco",
+    "title": "Fuerte rechazo en el Concejo Deliberante a los dichos de Emilia Orozco sobre los jubilados - Elintra.com.ar",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRld2eGlqZGRMa0hNYkNDNUpDYWdnOUl1Qm1RaDVpTTBGdm9DQk5lbHlqVmtlcHBEa2ZmTXYydFRmLWVGSkFDeFpLNE8wdVRzRW85eGh4ZU85S2NHTmRhNXdia2RXb29qbXhxUG9EM2lrME9NSWZxYno0Mk5JcXV6RnhvcGNTblh1UWV5X0x0TG1KRkxWX19NQzBYek5hbTJpWU1WdnFjclFKUlBTM3o5NzN3N004UGdhaVo2QnhFdUJGN0k?oc=5",
+    "source": "Elintra.com.ar",
+    "published": "Thu, 13 Mar 2025 07:00:00 GMT",
+    "published_iso": "2025-03-13T07:00:00+00:00",
+    "collected_at": "2026-11-29T22:52:06.354337+00:00",
+    "sentiment_score": -2,
+    "sentiment_label": "negativo"
+  },
+  {
+    "id": "0407690fa5716606",
+    "match_in": "titulo",
+    "politician_id": "sen-roque-cornejo-avellaneda",
+    "politician_name": "Roque Ramón Cornejo Avellaneda",
+    "title": "Juicio por Jurados: Roque Cornejo quiere que también se juzguen los casos de corrupción - Elintra.com.ar",
+    "quote": null,
+    "legal_signal": true,
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYV9KRl9vbWhQR1F0RHZoTWh1Sm1HZVBES1FwQ3NjZk5qeHJXalY1bTZDTUtsTzgzMmtTbWtQVENOTmNBblVxZmduZFVlVlJPRzJvTUNYT1dPeERjaEtnQzBDWEhXM05CWVJPd1p4RTNWVXE3bHVqeFIzN3QwTjgycXYzSkhXU1RjdURGOVVLUmlFbkhvWHp6VlFkYmV2ZEZwYW9uMmVVSXBWQWlHM1pHX3JFRmFhOHozWDRuX0J3?oc=5",
+    "source": "Elintra.com.ar",
+    "published": "Mon, 11 Nov 2024 08:00:00 GMT",
+    "published_iso": "2024-11-11T08:00:00+00:00",
+    "collected_at": "2026-11-29T22:51:21.743597+00:00",
+    "sentiment_score": -2,
+    "sentiment_label": "negativo"
+  },
+  {
     "id": "5f59ce12ca139071",
     "match_in": "titulo",
     "politician_id": "eje-cristina-fiore",
@@ -61750,35 +61782,5 @@
     "sentiment_score": 0,
     "sentiment_label": "neutral",
     "published_iso": "2025-11-25T08:00:00+00:00"
-  },
-  {
-    "id": "6911584818549aad",
-    "politician_id": "sen-diego-cari",
-    "politician_name": "Diego Evaristo Cari",
-    "title": "Auditoría de pensiones por discapacidad en Salta: piden que se extienda el plazo para no perder el beneficio - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVdHOVUzb2FzbnNhN2JkWkEzSUlveVpiVzdJRWs2SldQejFhVURLXzVmM1FCS1Ntbm5Ec0lqT1l3bnJ1Y0pVZjRnTUFpdnlKMmUyNk1mMFM0dHozX1dKYUMzVjJXN0Noajh4eE9Vd1BYcEVHcUt0VnloZ2p2UTVIWFV6X1RtLXZNTnRfdkEtMUFFZ1BkTUMtMHd4NzdzSnZNU0JYeXhWUFRlUU9GYU55eG9rd1dHWE90MXdfRnZoQUVsb2hJRERIcGxyVVFoRF9nYzRfOGUzQU9KZDdKb2NMS3ZtSTA5bl9iU0x4adIB8gFBVV95cUxQN3lCVUhFdW5RY1gzRV9Zem4tOHNvbnR3SkEzQkZHV1FIN24xNUJlak5ycnJzcW80Y0F4ZVRDNl9PcTVFbjR4MzZQQ1gzYTE5dGg3YmhPdkpWUUVNNEZ3cmR3Ni1YWGVZWjdjcFZ3blZ5d18xVTdJRER4czdZa0JOLV9nSWh5SjhndzRpYXpHc3RQc2NBeEk4MGxvTHBmVHF3QVNobjVrZVlWSFItZExqblN1cTVtWVJKUHl2bzJVRjZxNXFwWDBOV3NzZDU5YVpaVFZObXhsekpBbkVvXzVqM1pzYXBpbTJqMHJpYW9ZVm12UQ?oc=5",
-    "source": "El Tribuno",
-    "published": "Sun, 06 Apr 2025 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:18.518571+00:00",
-    "sentiment_score": 2,
-    "sentiment_label": "positivo",
-    "published_iso": "2025-04-06T07:00:00+00:00"
-  },
-  {
-    "id": "8155bfccce79709e",
-    "politician_id": "sen-diego-cari",
-    "politician_name": "Diego Evaristo Cari",
-    "title": "Alarma por deserción escolar en la secundaria: llega al 14% - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnRJUm9WYko0UEhXX2dMemtYVXppOEpnR091azdmZVZ5bkJZMFhoYU9oZ1pueHJaSDkydFYxYzg1Ym9uRnp3cWMydHA1ZHVBMWY2OFdPcWh1OWt3VmZjNmk0ZXByZ0dZa2JidUdTTmgzR0R4cTVhdm80WGtkRDVSWnlIVWxfRGdFNzI4Vm1BTmw1VkNyUDdFRmsyOUk2VkxCU1gtSEQxbmPSAa4BQVVfeXFMTnVHOFZCYnI4NjJDc24ta0tuMXVNQnFjS1g1UHByOG9QMmNVc2VEYWlXOUVWVDVhbmdmSEtWcWFVZzNGWUZXNWQ5cXhMSDkzUXRHYXZXR0hjTUVHOWZRTUFvczR2Mnl0VnJxWWp4eGJQbjlES0pib0xrUHFnQmZoRlJSQUpUQ3VVU0NKR1RfUW82RkJNNkNDNk56b0xLUjBfUmdtcTJtUGd3amEtemZ3?oc=5",
-    "source": "El Tribuno",
-    "published": "Fri, 07 Nov 2025 08:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:18.518517+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2025-11-07T08:00:00+00:00"
   }
 ]

@@ -550,7 +550,7 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 39
+        "count": 37
       },
       {
         "term": "gustavo",
@@ -558,15 +558,15 @@
       },
       {
         "term": "tribuno",
-        "count": 8
-      },
-      {
-        "term": "presupuesto",
-        "count": 6
+        "count": 7
       },
       {
         "term": "gobernador",
         "count": 6
+      },
+      {
+        "term": "presupuesto",
+        "count": 5
       },
       {
         "term": "pasa",
@@ -1157,11 +1157,11 @@
     "id": "sen-diego-cari",
     "name": "Diego Evaristo Cari",
     "role": "Senador/a provincial por Guachipas",
-    "total_mentions": 13,
+    "total_mentions": 11,
     "sentiment_breakdown": {
-      "positivo": 1,
+      "positivo": 0,
       "negativo": 2,
-      "neutral": 10
+      "neutral": 9
     },
     "sentiment_by_day": {
       "2026-10-15": {
@@ -1202,14 +1202,6 @@
       },
       "2025-11-25": {
         "total": 2,
-        "score_sum": 0
-      },
-      "2025-04-06": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2025-11-07": {
-        "total": 1,
         "score_sum": 0
       }
     },
@@ -1300,20 +1292,6 @@
         "source": "Gente de Salta",
         "date": "Tue, 25 Nov 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Auditoría de pensiones por discapacidad en Salta: piden que se extienda el plazo para no perder el beneficio - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVdHOVUzb2FzbnNhN2JkWkEzSUlveVpiVzdJRWs2SldQejFhVURLXzVmM1FCS1Ntbm5Ec0lqT1l3bnJ1Y0pVZjRnTUFpdnlKMmUyNk1mMFM0dHozX1dKYUMzVjJXN0Noajh4eE9Vd1BYcEVHcUt0VnloZ2p2UTVIWFV6X1RtLXZNTnRfdkEtMUFFZ1BkTUMtMHd4NzdzSnZNU0JYeXhWUFRlUU9GYU55eG9rd1dHWE90MXdfRnZoQUVsb2hJRERIcGxyVVFoRF9nYzRfOGUzQU9KZDdKb2NMS3ZtSTA5bl9iU0x4adIB8gFBVV95cUxQN3lCVUhFdW5RY1gzRV9Zem4tOHNvbnR3SkEzQkZHV1FIN24xNUJlak5ycnJzcW80Y0F4ZVRDNl9PcTVFbjR4MzZQQ1gzYTE5dGg3YmhPdkpWUUVNNEZ3cmR3Ni1YWGVZWjdjcFZ3blZ5d18xVTdJRER4czdZa0JOLV9nSWh5SjhndzRpYXpHc3RQc2NBeEk4MGxvTHBmVHF3QVNobjVrZVlWSFItZExqblN1cTVtWVJKUHl2bzJVRjZxNXFwWDBOV3NzZDU5YVpaVFZObXhsekpBbkVvXzVqM1pzYXBpbTJqMHJpYW9ZVm12UQ?oc=5",
-        "source": "El Tribuno",
-        "date": "Sun, 06 Apr 2025 07:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Alarma por deserción escolar en la secundaria: llega al 14% - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnRJUm9WYko0UEhXX2dMemtYVXppOEpnR091azdmZVZ5bkJZMFhoYU9oZ1pueHJaSDkydFYxYzg1Ym9uRnp3cWMydHA1ZHVBMWY2OFdPcWh1OWt3VmZjNmk0ZXByZ0dZa2JidUdTTmgzR0R4cTVhdm80WGtkRDVSWnlIVWxfRGdFNzI4Vm1BTmw1VkNyUDdFRmsyOUk2VkxCU1gtSEQxbmPSAa4BQVVfeXFMTnVHOFZCYnI4NjJDc24ta0tuMXVNQnFjS1g1UHByOG9QMmNVc2VEYWlXOUVWVDVhbmdmSEtWcWFVZzNGWUZXNWQ5cXhMSDkzUXRHYXZXR0hjTUVHOWZRTUFvczR2Mnl0VnJxWWp4eGJQbjlES0pib0xrUHFnQmZoRlJSQUpUQ3VVU0NKR1RfUW82RkJNNkNDNk56b0xLUjBfUmdtcTJtUGd3amEtemZ3?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 07 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -1321,13 +1299,17 @@
     "id": "sen-roque-cornejo-avellaneda",
     "name": "Roque Ramón Cornejo Avellaneda",
     "role": "Senador/a provincial por Capital",
-    "total_mentions": 85,
+    "total_mentions": 86,
     "sentiment_breakdown": {
       "positivo": 11,
-      "negativo": 17,
+      "negativo": 18,
       "neutral": 57
     },
     "sentiment_by_day": {
+      "2024-11-11": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2024-01-11": {
         "total": 1,
         "score_sum": 0
@@ -1612,14 +1594,18 @@
     "top_topics": [
       {
         "term": "roque",
-        "count": 2
+        "count": 3
       },
       {
         "term": "cornejo",
-        "count": 2
+        "count": 3
       },
       {
         "term": "elintra",
+        "count": 3
+      },
+      {
+        "term": "quiere",
         "count": 2
       }
     ],
@@ -1717,6 +1703,12 @@
     ],
     "legal_mentions": [
       {
+        "title": "Juicio por Jurados: Roque Cornejo quiere que también se juzguen los casos de corrupción - Elintra.com.ar",
+        "source": "Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYV9KRl9vbWhQR1F0RHZoTWh1Sm1HZVBES1FwQ3NjZk5qeHJXalY1bTZDTUtsTzgzMmtTbWtQVENOTmNBblVxZmduZFVlVlJPRzJvTUNYT1dPeERjaEtnQzBDWEhXM05CWVJPd1p4RTNWVXE3bHVqeFIzN3QwTjgycXYzSkhXU1RjdURGOVVLUmlFbkhvWHp6VlFkYmV2ZEZwYW9uMmVVSXBWQWlHM1pHX3JFRmFhOHozWDRuX0J3?oc=5",
+        "date": "Mon, 11 Nov 2024 08:00:00 GMT"
+      },
+      {
         "title": "Roque Cornejo presentó un proyecto para crear dos fiscalías anticorrupción - Elintra.com.ar",
         "source": "Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXZFaFgwZkVkTEhIYXRsMkFfWmcyYmtzR0F0emN0c3RIUXlRUzBwek1sREFfYllfYUQ3OEVVTzhBZmxaTFlmY29TSDhuWUluVjRPNUozbXBSYk1GRGlZbGx5Rldqd3N6bHZWVzJlZ0hKbUdoTl93WW0xQTNxX3BTZTE0cUFQcXRTZHZhY1hlTmZLanN3OXI5eWtPQlJYS1IzOTY2MzhsR21YaFRaSGc?oc=5",
@@ -1730,6 +1722,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Juicio por Jurados: Roque Cornejo quiere que también se juzguen los casos de corrupción - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYV9KRl9vbWhQR1F0RHZoTWh1Sm1HZVBES1FwQ3NjZk5qeHJXalY1bTZDTUtsTzgzMmtTbWtQVENOTmNBblVxZmduZFVlVlJPRzJvTUNYT1dPeERjaEtnQzBDWEhXM05CWVJPd1p4RTNWVXE3bHVqeFIzN3QwTjgycXYzSkhXU1RjdURGOVVLUmlFbkhvWHp6VlFkYmV2ZEZwYW9uMmVVSXBWQWlHM1pHX3JFRmFhOHozWDRuX0J3?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Mon, 11 Nov 2024 08:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Roque Cornejo no quiere que SAETA aumente el precio del boleto porque es una empresa “deficiente” - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVo0WTIwQ0hDWGIxTkxsWmtuS21sVmQ0SVhrNHRKWFJiSFA3T3dadWhVeEI3ek5JRzZGUmN2V21vSzJwSExWNGVZcVZYaEM5Z0R5UXV0dmlKTnpQU2Z3UGg3bmxodVFJNE82SjNqN2tqbVQ2NHhZVjZyRkphY0RJOE9RWHVxOXNIZC1mWGplb2Nadkl6cmZXOWZDa3NhWld2NnB2dW91UHZvRkV4ZzM2b0VqRFdNU3kwS2R2LTAwdkNabW8wbEdWWW5n?oc=5",
@@ -1931,13 +1930,6 @@
         "link": "https://www.eltribuno.com/salta/2026-10-18-0-0-0-ferrocarril-belgrano-admiten-fallas-pero-confian-en-acuerdos",
         "source": "El Tribuno - Salta",
         "date": "Sun, 18 Oct 2026 05:35:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Roque Cornejo rompió el silencio tras el cruce con Sáenz: “Jamás le falté el respeto” - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWHRRZE4taS1jQ2dTaU9XampEQ1hkVjhqaERiNjNJb28zVU83TERTVlF1ZjhoeG95MVFCc3lXclJ3WDNUdHFGQzhrSDZkcWdBaU4ySmhISjVucXlHaTFCZkhodWhkMGl3Mk4xM3UxbUQ1QUFiREhDemlMX2RsdEJTV3FjQzRzblBFeXRMMXBRX0s5RnRrcno0RDl5TUNXODNSaTc2NzM4bm5rYTBxVWY3cGgwMWZpRG5PLUlzcGJ6cF9KNG5zeHhaR1R2Y1huTUhHXzN2eWJWaDJwQS1nTnREX0lSWW3SAfMBQVVfeXFMTWpjNmhUOUgtaWRrWnk1cHNzX3lzTEY1cVRoODVxSGxTQzNOVnRaWXp4REVrLWp6VUJibkwwdGhYVGJvMjVyWEJ3V2ZUUWdXVlBzV3Q0ZWlTWm81OHI3d1VzOHlsaEhkekhoT1BGWUxOSGJ5SExmZDBQeUFBM1BxMklRM3ZUeXhMWEpIR3R0STdxWkJqSGN0LTJBeEtTNHFNU1U4RUU5cFIwTmxLQUlpTDQwcWdRUV9DVk0yWV9yTEV6aGNLNnU0a0FNdUtqbUFxYklzWXhRejl3cmhRdE1fVW80djl5bnN3N2daRmNkVjJmUm4w?oc=5",
-        "source": "Informate Salta",
-        "date": "Tue, 25 Aug 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -23452,13 +23444,17 @@
     "id": "snac-emilia-orozco",
     "name": "Emilia Orozco",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 139,
+    "total_mentions": 140,
     "sentiment_breakdown": {
       "positivo": 10,
-      "negativo": 27,
+      "negativo": 28,
       "neutral": 102
     },
     "sentiment_by_day": {
+      "2025-03-13": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2024-08-22": {
         "total": 1,
         "score_sum": 0
@@ -23935,15 +23931,15 @@
     "top_topics": [
       {
         "term": "emilia",
-        "count": 10
+        "count": 11
       },
       {
         "term": "orozco",
-        "count": 10
+        "count": 11
       },
       {
         "term": "elintra",
-        "count": 4
+        "count": 5
       },
       {
         "term": "diputada",
@@ -24103,6 +24099,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Fuerte rechazo en el Concejo Deliberante a los dichos de Emilia Orozco sobre los jubilados - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRld2eGlqZGRMa0hNYkNDNUpDYWdnOUl1Qm1RaDVpTTBGdm9DQk5lbHlqVmtlcHBEa2ZmTXYydFRmLWVGSkFDeFpLNE8wdVRzRW85eGh4ZU85S2NHTmRhNXdia2RXb29qbXhxUG9EM2lrME9NSWZxYno0Mk5JcXV6RnhvcGNTblh1UWV5X0x0TG1KRkxWX19NQzBYek5hbTJpWU1WdnFjclFKUlBTM3o5NzN3N004UGdhaVo2QnhFdUJGN0k?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Thu, 13 Mar 2025 07:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Calificaron de falsas las declaraciones de la diputada Emilia Orozco - El Tintero de Salta",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekVPWXBBY3F0UUc5QjI3LWJEVVFmVFoydU1WT1EwcWpGZDJGQ2lFeFN3NjZPMmVZM0tKZGdieldjNlp0RURwQmRZWVB3Tno2TnFXbllCbWpEaUFEVER2YXlNSmJrWlRzTnJwWTBDWkN0X0pyNE01NDZ3M2oyMjJ4RGRsdTdUWms0OGN3T29qRHM0NGloME5KM2xZcjdHTVByX1pEekhhMnNtanZ3bTFnRVhn?oc=5",
@@ -24304,13 +24307,6 @@
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWZJcV8zb283TkVmSWZKX21HeENWa3c5eHduZE1yZmQyWkNnbU9Zb0R4NmZUWGRZeE1uQkRCalQyNm5sdmQwakpVNjZsNnloRWVuRnJ5X1dmMnYtaExmTGJuUHhZVm9hRmJKb3JLemJUYS1jMzhHV2RLVjd0ZTcxY3ZWZldlZjZBekhyNkVRdnQ1SVlPTnZoeFZMR0tqR3FXcU1qbkpMVGpLYlNYanIxNk40ZEt3WlBxQjhvYTJxeU84MHlXeER3MHZSUGFtUQ?oc=5",
         "source": "Elintra.com.ar",
         "date": "Fri, 23 May 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "¿Interna libertaria? Emilia Orozco le respondió las acusaciones a Galleguilos - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnYwNWhwTGZKOEZpYmVaaVF5RTBJemJjM2RWdTNpOWFuajcyR1RQR05PaUVESG9sZVRmZEJmaTktS3pkdFV6MzM2WjhpV1BGVzN3cWlNZlpBWTkxRnFXMFJoYWxQQU9sb0ROc2lpSm5CZWVpbVZCQ0VPU1JCQVBaOGp2NjlQZVJRTi1RNlY4eENRSl85bmxiZXdnOGdMMFnSAZ8BQVVfeXFMTVJ2MDVocExmSjhGaWJlWmlReUUwSXpiYzNkVnUzaTlhbmo3MkdUUEdOT2lFREhvbGVUZmRCZmk5LUt6ZHRVejMzNlo4aVdQRlczd3FpTWZaQVk5MUZxVzBSaGFsUEFPbG9ETnNpaUpuQmVlaW1WQkNFT1NSQkFQWjhqdjY5UGVSUU4tUTZWOHhDUUpfOW5sYmV3ZzhnTDBZ?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Tue, 25 Feb 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
