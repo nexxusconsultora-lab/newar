@@ -1,24 +1,28 @@
 {
-  "generated_at": "2026-11-29T00:11:30.045911+00:00",
+  "generated_at": "2026-11-29T07:31:32.903029+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 677,
+      "total_mentions": 680,
       "sentiment_breakdown": {
         "positivo": 50,
         "negativo": 64,
-        "neutral": 563
+        "neutral": 566
       },
       "sentiment_by_day": {
+        "2026-11-29": {
+          "total": 2,
+          "score_sum": 0
+        },
+        "2026-11-28": {
+          "total": 12,
+          "score_sum": -6
+        },
         "2026-11-26": {
           "total": 20,
           "score_sum": 4
-        },
-        "2026-11-28": {
-          "total": 11,
-          "score_sum": -6
         },
         "2026-11-27": {
           "total": 26,
@@ -384,7 +388,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 82
+          "count": 84
         },
         {
           "term": "presupuesto",
@@ -518,6 +522,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Siete muertes en noviembre y una cifra que preocupa - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2RPVkp3Tm9pWGNaS19GWUdKMi1pMkFnQkRxNzJlc0FxQVo5TG5uaTdBM2YydlJQcnUzcTRWU1ZWc2NOeV93VmlZSUpvWDBYYVExbW5PU1BENGtaTlo4VnRFOXU2SnluZkpYRzBiREZqWVdYOXJwb200NEhTODJxeTE5T1BYX3I1MWRKeXRpTlFyWHJYbnhfYTNIZmNuQnNOeGNzV0JJTmjSAa4BQVVfeXFMTXN0SUd1RG9rbjlqSDJnRzd1YnUtTDhxR0EtQ21kajV0ZllSaTFyM28wdEVkUV8yTHZHSmhUSjRWaTVZVmpqcFpUVDR5Qk1aWnlzejRyNVBWRnI0WFBnRllSVFdCWnZsWnBzNmpjRFo1dW03eHNzalZ3Sjl4VjVhZ2E2ODNoZmVZVk5TTnl3OGNtZ2twVDJoWGRMTWtsdHRiQ1YzNGVHb192aXZXY053?oc=5",
+          "source": "El Tribuno",
+          "date": "Sun, 29 Nov 2026 05:29:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Estado afronta demandas laborales por $68 mil millones - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbjJrUG5KYVRHMkE2TEUyNXUtdFJBd0VSWTBkM0ZDVjEwaDh5aElDNVRuTG8yZDBaSzZXc21kUjczaXZhejRaRks3cWYzVzNCLU9DRmxuWEVxakhYckhEaUp1Y2o1U2NDSEtDUTFvaURqdGFqQ0ExMlVvVWZlM3dGUFpyMTlFNWtUZ1Y3OUVySjJxTTFLOVVWaDVTNTNyclIwRnE1dUZVeXlaU3pVVVQ00gG0AUFVX3lxTFBjVnRTVXI0dXBUbWo5LXlrWkxfMi1FUnB3MldVQjNRSDNnWnVubUNzUUpYREJoYXFzckpqZ2ZXT2VpQUtRTlpzdmZvRjdTQ2NEMVJ1eHFOWEVJVloxaUhQYmIyc2lkRFFubzFFeTBnQXRob08zaXdFbm5oUkZWNUVuT0Qza0p0cmg0TksyR1FjMDhHcV9VeEh0SDAzM0t3ODNDUEhpQXlydHRULWN2cW1COWlUOQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Sun, 29 Nov 2026 05:29:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Salta aseguró el financiamiento del ramal C-15: qué dice el artículo clave del Presupuesto 2027 - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjlCemc2RVhMai05TGV3Rk1NeVpnNk9hN1AyejV1SDkzNFpBQUdQSDVUV29HTEEwTEw4dmdrNHZFOV93ODhjc0RlZmp5YzlsZHQzYUVSX3BfYVFpaFJvZ3Y1Q19JNXZnZGliYVlza29yejJvUVJQVW9maWZzbGd6MlRpVUpJVFpvOVNSMTlvN1JHSS1GenRHNVRtSXhBajZ2THdCaGI3ZGRvQTU0WEFXd1dsSUdjUmJfZGlEVk9QSWNVYU5ycUtESXNzOFFqOGVIb3fSAdIBQVVfeXFMUFY5QnpnNkVYTGotOUxld0ZNTXlaZzZPYTdQMno1dUg5MzRaQUFHUEg1VFdvR0xBMExMOHZnazR2RTlfdzg4Y3NEZWZqeWM5bGR0M2FFUl9wX2FRaWhSb2d2NUNfSTV2Z2RpYmFZc2tvcnoyb1FSUFVvZmlmc2xnejJUaVVKSVRabzlTUjE5bzdSR0ktRnp0RzVUbUl4QWo2dkx3QmhiN2Rkb0E1NFhBV3dXbElHY1JiX2RpRFZPUEljVWFOcnFLRElzczhRajhlSG93?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Sat, 28 Nov 2026 19:18:25 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Investigan un millonario robo de dólares en una distribuidora de la zona sur de Salta - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPczMwUDR1dF9lUXFSQzU0SUdQdURENHh3SzJUTU9Yb3JzakptX2ZkWU5qNnFZU2VYZkhRbFI5UGZDZzZwd1ZwSXJlcTU2d2d6ZjljSnRKdmhUeUdSRHZMU0tVbjR3Nkkwc1lFVWNSS05pMmlSak02WDQ5RVF3MUQ4bzZmclktZi1yczBvUUZubG1QdjkwTHllN0hkRFJMWDR4c1J6aG1GQ2VWRFc2Y1JzdGZuQi1ITHRhOWxGTnA3NDktTlh1UXlZYUx4T2NfZkV2eGYySXp1eFTSAd4BQVVfeXFMTXEyd1FvU2Y2TTRBcERvVEdaT0pQbjNEZGptWGVDM2VHanBXRENhai1WeFdqSEkzSkFQVmI4UjNaVzdEMWNMWjVQNk1zU0F4V3lGd0w3a3A1ZUo1eW93MVRiMmNHTi16ck9lZFQ4SnlpcVU4RlJmaS02cmRfNk1zT21KX2tHeHZza3BZMV9zaktFdzVhcWFzbFpKM0pfcUZ5UmRYREI1b2p3ZHlxSVI0cjlRaEZBcE9OWjVKZ01UUEt4dktBRzZYZ2NPTkpHcFBYTFFLTVFENGtEZE9ubHJ3?oc=5",
@@ -705,27 +730,6 @@
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHlienN2WlZyUUZHZmJjWWoxb3NZWVNxbVZUekZaTTlFdF94SV9TNmRIY1hDNmJlaTQ1cGk2bjVabWMzQTI5OEdYRmlZaDdQYjNBQUhUQ3FMT1JnSHVYQUdibHZkd2hGc1ZESW4zT2ZzUHRValJGZVIyZ2g5RGJCZ3N5UGduLVRJTkpJQ2E4anB2Y0dWQ25hUWk3VGQxNnRSbWRGaEFFbXY5S0FsUjBpX1RQelhNakZkQ1Z3a0t1Q0xXZWJZb0l1OUxxYVVHWmg5SnVSX25HZ3B6ZTdHam15VDN5TmtzNE5CZTgyZWdtbUN4elXSAfMBQVVfeXFMTnh5YnpzdlpWclFGR2ZiY1lqMW9zWVlTcW1WVHpGWk05RXRfeElfUzZkSGNYQzZiZWk0NXBpNm41Wm1jM0EyOThHWEZpWWg3UGIzQUFIVENxTE9SZ0h1WEFHYmx2ZHdoRnNWREluM09mc1B0VWpSRmVSMmdoOURiQmdzeVBnbi1USU5KSUNhOGpwdmNHVkNuYVFpN1RkMTZ0Um1kRmhBRW12OUtBbFIwaV9UUHpYTWpGZENWd2tLdUNMV2ViWW9JdTlMcWFVR1poOUp1Ul9uR2dwemU3R2pteVQzeU5rczROQmU4MmVnbW1DeHpV?oc=5",
           "source": "Informate Salta",
           "date": "Fri, 27 Nov 2026 14:06:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Senado de la Nación aprobó por unanimidad la Ley de Ludopatía con 72 votos a favor - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR01pVHlXX0NobmYzMjZoVWUxSTQ5U0pEemotcE1ZVi1XdVVYZzFtLXg2TktsdUdxSWRWT1AtekFBS21Vb0owaERpUTczU3A0emtDVWNILVZsaEZBdjhESHNWWTRSRmZ3U2Q2RE90WnZMdlJEWUZxT0d5VXY4RGZEaEdtdlg1LVo0TEVCUEZDQTRXbzZLRldzS3pnYnByaHpXOVE?oc=5",
-          "source": "El Intransigente",
-          "date": "Fri, 27 Nov 2026 02:32:53 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Hasta cuándo se puede viajar gratis con el Pase Libre Estudiantil de SAETA - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0JWUDg1UDRtaDM0SlhZMy00VHBMbl9uRW5GdmxJT09YMnJFeGEtNlVPOC1xemtpdFZhaWM3VFdvempSOWM3aWFGQnRKMjkxWWhlXzJ1cGstOE05d0w3eE8zMGY4QVNUd0JQOWgzTm5TTnJDbF9kaUd0b3dLTEZXWkRTdXdYN29PbTVCamZUaWJDRUpVSW1IXzN0ak1yZTI3WXE2RkxPTklyNmIyUTcwSXV5Tjd5YWNyZGs2OXFFVXNoQdIBxwFBVV95cUxQQXhNRUItRDVpbXFvUzlONUJfcEJCUUZ4M241cjM1blJndUROV1lLRHY0bmtoeS1LR3IxMUsyUkRnX21nVV96X3hZVlBlSnhUQ1pRRzNwbTRHNjhGbE82bmI3a1FiS1dvalRtdy1EeVVIeUJiUUFJbUJsUUxOaEtMbzV0cU5FUkM2RE5hbHR1MVFGODlXb1dMVF95UGR6UnF0bXROczM2Q3VUTFdkRDhZYmhjMHhkZWFQbkFLS01PNXNLV3I3dHpJ?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 26 Nov 2026 16:08:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Piden que Recursos Hídricos controle desvíos pluviales - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1REVzU3TEQzaEJCZ293UW9EbXFkYzJYS2dWUlFPUTI4a0ppM3dZTWhnb282Z0YwcmdweG1QRWRUWVRicjllM3VaMEczemRaT1JfN25fT0VYYjNkTUg5VGZmdkwwRnJ4RXl3ZzVkYWdaMll0QXBRZ2psZTd1anRVNGJZMWlzNkF5ZjJad1QyTVB0RW1lRmprTkJ1OU11UTNPbWxpdHJn0gGrAUFVX3lxTE9mZUR1eHdLclFyMEhFbk9GcjhZYS1SLUE4Rl83azBmUkJwNVFyV255M1BMQ2dOM3o3WW9qVGlJOTQ3aFgwdXE2Q0F4VDJyTXRxLUhHT09HNWFUbDJKa3Ftbmg2UXJ2WlI5R2xtR3gyR0laMDk3SnRqNEtIWGgxWEpYNHB3MlZpc3F0M3JXZUhGdGZsdGcwWTNLakpoZWJIa1RYMjBVWmtyLW91VQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 05:02:00 GMT",
           "sentiment_label": "neutral"
         }
       ]

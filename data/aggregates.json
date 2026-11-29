@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-11-29T00:11:28.942847+00:00",
+  "generated_at": "2026-11-29T07:31:32.126450+00:00",
   "by_politician": {
+    "eje-juan-vilchez": {
+      "total": 19,
+      "positivo": 3,
+      "negativo": 3,
+      "neutral": 13,
+      "score_sum": -5
+    },
+    "eje-cristina-fiore": {
+      "total": 70,
+      "positivo": 7,
+      "negativo": 15,
+      "neutral": 48,
+      "score_sum": -39
+    },
+    "gustavo-saenz": {
+      "total": 511,
+      "positivo": 149,
+      "negativo": 97,
+      "neutral": 265,
+      "score_sum": 186
+    },
     "snac-emilia-orozco": {
       "total": 139,
       "positivo": 10,
@@ -21,13 +42,6 @@
       "negativo": 0,
       "neutral": 3,
       "score_sum": 3
-    },
-    "gustavo-saenz": {
-      "total": 510,
-      "positivo": 149,
-      "negativo": 96,
-      "neutral": 265,
-      "score_sum": 188
     },
     "eje-manuela-arancibia": {
       "total": 23,
@@ -56,20 +70,6 @@
       "negativo": 16,
       "neutral": 53,
       "score_sum": -30
-    },
-    "eje-juan-vilchez": {
-      "total": 18,
-      "positivo": 3,
-      "negativo": 3,
-      "neutral": 12,
-      "score_sum": -5
-    },
-    "eje-cristina-fiore": {
-      "total": 69,
-      "positivo": 7,
-      "negativo": 14,
-      "neutral": 48,
-      "score_sum": -28
     },
     "snac-flavia-royon": {
       "total": 144,
@@ -702,10 +702,10 @@
       "score_sum": -3
     },
     "sen-diego-cari": {
-      "total": 20,
+      "total": 17,
       "positivo": 1,
       "negativo": 2,
-      "neutral": 17,
+      "neutral": 14,
       "score_sum": 0
     },
     "dip-hector-raul-vargas": {
@@ -948,6 +948,46 @@
     }
   },
   "by_day": {
+    "2026-07-08": {
+      "eje-juan-vilchez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-nicolas-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-daniel-moreno-ovalle": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-enrique-cornejo-saravia": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "concejal-camila-lobo": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-lino-fernando-yonar": {
+        "total": 2,
+        "score_sum": 2
+      }
+    },
+    "2026-11-29": {
+      "eje-cristina-fiore": {
+        "total": 1,
+        "score_sum": -11
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
     "2024-08-22": {
       "snac-emilia-orozco": {
         "total": 1,
@@ -1780,10 +1820,6 @@
         "score_sum": -2
       },
       "concejal-gonzalo-nieva": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-diego-cari": {
         "total": 1,
         "score_sum": 0
       }
@@ -7316,32 +7352,6 @@
       "eje-ana-paula-benavides": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2026-07-08": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-nicolas-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-enrique-cornejo-saravia": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "concejal-camila-lobo": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-lino-fernando-yonar": {
-        "total": 2,
-        "score_sum": 2
       }
     },
     "2026-09-10": {
@@ -15198,10 +15208,6 @@
       "sen-walter-cruz": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-diego-cari": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-12-09": {
@@ -15256,10 +15262,6 @@
         "score_sum": 0
       },
       "sen-walter-cruz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-diego-cari": {
         "total": 1,
         "score_sum": 0
       }
@@ -19601,44 +19603,32 @@
   ],
   "trending_terms": [
     {
-      "term": "sáenz",
-      "count": 14
-    },
-    {
-      "term": "orozco",
-      "count": 12
-    },
-    {
       "term": "elintra",
       "count": 11
     },
     {
+      "term": "sáenz",
+      "count": 11
+    },
+    {
+      "term": "orozco",
+      "count": 11
+    },
+    {
       "term": "aries",
-      "count": 9
+      "count": 8
     },
     {
       "term": "line",
-      "count": 9
+      "count": 8
     },
     {
       "term": "emilia",
-      "count": 7
-    },
-    {
-      "term": "reforma",
-      "count": 6
-    },
-    {
-      "term": "electoral",
       "count": 6
     },
     {
       "term": "camacho",
       "count": 6
-    },
-    {
-      "term": "millones",
-      "count": 5
     },
     {
       "term": "belgrano",
@@ -19657,8 +19647,20 @@
       "count": 5
     },
     {
-      "term": "senadores",
-      "count": 5
+      "term": "hasta",
+      "count": 4
+    },
+    {
+      "term": "millones",
+      "count": 4
+    },
+    {
+      "term": "marcó",
+      "count": 4
+    },
+    {
+      "term": "diferencias",
+      "count": 4
     }
   ],
   "comentions": [
@@ -19758,8 +19760,8 @@
       "count": 9
     },
     {
-      "a": "Dani Raúl Nolasco",
-      "b": "Diego Evaristo Cari",
+      "a": "Ángel Ortiz",
+      "b": "Laura Jorge Saravia",
       "count": 9
     }
   ]
