@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-11-28T18:51:58.867651+00:00",
+  "generated_at": "2026-11-29T00:11:28.942847+00:00",
   "by_politician": {
+    "snac-emilia-orozco": {
+      "total": 139,
+      "positivo": 10,
+      "negativo": 27,
+      "neutral": 102,
+      "score_sum": -34
+    },
+    "concejal-rodrigo-alfredo-perez-quinteros": {
+      "total": 22,
+      "positivo": 1,
+      "negativo": 6,
+      "neutral": 15,
+      "score_sum": -7
+    },
+    "concejal-victor-manuel-lamberto": {
+      "total": 4,
+      "positivo": 1,
+      "negativo": 0,
+      "neutral": 3,
+      "score_sum": 3
+    },
+    "gustavo-saenz": {
+      "total": 510,
+      "positivo": 149,
+      "negativo": 96,
+      "neutral": 265,
+      "score_sum": 188
+    },
+    "eje-manuela-arancibia": {
+      "total": 23,
+      "positivo": 11,
+      "negativo": 0,
+      "neutral": 12,
+      "score_sum": 49
+    },
     "dnac-yolanda-vega": {
       "total": 25,
       "positivo": 2,
@@ -22,13 +57,6 @@
       "neutral": 53,
       "score_sum": -30
     },
-    "gustavo-saenz": {
-      "total": 509,
-      "positivo": 148,
-      "negativo": 96,
-      "neutral": 265,
-      "score_sum": 184
-    },
     "eje-juan-vilchez": {
       "total": 18,
       "positivo": 3,
@@ -42,13 +70,6 @@
       "negativo": 14,
       "neutral": 48,
       "score_sum": -28
-    },
-    "snac-emilia-orozco": {
-      "total": 137,
-      "positivo": 10,
-      "negativo": 27,
-      "neutral": 100,
-      "score_sum": -34
     },
     "snac-flavia-royon": {
       "total": 144,
@@ -217,13 +238,6 @@
       "negativo": 26,
       "neutral": 31,
       "score_sum": -51
-    },
-    "eje-manuela-arancibia": {
-      "total": 22,
-      "positivo": 10,
-      "negativo": 0,
-      "neutral": 12,
-      "score_sum": 47
     },
     "sen-juan-cruz-cura": {
       "total": 93,
@@ -470,13 +484,6 @@
       "neutral": 8,
       "score_sum": 0
     },
-    "concejal-rodrigo-alfredo-perez-quinteros": {
-      "total": 20,
-      "positivo": 1,
-      "negativo": 6,
-      "neutral": 13,
-      "score_sum": -7
-    },
     "concejal-ines-bennassar": {
       "total": 30,
       "positivo": 0,
@@ -631,13 +638,6 @@
       "neutral": 19,
       "score_sum": -2
     },
-    "concejal-victor-manuel-lamberto": {
-      "total": 3,
-      "positivo": 1,
-      "negativo": 0,
-      "neutral": 2,
-      "score_sum": 3
-    },
     "dip-gustavo-bernardo-dantur": {
       "total": 9,
       "positivo": 0,
@@ -702,11 +702,11 @@
       "score_sum": -3
     },
     "sen-diego-cari": {
-      "total": 27,
+      "total": 20,
       "positivo": 1,
-      "negativo": 3,
-      "neutral": 23,
-      "score_sum": -2
+      "negativo": 2,
+      "neutral": 17,
+      "score_sum": 0
     },
     "dip-hector-raul-vargas": {
       "total": 1,
@@ -948,6 +948,66 @@
     }
   },
   "by_day": {
+    "2024-08-22": {
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-gonzalo-nieva": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-jose-miguel-gauffin": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-07-04": {
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-gustavo-farquharson": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2026-11-28": {
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 5,
+        "score_sum": 4
+      },
+      "eje-manuela-arancibia": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "dnac-bernardo-biella": {
+        "total": 1,
+        "score_sum": -1
+      }
+    },
+    "2022-06-29": {
+      "concejal-victor-manuel-lamberto": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-gustavo-orlando-orozco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2022-01-05": {
       "dnac-yolanda-vega": {
         "total": 1,
@@ -1058,16 +1118,6 @@
       "eje-antonio-marocco": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2026-11-28": {
-      "gustavo-saenz": {
-        "total": 4,
-        "score_sum": 0
-      },
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": -1
       }
     },
     "2026-07-07": {
@@ -1682,20 +1732,6 @@
       "concejal-rodrigo-alfredo-perez-quinteros": {
         "total": 1,
         "score_sum": -1
-      }
-    },
-    "2025-07-04": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "2026-07-09": {
@@ -4334,10 +4370,6 @@
       "sen-walter-cruz": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-diego-cari": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-09-10": {
@@ -5242,12 +5274,6 @@
         "score_sum": 0
       }
     },
-    "2022-06-29": {
-      "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2026-11-04": {
       "gustavo-saenz": {
         "total": 7,
@@ -5690,16 +5716,6 @@
         "score_sum": 0
       },
       "dip-guillermo-mario-durand-cornejo": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-08-22": {
-      "concejal-gonzalo-nieva": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-jose-miguel-gauffin": {
         "total": 1,
         "score_sum": 0
       }
@@ -8854,10 +8870,6 @@
       "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-diego-cari": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "2026-07-24": {
@@ -9110,10 +9122,6 @@
         "score_sum": 0
       },
       "sen-leonor-minetti": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-diego-cari": {
         "total": 1,
         "score_sum": 0
       }
@@ -11340,10 +11348,6 @@
       "sen-leonor-minetti": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-diego-cari": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2022-03-25": {
@@ -12610,10 +12614,6 @@
       "sen-mashur-lapad": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-diego-cari": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-03-08": {
@@ -13404,7 +13404,7 @@
         "score_sum": 0
       },
       "sen-diego-cari": {
-        "total": 3,
+        "total": 2,
         "score_sum": 0
       },
       "dip-gustavo-orlando-orozco": {
@@ -15334,10 +15334,6 @@
         "score_sum": 0
       },
       "sen-walter-cruz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-diego-cari": {
         "total": 1,
         "score_sum": 0
       }
@@ -19606,15 +19602,15 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 18
-    },
-    {
-      "term": "elintra",
-      "count": 13
+      "count": 14
     },
     {
       "term": "orozco",
-      "count": 10
+      "count": 12
+    },
+    {
+      "term": "elintra",
+      "count": 11
     },
     {
       "term": "aries",
@@ -19625,7 +19621,7 @@
       "count": 9
     },
     {
-      "term": "electoral",
+      "term": "emilia",
       "count": 7
     },
     {
@@ -19633,7 +19629,7 @@
       "count": 6
     },
     {
-      "term": "sergio",
+      "term": "electoral",
       "count": 6
     },
     {
@@ -19641,28 +19637,28 @@
       "count": 6
     },
     {
+      "term": "millones",
+      "count": 5
+    },
+    {
+      "term": "belgrano",
+      "count": 5
+    },
+    {
+      "term": "cargas",
+      "count": 5
+    },
+    {
       "term": "destacó",
       "count": 5
     },
     {
-      "term": "emilia",
+      "term": "sergio",
       "count": 5
     },
     {
       "term": "senadores",
       "count": 5
-    },
-    {
-      "term": "votaron",
-      "count": 5
-    },
-    {
-      "term": "biella",
-      "count": 4
-    },
-    {
-      "term": "gobernador",
-      "count": 4
     }
   ],
   "comentions": [
@@ -19670,11 +19666,6 @@
       "a": "Sergio Darío Camacho",
       "b": "Gustavo Sáenz",
       "count": 16
-    },
-    {
-      "a": "Dani Raúl Nolasco",
-      "b": "Diego Evaristo Cari",
-      "count": 14
     },
     {
       "a": "Dani Raúl Nolasco",
@@ -19689,11 +19680,6 @@
     {
       "a": "Gonzalo Nieva",
       "b": "Malvina Gareca",
-      "count": 13
-    },
-    {
-      "a": "Diego Evaristo Cari",
-      "b": "Leonor Nieves Minetti",
       "count": 13
     },
     {
@@ -19737,11 +19723,6 @@
       "count": 11
     },
     {
-      "a": "Diego Evaristo Cari",
-      "b": "Jorge Pablo Soto",
-      "count": 11
-    },
-    {
       "a": "Gonzalo Nieva",
       "b": "Laura Jorge Saravia",
       "count": 11
@@ -19765,6 +19746,21 @@
       "a": "Alejandra Beatriz Navarro",
       "b": "Leonor Nieves Minetti",
       "count": 11
+    },
+    {
+      "a": "Jorge Pablo Soto",
+      "b": "Juan Cruz Curá",
+      "count": 10
+    },
+    {
+      "a": "Jorge Pablo Soto",
+      "b": "Manuel Oscar Pailler",
+      "count": 9
+    },
+    {
+      "a": "Dani Raúl Nolasco",
+      "b": "Diego Evaristo Cari",
+      "count": 9
     }
   ]
 }

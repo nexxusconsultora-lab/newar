@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-11-28T18:51:59.660564+00:00",
+  "generated_at": "2026-11-29T00:11:30.045911+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 668,
+      "total_mentions": 677,
       "sentiment_breakdown": {
         "positivo": 50,
-        "negativo": 62,
-        "neutral": 556
+        "negativo": 64,
+        "neutral": 563
       },
       "sentiment_by_day": {
-        "2026-11-27": {
-          "total": 25,
-          "score_sum": -2
+        "2026-11-26": {
+          "total": 20,
+          "score_sum": 4
         },
         "2026-11-28": {
-          "total": 4,
-          "score_sum": -2
+          "total": 11,
+          "score_sum": -6
         },
-        "2026-11-26": {
-          "total": 19,
-          "score_sum": 4
+        "2026-11-27": {
+          "total": 26,
+          "score_sum": -2
         },
         "2026-11-25": {
           "total": 5,
@@ -383,12 +383,12 @@
       },
       "top_topics": [
         {
-          "term": "presupuesto",
-          "count": 79
+          "term": "tribuno",
+          "count": 82
         },
         {
-          "term": "tribuno",
-          "count": 73
+          "term": "presupuesto",
+          "count": 80
         },
         {
           "term": "intransigente",
@@ -396,7 +396,7 @@
         },
         {
           "term": "informate",
-          "count": 39
+          "count": 38
         },
         {
           "term": "pasa",
@@ -404,7 +404,7 @@
         },
         {
           "term": "diputados",
-          "count": 22
+          "count": 21
         },
         {
           "term": "elintra",
@@ -426,6 +426,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "escuela fantasma",
+          "source": "El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlM0MlNTMldfRU0wcXpfVXIwNDJQMkhkU1VodG5fbjJVSDNSTjB4anVmRG1Xa2g3MXFEM3RkeF9hanBLRnpxUV84Z3NnSkNwSWNQNjdLendJeEtXOFdlaTBkWFZqYkl3ZWZFaHdlZ1JDQmlSS2lkcjF2VFNxQVBEMElnWW1tMERxSVVtQWIwenljY3FKNzJPSDBCRTV1eEl2d19uZ2p5QXhoYjI4ZVFSNVhGWVMtb0lOd2Y2b3ZzSdIBxAFBVV95cUxQNlEweGNvTGI2dnpiRERFYjc2ZldWSS1oa3ltbmdXbGRYNjFyZVVEVGV0Y21JODZrZzIyZTBXMVhfcmoxc3g2M1VKeURueE83MndMVEo5bVdqSnRsTG5KX3o5Y3ZqQVgwcVljWV9qaVpRMTIyNWtEV3JOUTlod2VSN0t4MjdqWmRnMjdSRENvNnl5cXppQVV0Vmh2RGt6MEhuMzZEN0N1RXBEU3pDVVFpQm9iM3FURU82MjAzS1hwdUJ1QlV4?oc=5",
+          "date": "Sat, 28 Nov 2026 05:16:00 GMT"
+        },
         {
           "quote": "Se están incorporando al presupuesto 2027, 90 millones de dólares para el ramal C15",
           "source": "Informate Salta",
@@ -509,15 +515,72 @@
           "source": "El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkJ6OHFaNDU0TDc5eXNPMFlVYnU0eW01eGNabkxqM0NUbnR0WXdQczM2aUdtMFZWcnU4QjE2U1B4Q3pobTEzY1lINUZUNEs2OUlKV0lCOUlfWm16Vzh4U2lIUUt3QktjMzVEVVJkVEJOWWE0TnRXaXFEQ2NXeGtKdE45dXVYR2w0Q0dadTBua08yX1NMdUtiQm40QTk4ZEhKYnM5RzFQd19uQdIBrwFBVV95cUxNOVl0TGVkM2tfWXpjT3RqMGJCdFRGTmpyeDN2YUFCN0NjaHVIXzYyWVFhZTFDV3B5UHE2bWNqWHNldGloZzgyNE9NWTk3aFY4VGZWOFdTOXl2OHR6Nl9tdHhyQVkxYXBFR1pud1EyUWRKQ2dmNzJlclBXT0xLSzVZUVF0b2NVNUxWSUlPbzFpRjZmeG5CV0hMY3dmZ0lBbkFaSTA0aGVjdUhGY0N3cnA4?oc=5",
           "date": "Thu, 12 Nov 2026 04:35:00 GMT"
-        },
-        {
-          "quote": "Vienen a romper los sindicatos",
-          "source": "El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEc4Snk5bmtRbjlNQjJZVjJ1eGZoakNhV3lycmY2eUZpNVlxYWxmMHRTeDlEWEh1TlpJUG93a1ZuUXFLUkRKYU4zUUhBU0cwY0lHRkpweWVQMUExc2lNaGk5d2tta1prQ1hRRGZLcE5yMUdqU3ZNYTF0dHNQckQzd1V6TjVVbzlfVkZGSFp3WnJSQy1LQkY4cXVrR2ZxVnZkQWdvT0RFSWJFRXlWTTdoVw?oc=5",
-          "date": "Wed, 11 Nov 2026 00:00:10 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "Investigan un millonario robo de dólares en una distribuidora de la zona sur de Salta - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPczMwUDR1dF9lUXFSQzU0SUdQdURENHh3SzJUTU9Yb3JzakptX2ZkWU5qNnFZU2VYZkhRbFI5UGZDZzZwd1ZwSXJlcTU2d2d6ZjljSnRKdmhUeUdSRHZMU0tVbjR3Nkkwc1lFVWNSS05pMmlSak02WDQ5RVF3MUQ4bzZmclktZi1yczBvUUZubG1QdjkwTHllN0hkRFJMWDR4c1J6aG1GQ2VWRFc2Y1JzdGZuQi1ITHRhOWxGTnA3NDktTlh1UXlZYUx4T2NfZkV2eGYySXp1eFTSAd4BQVVfeXFMTXEyd1FvU2Y2TTRBcERvVEdaT0pQbjNEZGptWGVDM2VHanBXRENhai1WeFdqSEkzSkFQVmI4UjNaVzdEMWNMWjVQNk1zU0F4V3lGd0w3a3A1ZUo1eW93MVRiMmNHTi16ck9lZFQ4SnlpcVU4RlJmaS02cmRfNk1zT21KX2tHeHZza3BZMV9zaktFdzVhcWFzbFpKM0pfcUZ5UmRYREI1b2p3ZHlxSVI0cjlRaEZBcE9OWjVKZ01UUEt4dktBRzZYZ2NPTkpHcFBYTFFLTVFENGtEZE9ubHJ3?oc=5",
+          "source": "El Tribuno",
+          "date": "Thu, 26 Nov 2026 22:43:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Malvinas: tras el fallo del Tribunal del Mar, el Gobierno puso la soberanía como prioridad en el Congreso - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZFYyVFY2c1Y3NXVPRWhBOGdTdlFjTUZ5dEl3Uk03YkFmV1dULWhUc252V3c4NlJ3S2RicWtxaFc4T0RCYUFGQWkxTXFEb3lFT2Y1elVtbnJoZTZuOU5HWi1HbGZSeWxrajJrcEw4aTd3ZXZIa0VuMFJmeVhMSjRkdzRwcFotbEJRdGY3NGZ3VnlyOExTVjM5WS1IQXJxd3RzLTdmZnUzRk5PMGRKN1d6Qkltd0VxLWJhNkxZU2tUSElac1V0N1B1TkU2ZWdxYWxmVkxESVdIOWdTbVVMcWdYZ1MzQWxrdm0tdFZmWEdEdFbSAfYBQVVfeXFMTXdVRnlQRm45dmhmOTdGTlJvamhHdHlnUFVPcUYzX0ZxU3RPUVZsRXdQWERGczJoNVFBWWh2V2l3aGxvc2N2NHhFNGotaHNtdmpEV2dBMmhibXRHdENQeEV0b3JjUW81Z0hOQm1uU09IZzJFcVdMeFliYVphdEo2bENyNjJwZVdCTUwxVnBPM0phSmZ5ektWcmJKdm1vaWNDWUlsVFgwOEtLUHhEZWlldUlkanpnYjU4SEFMQVF4ZEVpbjBzRi1RUUFXM0Y1QVNIU3FwSXg4TmUxb2pQNHZXSU9tbzJ0N0FrODMwMWNHYmIzNnpPNHBn?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 21:28:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Sáenz confirmó que el Presupuesto autoriza créditos por hasta USD 90 millones para el C15 - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaXRnV0VneDBESmhBd2lCRlVSY0JTSEtscFBEdDZ1TENTTVhCTlFoX0ZmMkJyeEVxVXJoTFpidzZDZEZIYlZrYTBRdElmcFQ0Y1l5ekhuZUtSMkRvRFZDNnZMREFQcUpOS0RybWZBZk9DUDdQSFF3MWwwaGZleWF0Xzd3bTVPZFd4NEU1a01MV3daN241Q1gwSDJBMWJfbnU3RE5ZZHlwZkV3R0hVQ3VOdkszWEowRVJHSWQ2OFp6NGlGQzUzTEpKQXlrQzFCeGpLQ3djVVFyTdIB3AFBVV95cUxNTVRKOHdKbG5MTDdBUnptWWhBZkNBMTlOZWpzY0hBVXdvNUI5RmdHbTMtdF9PMEphUlRSNXFrdEQ3WFJKRk5pdlF1dnF1ZG5HRUpTN25yNllmcnktVzVMT0dyQzBnMWZXa3p0Sm81ZjYwazNzTXo1Y2xkeUdXOHNkUDRfUHM4NHFDQllZV2VzTWZVQlc3cWVPUVdqd3ZVQ0RPMGhIV2RpOXRPS1AxbzNNUTRYVVpHZVBlNUNqcE1fQjdCWFVXcl9NUnk1NzFlN0Jxa3NwdVNBS2c1d3VC?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 17:41:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Trekking en Salta: tres salidas para hacer este domingo 29 de noviembre - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTVN3UHMxS1JmSS04emllY1RoSDNQamRieEl4akZQQjNfWC1HN0JEaW1wSVE5cWRkZmk4RmgyNUtTclhkUk9iM0xMN1ZhU1libzRJSkQwZVdzTlVtMGtVcERvZ2NzbUVEejBFUGo0VWN4S2o0X0FMYXJYRGJsOFd0T1hlRmhBUzZxRk4tUzVPYTYwcXZBNXl3VlJySjNKOXRrNGRpZUQtNXd0NWYzRDduejhyYnRuSHFFci01NmRuekVaWW1mYjItTEZB0gHPAUFVX3lxTE9mdG5EWEtFejVHQ2prWk9relJvY1VFY3k4LTd6Z2hzY3pNZ0w2Z05BakQyenkzVmkxVGY3eVZFeVR3RXdIOU9nQmpWVWkyOVhhZHFSTllfeG9kQVlEclREVVZ1NEYza2hnb09sdHY3SUVyTWszWXVYcTR6clE0Y1JKV0tac0FBNTJHbnZCWTRLMVh2M0htMzYzazZKY1FWd3Q2WXN6ejNWTnNXVEdGcHRpSHhMRlZUQ2JvN2lodVNvU29PVWRjSG1vNkFwaVNmRQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 12:08:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "De denunciar la \"escuela fantasma\" a ser investigada por tener 2.306 faltas - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlM0MlNTMldfRU0wcXpfVXIwNDJQMkhkU1VodG5fbjJVSDNSTjB4anVmRG1Xa2g3MXFEM3RkeF9hanBLRnpxUV84Z3NnSkNwSWNQNjdLendJeEtXOFdlaTBkWFZqYkl3ZWZFaHdlZ1JDQmlSS2lkcjF2VFNxQVBEMElnWW1tMERxSVVtQWIwenljY3FKNzJPSDBCRTV1eEl2d19uZ2p5QXhoYjI4ZVFSNVhGWVMtb0lOd2Y2b3ZzSdIBxAFBVV95cUxQNlEweGNvTGI2dnpiRERFYjc2ZldWSS1oa3ltbmdXbGRYNjFyZVVEVGV0Y21JODZrZzIyZTBXMVhfcmoxc3g2M1VKeURueE83MndMVEo5bVdqSnRsTG5KX3o5Y3ZqQVgwcVljWV9qaVpRMTIyNWtEV3JOUTlod2VSN0t4MjdqWmRnMjdSRENvNnl5cXppQVV0Vmh2RGt6MEhuMzZEN0N1RXBEU3pDVVFpQm9iM3FURU82MjAzS1hwdUJ1QlV4?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 05:16:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Allanaron un inmueble en avenida Uruguay - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSkg5U2VlUUp3OHVZRFRERXBGdjRaZUVsNWMxaWpIMHJVb2R5Smt6WmZHVmFoRzQ4ZEtkcjVoZFBqQlU2NjNxWmNlaFhyNnltWF85cW9lSFJFSVVmSGN0WmlHM0tlaXh5R2VXdnRtNTZSdHNuLWxueVdYcWNjd0ZncXVrQ2F1aUR2Y0s2TEY5a0dVWlU1TDBCdEpB0gGfAUFVX3lxTE9FbndEd0tzWUxiZFhtclhpeHFiRk5wOWsybHNWc1ZUVmJrVnliTE5zSHBnXzZTem8tS3E2dGhVUGNBdV9ackl5UzdpZnRETTA4Mlk0azRLRzZwVm9PSVFUQUJuNWlrTFc3ZDJ6ZmVKQ1ZvMUNhVXY1NncyQWVyZjZ0N29scW15ZEZIbDdOZ3JrTU5zZUItT1UxVnh4N1Bodw?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 05:16:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "SYNC abrió sus puertas y busca dar un nuevo impulso a la logística empresarial de Salta - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYlJOclI2b1hYTzFFaE04dmNkVHM0cTh5eTBlMzJTZDJKOFh4aWJFdjV3WmNSWG43S3p2bXJNZmVmQ0FWTm5KdkJHMU1aT0N1QThXTDc5MngzbXFWb3FJYThxN1B1WE15dU9aZlUwUUdGYmh1OVhkQm9FMnJDeUN1MVJ2RHRsMy04QmZzdm5yOXlwb0VjTmRoZXFDckhzMHhQUkJlUlFhaDhhdTA0NmtuVHhFekRFOWlqMlJiLUFJMWt4Tlk4NS1ENkRQTFIwQVZWY1JB?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 18:08:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Malvinas: el Tribunal del Mar rechazó el pedido de Argentina para que el Reino Unido frene sus actividades pet - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbWNlb3V5TUhhNUYxaGJzU1U3bnppd2tOSnJldDBiNXhTSVpaVk9HeGFhNjVoMkNpTE1sYVByZjhRQlQ0OHZhamhkZ0ZZNDJiZmhoYlFvZ1lnVHlaY3VHa0hpTFUwVUVJREpsaGdPemJpVjVZai1rV3RoTGo1QUExT1lhMnJlTzJYQ2xlY0RaWWFwaFNMb2M2RVNSNmtUOXNSTEJDUDVDUTVlM19tT19qYkR0WlFfcWFIb0traVc4Y3gxOHBZc1h3aEdockJuaTVZc3g3S0hhOWlrTnFRMzZja2xoU0pGTTlwQ3JBdVRfUXJLNWQwdTl4cndOQ2hWakZv0gGGAkFVX3lxTE01QWxYUEtYWmUwU3dlV0hsckpMUndrVFExbjhwWXYxYzd2OWFVNXMzRzhuNkFMb0xPd05TTGdwU0hjdWo1ZEpwMHlic0otLXY4S1ZpZG1aZEluTTc0ZE1fTERDVGNBY0FtNGpUZ3MxbURjcm9EczFWaWV1bUNxaUY5bFZsWDdIeUFpSWd2RVVWWVlIOGEwWkVzMm1iSE9aYXZOdWwzY0J1Mzd4YmtvSnhqQnNfYU5qdXJ2RnFzMnctbHB1bnZKNmw4a1M2U0ptLWpIWldhNHdVYXBPd1ZiTS1TVUJ0dm1KZnI0ZUs1MWVDMzEtME1ISEd0Sm1ucE9kdm1vTVpIMEE?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 14:06:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Triatlón de la Cumbre 2026 en Salta: cuándo se corre y dónde larga la competencia - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1RUR3Ntc1RDRWFRUTlkNGNMWDdYcTdiWS1FSGZUYVU0Y2VDNGtjNnluNlNrZGFtRTZzTjE1NlRjV0lPVDVaUUdlTWRaZm5oamhPanp6TTNDNkdpbGVYNFlub0dpRy1rbkdtUm5LaElsU1I3dGFod3RQRElqR0k5Y1d5Qk8wcGFkdWNKSnAwQy1GN2dBWjI0bjVXWHI1cFBlczV2ZW5UYWRkQnlfUkJEeWlJOU1HazdPQnlISkNLSHhUV0pKc3RtMlJJZGd4TzjSAdQBQVVfeXFMT3c2Nm92bU9BNlFmUVZHMU9uT2dzbWZPQWlpQWNzVGg3Q2dtaG04dEhTcWRlM25mYzd2V29rZ014RWpYRVRQLVA1ODJYb0VUZjkxQkVDbGx6V3dhMTBXTmRCZ2pfN2FOdVFOZlBNamM4Smp6M1d0Vk90a2hEeF9QR0lkcTBVUGxQUG5aYXRObEFNRkt4X2pKSkxGMm1kM3VjN210T21jczZ3ZHpmUVgzZHhTR3hGT216aDNpRlZqNWoyczBTclRqNTltejhOZTBoNkZweGk?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 27 Nov 2026 13:57:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Crece la polémica por la ley que busca derogar la Caja Interprofesional de Salta - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazZKQ18xczNVUDU0ZjRNbjRUcEdrRU9KMWNjM2poV0hsZGR5aHN1NlVFSkZVUGJwQm1KV1NzcjdDWWxjOENTZXFBU1ZGRldrc0F4ODdOMTE1NmtFYnk1eU1RSEloTEdsc1VIUWVMVTBjTVppT2xOeEdwbmJQUUlGT1RTSVREWEpnTDhTNVRENUFTbGdHTDk0MDJwZmJMdnlhT2h4N2M0Z2Rod1piYlFtaE5sMjVDWkxZZkxXdDE0QWdNeThjbnlEWnFyQdIB0AFBVV95cUxPVmNyVWZmakpkd3puMEI5UUJoOWtXdFhOYXdRaVBGTC0waUJXYzg1MzY4NGw4VFNIUHdZY2trZVRuWDRqc2RDTlBvSTVzdnk2YzM5cVlsOWUydDZOWV92d1prR25GVGR4VTMybnFZLTZCVzRna3FIZkdYS3FxVVlHc3JTOW54NHJMZXIxU3R5Qk12RDU4N1pMTlVjaVJNYXhPbGdoSWtGNDBGY1pDUEZzaGJkeFJmYS1RcEtzazFZemNETWFvd0xtZkJVNnViRGVx?oc=5",
@@ -664,69 +727,6 @@
           "source": "El Tribuno",
           "date": "Fri, 27 Nov 2026 05:02:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "Un policía federal fue esencial para traficar 204 kg de cocaína - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnFtMEdBLVJIMEhVVVVYWDFtR2hPTF9NTms3eFk5QllxZU9SOUFlbXJJR01idG1SUUp4bDZuN3VaU2lCcUlCamdOem41NFB1LVZOTGdpMDhjVkFjTGZOeG5NWkVDYWlId1NSSzJvbGVCYjJSMDE4Ymp3UUlTT0tiWDAyeGVvYUIwbC1fSF9NaU1SbnRrWmpWbEtiSFBWZGFiNEYwNFRDcDNRU1RsYmx4V2ZyelhLamhy0gG-AUFVX3lxTE1WX1RyRWYtOWwtZjBwQV9rNktOS0g1MHVGYzBRSmt6UlNnS2liRXd0ekhuWWE2akpmV1JjQ29TakljT2hGcFdRbDNHY3hpYXhZdGFCS3dYaTdnekt0REdhcHpqQ0VibUVlNy1HNGxPcWJ5dXA0MFhxMFZLYk5LelNpYldqS3BvNnd3N3Vob2tBLU5TR0c4N1VoRmx6V20yczhRcG16Z0lQalZvTDAxb3ljYWtIbFFYQVdQMFlNdmc?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 05:02:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Habilitan otra Consultoría en Rivadavia - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTk9OZ1VsMFNmejdncTlaWGM3emlnRHkzWEY4RzBrOGxybnFHNEw2MUtlbmczMjF6Vk1ock5TQ0R1dHBiZThjb083bWFvOTdGVmQyZ0p2SDdkVTFyeVozYlE1cThJTXRPSkpORS11bTB1WDNXU1hVTnJleTNnR2ttR1FNUWV2NE14dTdlUmpIaVowMkE1Rk1VZNIBngFBVV95cUxNWWpjV0ZxZEFwSnBDOWZrV01neTdaWV8ycXpMNjB2ZFJuQ0FEcHVVTnIwdFRKRjNGeFduS2k5S0M2VTN0WTQxaERDeFVoLXByVVh2bTNDWVU4ejM4NDd3bjZ2cXVpLVI3UV8yeXBIY2xPNmZKZVdQZzJ1c2ZzWUFqLWdTblMteEVRWEM2dmR5OC0zWXFNVTlVVTljcHN1UQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 05:02:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Banco Central envió 1.000 lingotes de oro a Inglaterra - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNam9obWlvUkMtV1VjTDNjODYxZlk4WlNIT2Z6OWU0TjMwbnVLamZUR0pUY1NYekxOMWZZWDE2Zzd4Sl9XSzVCUlhTOW1vcHIzTmw2Y3Z1UjJoREl4M2p2MFVsTk5MVURkemhsdTBrd2lLRmZCS2tIeE1UZzVtZmtvRXIwYmliYm1IVlFJOWlWZmE0Y1B5OEQ2NW5MTjBCU1FyaWRSZWFYaHd4UDVpS2ZnRNIBtgFBVV95cUxNSjNvLXQ3ZlFrN09uVTY1MUh6Tkg1QnlLSGNVUExtMFF5MDhpeDM4OVFKc29YZ1ZCM3hONVE5UEY4c1V0dFRJYWZ3alQ2c2QwbnVnZTNvOUJGVU04R0xldEh3VWkxREQyR3Yybkd1UzNkZU9NSWJFM3BxcWl0SGZ3bzZyOGRMWDRkYU12aUVzOFJsc2ZiMFA5TGZfbmVSY2tqQ2k3ZmkyWGllVlFnM3hudXU3QXA0Zw?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 05:02:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Los tres senadores por Salta votaron a favor de la reforma electoral en el Congreso - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTTBONUtrQ0o3T0diRnRNdFU2LXdWMjBneUNSLTVSdXREbHQ1aFJwUGFpalBqS2toWTMtdTUxbGFuSF85QzhGWU5hNTQ4eXRDZ2dVZldhQ2NJSnctb0YzalRjMzdITlo2MEF3WnRfRjJmMHJ6NTBha2VCbi1ETGFtTjFiRFJlUEdXZktTbUtFdUhSUDBsdVlsRVpiWUtWSkNlSjhXUU5QMU9aWWpSWlA2eHJOc2NsbTFhTmdadVpiMVp2U3BBdUZGQU9kOHMxZ9IB0wFBVV95cUxQYnBNZjFialBtdzJLdUMwX2FCTDJJTTNkSy1TaFpEbU5JQXhOV04ta0NKaGlwRUFrdm1ERXRHejgtUzhKNnZreW1NWnFRUEVDekRXTm1VdGhiMno4T0NPcFh3bWRXamRkRFMxYjM5N1hmOXZVNkpKMWUzM3JPeTdaQVlybkRWVEZkb2w5SmJScVlhUWx4MWctVy1rRXN0Y1I2YnM3N3ZXbEVwbF9RRnFNWWlfVkVvTjBjeEIxeHpxR0dWLTVhU0lOZHJIRDBCcEpoTkFF?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 03:39:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Salta Basket celebró sus 500 partidos con una fiesta - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2ctZ2RwOXNDek1meW45Ul9MVWktbjVodVZZR19lWThtTWUzaUx1bWFCRFpVQUdGb2lLZGpQOWhOSHZYeF9OaUloaHc1aDVrZGRlNThfZk5ackJDRVlRclB3dmFMUGhhX0JSNWdJVFJ1X1l6ZkFWb3BVTEY2Y0NPa09WemloVDVBWUVuZlQ5Q25ucDJmUE4zaWJLbjVrX0llaHN6T1U5aV_SAa4BQVVfeXFMTWF3ZTBXcnp2VE55R29td3JDTmtsOTYzLXR4WV9GMWdEVkxqdklwN1piZVZPYVZQNVBQSmxMTDdKazVIVklxWlRTRG1OUEVBTUVQWGlWNTlCcUdlX1l5T3ZMUmw4SzVYM24zalQyMDFnUHFmVG1qaV9ONXY0bTZfbWR1NXRIZ3BhVjdGU1hQeEdrUlh6UGFIUS1MYlNKNm5FbklxN0lLWENXODJCVTdR?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 10:57:00 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Buena etapa maratón para Luciano Benavides: se define el Mundial y todavia sueña - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbDJENllzUGlQc0Y5T18yS0JhR0Fwd0FPem5FWWNBdlZaZDN6cVlaLUJoQ005Y195bTlBM3dfUXFfUHREUWtvRDdCOGRSMG9BLXAtemhRdXFBcHhqektmNlpiMzNtUjVhMnVZblpPMGhESHNRdVFfeWdsSDMzN1BFQ3ZlTVRXaGxSZWQ0aVd5aVlGUXhLOTRJNlpIbl9oMEIyemZMUERTM3lIcklnOTZYM2ZGOEhINlM3ekotYzJkV0F3SXN5al9sODBMaEo?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 25 Nov 2026 21:04:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Paro universitario: la UBA reclamó nuevamente aplicar la Ley de Financiamiento Universitario - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb3NjMWdPeUw1TVRSSi1YRDhxaXlUckkwbzQ1ejRRZmZZUDBqdFF3bDYxRUpqX2k2M1FaWW5FaktmeXVwQTNnWHdsYTk5X3NmNFdRWjZaZE5KWVNSMUFxbkltVTllZVhfNFd3QlZFNWRPNkUzYzhBOVpSZUU1UWdSOEJwYUZMMGhZc0VHZ195MldWWGhySE9uc08zTDNiU2dMUVlqVkcyc2VOYlFDbG5XbjJYUy0waWlaV3RIbEd3NA?oc=5",
-          "source": "El Intransigente",
-          "date": "Thu, 26 Nov 2026 00:37:44 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Juan Grabois apuntó contra Luis Caputo durante el debate por el Presupuesto 2027: \"Es un garca\" - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVVPNWgzRk8wWHlNT3B2TTI2SV82c1dCa3JEYXkxb296Q2FSeVROcWNEVUJydEU0VnUzeElKUGVrV0ZlMEotUHBweTd0RTI4SFdROWg5cl9RdndmVHRXMkw1NWhXcFoxOVNTaWdreTZQXzE3dzVQSGJleU9GUGUwc2lPVldrU2htT3J6cXlSZFI0aGh2RnB3TUtGdG5QVHVhekRPS09tN2hrbEFTNm85QlVkQVZrXy1HRFVB?oc=5",
-          "source": "El Intransigente",
-          "date": "Fri, 27 Nov 2026 03:42:33 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Myriam Bregman criticó el Presupuesto 2027: \"Hablan de soberanía, pero las decisiones se toman en EE.UU.\" - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFRrak4zbHI2ZnlUZlhKS1E0Y3hvS3BfZGZ6cFBfd255cDNmQV9tbkxLWXF2YXZGS2lsN294SUF6QzcyUEl0N3BsaGlHTVhDT0J3VTJhS3Bsekt5V1hGbHlEa0xZRDh0X3pqVVhwMVVnVzhoZjY2MUtFWlZEUmlWdjl1RFRMTk9UaDB5NXVieHdkX0lKY0JiU2dMRG14dVo5UTVHaHRSeGs0SmFnenV3V1FDUEkzM1AtV3pzb2J3VlV4dw?oc=5",
-          "source": "El Intransigente",
-          "date": "Fri, 27 Nov 2026 04:31:33 GMT",
-          "sentiment_label": "negativo"
         }
       ]
     },
