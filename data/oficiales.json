@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:43:34+00:00",
+  "generated_at": "2026-11-29T17:47:16+00:00",
   "items": [
     {
       "id": "municipalidadsalta-boletin-ff220e2abef7",
@@ -15,7 +15,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:24+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-1992a9e14065",
@@ -31,7 +31,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:25+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-15d0d547ab6a",
@@ -47,7 +47,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:26+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-89eb4ae1e058",
@@ -63,7 +63,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:27+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-fa9e80b81006",
@@ -79,7 +79,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:28+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-4b00ea6e7aeb",
@@ -95,7 +95,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:29+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-2df3ef3a1515",
@@ -111,7 +111,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:30+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "diputadosalta-017824041aaa",
@@ -127,7 +127,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:40+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "diputadosalta-4f74c2c08790",
@@ -143,7 +143,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:41+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "diputadosalta-e46c6a779af0",
@@ -159,7 +159,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:42+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-553d446c3b97",
@@ -175,7 +175,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:47+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-baf54490f975",
@@ -193,7 +193,7 @@
       "contexto": "de Desarrollo Social de la Provincia, a cargo de Mario Mimessi. Los resultados de esta edición se suman a los ob",
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:48+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-6f0df1636d59",
@@ -209,7 +209,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:49+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-d839f9a31513",
@@ -227,7 +227,22 @@
       "contexto": "vigentes, compartiendo su trabajo con la ministra Cristina Fiore. INFO Álbumes Puente de Vaqueros: Saénz marcó el",
       "menciona_salta": false,
       "first_seen": "2026-11-29T00:34:52+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
+    },
+    {
+      "id": "gobsalta-prensa-26af6263d3de",
+      "titulo": "Alerta amarilla por posibles tormentas",
+      "url": "https://www.salta.gob.ar/prensa/noticias/alerta-amarilla-por-posibles-tormentas-111346",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-29T17:46:27+00:00"
     },
     {
       "id": "gobsalta-prensa-6cc0cf67bb79",
@@ -956,7 +971,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-28T18:54:17+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-0cecbf9ebd03",
@@ -974,7 +989,7 @@
       "contexto": "ra el tramo C15 del Belgrano Cargas El gobernador Gustavo Sáenz logró incorporar en el proyecto de Presupuesto Na",
       "menciona_salta": false,
       "first_seen": "2026-11-28T18:54:35+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-ee60e7d77973",
@@ -992,7 +1007,7 @@
       "contexto": "encabezada por la ministra de Turismo y Deportes, Manuela Arancibia , y la presidenta del Círculo de Periodistas Depo",
       "menciona_salta": false,
       "first_seen": "2026-11-28T18:54:37+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-13113c326358",
@@ -1010,7 +1025,7 @@
       "contexto": "sde el Ministerio de Desarrollo Social a cargo de Mario Mimessi . De esta manera, se brindan también en articulac",
       "menciona_salta": false,
       "first_seen": "2026-11-28T18:54:38+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-99a0bfd5b544",
@@ -1028,7 +1043,7 @@
       "contexto": "uentro, conversaron con la ministra de Educación, Cristina Fiore Viñuales, le mostraron lo realizado en su colegio y la inv",
       "menciona_salta": false,
       "first_seen": "2026-11-28T18:54:39+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "bo-salta-10b1208f4332",
@@ -2045,7 +2060,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-27T19:00:11+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-3530e5df8ae4",
@@ -2064,7 +2079,7 @@
       "contexto": "Papa Francisco Los ministros Nicolás Avellaneda y Federico Mangione firmaron un convenio de cooperación para ampliar",
       "menciona_salta": false,
       "first_seen": "2026-11-27T19:00:13+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "bora-primera-0c93d1436b36",
@@ -49288,22 +49303,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-07T12:19:16+00:00"
-    },
-    {
-      "id": "bora-primera-adadbaa980f5",
-      "titulo": "MINISTERIO DE CAPITAL HUMANO Resolución 365/2026 RESOL-2026-365-APN-MCH",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348615/20261007",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Resolución",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-07",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-07T12:19:17+00:00"
     }
   ]
 }
