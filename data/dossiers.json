@@ -1157,11 +1157,11 @@
     "id": "sen-diego-cari",
     "name": "Diego Evaristo Cari",
     "role": "Senador/a provincial por Guachipas",
-    "total_mentions": 17,
+    "total_mentions": 13,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 2,
-      "neutral": 14
+      "neutral": 10
     },
     "sentiment_by_day": {
       "2026-10-15": {
@@ -1177,7 +1177,7 @@
         "score_sum": 0
       },
       "2025-07-03": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2025-06-26": {
@@ -1209,18 +1209,6 @@
         "score_sum": 2
       },
       "2025-11-07": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-04-16": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-03-26": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-03": {
         "total": 1,
         "score_sum": 0
       }
@@ -1326,34 +1314,6 @@
         "source": "El Tribuno",
         "date": "Fri, 07 Nov 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "La Comisión Bicameral ya analiza los desmanejos del Fondo de Reparación - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVE1DdU0zZW9hSmI5TzE2YmxicHlEWlpsR1NLMGdFNGNELXNaVFlWN2FnUl81WGVOWDZoT3BCNnpvQnRkdU5hT081NlV0eGV2eWwteDJZbHNZWWl2X3BLc2FwaDE3eG5QTjJOcWhXUTREX1NiMzljT2lmR3BQSVI2ak5QeF9USjhfMFBsYWlRb0V1QUJuc0NmQS1GbHJGOHFFNHFPZ3pfMThhRURsc3ZFRmEydVpWR3FGc1A40gHAAUFVX3lxTE85YUljMWFZdmFWYVVJbFFBM1RZY01ORERtMkkwZkpqbjh5RDhuT2RpUS1PY2xFbTI0N3VNVzlDWU5kcnl1ZjBTcl9pVXF2eEF1Xzd2R0lZVjhFOVdzM3BuQ3lqa2V1THRJcU1JR1lMNXRLOEs2Zmk5ZVI0UjVidzgzZFl0UU1FUmhCU1dlc3k2YTJjbnVlR1FDRmhOTHh5V0JGMUZJMm9BaVZaY180aVh6cEgxRXN3VnNfYkdiMFAwNA?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 16 Apr 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Este viernes se pone en marcha el sistema rondín entre Guachipas, La Viña y Coronel Moldes - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOHdFTFl4WU5sZ2VKNlBSeTQ3cExDeFNuUURBRXdaU0xxRUsyZUktZ24yb2dsdTdRZEtScmY1S3hrenotZmxCQzVIUEZoMWpQeVJ6SHNkZ0xsTXJoTmR2YUxiREI3ZnFBc084X1l6NzRVTkJZM1Z3RG9Zd0FFaHlnZzBVVy00TThoWWtsaE1aNk9tYVpFa0FzbWktZkIweE8tUm9hb0toM01WMjI2N1JwNDlCNThDOEh4RzVoVm5VNTJIUEFtMzdhVzJ3T0tHRXJ5Y1NVbGd30gHbAUFVX3lxTE56Zmx0Um5IVlJoWVRRckFZYzFHYVh5ODNvS3I4aHo0WWd3RzV2UE5iODlxbDZQX1V6Ulp5c0I2Vlc0VzVPQ1pJMGRTZzd1a1JKSExZbjkzaGc3Z3VVVHc1SFpNRlZtZmxwNjlIb1d0a0E4dl9ST3ZQanJHYkRVU0Qxc1JORWVaOVZocnZrMm1STTRKNEhWUDFyRGRka3NMTmJ4TlB4UDc0OTF2R3hSVmVqU0U4WFRjRmloVXg2YlZqU3hIRFRYOVk3ekNJTnJEWnJpQTlKemQ1M2l4aw?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 26 Mar 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Proclamaron a los legisladores electos en Salta: 11 senadores y 30 diputados recibieron sus diplomas - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN2ZSRnpWM2hBcDUtZlE1aUJOeEg4ekZvaWNmY0VMbmZjdEdOXzFnRFc1TDhMTlFyeGtITUhMMkFta1VhcjFmOTFfTlVBNnJnSTF6d2NXdzAxOHo5T2tVN2hsbDczbTlxVW1nVWplS1VMT1RCcWw2dTY3QUh1VEp2SFJwTXJPb3dpc1c3NjhKcEZLVkRvU1FtR3lSX0YtLWFNQV9NbnNNM3Q0ZnllbVpzb1d1Q3VfV2ZmNlhGSm9HUEpJLUd0dDBadENhV19FWUpCOTZpTGFMZjYyTk01Y05WcTNR0gHnAUFVX3lxTE5DQkVsRFdXYlludVJMWDE2MTdFUWpueEpHN3Jub0wtZl9Zem5ySk5aY0tUdFEwMEZNQ25OSmZjY1c3TXlmYWpER2gtdFNBc0UxeHRYU3dkMGhuM0hxcmRidF9TWmFPZUJNY09LYUdXUDFvTjEzajdRMV96QlJhckgzS3JrVVEwVTRvbUx5aGlHOFhnY1ExWU1lQ2J3ckk2VzFFMmlxNVlHcTF2ck95Q1BTeUoyM0NhNjlXME00NGhTYzdQZmV5Tl9qbDlpSmdaODNuNFBNWHJacmF2YTBJOXZwZWZQNnhIRQ?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Jul 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El 14% de los alumnos del secundario abandona sus estudios en Salta - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSll1MkxTVDQ1MXBYWHpfeW5fMV8wblJhR2lrSzdZMFJBeGxvXzBfRUl5SkVkX0FUYzFjNjg4ZUF1Z0U2OW1WTlVuWHg5bWYzdnlkd3VDaGVXazhIdlhiQnBTaVctQjB5QWZ1enlWdUhGSHdpMWN3Zkg0OVJ5TEJQblV5TjJQMTFOcHljQl9UaUJLNmRQYk1nQ0RQTkZRU0FtN0JFLTRFa3BXRkZac2NsczA5bnYwVFXSAbwBQVVfeXFMTVgzUEZ2UmM0V0k3U1lVWWE5d2ZmWV9Cb2JMbVNKWWJBMzEtMVRoSXAtdTV1aUp1Z180aU9UbEhqQXRBdW9MVXJQTl81b0t5cF9EbG5IZlItRU9hTmZCdlNOdkg3M0dpTlZPMVBkQi1IdXhnb1Zib2swbHRsM3pXZkF2XzhsREJuR1pFWVRFaTBfbWdiTWlUanZMdTJJcURZNUItcjQ4bURsclFsQjZjV1VSRzFIeHhOakowM2g?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -1361,13 +1321,17 @@
     "id": "sen-roque-cornejo-avellaneda",
     "name": "Roque Ramón Cornejo Avellaneda",
     "role": "Senador/a provincial por Capital",
-    "total_mentions": 84,
+    "total_mentions": 85,
     "sentiment_breakdown": {
       "positivo": 11,
       "negativo": 17,
-      "neutral": 56
+      "neutral": 57
     },
     "sentiment_by_day": {
+      "2024-01-11": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2024-06-18": {
         "total": 1,
         "score_sum": 0
@@ -1645,8 +1609,27 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "roque",
+        "count": 2
+      },
+      {
+        "term": "cornejo",
+        "count": 2
+      },
+      {
+        "term": "elintra",
+        "count": 2
+      }
+    ],
     "quotes": [
+      {
+        "quote": "deficiente",
+        "source": "Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVo0WTIwQ0hDWGIxTkxsWmtuS21sVmQ0SVhrNHRKWFJiSFA3T3dadWhVeEI3ek5JRzZGUmN2V21vSzJwSExWNGVZcVZYaEM5Z0R5UXV0dmlKTnpQU2Z3UGg3bmxodVFJNE82SjNqN2tqbVQ2NHhZVjZyRkphY0RJOE9RWHVxOXNIZC1mWGplb2Nadkl6cmZXOWZDa3NhWld2NnB2dW91UHZvRkV4ZzM2b0VqRFdNU3kwS2R2LTAwdkNabW8wbEdWWW5n?oc=5",
+        "date": "Thu, 11 Jan 2024 08:00:00 GMT"
+      },
       {
         "quote": "Lamentamos que se haya utilizado para un acto político",
         "source": "Elintra.com.ar",
@@ -1747,6 +1730,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Roque Cornejo no quiere que SAETA aumente el precio del boleto porque es una empresa “deficiente” - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVo0WTIwQ0hDWGIxTkxsWmtuS21sVmQ0SVhrNHRKWFJiSFA3T3dadWhVeEI3ek5JRzZGUmN2V21vSzJwSExWNGVZcVZYaEM5Z0R5UXV0dmlKTnpQU2Z3UGg3bmxodVFJNE82SjNqN2tqbVQ2NHhZVjZyRkphY0RJOE9RWHVxOXNIZC1mWGplb2Nadkl6cmZXOWZDa3NhWld2NnB2dW91UHZvRkV4ZzM2b0VqRFdNU3kwS2R2LTAwdkNabW8wbEdWWW5n?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Thu, 11 Jan 2024 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Roque Cornejo defendió la retirada de los libertarios: “Lamentamos que se haya utilizado para un acto político” - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRmFJR1l3amI0dk1xc1F2a2FZSzk2MkRVX2dnTHlIM1YxYWVIVXVsbW5weW9ZNGxWY1VWcU9oUWtONmhrX04yeS00Tmg1eGU4NUNVSlNaLUM5akgxU2xXOWg2c01jX0tVTmh1N0lqeU9kVEdSbjNLUmtIRDluVVBRQTVlajZScEpKU1RCTzdHX2w5b0JDNUprNHNFTk1DWTRaQmJJSlRLMlRtbkRyZFFqT2J6c2d5M2tPdDNqd2xpODZqTElXc3pMdkZHNWhRbTdFbWttWVZJMHBXOGs?oc=5",
@@ -1948,13 +1938,6 @@
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWHRRZE4taS1jQ2dTaU9XampEQ1hkVjhqaERiNjNJb28zVU83TERTVlF1ZjhoeG95MVFCc3lXclJ3WDNUdHFGQzhrSDZkcWdBaU4ySmhISjVucXlHaTFCZkhodWhkMGl3Mk4xM3UxbUQ1QUFiREhDemlMX2RsdEJTV3FjQzRzblBFeXRMMXBRX0s5RnRrcno0RDl5TUNXODNSaTc2NzM4bm5rYTBxVWY3cGgwMWZpRG5PLUlzcGJ6cF9KNG5zeHhaR1R2Y1huTUhHXzN2eWJWaDJwQS1nTnREX0lSWW3SAfMBQVVfeXFMTWpjNmhUOUgtaWRrWnk1cHNzX3lzTEY1cVRoODVxSGxTQzNOVnRaWXp4REVrLWp6VUJibkwwdGhYVGJvMjVyWEJ3V2ZUUWdXVlBzV3Q0ZWlTWm81OHI3d1VzOHlsaEhkekhoT1BGWUxOSGJ5SExmZDBQeUFBM1BxMklRM3ZUeXhMWEpIR3R0STdxWkJqSGN0LTJBeEtTNHFNU1U4RUU5cFIwTmxLQUlpTDQwcWdRUV9DVk0yWV9yTEV6aGNLNnU0a0FNdUtqbUFxYklzWXhRejl3cmhRdE1fVW80djl5bnN3N2daRmNkVjJmUm4w?oc=5",
         "source": "Informate Salta",
         "date": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Los libertarios quieren ganar terreno en el interior salteño: estuvieron en Cafayate y San Carlos",
-        "link": "https://www.eltribuno.com/salta/2026-10-17-18-25-0-los-libertarios-quieren-ganar-terreno-en-el-interior-salteno-estuvieron-en-cafayate-y-san-carlos",
-        "source": "El Tribuno - Salta",
-        "date": "Sat, 17 Oct 2026 21:25:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -15713,15 +15696,15 @@
     "top_topics": [
       {
         "term": "agustina",
-        "count": 5
+        "count": 4
       },
       {
         "term": "álvarez",
-        "count": 5
+        "count": 4
       },
       {
         "term": "elintra",
-        "count": 4
+        "count": 3
       },
       {
         "term": "municipal",
@@ -20103,11 +20086,11 @@
     "top_topics": [
       {
         "term": "pablo",
-        "count": 5
+        "count": 4
       },
       {
         "term": "lópez",
-        "count": 5
+        "count": 4
       },
       {
         "term": "elintra",
@@ -22664,13 +22647,17 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 144,
+    "total_mentions": 145,
     "sentiment_breakdown": {
       "positivo": 17,
-      "negativo": 19,
+      "negativo": 20,
       "neutral": 108
     },
     "sentiment_by_day": {
+      "2025-11-19": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2023-12-15": {
         "total": 2,
         "score_sum": -4
@@ -23099,11 +23086,15 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 6
+        "count": 7
       },
       {
         "term": "royón",
-        "count": 6
+        "count": 7
+      },
+      {
+        "term": "renunció",
+        "count": 2
       },
       {
         "term": "aries",
@@ -23123,10 +23114,6 @@
       },
       {
         "term": "reforma",
-        "count": 2
-      },
-      {
-        "term": "electoral",
         "count": 2
       }
     ],
@@ -23249,6 +23236,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Flavia Royón renunció a su banca de la Legislatura sin asumir: ¿quién la reemplazará? - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVVNdkZPRkpoWkxOeFBPb28wemJteklralh2TTA2VnNOWkxYZEhXWmdfLUpSMkxidUJuZUF2UVQyeVZXQjcxeFZWVFo4cEZVbGROd1RYam1iQ3ZDZ0lrMzk3OTVGV1NUcFNPVVo1Zl9icVVsQWN0Tm5ES05fNURVVFVxS3hMbnVfQ09TR3paQ1lva21oci1HVVNpVnYwdlI3OFhRcjlKbHFNNU9pR2xxekVqTmJTbFlV?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Wed, 19 Nov 2025 08:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Energía: Renunció oficialmente Flavia Royón - Aries On Line",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSUVITHIxckJtVmlkWk1rMUtLTDdyYkd4SzBKSjMwQkIwaU1PQ1hVVkdtMjQ5TFlQd3VYaUp5RXUzeXdieGFtN1E1NWQtakZMVUtvZUE5N0NaeVAzcFQ3aklBQTFOWE1rZ21DOU96Y3VaQkJoZWFZSFdzbEh2VmVIdTk4TTlXR0F4dXIzX3pyY9IBhwFBVV95cUxONUZMUGxnMXI0Y1RBVHlpTVlGdzBJZlV1aGhxUVNHQ3U5TDE5WHNYaXJLc0YyVEtkemNKT0xBbmViOHdsQUdWUk9CSG50VFZUM1RwbmhKZXk4bjJPOWc4QzRnZlRkYzAzLW1seVphQVE5eHFPMC1UWnlnUExwZ05yNXpiSVpxdmM?oc=5",
@@ -23450,13 +23444,6 @@
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZjVJN2JJMFhBQ1dUUWtGVlFWQU11eTNYd0dOY2tpYzEzMUtHcmJ6cGlJUElTNnNzYU5abnpETU1oZ2NqMGNkMjdaMXNzdHZLNmpwMGdZQ19GbU5SS2pFaVBDNTVkenB4a19PMHJpMy1ncXJxWmR0aUNvMVVRTExIcEJkSmxTdEFxV2lIZEYxTUVNVlpRbXI4ZnB4SVVPMHFuOG02SGt0Wk9RcUtfLXBxUDBSOXlfQmFpd2fSAbIBQVVfeXFMTkVIeUFiQmtkNXByZGctSzNPSnNQOU9FelNteUotQ0h0bFdfY3dFaElXMFhoOHdnNmp5S2hVT1hBcFhfdDZDb1JwYW5DRW9hcWhVRnVncjFVM1otVGRvYmo2NHpEUWFvRUJGQTYyeWlfRTZ0dl9XSVpMMTJGRVVHeFRaZlJMN2xHMnVPNFZSVFcxaTdoYk53OGs1Vlh5TE5HbmJDamtoVFJSTC1nMXEtRktOUQ?oc=5",
         "source": "Aries On Line",
         "date": "Wed, 27 Aug 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Flavia Royón: “El NOA va a empezar a despegar en materia minera” - Aries On Line",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFNFLUpDSkZZdDB4MUdMbFZoZkZ3QzlBNmpEbFhCTWRJdVNZTVNVQVFHYm5KejBtOXQ5VDEwdFZackk3YXk0ZnVDaW01RU5fQkxBajAxVUpzVkU2WUZWWG1jMXVsS0RpM2MxdW9JQU4xNTBDU3o3SWFmYzBhUEw1TTRDMEUwdll4VU5uQzBMQkpDN3FPVmlidmRJdnozN3NBTTE2UW5tVFHSAaABQVVfeXFMTTMzQUtyWFp6RjF0MzRRQ3R1YmJsNG93NVBxNTM1dDRYQ0RrRFZaOEF6TzE2Tzl0SnYzT2MyZWdpZWdjdEs4VUVmeHMtdkRHMHM0b2lvMEdYcVUzb0FTOXdCbEcxNjJfX2FHemNrV0hvQXIxSDRkb2FET0t5akVuQ3lzcXB5aDFJMXRHa1lpSkVxTVcyeExxWVhoSHI0ZkNSNQ?oc=5",
-        "source": "Aries On Line",
-        "date": "Fri, 29 Nov 2024 08:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -31676,13 +31663,17 @@
     "id": "eje-sergio-camacho",
     "name": "Sergio Darío Camacho",
     "role": "Jefe de Gabinete de Ministros",
-    "total_mentions": 46,
+    "total_mentions": 47,
     "sentiment_breakdown": {
       "positivo": 15,
       "negativo": 6,
-      "neutral": 25
+      "neutral": 26
     },
     "sentiment_by_day": {
+      "2026-03-08": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-11-27": {
         "total": 3,
         "score_sum": 1
@@ -31803,11 +31794,11 @@
     "top_topics": [
       {
         "term": "camacho",
-        "count": 3
+        "count": 4
       },
       {
         "term": "sergio",
-        "count": 2
+        "count": 3
       },
       {
         "term": "gestión",
@@ -31866,6 +31857,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "SERGIO CAMACHO - Informate Salta",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXRONEpBNWc1WkVsUEZjS0xQNmE0WkJoWUIwSmswX19WdWdDX1dxYTNBeHBYUmdtbXB0WXFVUWhlVGJzZ0hxTFZ4M1VnU2tWdDNhcjRXeGNzLU1OaWlxMlZzQkw3YWFxc3gxaGgyM0ZFMzRnYlpfMzhDNnByX0RDOWN1cw?oc=5",
+        "source": "Informate Salta",
+        "date": "Sun, 08 Mar 2026 16:07:23 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Belgrano Cargas: Sergio Camacho marcó diferencias con Orozco y destacó la gestión provincial",
         "link": "https://elintra.com.ar/2026/11/27/belgrano-cargas-sergio-camacho-marco-diferencias-con-orozco-y-destaco-la-gestion-provincial/",
@@ -32068,13 +32066,6 @@
         "source": "Elintra.com.ar",
         "date": "Fri, 16 Feb 2024 08:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sergio Camacho se enojó con Emilia Orozco: la acusó de mentir “abiertamente” - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHl4OXNOR1U4emRJakk2Nk5HMUVVTHdlT2lTMk9YQWxiaGY4cTlORFlHaGo4akNvdndrM3FVaGFZQWZQc3YzS19QbGdpV1RrYXUzbkhIbzBiWkdnT1lNeng0clc0VmNQbFdrSVlmVTR1LVlVMzFqS2g3V0ZfT2pnSlU2Tl9nNHd5SzZNNUhpb29IbWMteWFwRUctTVhfc0wwYlFiZVI0VUZVWUdu?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Mon, 12 Aug 2024 07:00:00 GMT",
-        "sentiment_label": "negativo"
       }
     ]
   },
@@ -32877,7 +32868,7 @@
     "top_topics": [
       {
         "term": "ashur",
-        "count": 4
+        "count": 3
       }
     ],
     "quotes": [
@@ -34339,13 +34330,17 @@
     "id": "eje-cristina-fiore",
     "name": "María Cristina Fiore Viñuales",
     "role": "Ministra de Educación y Cultura",
-    "total_mentions": 70,
+    "total_mentions": 71,
     "sentiment_breakdown": {
       "positivo": 7,
       "negativo": 15,
-      "neutral": 48
+      "neutral": 49
     },
     "sentiment_by_day": {
+      "2026-07-07": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-11-29": {
         "total": 1,
         "score_sum": -11
@@ -34581,6 +34576,18 @@
     },
     "top_topics": [
       {
+        "term": "cristina",
+        "count": 2
+      },
+      {
+        "term": "fiore",
+        "count": 2
+      },
+      {
+        "term": "elintra",
+        "count": 2
+      },
+      {
         "term": "escuela",
         "count": 2
       }
@@ -34680,6 +34687,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Cristina Fiore confirmó que no se suspenden las clases por el partido - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGNDTmFpdFdZZUZQQmdYRUdWNFdVd2FuNl9wUnRkb3F5UVB4R0dFTThqb0lCSmcwc2cwNllnREVyQW1lQi1MTHJuWXJvRnlHSlVheWpkNG1QOHpGalBnMGNYQVRtdDFzMndMU3NoR1ZYTFNFRWtNaHNFY0Q2aXVGazJCZWw4TjdHM2U2TjFvUlNkWmZ0cGlxQV83SWJtS01RaXlHSEdSMA?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Tue, 07 Jul 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "¡El verdadero fantasma era ella! Denunció una \"escuela trucha\" en Salta, pero descubrieron que faltó 2.306 días a trabajar",
         "link": "https://informatesalta.com.ar/justicia/-el-verdadero-fantasma-era-ella--denuncio-una--escuela-trucha--en-salta--pero-descubrieron-que-falto-2-306-dias-a-trabajar_a6b0b95a7c34cf90c9c0238a8",
@@ -34881,13 +34895,6 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXYxRWlSM0g2NERXdzlnbFBlS25aWXJQcExCZ1ozWlRtR3B0MERVMTF6LUswNjBzS1FCbGJ6NXRZRGtLYlV6Qm1NaUVEUGNseWhoRFdqTUtNeGw1NjFIVHI5dHhoMVlleGx6R3o4NUxCVFZXNkxCUUw2WWF0OHhfSVEyM1EtUWo1aEl5RmRNcDY5X1kzaUE2QXdMWTRLWGZaWEp1ZEZ2SEVMSVBKb19ybWhIUmpsMWZncUtRV2dNaVJwT0k?oc=5",
         "source": "Elintra.com.ar",
         "date": "Thu, 17 Jul 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Educación respondió a las críticas por “la escuela fantasma” y prepara cambios administrativos",
-        "link": "https://informatesalta.com.ar/sin-vueltas-tv/educacion-respondio-a-las-criticas-por--la-escuela-fantasma--y-prepara-cambios-administrativos_a6adb3a7abf5b0cd3a049fc32",
-        "source": "Informate Salta",
-        "date": "Fri, 23 Oct 2026 12:45:00 GMT",
         "sentiment_label": "neutral"
       }
     ]

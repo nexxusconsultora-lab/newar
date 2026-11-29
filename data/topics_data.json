@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-29T07:31:32.903029+00:00",
+  "generated_at": "2026-11-29T16:31:13.211670+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 680,
+      "total_mentions": 681,
       "sentiment_breakdown": {
         "positivo": 50,
         "negativo": 64,
-        "neutral": 566
+        "neutral": 567
       },
       "sentiment_by_day": {
+        "2026-11-28": {
+          "total": 13,
+          "score_sum": -6
+        },
         "2026-11-29": {
           "total": 2,
           "score_sum": 0
-        },
-        "2026-11-28": {
-          "total": 12,
-          "score_sum": -6
         },
         "2026-11-26": {
           "total": 20,
@@ -388,7 +388,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 84
+          "count": 85
         },
         {
           "term": "presupuesto",
@@ -404,7 +404,7 @@
         },
         {
           "term": "pasa",
-          "count": 22
+          "count": 21
         },
         {
           "term": "diputados",
@@ -522,6 +522,13 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Belisario Saravia Olmos, distinguido como el mejor periodista agropecuario del país - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSjhzdWVBTFJhb093Ti1vdEZKeWctTW91WUdXbkhya1I0Qm5YVDJFWERfLWlfMzMzTkZHSmlhV2dQTjZjTGhtWHV5TG82UjBGVUdISE90MElIbkNFWTBJcG1NYjl6TzVkNnZWaU9icXJnTlJWcjZkMlh5U1BfMi1MRGR4cmt6Sy1MWU01OElTSEE0Y2JhTGlzVFpxbTRBN0U3VzNVdVNnWHlkQ0tXU1JXMm9KWVRFSTNydVFYUkZleDU4TmdsTm1KcmNYTGVwZjNZazhzaXAyUmhJeWvSAeABQVVfeXFMTXB5NUFKYmdBN1ZtVUlmSDNrdUt6MmpZWVE0SkpUREViTEd6YlVqdmJ2bjV1b253bmlsckRGdERoU0JlcnQta1FEZk1iZ0plNU1TRG91X2hwUGlWYmdzcGU2bVU3LTFxbVlBT1Rqb2dwbGFQM00wb1BhVzAwS2FxVkw5ei01Q1JseXp2aWZpdURic1phdVZ4cFUyS0hVY2ljS3pSUEk1S1VZeEZ4Rld6cC1vU0p5Z051NzdwSklJMmRjekFMZW1DaG1ybUxpaWg4TDc2dUpJRzJXNmxSOG0yVzc?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 28 Nov 2026 09:51:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Siete muertes en noviembre y una cifra que preocupa - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2RPVkp3Tm9pWGNaS19GWUdKMi1pMkFnQkRxNzJlc0FxQVo5TG5uaTdBM2YydlJQcnUzcTRWU1ZWc2NOeV93VmlZSUpvWDBYYVExbW5PU1BENGtaTlo4VnRFOXU2SnluZkpYRzBiREZqWVdYOXJwb200NEhTODJxeTE5T1BYX3I1MWRKeXRpTlFyWHJYbnhfYTNIZmNuQnNOeGNzV0JJTmjSAa4BQVVfeXFMTXN0SUd1RG9rbjlqSDJnRzd1YnUtTDhxR0EtQ21kajV0ZllSaTFyM28wdEVkUV8yTHZHSmhUSjRWaTVZVmpqcFpUVDR5Qk1aWnlzejRyNVBWRnI0WFBnRllSVFdCWnZsWnBzNmpjRFo1dW03eHNzalZ3Sjl4VjVhZ2E2ODNoZmVZVk5TTnl3OGNtZ2twVDJoWGRMTWtsdHRiQ1YzNGVHb192aXZXY053?oc=5",
@@ -724,13 +731,6 @@
           "source": "Informate Salta",
           "date": "Fri, 27 Nov 2026 10:41:00 GMT",
           "sentiment_label": "positivo"
-        },
-        {
-          "title": "“Se están incorporando al presupuesto 2027, 90 millones de dólares para el ramal C15” - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHlienN2WlZyUUZHZmJjWWoxb3NZWVNxbVZUekZaTTlFdF94SV9TNmRIY1hDNmJlaTQ1cGk2bjVabWMzQTI5OEdYRmlZaDdQYjNBQUhUQ3FMT1JnSHVYQUdibHZkd2hGc1ZESW4zT2ZzUHRValJGZVIyZ2g5RGJCZ3N5UGduLVRJTkpJQ2E4anB2Y0dWQ25hUWk3VGQxNnRSbWRGaEFFbXY5S0FsUjBpX1RQelhNakZkQ1Z3a0t1Q0xXZWJZb0l1OUxxYVVHWmg5SnVSX25HZ3B6ZTdHam15VDN5TmtzNE5CZTgyZWdtbUN4elXSAfMBQVVfeXFMTnh5YnpzdlpWclFGR2ZiY1lqMW9zWVlTcW1WVHpGWk05RXRfeElfUzZkSGNYQzZiZWk0NXBpNm41Wm1jM0EyOThHWEZpWWg3UGIzQUFIVENxTE9SZ0h1WEFHYmx2ZHdoRnNWREluM09mc1B0VWpSRmVSMmdoOURiQmdzeVBnbi1USU5KSUNhOGpwdmNHVkNuYVFpN1RkMTZ0Um1kRmhBRW12OUtBbFIwaV9UUHpYTWpGZENWd2tLdUNMV2ViWW9JdTlMcWFVR1poOUp1Ul9uR2dwemU3R2pteVQzeU5rczROQmU4MmVnbW1DeHpV?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 27 Nov 2026 14:06:00 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },
