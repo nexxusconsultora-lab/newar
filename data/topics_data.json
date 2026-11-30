@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:53:25.313123+00:00",
+  "generated_at": "2026-11-30T03:55:43.469415+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
@@ -392,11 +392,11 @@
         },
         {
           "term": "presupuesto",
-          "count": 79
+          "count": 78
         },
         {
           "term": "intransigente",
-          "count": 67
+          "count": 66
         },
         {
           "term": "informate",
@@ -411,12 +411,12 @@
           "count": 21
         },
         {
-          "term": "elintra",
-          "count": 20
-        },
-        {
           "term": "milei",
           "count": 18
+        },
+        {
+          "term": "elintra",
+          "count": 17
         }
       ],
       "politicians_involved": [

@@ -1,19 +1,40 @@
 {
-  "generated_at": "2026-11-29T22:53:24.482769+00:00",
+  "generated_at": "2026-11-30T03:55:42.468817+00:00",
   "by_politician": {
     "snac-emilia-orozco": {
-      "total": 140,
+      "total": 141,
       "positivo": 10,
-      "negativo": 28,
+      "negativo": 29,
       "neutral": 102,
-      "score_sum": -36
+      "score_sum": -38
+    },
+    "concejal-pablo-emanuel-lopez": {
+      "total": 61,
+      "positivo": 4,
+      "negativo": 26,
+      "neutral": 31,
+      "score_sum": -49
+    },
+    "dip-luis-fernando-albeza": {
+      "total": 18,
+      "positivo": 1,
+      "negativo": 3,
+      "neutral": 14,
+      "score_sum": 0
     },
     "sen-roque-cornejo-avellaneda": {
       "total": 86,
       "positivo": 11,
-      "negativo": 18,
-      "neutral": 57,
-      "score_sum": -10
+      "negativo": 17,
+      "neutral": 58,
+      "score_sum": -8
+    },
+    "eje-roberto-dib-ashur": {
+      "total": 89,
+      "positivo": 16,
+      "negativo": 6,
+      "neutral": 67,
+      "score_sum": 55
     },
     "eje-cristina-fiore": {
       "total": 71,
@@ -218,13 +239,6 @@
       "neutral": 34,
       "score_sum": 17
     },
-    "eje-roberto-dib-ashur": {
-      "total": 88,
-      "positivo": 16,
-      "negativo": 5,
-      "neutral": 67,
-      "score_sum": 56
-    },
     "sen-edgardo-guaymas": {
       "total": 6,
       "positivo": 1,
@@ -238,13 +252,6 @@
       "negativo": 1,
       "neutral": 5,
       "score_sum": 9
-    },
-    "concejal-pablo-emanuel-lopez": {
-      "total": 60,
-      "positivo": 3,
-      "negativo": 26,
-      "neutral": 31,
-      "score_sum": -51
     },
     "sen-juan-cruz-cura": {
       "total": 93,
@@ -413,13 +420,6 @@
       "negativo": 2,
       "neutral": 26,
       "score_sum": -4
-    },
-    "dip-luis-fernando-albeza": {
-      "total": 17,
-      "positivo": 1,
-      "negativo": 3,
-      "neutral": 13,
-      "score_sum": 0
     },
     "concejal-laura-garcia": {
       "total": 63,
@@ -702,10 +702,10 @@
       "score_sum": -3
     },
     "sen-diego-cari": {
-      "total": 11,
+      "total": 7,
       "positivo": 0,
       "negativo": 2,
-      "neutral": 9,
+      "neutral": 5,
       "score_sum": -2
     },
     "dip-hector-raul-vargas": {
@@ -948,6 +948,60 @@
     }
   },
   "by_day": {
+    "2023-10-22": {
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2024-10-24": {
+      "concejal-pablo-emanuel-lopez": {
+        "total": 1,
+        "score_sum": 2
+      }
+    },
+    "2025-10-15": {
+      "dip-luis-fernando-albeza": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-gonzalo-guzman-coraita": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-03-30": {
+      "sen-roque-cornejo-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-monica-gabriela-juarez": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-11-29": {
+      "eje-roberto-dib-ashur": {
+        "total": 1,
+        "score_sum": -1
+      },
+      "eje-cristina-fiore": {
+        "total": 1,
+        "score_sum": -11
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
     "2025-03-13": {
       "snac-emilia-orozco": {
         "total": 1,
@@ -1068,16 +1122,6 @@
       "dip-lino-fernando-yonar": {
         "total": 2,
         "score_sum": 2
-      }
-    },
-    "2026-11-29": {
-      "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": -11
-      },
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "2024-08-22": {
@@ -3030,16 +3074,6 @@
         "score_sum": 0
       },
       "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-10-15": {
-      "snac-gonzalo-guzman-coraita": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "dip-griselda-edith-galleguillos": {
         "total": 1,
         "score_sum": 0
       }
@@ -6525,10 +6559,6 @@
       },
       "sen-roque-cornejo-avellaneda": {
         "total": 1,
-        "score_sum": 0
-      },
-      "sen-diego-cari": {
-        "total": 2,
         "score_sum": 0
       }
     },
@@ -12312,16 +12342,6 @@
         "score_sum": 0
       }
     },
-    "2026-03-30": {
-      "dip-monica-gabriela-juarez": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2024-05-23": {
       "concejal-pablo-emanuel-lopez": {
         "total": 1,
@@ -12996,10 +13016,6 @@
         "score_sum": 0
       },
       "sen-esteban-dandrea-cornejo": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-diego-cari": {
         "total": 1,
         "score_sum": 0
       }
@@ -14616,8 +14632,8 @@
     },
     "2026-05-18": {
       "sen-roque-cornejo-avellaneda": {
-        "total": 3,
-        "score_sum": -2
+        "total": 2,
+        "score_sum": 0
       },
       "sen-juan-cruz-cura": {
         "total": 2,
@@ -16212,12 +16228,6 @@
     },
     "2025-05-26": {
       "sen-roque-cornejo-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2023-02-27": {
-      "sen-diego-cari": {
         "total": 1,
         "score_sum": 0
       }
@@ -19608,31 +19618,35 @@
   "trending_terms": [
     {
       "term": "elintra",
-      "count": 14
+      "count": 13
     },
     {
-      "term": "sáenz",
-      "count": 8
+      "term": "emilia",
+      "count": 5
     },
     {
       "term": "orozco",
       "count": 5
     },
     {
-      "term": "emilia",
+      "term": "sáenz",
+      "count": 5
+    },
+    {
+      "term": "tribuno",
       "count": 4
     },
     {
-      "term": "royón",
-      "count": 4
+      "term": "libertad",
+      "count": 3
     },
     {
-      "term": "aries",
-      "count": 4
+      "term": "roque",
+      "count": 3
     },
     {
-      "term": "line",
-      "count": 4
+      "term": "cornejo",
+      "count": 3
     },
     {
       "term": "confirmó",
@@ -19643,7 +19657,7 @@
       "count": 3
     },
     {
-      "term": "pero",
+      "term": "royón",
       "count": 3
     },
     {
@@ -19659,12 +19673,8 @@
       "count": 3
     },
     {
-      "term": "biella",
+      "term": "aries",
       "count": 3
-    },
-    {
-      "term": "roque",
-      "count": 2
     }
   ],
   "comentions": [
