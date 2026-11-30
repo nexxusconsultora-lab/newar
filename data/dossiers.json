@@ -550,22 +550,22 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 36
+        "count": 35
       },
       {
         "term": "gustavo",
-        "count": 11
+        "count": 10
       },
       {
         "term": "gobernador",
         "count": 6
       },
       {
-        "term": "tribuno",
-        "count": 6
+        "term": "presupuesto",
+        "count": 5
       },
       {
-        "term": "presupuesto",
+        "term": "tribuno",
         "count": 5
       },
       {
@@ -1259,13 +1259,17 @@
     "id": "sen-roque-cornejo-avellaneda",
     "name": "Roque Ramón Cornejo Avellaneda",
     "role": "Senador/a provincial por Capital",
-    "total_mentions": 86,
+    "total_mentions": 80,
     "sentiment_breakdown": {
-      "positivo": 11,
+      "positivo": 12,
       "negativo": 17,
-      "neutral": 58
+      "neutral": 51
     },
     "sentiment_by_day": {
+      "2026-11-30": {
+        "total": 1,
+        "score_sum": 4
+      },
       "2026-03-30": {
         "total": 1,
         "score_sum": 0
@@ -1467,11 +1471,11 @@
         "score_sum": 0
       },
       "2025-12-11": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2026-05-18": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2025-11-17": {
@@ -1533,26 +1537,6 @@
       "2026-06-05": {
         "total": 1,
         "score_sum": 2
-      },
-      "2021-08-15": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-07-29": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-04-17": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-09-22": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-04-09": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [
@@ -1686,6 +1670,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Malvinas, impuestos mineros y consumos problemáticos: Los temas que llegan a Diputados",
+        "link": "https://informatesalta.com.ar/legislativa/malvinas--impuestos-mineros-y-consumos-problematicos--los-temas-que-llegan-a-diputados_a6b0d5470c34cf90c9c1072ba",
+        "source": "Informate Salta",
+        "date": "Mon, 30 Nov 2026 10:54:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "\"El análisis del Fondo de Reparación debería estar a cargo de legisladores de departamentos afectados\", dijo Roque Cornejo - El Tribuno",
         "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOa19ZbllYRkVTZFdsVzNOSHhQeUw0WUo5SkVfMUZpaXBOdWNDZU5nZjEtOGlyaEllNkZ6bVUzM0NkcXQzUE5pOXpBdk83RTFLbHdYaTVINTU4czdpMW9IZTNzNTFWYlluSlFEdE13bXdFV3NCcWdpaXBWbE5MVEUzc2o5TURJQ3pFTC02UXZmVkJjbFhrT1lhZmNjMGVKbS1BeGhuVU8zcmhtc20wRHU1cjFCcmxPR2gxMWdNVHN5amk5T3hVYTVyRFZnV28wVXNQS19TbVFoTmMwRUJrXzdoRVJTUUFVVnZVZDNXT2JTQ2FTb0oxdmlnbmVzMzJnYzV2LS1r?oc=5",
@@ -1887,13 +1878,6 @@
         "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTmFxZ2JRNGNpaUNrMWQ5UXhEWjRNVnhWYXVnSk1wMEVWc3REWjJMVFZ5eWZXNWZ5S1pIcDhNbVFrQzBpN1NneWI0dVpwQ01TUVRleWNQOEJvTUwyVVEwc1JqWlU1WHluLXRoWUlXXzdQT2wzdkVFbnd4T1haRlRhSy1JbTBJWnhxOXFvZUVrWkZ1ZGJKZFZ0ZDhIdmI0bng1Z3haa2hoaUNXRGlVLWk5bW1kd2pkel9IUzRrVVBwS0NxcUg0a28wWjkxUHg5c2tKR2ZDbWg0bjNuX1FNeDFKRGYzOWhVRW5LTVRKbFBfeUE?oc=5",
         "source": "Elintra.com.ar",
         "date": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Roque Cornejo: “Salta no tiene la gestión integral del agua” - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3dVcHZTLWd0dGZ3ZDJRUVZfVTNIRkNtTEdwUU9qMnVpcWlNc2lHdld4M3dxcXVUOW5xaHM1cE1ZOXpPOFJOa25YazI2R0NDSUkza1JUdFZZZ2ZaZm5qWXcyTUtiVmlDTGtlUkN0VTd2aU0zYlk2TWN3OWJRYmhMaFJlQXFsT1BiZ2c2WFgwMVJUM0U0d05B?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Sat, 29 Jun 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -9887,19 +9871,19 @@
     },
     "top_topics": [
       {
-        "term": "mónica",
-        "count": 3
-      },
-      {
-        "term": "juárez",
-        "count": 3
-      },
-      {
         "term": "alzheimer",
         "count": 2
       },
       {
         "term": "impulsada",
+        "count": 2
+      },
+      {
+        "term": "mónica",
+        "count": 2
+      },
+      {
+        "term": "juárez",
         "count": 2
       },
       {
@@ -11954,13 +11938,17 @@
     "id": "dip-german-dario-ralle",
     "name": "Germán Darío Rallé",
     "role": "Diputado/a provincial por Gral. Güemes",
-    "total_mentions": 26,
+    "total_mentions": 27,
     "sentiment_breakdown": {
-      "positivo": 2,
+      "positivo": 3,
       "negativo": 2,
       "neutral": 22
     },
     "sentiment_by_day": {
+      "2026-11-30": {
+        "total": 1,
+        "score_sum": 4
+      },
       "2026-10-23": {
         "total": 1,
         "score_sum": 0
@@ -12097,6 +12085,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Malvinas, impuestos mineros y consumos problemáticos: Los temas que llegan a Diputados",
+        "link": "https://informatesalta.com.ar/legislativa/malvinas--impuestos-mineros-y-consumos-problematicos--los-temas-que-llegan-a-diputados_a6b0d5470c34cf90c9c1072ba",
+        "source": "Informate Salta",
+        "date": "Mon, 30 Nov 2026 10:54:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Germán Rallé y sus habilidades culinarias: “Los feriados, ayudo en casa\" - Aries On Line",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeEVKNmJsQ2ZPc05iMEM4b3h3dlhPU002SklYMzlMQ3hEU19qZEY5OTNvN21QRnVxZEtBdnAwandsdnV0bTFIM2VCNFdkSFR4R0NTVFpVZWhoTjZpbHNjQUxaWVVQNEpVRGJ6Q1B1dmM5N3NLajJLOGZ3WE91ZmRuTW9JQ0Z1TnhiN2EtMy0zS0liSEhkTElqN0ticWVzcGI3R0JNa0dYcWV3T1owSFAzVjFR0gGqAUFVX3lxTFBPbGh0NmVCQnl4QTFRWUs0SGdJQTdZeURaYjAzVmxtX1R5TWN2emUyS3pjeEhKemVKcUdERHA1YUJ5ZmZlT3k4RFNMV3JvQWo1R1RnYl96cEVNcmVCYzVBZmk1UDVHWTFBVDZyTVRqMlVjSEg1d2x4eTZWdUMtYVIzOG04VENKNDU5blNyaTlLQzZoalY1YTY2aWxJcUh2bTVYSktjZTlTY29R?oc=5",
@@ -12601,13 +12596,21 @@
     "id": "dip-matias-monteagudo",
     "name": "Matías Monteagudo",
     "role": "Diputado/a provincial por Gral. San Martín",
-    "total_mentions": 23,
+    "total_mentions": 25,
     "sentiment_breakdown": {
       "positivo": 1,
-      "negativo": 3,
-      "neutral": 19
+      "negativo": 4,
+      "neutral": 20
     },
     "sentiment_by_day": {
+      "2018-01-15": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "2017-12-05": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2026-11-17": {
         "total": 1,
         "score_sum": 0
@@ -12697,8 +12700,29 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "matías",
+        "count": 2
+      },
+      {
+        "term": "monteagudo",
+        "count": 2
+      }
+    ],
     "quotes": [
+      {
+        "quote": "Esto no es una pulseada entre oficialismo y oposición, se trata de respetar las leyes",
+        "source": "FM Alba",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElTcmpJMENTVmJmVlpqUFRiU1J5RmxWWnR2WTY4SWM0TDJrWHJGYnR3b2NKSTZsOEVmdjBRZVRrQkU3ZVVaalZiRzg5UjdKT1VyRlZNbDlBX2Q3dThlMmZIMzJMYXcyV3FDWHBkOVltRHBfR19Za3dvTWxnQmdDTFNfM2RoN0pQSkFXRTBacllVbWc1bk5FMDZ3X0VWM0dDNk42eTZwbmlwdw?oc=5",
+        "date": "Mon, 15 Jan 2018 08:00:00 GMT"
+      },
+      {
+        "quote": "El bloque de la UCR estipulaba por una renuncia a la intendencia",
+        "source": "fmalba.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWk9BT3Z6X1FQWnRJNWlPVnJLeW5HV2IzNVZrZC1wMzd2anNzZFd0YTZkQ3lIaUh5RjI1bE5xSTBJRmR4a1ZXSVd1R21jSm1BU21YN0EzV3dHVHRpaUlGR3pnRVdQOUJNamNvLVhxTlk0TjQtYklPaDJqa0I3WTJZRTUzOVpsempid3Z0emhLYXNnYUY5WU0wRw?oc=5",
+        "date": "Tue, 05 Dec 2017 08:00:00 GMT"
+      },
       {
         "quote": "Hoy tratamos la prórroga de la Ley de Emergencia Sociosanitaria en Diputados",
         "source": "FM Alba",
@@ -12738,6 +12762,20 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Matías Monteagudo: “Esto no es una pulseada entre oficialismo y oposición, se trata de respetar las leyes” - FM Alba",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVElTcmpJMENTVmJmVlpqUFRiU1J5RmxWWnR2WTY4SWM0TDJrWHJGYnR3b2NKSTZsOEVmdjBRZVRrQkU3ZVVaalZiRzg5UjdKT1VyRlZNbDlBX2Q3dThlMmZIMzJMYXcyV3FDWHBkOVltRHBfR19Za3dvTWxnQmdDTFNfM2RoN0pQSkFXRTBacllVbWc1bk5FMDZ3X0VWM0dDNk42eTZwbmlwdw?oc=5",
+        "source": "FM Alba",
+        "date": "Mon, 15 Jan 2018 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Matías Monteagudo: “El bloque de la UCR estipulaba por una renuncia a la intendencia” - fmalba.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWk9BT3Z6X1FQWnRJNWlPVnJLeW5HV2IzNVZrZC1wMzd2anNzZFd0YTZkQ3lIaUh5RjI1bE5xSTBJRmR4a1ZXSVd1R21jSm1BU21YN0EzV3dHVHRpaUlGR3pnRVdQOUJNamNvLVhxTlk0TjQtYklPaDJqa0I3WTJZRTUzOVpsempid3Z0emhLYXNnYUY5WU0wRw?oc=5",
+        "source": "fmalba.com.ar",
+        "date": "Tue, 05 Dec 2017 08:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Embarcación: “Hoy tratamos la prórroga de la Ley de Emergencia Sociosanitaria en Diputados”",
         "link": "https://fmalba.com.ar/embarcacion-hoy-tratamos-la-prorroga-de-la-ley-de-emergencia-sociosanitaria-en-diputados/",
@@ -22618,13 +22656,17 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 145,
+    "total_mentions": 146,
     "sentiment_breakdown": {
       "positivo": 17,
       "negativo": 20,
-      "neutral": 108
+      "neutral": 109
     },
     "sentiment_by_day": {
+      "2025-10-29": {
+        "total": 2,
+        "score_sum": 0
+      },
       "2025-11-19": {
         "total": 1,
         "score_sum": -2
@@ -22780,10 +22822,6 @@
       "2026-03-25": {
         "total": 2,
         "score_sum": -4
-      },
-      "2025-10-29": {
-        "total": 1,
-        "score_sum": 0
       },
       "2026-10-19": {
         "total": 1,
@@ -23057,11 +23095,19 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 7
+        "count": 8
       },
       {
         "term": "royón",
-        "count": 7
+        "count": 8
+      },
+      {
+        "term": "quién",
+        "count": 2
+      },
+      {
+        "term": "legislatura",
+        "count": 2
       },
       {
         "term": "renunció",
@@ -23077,14 +23123,6 @@
       },
       {
         "term": "senadores",
-        "count": 2
-      },
-      {
-        "term": "votaron",
-        "count": 2
-      },
-      {
-        "term": "reforma",
         "count": 2
       }
     ],
@@ -23207,6 +23245,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Se conoció quién reemplazaría a Flavia Royón en la Legislatura Provincial - Que Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hOU5xM2xFdjNnSnZiZ2paVlNFeDVPSk5XYnpRQWk5WUFvQzZQV3M4Nl8tdnJBYllVSzZwMkNKY0phQ3Z6MHlHd1dwWnpxUmZKYThwZExhQVc4S1VaOUFzUWoyUmhzbWRFZVRYajB1SXZXaXhIZFgzYmh2aTg4U2vSAX9BVV95cUxOYTlOcTNsRXYzZ0p2YmdqWlZTRXg1T0pOV2J6UUFpOVlBb0M2UFdzODZfLXZyQWJZVUs2cDJDSmNKYUN2ejB5R3dXcFp6cVJmSmE4cGRMYUFXOEtVWjlBc1FqMlJoc21kRWVUWGowdUl2V2l4SGRYM2Jodmk4OFNr?oc=5",
+        "source": "Que Pasa Salta",
+        "date": "Wed, 29 Oct 2025 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Flavia Royón renunció a su banca de la Legislatura sin asumir: ¿quién la reemplazará? - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVVNdkZPRkpoWkxOeFBPb28wemJteklralh2TTA2VnNOWkxYZEhXWmdfLUpSMkxidUJuZUF2UVQyeVZXQjcxeFZWVFo4cEZVbGROd1RYam1iQ3ZDZ0lrMzk3OTVGV1NUcFNPVVo1Zl9icVVsQWN0Tm5ES05fNURVVFVxS3hMbnVfQ09TR3paQ1lva21oci1HVVNpVnYwdlI3OFhRcjlKbHFNNU9pR2xxekVqTmJTbFlV?oc=5",
@@ -23408,13 +23453,6 @@
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVhQb3N1aDNMYV9IejVSUmZMMVNaLUZ3YVZsdHpVNGFtSXVidDlrNlgwVk9COTBSSklJNS1WN2RKMWE4Z3ZhWDUyR0w0Ty03MzgwT1ZRNW9uVi1RT1RQcE1KdmV5UDRoMEtuanV4NkpvNmpvWE5tdHd2cnYzTWdYVGFxVWktRGdXczdRZXJ6Ulhzc2pTMk1DSGNYOU52R0FJel91aGxpaUJwd1lRSm1Cak91WV9tcXV1NDJXa3V3?oc=5",
         "source": "Elintra.com.ar",
         "date": "Sat, 27 Dec 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Para Flavia Royón, “el Gobierno debe ponerse a trabajar en lugar de recortar” - Aries On Line",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZjVJN2JJMFhBQ1dUUWtGVlFWQU11eTNYd0dOY2tpYzEzMUtHcmJ6cGlJUElTNnNzYU5abnpETU1oZ2NqMGNkMjdaMXNzdHZLNmpwMGdZQ19GbU5SS2pFaVBDNTVkenB4a19PMHJpMy1ncXJxWmR0aUNvMVVRTExIcEJkSmxTdEFxV2lIZEYxTUVNVlpRbXI4ZnB4SVVPMHFuOG02SGt0Wk9RcUtfLXBxUDBSOXlfQmFpd2fSAbIBQVVfeXFMTkVIeUFiQmtkNXByZGctSzNPSnNQOU9FelNteUotQ0h0bFdfY3dFaElXMFhoOHdnNmp5S2hVT1hBcFhfdDZDb1JwYW5DRW9hcWhVRnVncjFVM1otVGRvYmo2NHpEUWFvRUJGQTYyeWlfRTZ0dl9XSVpMMTJGRVVHeFRaZlJMN2xHMnVPNFZSVFcxaTdoYk53OGs1Vlh5TE5HbmJDamtoVFJSTC1nMXEtRktOUQ?oc=5",
-        "source": "Aries On Line",
-        "date": "Wed, 27 Aug 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -23914,18 +23952,18 @@
     "top_topics": [
       {
         "term": "emilia",
-        "count": 12
+        "count": 10
       },
       {
         "term": "orozco",
-        "count": 12
-      },
-      {
-        "term": "elintra",
-        "count": 5
+        "count": 10
       },
       {
         "term": "libertad",
+        "count": 3
+      },
+      {
+        "term": "elintra",
         "count": 3
       },
       {
@@ -30414,13 +30452,17 @@
     "id": "dip-luis-gerardo-mendana",
     "name": "Luis Gerardo Mendaña",
     "role": "Diputado/a provincial por La Caldera",
-    "total_mentions": 9,
+    "total_mentions": 10,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 2,
-      "neutral": 6
+      "neutral": 7
     },
     "sentiment_by_day": {
+      "2025-08-27": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-10-31": {
         "total": 2,
         "score_sum": 0
@@ -30490,6 +30532,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "El exabrupto de Luis Mendaña a Milei: «Hay que ser muy hijo de p…» - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORXZMTXNrNnhsamhKbVk4LTdfNFh4aHpSdzBySVZXSlZJMDk4Y3dUWVZZTUdIa1VBSC1aUGlvU29DMXhmcldlMldESFIwa01zRkMyeXlXWFdBN3VfUTVjenZwRG9VZlZxQ2pNa2hPYjRxQlJ2QlJMOUNpNnIydTBVd29IUnp6UWtjcHJTVnZ1MW1PNy0wVVV2TW9mZURaZw?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Wed, 27 Aug 2025 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Luis Mendaña, diputado provincial: \"En La Caldera, mucha gestión que se podría haber hecho y no se hizo\" - Voces Criticas - Salta",
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONFRRa25RdDFZSDN3dFg2UlJ2NE1MNnFUcU1XUHZMc211bmNpT0JVdGc3dUF2aUtMNUViSmVWZ0l0elhDdDBHYXlBMjhYVEk2SW9Ec1RETk5CaUdMVjM0RWlHVWtOQnQtLVFpcHc2YUtzRHc2UzBlVUkwNkVXLVJKdWNVMVJiOThvQ1g4ZFNrQWNuRzBtalQ0c1RoWmpIUXIyNmRZVFFFbFhBQ2FEYTRDcVF2Y2FYZ0QyajR1dENFU2gyOFhqbFM4N3lHUVJhbHAwcEtfVG1IbnFtNVF4eG5TYUFlUV8xVC1GU0p5Q0JMVldLZ9IB8gFBVV95cUxONFRRa25RdDFZSDN3dFg2UlJ2NE1MNnFUcU1XUHZMc211bmNpT0JVdGc3dUF2aUtMNUViSmVWZ0l0elhDdDBHYXlBMjhYVEk2SW9Ec1RETk5CaUdMVjM0RWlHVWtOQnQtLVFpcHc2YUtzRHc2UzBlVUkwNkVXLVJKdWNVMVJiOThvQ1g4ZFNrQWNuRzBtalQ0c1RoWmpIUXIyNmRZVFFFbFhBQ2FEYTRDcVF2Y2FYZ0QyajR1dENFU2gyOFhqbFM4N3lHUVJhbHAwcEtfVG1IbnFtNVF4eG5TYUFlUV8xVC1GU0p5Q0JMVldLZw?oc=5",
@@ -32851,7 +32900,7 @@
     "top_topics": [
       {
         "term": "ashur",
-        "count": 3
+        "count": 2
       }
     ],
     "quotes": [
@@ -34313,13 +34362,17 @@
     "id": "eje-cristina-fiore",
     "name": "María Cristina Fiore Viñuales",
     "role": "Ministra de Educación y Cultura",
-    "total_mentions": 71,
+    "total_mentions": 72,
     "sentiment_breakdown": {
-      "positivo": 7,
+      "positivo": 8,
       "negativo": 15,
       "neutral": 49
     },
     "sentiment_by_day": {
+      "2026-11-30": {
+        "total": 1,
+        "score_sum": 5
+      },
       "2026-07-07": {
         "total": 1,
         "score_sum": 0
@@ -34671,6 +34724,13 @@
     ],
     "recent_articles": [
       {
+        "title": "Pruebas PISA: Casi 6 de cada 10 alumnos admiten distraerse con el celular",
+        "link": "https://informatesalta.com.ar/educacion/pruebas-pisa--casi-6-de-cada-10-alumnos-admiten-distraerse-con-el-celular_a6b0d6de5c34cf90c9c12c79f",
+        "source": "Informate Salta",
+        "date": "Mon, 30 Nov 2026 12:45:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
         "title": "Cristina Fiore confirmó que no se suspenden las clases por el partido - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGNDTmFpdFdZZUZQQmdYRUdWNFdVd2FuNl9wUnRkb3F5UVB4R0dFTThqb0lCSmcwc2cwNllnREVyQW1lQi1MTHJuWXJvRnlHSlVheWpkNG1QOHpGalBnMGNYQVRtdDFzMndMU3NoR1ZYTFNFRWtNaHNFY0Q2aXVGazJCZWw4TjdHM2U2TjFvUlNkWmZ0cGlxQV83SWJtS01RaXlHSEdSMA?oc=5",
         "source": "Elintra.com.ar",
@@ -34871,13 +34931,6 @@
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaHdFQ09GRjRtb0VMTUh6V1hBWEo5WVJLeVhoRmpEcjZUc2Y3dWw3S2tGOUpvb2JmXzRXdERWY3hfNGR2TFVKY3doZ1N5RHN0UDQwR2gzd1RSNUs5WUw2cmR0dENxZkgxWWdVU1ZpQkJOcWJNdXh5MmFpazRIa1pBdEw3WFBWNW03RHFTZXhwajV4RTc4Sk8wZzR3ZHh0ZnhQSVRPZ2p4ZVdpTFgtdi1lZUhjQ1ZBemYwcXhLTlhlaE1xdXJjTGc?oc=5",
         "source": "Elintra.com.ar",
         "date": "Mon, 11 Dec 2023 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Cristina Fiore sobre las paritarias docentes: \"Uno no ofrece lo que quiere sino lo que puede\" - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXYxRWlSM0g2NERXdzlnbFBlS25aWXJQcExCZ1ozWlRtR3B0MERVMTF6LUswNjBzS1FCbGJ6NXRZRGtLYlV6Qm1NaUVEUGNseWhoRFdqTUtNeGw1NjFIVHI5dHhoMVlleGx6R3o4NUxCVFZXNkxCUUw2WWF0OHhfSVEyM1EtUWo1aEl5RmRNcDY5X1kzaUE2QXdMWTRLWGZaWEp1ZEZ2SEVMSVBKb19ybWhIUmpsMWZncUtRV2dNaVJwT0k?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Thu, 17 Jul 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]

@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-11-30T03:55:43.469415+00:00",
+  "generated_at": "2026-11-30T14:58:53.850580+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 683,
+      "total_mentions": 684,
       "sentiment_breakdown": {
         "positivo": 50,
         "negativo": 64,
-        "neutral": 569
+        "neutral": 570
       },
       "sentiment_by_day": {
+        "2026-11-30": {
+          "total": 1,
+          "score_sum": 0
+        },
         "2026-11-29": {
           "total": 4,
           "score_sum": 0
@@ -388,15 +392,15 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 86
+          "count": 85
         },
         {
           "term": "presupuesto",
-          "count": 78
+          "count": 77
         },
         {
           "term": "intransigente",
-          "count": 66
+          "count": 65
         },
         {
           "term": "informate",
@@ -415,8 +419,8 @@
           "count": 18
         },
         {
-          "term": "elintra",
-          "count": 17
+          "term": "papa",
+          "count": 14
         }
       ],
       "politicians_involved": [
@@ -522,6 +526,13 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Deuda millonaria con el Cottolengo - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVd1b0pZdDBfMU9EMW41NDhUeTMwVW04aGFzc3I5UldwZzlDQkRSdXBhdE5zSlFOaVB2cnhweUR2S19pQl9haTdrVGpOTzByM294RzlnZkRWZTJEUUV4WFN0WTNxOVJtR2Yxem4zSGN2VlpEYjJ1TFljR2lzNndFZ0hLajdTSjhkUUlLbW1TZHB4UdIBlwFBVV95cUxQTW5WbG5zUnBRQnVncDlYU2xfZ2N4TVI2aEFfbUh4cGFtQjJaN01peHJXRGpJeHFvbXRsbkgwSVdySWpzU18zcldSUl9sTk94eFBfejJFdXdyMVZwcUd2aTBGeXdiOFZzUmtHaWRqX2VUTHpGVDRVYkZ6YS04a0dlMkNuejg5Nm1sbEhhZVJpYXRqZlZkRk1R?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 30 Nov 2026 04:27:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "La estabilidad monetaria debe ser un objetivo nacional - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUURiOWtwYy1aVHM2SXAyU0RMNnloMkV3bjRGQVRwQ21UVUNON0FFcDlpTzFIcjNXaUNUbW5BS29rc0o1WE9tVXJCcTJoTGNIdW0xZFM3czVJWENnRlF1dVFvZGNPazA3aDdGVnlFZS1SZmZRenBMOXpmOXZWVkp6R193SlFKVExHU01JbjAzWVZYYTNkNTIxY1hiNFJtSXVMcm5LQ3VCN295WDNt0gGyAUFVX3lxTE9oekVCdUt5SUhwa1Q0T3Q0MldpUzdBN2xGajVtcnNQV3RkQ2RyX3NBVEF6X3dhVHRCRF9kaFJFdS1SbVZNRTRyZkFDMlpvUm1DYnNJeU1tQXRaT2QwOFJBdUpneVV3Ulhlc2lfVXlPcXJEeXMwbUNYbjloMVowUzlnTWtzdHBIOEFRc2ZZVWVveHhjQ3phRG5xbC1HUi1KUXRRVGR4UklBODlUQUdjeEVsQUE?oc=5",
@@ -724,13 +735,6 @@
           "source": "El Intransigente",
           "date": "Fri, 27 Nov 2026 19:56:23 GMT",
           "sentiment_label": "negativo"
-        },
-        {
-          "title": "Salud, educación, seguridad e infraestructura: Las prioridades de Salta para 2027 - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVjRBSkZwTmxXbUN1OTl3elZTMGFIRzdZWHhBel9XNnJmbXRaX29EZGxIMTU3aDVhS0ZJVHhLVUlMS3Y4RzJYWHJKMkIyLWZON1NmWG9rbFQyUHMyVUItSFV6S0dwN3lCNzJmSEMyRmJXeUpXSGRxSG1EOWw0WVctWWJvUmlQcEUtSFZrU0c0cjk4VkxuMUlJVWtZbTJwZWp3am5NREQ5dEdJRjdhc3puSmpUbFJZMzVaU0JBbkdqSHEwY0x4M05FbF9kSTl2NG1WNnA4d2o4S0tMTGN2UXQxUUpGdGVfX0XSAfYBQVVfeXFMTmhwZXhEYkZSYjgza2FjS3Z4d1FObVR6SjNTcmpZdkFQT2M4TGRGYmFxRE5JYlFvbGpPQmxCRWMwRUVlckxLb2hNWmlSUVZFMWFteTR3Q0Rwb1FmbUZYZmpKRGNIVjFSVER6eXhFUzNwcGE5bnlPVWFTa0JHbWo5emZnbmpXbklrYVdSTmo0NGdvQWlEcEYxSGZGVk1idnhRckl5aGsteGVaS01lR1k2TVZIQzA4OUJScl94MlJvNmh1MHhxeVRrVEpkTFpQM1FyLXB4Zlh4N28xSm85MnJ0UU1VbjBmY0NJNk5sTndjMHh3V1dsemNB?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 27 Nov 2026 11:17:00 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },
