@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T14:58:53.850580+00:00",
+  "generated_at": "2026-12-01T05:41:41.154476+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 684,
+      "total_mentions": 686,
       "sentiment_breakdown": {
         "positivo": 50,
         "negativo": 64,
-        "neutral": 570
+        "neutral": 572
       },
       "sentiment_by_day": {
         "2026-11-30": {
-          "total": 1,
+          "total": 3,
           "score_sum": 0
         },
         "2026-11-29": {
@@ -392,11 +392,11 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 85
+          "count": 86
         },
         {
           "term": "presupuesto",
-          "count": 77
+          "count": 76
         },
         {
           "term": "intransigente",
@@ -404,15 +404,15 @@
         },
         {
           "term": "informate",
-          "count": 39
-        },
-        {
-          "term": "pasa",
-          "count": 21
+          "count": 38
         },
         {
           "term": "diputados",
           "count": 21
+        },
+        {
+          "term": "pasa",
+          "count": 20
         },
         {
           "term": "milei",
@@ -434,6 +434,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "Castelli, el Rayo",
+          "source": "El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjViN3RfeHU0dU5MT29rSENGVFJCRWN0NmZkTV8yX0s0aWVvY2lhaUtNWnB6ZTJJTVpONkY5d0hheW90TURGVE1LNHRwUldQaGZDRlF0T1FvcXdEVjdTLUctSjh2YU9JWDFPaGRsblJSOXNpUG9QcTFOLVpPQWEtX2txTE1qQlkzRkdSQ1VGV0JBRjJjSk1CQ21LWWpvbGV4MU9zSmpmVmdDVk8zaXdHNEtnWnJYR29q0gG-AUFVX3lxTFAtNVhrTWR4d3hxa3MtM3dyc1lRRkw5cHd4Y3hWYVBOeEk1SG9OWHJYSVNLU2VfQWh3SmROUzdpVFFwOXdVWHd3UWZYbUJlTmVKSlNXZ2ZlWnlHUENZTFU3QlFwNU55MFlrM3BOSTI3UUVxNVVwTS14NU1UdVJlUmd1NXl1dGxaRGpFSnd0a2tBemU2X0NJbVU0SExhc0tTR2F1bmFmN0tNSEl4aXJkQU9sVUxOUFczNTdRS3RhUFE?oc=5",
+          "date": "Mon, 30 Nov 2026 12:05:00 GMT"
+        },
         {
           "quote": "escuela fantasma",
           "source": "El Tribuno",
@@ -517,15 +523,23 @@
           "source": "Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNQMHR5QTFwZkYtQXNLbXpsdXVWOE1QYy1DQjdZVzdyUXNaMUJyRkpHWjN0RWJkUmhPbDZXQlg4cVRTUEVLV05waHB4UkVfQm9VQmtNZ0NXanBTa3dET2dMUVlMSFdJZ0FQQ0RRb3pNM2cyLTZRUk5WZlBkcGItSi04ZXU0WlUtWHhlc2J5M21VVjZJWE5wZ1JvLWNhOTlLVl9xTmU2Tnp1aGp0Tk5OWmZrZ2d2UXRtTVc4a2tDaGY5WTF1bUFXX2ozSUJWeVFnVnlXME5BRFlfMWZ2RlNpUnpuSXZXTHF1amw3eVhTMzg4NURpYVp2VzNQVldyUUdzTEVodG8xb9IBlgJBVV95cUxPbGRlXzROdnhfa0pzc3M4dWl1Z050UV9NOUhrZGdnWERYbkR3MFlBcjFPYmlfT2FBTG4yeXBiN2dUbHZwSDJrRlRjejFaXzJsYWptcElubjNXUWVDYXp6R1NnOGY0dklCOUNJdFMwbVN4cEFaRUk2clhzQzYzWnh1eFpmZVpWN2xNUDU4VUR6Y0MtTXIxNmFPcndxclQ1allnUElyOThVUFFaX3RBU2JqVm1YYS1UWklWLWN6cnRlSUl2VWJrb0JPdnVDQURVaTE3SmpEeWdvQVFIUkhyamFMXzVXRUl4U1dMdFFUdmVLMFQ4RUlRM0FtVkl2Nk1Fa0NfUWV2UGxmRUhYaWN1eDZwUjdGc1pVdw?oc=5",
           "date": "Thu, 12 Nov 2026 20:00:00 GMT"
-        },
-        {
-          "quote": "Hay gente que está dispuesta a hundir el barco",
-          "source": "El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkJ6OHFaNDU0TDc5eXNPMFlVYnU0eW01eGNabkxqM0NUbnR0WXdQczM2aUdtMFZWcnU4QjE2U1B4Q3pobTEzY1lINUZUNEs2OUlKV0lCOUlfWm16Vzh4U2lIUUt3QktjMzVEVVJkVEJOWWE0TnRXaXFEQ2NXeGtKdE45dXVYR2w0Q0dadTBua08yX1NMdUtiQm40QTk4ZEhKYnM5RzFQd19uQdIBrwFBVV95cUxNOVl0TGVkM2tfWXpjT3RqMGJCdFRGTmpyeDN2YUFCN0NjaHVIXzYyWVFhZTFDV3B5UHE2bWNqWHNldGloZzgyNE9NWTk3aFY4VGZWOFdTOXl2OHR6Nl9tdHhyQVkxYXBFR1pud1EyUWRKQ2dmNzJlclBXT0xLSzVZUVF0b2NVNUxWSUlPbzFpRjZmeG5CV0hMY3dmZ0lBbkFaSTA0aGVjdUhGY0N3cnA4?oc=5",
-          "date": "Thu, 12 Nov 2026 04:35:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "\"Castelli, el Rayo\", de gira por el NOA, llega a la Usina Cultural - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjViN3RfeHU0dU5MT29rSENGVFJCRWN0NmZkTV8yX0s0aWVvY2lhaUtNWnB6ZTJJTVpONkY5d0hheW90TURGVE1LNHRwUldQaGZDRlF0T1FvcXdEVjdTLUctSjh2YU9JWDFPaGRsblJSOXNpUG9QcTFOLVpPQWEtX2txTE1qQlkzRkdSQ1VGV0JBRjJjSk1CQ21LWWpvbGV4MU9zSmpmVmdDVk8zaXdHNEtnWnJYR29q0gG-AUFVX3lxTFAtNVhrTWR4d3hxa3MtM3dyc1lRRkw5cHd4Y3hWYVBOeEk1SG9OWHJYSVNLU2VfQWh3SmROUzdpVFFwOXdVWHd3UWZYbUJlTmVKSlNXZ2ZlWnlHUENZTFU3QlFwNU55MFlrM3BOSTI3UUVxNVVwTS14NU1UdVJlUmd1NXl1dGxaRGpFSnd0a2tBemU2X0NJbVU0SExhc0tTR2F1bmFmN0tNSEl4aXJkQU9sVUxOUFczNTdRS3RhUFE?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 30 Nov 2026 12:05:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Salta aseguró hasta USD 90 millones en el Presupuesto 2027 para el tramo C15 del Belgrano Cargas - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFJJRlJfTE54ZDhpdnR1QVpETnBGZ2x5b3pHMHZfckNzYXIzdzFZOHdZa3NrMGt2MmJ6V2NaTTE3alNNVkZ2eTlSeERqV2RCenAwWlRxb1JWakVja0lGRXAwWmxtb0RsUkFEVTJsOUYyMUhSR0ZwQ0lpelZLa0JrVkZQeGVLdzktU1N6Y3NfZFNxd1hmTnhpMDEwa0JTQmpCaWVuYkdrNllDVDA5WHZhVnFqU2ZrZzhmQWNLb2NHeml0LXEzQThhY2FxZEJtRzBDMXFkMtIB1AFBVV95cUxOWFJJRlJfTE54ZDhpdnR1QVpETnBGZ2x5b3pHMHZfckNzYXIzdzFZOHdZa3NrMGt2MmJ6V2NaTTE3alNNVkZ2eTlSeERqV2RCenAwWlRxb1JWakVja0lGRXAwWmxtb0RsUkFEVTJsOUYyMUhSR0ZwQ0lpelZLa0JrVkZQeGVLdzktU1N6Y3NfZFNxd1hmTnhpMDEwa0JTQmpCaWVuYkdrNllDVDA5WHZhVnFqU2ZrZzhmQWNLb2NHeml0LXEzQThhY2FxZEJtRzBDMXFkMg?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Mon, 30 Nov 2026 21:26:42 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Deuda millonaria con el Cottolengo - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVd1b0pZdDBfMU9EMW41NDhUeTMwVW04aGFzc3I5UldwZzlDQkRSdXBhdE5zSlFOaVB2cnhweUR2S19pQl9haTdrVGpOTzByM294RzlnZkRWZTJEUUV4WFN0WTNxOVJtR2Yxem4zSGN2VlpEYjJ1TFljR2lzNndFZ0hLajdTSjhkUUlLbW1TZHB4UdIBlwFBVV95cUxQTW5WbG5zUnBRQnVncDlYU2xfZ2N4TVI2aEFfbUh4cGFtQjJaN01peHJXRGpJeHFvbXRsbkgwSVdySWpzU18zcldSUl9sTk94eFBfejJFdXdyMVZwcUd2aTBGeXdiOFZzUmtHaWRqX2VUTHpGVDRVYkZ6YS04a0dlMkNuejg5Nm1sbEhhZVJpYXRqZlZkRk1R?oc=5",
@@ -721,20 +735,6 @@
           "source": "El Tribuno",
           "date": "Fri, 27 Nov 2026 05:02:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "Orán en el Presupuesto - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN3ZyajYtM19tVk95d2JCdFg1cGpLRTBRcjlXVklfQmtDVF9EbXFkSzd0bUpCYTEzRXN6NHJlbkxGdS15OGNGM1FMUjFVOTk3SEoydHB6WVNXX3c3MmVSb3czOVNmYmtCTDZKLUlha1pnOGlxNHM0dXdpZWlnaTU4STZoVVpCYzJaek9mSmxmM2w2Z3c?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Agustín Rossi cuestionó el Presupuesto 2027 y cargó contra Caputo: «Está fracasando» - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlg2bWc0QjZHalBqMDZTUHBVMk54OVU5bGlBUk1iNjN3eGV2MWJKVkxveFhMR0x4bXNILWlzWUd0MW9FTVRIWUcwSUxFTjhMWS1OZ1VoM1JjbDJKOXZ5Z25DM0l3R3pYdzBGWkFWczhHc1BzWkZUM3hoNzNBa0F2Y0RGNFNBWlppQW1rV1JwQ19sdjAzb2pXX2pjWnQzNXZ2ZkNmMzVKSDFjb2pOeGdVc1lpOWswMUE?oc=5",
-          "source": "El Intransigente",
-          "date": "Fri, 27 Nov 2026 19:56:23 GMT",
-          "sentiment_label": "negativo"
         }
       ]
     },
