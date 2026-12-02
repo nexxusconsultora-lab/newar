@@ -1,40 +1,44 @@
 {
-  "generated_at": "2026-12-02T00:28:12.257381+00:00",
+  "generated_at": "2026-12-02T21:59:37.206970+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 691,
+      "total_mentions": 698,
       "sentiment_breakdown": {
         "positivo": 50,
-        "negativo": 64,
-        "neutral": 577
+        "negativo": 65,
+        "neutral": 583
       },
       "sentiment_by_day": {
-        "2026-12-01": {
-          "total": 5,
+        "2026-11-30": {
+          "total": 4,
           "score_sum": 0
         },
-        "2026-11-30": {
-          "total": 3,
+        "2026-11-27": {
+          "total": 27,
+          "score_sum": -2
+        },
+        "2026-11-28": {
+          "total": 14,
+          "score_sum": -6
+        },
+        "2026-12-01": {
+          "total": 6,
           "score_sum": 0
+        },
+        "2026-12-02": {
+          "total": 3,
+          "score_sum": -2
         },
         "2026-11-29": {
           "total": 4,
           "score_sum": 0
         },
-        "2026-11-28": {
-          "total": 13,
-          "score_sum": -6
-        },
         "2026-11-26": {
           "total": 20,
           "score_sum": 4
-        },
-        "2026-11-27": {
-          "total": 26,
-          "score_sum": -2
         },
         "2026-11-25": {
           "total": 5,
@@ -396,31 +400,31 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 85
+          "count": 84
         },
         {
           "term": "presupuesto",
-          "count": 78
+          "count": 79
         },
         {
           "term": "intransigente",
-          "count": 66
+          "count": 67
         },
         {
           "term": "informate",
-          "count": 39
+          "count": 41
+        },
+        {
+          "term": "pasa",
+          "count": 21
         },
         {
           "term": "diputados",
           "count": 21
         },
         {
-          "term": "pasa",
-          "count": 19
-        },
-        {
           "term": "milei",
-          "count": 19
+          "count": 20
         },
         {
           "term": "papa",
@@ -530,6 +534,55 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Qué significa para Salta la recuperación de los ramales C-14 y C-15 del Belgrano Cargas - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTQwbU1PcjZRRTVOc0s4TlNvMjBIaTNXT1Q3RVNEa2hCVThTeDc3bWZOYXJTZGZqSUwxNXdDU19pMzJpWVF6WDkxUFFoT2Q0YXA3YUpXWFc1QmR2NUFHMTJOTTh5QktVb0lHV1BvRTZ0ZFAxU21TUXdPTFY1N1ZRbG1UcENxMFNyYmNTTVdORnduV2JJQ1VEaXpEMUpjZXM0REY0UGVuYlVXTWpzdXZ2NUQyZzJpZ2NnU3R2aEVkeUxjNFN3YWkxadIByAFBVV95cUxOTTQwbU1PcjZRRTVOc0s4TlNvMjBIaTNXT1Q3RVNEa2hCVThTeDc3bWZOYXJTZGZqSUwxNXdDU19pMzJpWVF6WDkxUFFoT2Q0YXA3YUpXWFc1QmR2NUFHMTJOTTh5QktVb0lHV1BvRTZ0ZFAxU21TUXdPTFY1N1ZRbG1UcENxMFNyYmNTTVdORnduV2JJQ1VEaXpEMUpjZXM0REY0UGVuYlVXTWpzdXZ2NUQyZzJpZ2NnU3R2aEVkeUxjNFN3YWkxaQ?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Mon, 30 Nov 2026 21:58:43 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Solicitaron que Callejero Fino vaya a juicio por portación ilegal de arma de guerra - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOXy1Ga3pUY3paamMxZDMtdDZNN0xlLXRBN0JPZWpPaHJYN0dPRFU4UER6Q0pGRngzWnNjTFN4Mjl3alFRdFZmYVhfSklUUTkyVVJfZWxGTXhlWHRzY1R1U1U3YWtvd1lQUndrUmI4U0p2ZUhkLXd2OGJ4SkswVWNLdU9QR2NuV1JvZjFuc2t3RUJ2M2FFUkxLR2pMdzU5NzI2aHBPa1pmaTZaUENXcXVHVEs1cFZqVWR1a3VsZFBrZEdsYlJNSENiYlFlUDFKWmtBR21vTkdNZHBPNXJTblZxWDhn0gHwAUFVX3lxTFB1U2pyZk82VTdCS3VTMFBLMnhoMW9GbEx1YUxjM3hfXzBvZnFYbnVhcEpTWlU0R2dkMHJFUkZna0RScW42M2R1MG5PaGR1WS1xWlg2NV9zUE1DTWs0Z2t6dHY0cEdxSFpQeDhVb2dGb2tPeHFhWk9OOHlTSERaaWI0Z3N5ZUZFdjhHUjJPMEhjb1pvUXlGN1czeWVrMnR4QzhlMzFzMkl3dFN6OWNJLUd5WWRuU0k0UXF4bERUTHR0QXZJX2ZFbG42YjJqakRUa1VsME5UQ09zMzZrMm5aMmx6akUySjJXSDhNdkx0RXVCRw?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 27 Nov 2026 22:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Gobierno oficializó las extraordinarias: qué leyes busca aprobar antes de 2027 - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXloNWkwQVh3RTYzemgzZ2twQ1JIYVNoRHNBVFNJS3IzaDdEOGt1LWlLa1kyTmdIdzVTYlpsdWxPak1DV1hmV0hka09aSXZMQkhHcTVnTDRoSGg1bFNUeW1BLWxpekNSWnBtYzRGQ192Ym9PTDZNZ29jUWJudE9xcjYwSW5Ed216YkRORlpoaklEVlFLOEYycXJKWHloRXRDNHNWUnJFV0VXZw?oc=5",
+          "source": "El Intransigente",
+          "date": "Sat, 28 Nov 2026 13:46:17 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Diputados dio el visto bueno y se derogó la caja de nutricionistas y trabajadores sociales - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb2hiLUFIMXk2Q0FHM0VldHVFbUY1VHUyaUNiSUNFN1FsbjFqZ3hRd2Q0cE9wSEMzdXFPZ1NwYll5Tkd1MzhtQWhzSXZoblFucG5faUQ3Q3JYekFmZDRyUEE5X0VkZ0tjNXpwLTVuNlRxMnI0cDZXdkV4b21WLUxHcVdOQXFyM0dsWTY5bFM3bWY4azBQZmdYRzZYeUxvQy10b29vM0VrbVRkWlpZZnk4X3pVTkdIS3BaRU9Ja1BIaEc2YnVIRHp1MnNOanVFMnM3MXBRMGhTeEx4aFgzekdYaEFSRjdHeGEzQ3BUcmZtdjDSAf8BQVVfeXFMUHdnMEVqSXM3YlctaFdjUWlFNy1FRzVCV3FDSGNEVTEtUnRGZE4tNkpyX1Y0YmVmcHFVR3h3SDNjb25kSUdhd245SXk5azZFcGp2dFRJNVRiZXpEWmRic0Y4XzYxRm1YOEk1eWtPQnVJdlBZWE5pc3p5Y2VrR2c3NlFtRnhwTktYVVhTYU9sY29PU0ZBV1JrSG42dnFsLVRIbzNValppMlJaN0xSQVBBRnVuNE9NNkM2QUE0dVRMaEllbEluZ1p5TTFYR19KTmhqZGNNcUMwek15bmZ2dl9McnRqVkxKXzQ5ckdVdlVwYlc0YUpPUXdBSnZxUGFzTUVz?oc=5",
+          "source": "Informate Salta",
+          "date": "Tue, 01 Dec 2026 23:30:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "La UNSa enfrenta un déficit millonario y advierten por su funcionamiento en 2027 - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdnZTYXQzbUp5NzYxclBQb1EyYUEzaWM0aWRkMW5NVUUtZW90MVhvTzY0MTBVcndoM1oyem9fV3kwS1IyY0NNQzhCczhmNHNaUXdMYUFEUWNLSzBBWmJHX2JrYk5SZXd6RFkwNzlhdndudDB6Vjc2RXlxWVNKbkhSMmphelRFTGxNMGfSAYoBQVVfeXFMUHZ2U2F0M21KeTc2MXJQUG9RMmFBM2ljNGlkZDFuTVVFLWVvdDFYb082NDEwVXJ3aDNaMnpvX1d5MEtSMmNDTUM4QnM4ZjRzWlF3TGFBRFFjS0swQVpiR19ia2JOUmV3ekRZMDc5YXZ3bnQwelY3NkV5cVlTSm5IUjJqYXpURUxsTTBn?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Wed, 02 Dec 2026 18:55:22 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027: la advertencia de Bullrich a Milei antes del debate en el Senado - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVh6VlNpTGVjeEhRNGlsb0pzeVQwM1doRTFoZENHUEF2di1CUlM0RUprWmRVWWxTemJEaFc0akpSSW5ySmNKbmNvR3ZkTkJReFdQSlloVmF4Y3FOY1FJVVlpZzlvWFRtSUlaT2lXTHNUTVhSQ1ZEcVB3NGZPRzk2TmZDRUcxSkNDM29XSWJOcGFuTUE0d29sY3N5QUxGVkpVZEgxNm5B?oc=5",
+          "source": "El Intransigente",
+          "date": "Wed, 02 Dec 2026 12:48:16 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Gabriela Neme criticó las prioridades de Insfrán en el Presupuesto 2027 de Formosa - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNEJRaEJkamhETUs1TzVfQTZ2VHZQa0RfNkFjUlQ0bU0zZUphZlZ2UHJmclZhZzBGa1Y2cTJfTnRsV1hrdl9obDVRcGpBX0JTWXdCY0Jwd1pDY2Znc2Y5TFZiSTVtc1ZTTmN5Rkg1VlpDUXg5SFk3cVkzYXd3WFIyTzZ3RVhNVGJvSzZ6WENVYmhvUE5sUmw2aktBdUFtaXREb1pXVmFjeVpVZw?oc=5",
+          "source": "El Intransigente",
+          "date": "Wed, 02 Dec 2026 20:38:55 GMT",
+          "sentiment_label": "negativo"
+        },
         {
           "title": "Advierten que las facultades de la UNSa tendrán un 22,7% menos para funcionar en 2027 - Que Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNalBfaE1pbnl2TWd6QmstZlVxalNaWXMxOGNuRDhmejV4LWZ4MWVIb2liMmxlM1Z0YWdKSHZIc2k4MnhwQ3dTY01BSGh5SXd2Rk1uT1l5c2RZRzREanZWUTRGYmszdXpjZW5Za0ZXMUdNYXdyTGdGZnE1eEZ0WldDYzlnOXVVY1pfcC1Qb0EzdVhyUG5LYXBj0gGXAUFVX3lxTE1qUF9oTWlueXZNZ3pCay1mVXFqU1pZczE4Y25EOGZ6NXgtZngxZUhvaWIybGUzVnRhZ0pIdkhzaTgyeHBDd1NjTUFIaHlJd3ZGTW5PWXlzZFlHNERqdlZRNEZiazN1emNlbllrRlcxR01hd3JMZ0ZmcTV4RnRaV0NjOWc5dVVjWl9wLVBvQTN1WHJQbkthcGM?oc=5",
@@ -689,55 +742,6 @@
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1RUR3Ntc1RDRWFRUTlkNGNMWDdYcTdiWS1FSGZUYVU0Y2VDNGtjNnluNlNrZGFtRTZzTjE1NlRjV0lPVDVaUUdlTWRaZm5oamhPanp6TTNDNkdpbGVYNFlub0dpRy1rbkdtUm5LaElsU1I3dGFod3RQRElqR0k5Y1d5Qk8wcGFkdWNKSnAwQy1GN2dBWjI0bjVXWHI1cFBlczV2ZW5UYWRkQnlfUkJEeWlJOU1HazdPQnlISkNLSHhUV0pKc3RtMlJJZGd4TzjSAdQBQVVfeXFMT3c2Nm92bU9BNlFmUVZHMU9uT2dzbWZPQWlpQWNzVGg3Q2dtaG04dEhTcWRlM25mYzd2V29rZ014RWpYRVRQLVA1ODJYb0VUZjkxQkVDbGx6V3dhMTBXTmRCZ2pfN2FOdVFOZlBNamM4Smp6M1d0Vk90a2hEeF9QR0lkcTBVUGxQUG5aYXRObEFNRkt4X2pKSkxGMm1kM3VjN210T21jczZ3ZHpmUVgzZHhTR3hGT216aDNpRlZqNWoyczBTclRqNTltejhOZTBoNkZweGk?oc=5",
           "source": "El Tribuno",
           "date": "Fri, 27 Nov 2026 13:57:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Crece la polémica por la ley que busca derogar la Caja Interprofesional de Salta - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazZKQ18xczNVUDU0ZjRNbjRUcEdrRU9KMWNjM2poV0hsZGR5aHN1NlVFSkZVUGJwQm1KV1NzcjdDWWxjOENTZXFBU1ZGRldrc0F4ODdOMTE1NmtFYnk1eU1RSEloTEdsc1VIUWVMVTBjTVppT2xOeEdwbmJQUUlGT1RTSVREWEpnTDhTNVRENUFTbGdHTDk0MDJwZmJMdnlhT2h4N2M0Z2Rod1piYlFtaE5sMjVDWkxZZkxXdDE0QWdNeThjbnlEWnFyQdIB0AFBVV95cUxPVmNyVWZmakpkd3puMEI5UUJoOWtXdFhOYXdRaVBGTC0waUJXYzg1MzY4NGw4VFNIUHdZY2trZVRuWDRqc2RDTlBvSTVzdnk2YzM5cVlsOWUydDZOWV92d1prR25GVGR4VTMybnFZLTZCVzRna3FIZkdYS3FxVVlHc3JTOW54NHJMZXIxU3R5Qk12RDU4N1pMTlVjaVJNYXhPbGdoSWtGNDBGY1pDUEZzaGJkeFJmYS1RcEtzazFZemNETWFvd0xtZkJVNnViRGVx?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 22:44:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Caso Gauffín: Un escándalo con cifras multimillonarias y una pretendida impunidad - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM1BQOENBakZWQzNNcER2RXRKTVpXNG9CYlUtSTQyN1hsU3A3cVZBdkhvRlVjZ251MW1MdTBGSzdQdFFnbmROeG03c0s0bl9HTWZRR25uX3dJV0FJVnVtUHRGeUtnRW0xWFItbDE3TDBRcGd1c0c3RE9kUnBTVnJJWldjcGFTRVZ4UnhNRm5kbmk5QmVzTU1PNk12bVF5Y1l2d1NDT1l3UVozMnpvNGEwWFdiRVczb0YyQy1VWmZwVVh3VEFZbXYyU9IBzgFBVV95cUxNRExod1Y2WWVLOXhacVNvLWRaMDFMLVN4c2JzeXZJZ0wwQ2ZEblFTaFVreWN3Yk1RQTA1NXhXSkN5dWtEQlFLS2lLeG9ra3lQZzNDRzRDRUVIUE42MXJtM1hfaUJFWkhZc3pvNjQ0TDZHWFlXb1BicnkxR1VlYlpGSW14MTNHUTRDNEh6WU9oTEVveElBbTlLRWF6aFpkbE9kZ3lwWmJURjZiRWptTDhVZ3JmbTRRcUhGdjhYNm5nT0p1dE81d0Y0b1pzSFVSZw?oc=5",
-          "source": "El Tribuno",
-          "date": "Sat, 28 Nov 2026 05:16:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "El Gobierno oficializó el llamado a Sesiones Extraordinarias para tratar el Presupuesto 2027 y las PASO - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNODZDZ0JGbGpZbkdxQ09QcXg1OFRoNENfY2thZ2g1MEpJb2NfV0d6aG9SSEVQUDFhV3NScU1kTXZZdjhMVkFLZjVZOW1lcVd3MmxpOU9xdVpFanA5YzlUTjlCejJ4M2c4OUhOdVJwRVJmNGJKb1pTQjBfcVd3cElmM0tKdHJTZmJfMExjRjlmLThNY1NwRXdLZy1rS2o3d1BqVHBwYzZQamM1T2xkTUxYcC1sUEsyVHhGS1JBZzcwZl9Ka0pVWkk4OXExVm51RDVObjc4VmhvYnhlWkw1ZU95NHN0NEE2Qm9PV0lGUm1aQWvSAfYBQVVfeXFMUFNRUG9NdUwySm5UZThDamRVaE90cExLOFZlUUY5Vlc2ZW9hYl9RWE5yb2xwQlZXbUhxRVBNaklxZG9fZ3FCa2NSQzFHYjlZSkRjUWNNbU5kSHI4bWl0VEJRMHVuRVdMYTkzdGpjVXh1SmhKYm4ydExlelpjMkZ0RDRBaWxzd0tDZ00yQ0JWN3JZbTNJY3ZLMzBuVWt6S1lHdFBoLXpaR3kwbk5IZTQyRUc2Tk1pTmI5Zi1mcTZ0Wmdmb2V5LW50NlZUQTR5NjZ3eFlZTTRSYWVhZDlpMk00Z1pKaDdpVXd6TXMyYUVkQ01XdWViV3RR?oc=5",
-          "source": "El Tribuno",
-          "date": "Sat, 28 Nov 2026 15:10:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Milei fijó prioridades para extraordinarias - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQem02MnBOSlRwRDZ5V3NDMFA5ajhjMWJqYmNseXIxOVRoejQ5V1Ewc1VGUmNmVk5yeThCek9QZFNUaUg0RTMzc2JBSUJ3MmdMMHRqV1JjVVREN3NUQUxIS3FES2ExajlONGYySEszZ0Vka0ZUZVR4VmxNMDlaTXVRWU5WM3haZnRjQ21WMmpyQU9qMVhZTmFaOXNjY05YQdIBowFBVV95cUxQV2NQX0owSm1tWXFVLVkyUEtoZ1k4ck1vRHNJaUtBajBpZ1JUdF9HNkJ1QTFpcWhBYmFUZEg3b0oxMzJaMnJnaTJLQ0tuTWxWdzJKN0VOeWllR0I5VTNtZ3UxUFZDcjd1NzlFeFNlU2lYTVdxbTNHLWpfOEVVR0I2djZYU2lKTWhMTXZiLUdoMUtPOVlEd1pPQ2tLNkRRMnhReGpJ?oc=5",
-          "source": "El Tribuno",
-          "date": "Sat, 28 Nov 2026 05:16:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto: la puja por fondos universitarios sigue abierta - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUGppb09ncjhoczFYY3cwdkNjakQzTGFXN1UzVnhKbV9rb0lJMHFXcEt3MWo2REpoWHlLR1lSUHZuMVptNmloSFI1TmhoaG56TnZ4czBvQlVhcjNIRkF3QzZCUkNNNGNSRHdJVEcta2F2bzBMYlNnUDBZOTR4cGNSaGcyQ2hNZ3hBZ1pNRFZYQ09LNm54a25jOHM3blU1QmlKY256bkYtaFVQOWQ4UE9nbE5BY9IBuAFBVV95cUxPc1AwT1ZGaG1iQk1tQ0pmazU0a3R0RnlPdVVtVEFNbTZ5ZFlxNlZqSnMwRGlYQXJfWGdmcjd3X3VZdGZsY2dxTFZ6R3lsUDZjVlh5aFlsOWZ1UUJkNXpOV08xUjhiTU5RcVd6RVZEdEk0WWV0Nl90TXRyWlgxTU9zOFhFeWQ0aG1OVWx2Q3RMTlBBZkVnaktoWnZXWVhybWZiNnN0bURGODVsX0xVT3hsVWRhWTdvWGsz?oc=5",
-          "source": "El Tribuno",
-          "date": "Sat, 28 Nov 2026 05:16:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "“Se están incorporando al presupuesto 2027, 90 millones de dólares para el ramal C15” - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNmdKV1draU85SGlQQng1NGp6V1BYSE14dDFrV0pKQ3VucklwYzVhUXNxYlJNV3lzZV9ZbnZtYUxraU5GU1RJNjRrWWR2ZEpIZzdYdEptSEFNVmJRZHREZUdUWnJMWW04V3hhcFJmSEpMQWdPS1B2OUxydWlsRkQ0NEFiU0hJLTFsQnlhNEQ1NUdQUUU4Vno4ZFd3dEdjdm05MGFVZEZFd2dMd2JYVVE5S3dEcWlNUnNEMDBfYkVQZm5SYkNTRmQ4YmFHbDBScFVYQWF0VlBJWFZ0NEplMGhERUxpN0fSAfMBQVVfeXFMTnh5YnpzdlpWclFGR2ZiY1lqMW9zWVlTcW1WVHpGWk05RXRfeElfUzZkSGNYQzZiZWk0NXBpNm41Wm1jM0EyOThHWEZpWWg3UGIzQUFIVENxTE9SZ0h1WEFHYmx2ZHdoRnNWREluM09mc1B0VWpSRmVSMmdoOURiQmdzeVBnbi1USU5KSUNhOGpwdmNHVkNuYVFpN1RkMTZ0Um1kRmhBRW12OUtBbFIwaV9UUHpYTWpGZENWd2tLdUNMV2ViWW9JdTlMcWFVR1poOUp1Ul9uR2dwemU3R2pteVQzeU5rczROQmU4MmVnbW1DeHpV?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 27 Nov 2026 14:15:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Para Novaro, la suspensión de las PASO le da aire político a Milei, pero no debilita al peronismo - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaFAzNG9PeS1hd1J2d2REc0RzSU9RZFZlMGN5Q2tqZ2JtTnJWOG1BdHk4NDZ3YzQ0Zk1tZnZKZDhUS3hBVEQ4M2diT1pTUmpCZ1hDWHZDd000T1VlRV9xbkdJNDY5bHg1RzRtUzdBNTdYYmFIUFloTU04eThJSlVpRFVEWGo1YWRXOXZIWk9idTB2Sk0tc05DMEo5eWhXdGVlcnJVWFZfYmpTQnFlNHVtSkxjeDl4Tm4xRFY0SkJMeEltbHgzSWpKcmtBUVd6emprcWxrLWpLS0ZUNFRfa2VN?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 27 Nov 2026 20:19:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
