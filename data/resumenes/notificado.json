@@ -1,8 +1,5 @@
 {
  "avisos": {
-  "2026-11-04-tarde": {
-   "telegram": "2026-11-04T18:52:42+00:00"
-  },
   "2026-11-05": {
    "telegram": "2026-11-06T03:39:39+00:00"
   },
@@ -237,12 +234,14 @@
   "2026-12-01": {
    "telegram": "2026-12-02T09:26:29+00:00"
   },
+  "2026-12-03": {
+   "telegram": "2026-12-04T11:40:36+00:00"
+  },
   "2026-12-03-noche": {
    "telegram": "2026-12-03T22:18:30+00:00"
   }
  },
  "enviados": {
-  "2026-12-01": [],
   "2026-12-02": [],
   "2026-12-03": [
    [
@@ -687,6 +686,61 @@
     "redes",
     "rossello",
     "salida"
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "barrio",
+    "benito",
+    "civil",
+    "confuso",
+    "disparos",
+    "episodio",
+    "investigan",
+    "joven",
+    "murio",
+    "policias",
+    "recibir",
+    "varios"
+   ],
+   [
+    "cielo",
+    "clima",
+    "cubierto",
+    "diciembre",
+    "ligera",
+    "lluvia",
+    "salta",
+    "viernes"
+   ],
+   [
+    "anos",
+    "comandante",
+    "condenaron",
+    "gendarmeria",
+    "narcotrafico",
+    "prision",
+    "salteno"
+   ],
+   [
+    "blue",
+    "cotiza",
+    "cuanto",
+    "diciembre",
+    "dolar",
+    "viernes"
+   ],
+   [
+    "adiestramiento",
+    "argentina",
+    "armada",
+    "autorizo",
+    "ejercicios",
+    "estados",
+    "gobierno",
+    "participe",
+    "personal",
+    "unidos"
    ]
   ]
  }
