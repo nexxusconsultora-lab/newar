@@ -1,14 +1,26 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-04",
+   "recolectadas": 167,
+   "politicas": 27,
+   "seguridad": 21,
+   "descartadas": 122,
+   "historias": 26,
+   "historias_seguridad": 17,
+   "medios": 20,
+   "temas_todos": 17,
+   "cobertura_baja": false
+  },
+  {
    "fecha": "2026-12-03",
-   "recolectadas": 663,
-   "politicas": 168,
-   "seguridad": 68,
-   "descartadas": 432,
-   "historias": 127,
-   "historias_seguridad": 60,
-   "medios": 39,
+   "recolectadas": 787,
+   "politicas": 178,
+   "seguridad": 91,
+   "descartadas": 523,
+   "historias": 138,
+   "historias_seguridad": 76,
+   "medios": 43,
    "temas_todos": 19,
    "cobertura_baja": false
   },

@@ -1,24 +1,28 @@
 {
-  "generated_at": "2026-12-03T21:29:41.738915+00:00",
+  "generated_at": "2026-12-04T10:49:39.929955+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 709,
+      "total_mentions": 716,
       "sentiment_breakdown": {
         "positivo": 50,
         "negativo": 67,
-        "neutral": 592
+        "neutral": 599
       },
       "sentiment_by_day": {
+        "2026-12-04": {
+          "total": 4,
+          "score_sum": 0
+        },
+        "2026-12-03": {
+          "total": 12,
+          "score_sum": -2
+        },
         "2026-12-02": {
           "total": 5,
           "score_sum": -4
-        },
-        "2026-12-03": {
-          "total": 9,
-          "score_sum": -2
         },
         "2026-11-30": {
           "total": 4,
@@ -404,11 +408,11 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 87
+          "count": 89
         },
         {
           "term": "presupuesto",
-          "count": 82
+          "count": 87
         },
         {
           "term": "intransigente",
@@ -416,15 +420,15 @@
         },
         {
           "term": "informate",
-          "count": 45
+          "count": 48
         },
         {
           "term": "pasa",
-          "count": 23
+          "count": 22
         },
         {
           "term": "diputados",
-          "count": 21
+          "count": 20
         },
         {
           "term": "milei",
@@ -446,6 +450,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "Es equilibrado y con responsabilidad fiscal",
+          "source": "Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQdIB8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQQ?oc=5",
+          "date": "Thu, 03 Dec 2026 23:00:00 GMT"
+        },
         {
           "quote": "El Gobierno nacional es la primera minoría",
           "source": "Informate Salta",
@@ -529,15 +539,58 @@
           "source": "El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNUJycmhqamV3SGdVejNUMjRLanhUdk43bzFMOVB1d2NRVzgxeEhWRDhrQXF4bXRqZHk2d0YtWlFRZDVFc1VuYktmcXFydV9GamJ1VVpkbEktTUtyYklsU3o0SGxkOEl5Q3kydTZleDVWc3RGX0E0ajhmT3h6cFlQSlFzMXpOXzduNjFNRERjN0lodGE1TFA3LUNRUkJMX1ljYmFZRUc4QUMwUlVLZDUwRlBiX2ZkV1RCcmYyS2NFNkh1ZmFyQ3lDWEw4emtPRnl2UW53UXZfMS1MNVFQLUVlMmdKV2ZiTkNjVUE?oc=5",
           "date": "Wed, 18 Nov 2026 22:12:00 GMT"
-        },
-        {
-          "quote": "La clausura de los depósitos aduaneros fue desmedida",
-          "source": "El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXpQd3dUOVRINGFtektoMXRNcVI2WHpyVldpX09pd3VmVzBwUG5vYjJWcng4Tjl5c3Q2TENrQWZPZXV3SmZJcGpHTTYtUmdCX1BJLV9ZYkhOMi1VUlNicWN4THZRSzJ6NVBTbWo3eEVsRXlyYUNSaGlmN3NXNkdXYzRONGNnbWtZd0g5MzYzRlBQNjYzMlJ2clktUzM1S0xXTUtF0gGoAUFVX3lxTFBpdHFyQy02QUp4R2JMWDhaVWdWQ3BHdW5zZGdWRXVvX25wWE0zSU1lb24zcGp5U0dfbk1EZDNVVEYyTjBxc1Z6dUNxMzVLdzZOcDFxYWdTRV85dDlobVlnbE5aUjAyMWdsN0o1Q2M3TDNSU1JOQXh5U0YxZURuNjhvYW55eDNWNFEybXZTVWotU1lDNWVJbmVPTVZMbU5nMG1PM0pZVlVrMA?oc=5",
-          "date": "Wed, 18 Nov 2026 04:42:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "El oficialismo frena el Presupuesto y negocia con las universidades - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzk4NzFWNlpZNG1nZ1RhN0JaZ1lra3NhNklKdDlUeHB5YXVqc2o4cVFKMU5NX1hIZ0MtaUtBdV9sclFSdTdiRHdldnRFZlhteTV4dHYtZmxmRjhjRlQ4MkFOdU1UUEJYR3BOc0RBc3Vkd1hVYUhDVGhqMnp3TERQMGZEd09nckVoYmk5TUE2V1FrdkVrUm5wTEwtb2lsUVlsMFI2VFJiS1UzS0lBay1oaWJ3VWJINExQbVpoU9IBwgFBVV95cUxNWWtWcnRfa2ktNWxwRmtYdU90ZXhjVlh4dGxHclBMN2ZfX1NFNDJjY3RyYkxNTHBsQTBFeV92UkpDR0Via1FGNHBaOFRpMnljcjVuSFBGQWp0b3JoVHhMT3oxd2htZndHWTZJNUpHZXk2aS0yVWYxTmxBcVhjMW1zRUNpZDVHM2hXbFBoMy00RFNWQlZDUXlpWDhFdExqT3hQUkpMckxROHhiM1MxQmV6WVdCaXlScHdUcFJWeFVCY3R2Zw?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 04 Dec 2026 04:58:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El 78% de los recursos de Salta en 2027 llegará de la Nación - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnRkam9IYVgyMUtEMlF6ZzlIVFQxNktSNjJSclBIMktQYVZDZV96akZXanQ5ZGhIUVhMQkoxSC1pZmJIUUkwWGlfZ21OQmt4b1J4SkdpZTQ2YkF0OHhxTVU0SkhVS0dxc2t4V2NVS3lsQXo2MFlCWk8wY2FFcV9JWmk5czE4eG50NWdWY1YzRmRvTjhGVEVDNGJ3NkhQdUxlNnU2VWVIVExKU3o1czVqLXhR0gG3AUFVX3lxTE4zQlhyTldWbVNIemRqQVh2eU9VSEl4dW9HNnF5Y3RFbm94X2g5RkFSbi1DREFzQ2kzU3YzOVJYVThRN2J2S2ZxVWl6UGtQa0dRVXEyUTJCOF9hZUd6RGVUNUJPeGp3V25tSnpnd0c2OVVsTGhRMmNjQWpqckUtQTlXRERUVFJWWWYtcWV1N01ta3NUdHBWNmFLSERDNExVdjFTVXNQREluYVFfX2kwdEJHOUVzRmt6RQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 04 Dec 2026 04:58:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Patricia Bullrich y Diego Santilli negocian cambios al financiamiento universitario en el Presupuesto 2027 - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYjB0TlNMZ2dJdERIbTZmTHpHa3ZtdEhMNGhkNmVBOGJrVFJiSjJYdFJmTmt5NE5kRFV4YVV2OWN1WUlSMmFreDFoUnJwYV9oNXBvbmRxQTl5R0QyVXVkMFZ0cDdYeGVkLVoyM1hKdHdTRW1YLWU5ZVF3eFFsVmFuOTV6ay1SMkZwVFhQWm1wWlFQa0pBbEtUdjFzbjBwZm9TMGJfOUlBdVRTRlRWRVczRkI0UVkxYzBYSVpLVnA1dkdFSEFqMHhpSzkxX19xNkVP?oc=5",
+          "source": "El Intransigente",
+          "date": "Thu, 03 Dec 2026 22:36:50 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Gobierno presentó el Presupuesto 2027 y dejó abierta la posibilidad de un bono de fin de año - Informate Salta - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNWNJMS05eTBxZU5wM2ZocHFkQmNpV2trcnhaSVkzSmF6bmpDa1NEZ0tua3otbExuWGRYUEtvOGlkWXhNZnZLLUJmVjJXT0RWY044S2RCaXI0dEpSblBseGtwWjVTbkprTkZOWWtFVm5ZQWhma0FST19XN1ZFd1l1Ni1hd1QyWVNvMFFqbmY2RV9lcmowLVlORnlsbHdMcVhuN3hiRHN5X0RrTGdHMlhjX05iaDVUU2ZvVlBBbGZDM2RqSldRTXZIR0I4UFY2MkVScnZieHNDamxQVExsekdNaG1iZ1pDcjNSYkFDZG5TNUF6Q1Q2d0tpVndmOHBhSWRVSkhXMFZudm1YS1lF?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 04 Dec 2026 00:04:53 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Galíndez sobre el presupuesto 2027: “Es equilibrado y con responsabilidad fiscal” - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQdIB8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQQ?oc=5",
+          "source": "Informate Salta",
+          "date": "Thu, 03 Dec 2026 23:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Gobierno presentó el Presupuesto 2027 y dejó abierta la posibilidad de un bono de fin de año - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3l0Y1VUcEFRS0VhaHI4bGZ5ZVFRRmlMZ2dOaDB4SGc2S2lxeGI2dGg4eUt1S21oM3NRUEMxbS1lRUJybFNrU29QX256cURJamxXczNxQ1dSWnYtVWNPaDUtbjZZU0dPdFZEcndVRGcyN0VTb29YaFk0VHNCcTFFQlFOeHhFTl9YZ0tWZzBUZnNyeHB5dEtxenQ5eVBoVHBfNWsya0ZieEM5Rmd1YVhsaHRuVFpCVlhzNzhTYW5HcDZTaVB3YVNySlhEZk5PM2VXREJXX0FNcHRXeUphWGFVUVNfY05saXJtUzRaWkFpcGdmeHBfakHSAYQCQVVfeXFMTkE5LU9wTkc0V1YwZGhIVWU3d3hITXVaem1TMldzQ1hTN0tCOWxKQ1Y5Z2N4dlNmOVhYdVlCSVI2WFllSG5jbkRLV1JfcnhjdFRGbWpPMllGREhYQ3VYSXl6ZkZtOFdNcUpWMnR3WnNWLTYxVy12MUJJb3hjX2ZEZzF3R0VGcVJ3NjE4ZWNZYmRwXzdTcmlIaV90bjQ4OXNpcDVjazl3QTF2dGNjLVJ3NUtxb3JHLVNfRm1NUzRPQ1hGVG5MenBPa0FkTDBHejZNbW9XaUpiWVJ2OS1xMGVQMi16X3hsRGFNX2xKelBnRGNLckRmZ0dNM3VYeUhJNHc5OF9aeEo?oc=5",
+          "source": "Informate Salta",
+          "date": "Thu, 03 Dec 2026 14:45:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto provincial 2027 - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiN2paYXNUSUxzNUM1UDFCMGk1dG90OC0wbkxvVDhscFFRTEsyQU91MXlfMzRSWTlMZFlHdmFXajhrOVl0dXpkVFhhSTV6cnVGZHZXVTlXYVphSjRuVTJfSUFrU2d1UGRxOHc?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 04 Dec 2026 05:06:05 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Avanza la transferencia de predios al municipio de Orán - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGdWSnpMekViVlhmT2hEMWo3NW50aDd4MGVER1dvVGM1b1JJdjFMNmpTZ1V5SWd1VXczYjNKRUF2UWNPZHZFQnh1V2FnSGZjUzFIbnh5bEZCcDNEVUkteDFzT05vZEpfaWZ5cGJtbXhUeXcydDJ5TzN5TzhoQmNYX1R3dlltUVdyZFEtY2ozandpVHNkQ1dUeWl1aXdTSy1ISmg2NDJn0gGrAUFVX3lxTFBfaElXMXdoS0REWldUUlU0OEJ6eXhZbEZZTGRJOXJscXdORnA0NEdoR1g4OGwzOWxLalVyX0NSdHR0X053UWtWbHpBSUtUQjdyRVVaT2VUdl9TSFBEanRvN1hvZ2NWNXdDbHp4YkFWeVU4SXV6NzNwTHE2UjBJLWdqc01xQmZyNVk2X0JHRGxFMzdjVkxZVEpTNHN1TTVBclJnMTA2OTQ4Y3lBaw?oc=5",
@@ -697,55 +750,6 @@
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2xHZ1I1WFNxNW9XcFNTQk5LdkVyQjF4cXEtejJ6STVCdGtMeEtRMi1jRmg0TXZ5SlY2eXF3UVQ1Zm1ZQlE2VERmQUhqV3BCdllmMmlsMUVPUTg4QWhrdkt3RUxFZUpSQ1VKenJVT0lhWjdIeURGc29Pem5SU1NNYmNXQmUzVXhtR0dpZzRWalUtVGcwZmh2ZV9ua3lGS280amdKMUVNSUgxZmNjdXE3VmR2U2dNczJxUl9ZM0ZqSk9yTi1YMFp4aGdRZ0VWc0NpeGpYa1NkUklqY0ZNbXMwdNIB7wFBVV95cUxNSVVkSVdFZlloUk1HSEpWWTQzYS1tNGJoNmdDOHBpcnNvWFRsVV9SWmdrWmd3cnFZRGl4OTJwN2ozRlRSTjZGLTRZNTJ1Tk83ZU01VEItcURlSEVuVmMyZjBFQ2dCUUxXNE41RGhKMThGMGFfNTJ0YUhXV0thSG9KbnhhVGt0VG1YM3BuYzBJVF8wV0h3UjN4ejRyMWtfalo4X0Vpa3B3bWY4ZWZGS2tuSVUzUlZjTmJpUDUtMjYwaXhNMFNVN0J2VGJhWmx3ZUhMV0hjUW41Q19rYU54ZHJTZlZiNnV1cG1kcG9QQ0Rwbw?oc=5",
           "source": "Informate Salta",
           "date": "Tue, 01 Dec 2026 19:30:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "\"Castelli, el Rayo\", de gira por el NOA, llega a la Usina Cultural - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjViN3RfeHU0dU5MT29rSENGVFJCRWN0NmZkTV8yX0s0aWVvY2lhaUtNWnB6ZTJJTVpONkY5d0hheW90TURGVE1LNHRwUldQaGZDRlF0T1FvcXdEVjdTLUctSjh2YU9JWDFPaGRsblJSOXNpUG9QcTFOLVpPQWEtX2txTE1qQlkzRkdSQ1VGV0JBRjJjSk1CQ21LWWpvbGV4MU9zSmpmVmdDVk8zaXdHNEtnWnJYR29q0gG-AUFVX3lxTFAtNVhrTWR4d3hxa3MtM3dyc1lRRkw5cHd4Y3hWYVBOeEk1SG9OWHJYSVNLU2VfQWh3SmROUzdpVFFwOXdVWHd3UWZYbUJlTmVKSlNXZ2ZlWnlHUENZTFU3QlFwNU55MFlrM3BOSTI3UUVxNVVwTS14NU1UdVJlUmd1NXl1dGxaRGpFSnd0a2tBemU2X0NJbVU0SExhc0tTR2F1bmFmN0tNSEl4aXJkQU9sVUxOUFczNTdRS3RhUFE?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 30 Nov 2026 12:05:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Salta aseguró hasta USD 90 millones en el Presupuesto 2027 para el tramo C15 del Belgrano Cargas - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFJJRlJfTE54ZDhpdnR1QVpETnBGZ2x5b3pHMHZfckNzYXIzdzFZOHdZa3NrMGt2MmJ6V2NaTTE3alNNVkZ2eTlSeERqV2RCenAwWlRxb1JWakVja0lGRXAwWmxtb0RsUkFEVTJsOUYyMUhSR0ZwQ0lpelZLa0JrVkZQeGVLdzktU1N6Y3NfZFNxd1hmTnhpMDEwa0JTQmpCaWVuYkdrNllDVDA5WHZhVnFqU2ZrZzhmQWNLb2NHeml0LXEzQThhY2FxZEJtRzBDMXFkMtIB1AFBVV95cUxOWFJJRlJfTE54ZDhpdnR1QVpETnBGZ2x5b3pHMHZfckNzYXIzdzFZOHdZa3NrMGt2MmJ6V2NaTTE3alNNVkZ2eTlSeERqV2RCenAwWlRxb1JWakVja0lGRXAwWmxtb0RsUkFEVTJsOUYyMUhSR0ZwQ0lpelZLa0JrVkZQeGVLdzktU1N6Y3NfZFNxd1hmTnhpMDEwa0JTQmpCaWVuYkdrNllDVDA5WHZhVnFqU2ZrZzhmQWNLb2NHeml0LXEzQThhY2FxZEJtRzBDMXFkMg?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Mon, 30 Nov 2026 21:26:42 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Deuda millonaria con el Cottolengo - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVd1b0pZdDBfMU9EMW41NDhUeTMwVW04aGFzc3I5UldwZzlDQkRSdXBhdE5zSlFOaVB2cnhweUR2S19pQl9haTdrVGpOTzByM294RzlnZkRWZTJEUUV4WFN0WTNxOVJtR2Yxem4zSGN2VlpEYjJ1TFljR2lzNndFZ0hLajdTSjhkUUlLbW1TZHB4UdIBlwFBVV95cUxQTW5WbG5zUnBRQnVncDlYU2xfZ2N4TVI2aEFfbUh4cGFtQjJaN01peHJXRGpJeHFvbXRsbkgwSVdySWpzU18zcldSUl9sTk94eFBfejJFdXdyMVZwcUd2aTBGeXdiOFZzUmtHaWRqX2VUTHpGVDRVYkZ6YS04a0dlMkNuejg5Nm1sbEhhZVJpYXRqZlZkRk1R?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 30 Nov 2026 04:27:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "La estabilidad monetaria debe ser un objetivo nacional - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUURiOWtwYy1aVHM2SXAyU0RMNnloMkV3bjRGQVRwQ21UVUNON0FFcDlpTzFIcjNXaUNUbW5BS29rc0o1WE9tVXJCcTJoTGNIdW0xZFM3czVJWENnRlF1dVFvZGNPazA3aDdGVnlFZS1SZmZRenBMOXpmOXZWVkp6R193SlFKVExHU01JbjAzWVZYYTNkNTIxY1hiNFJtSXVMcm5LQ3VCN295WDNt0gGyAUFVX3lxTE9oekVCdUt5SUhwa1Q0T3Q0MldpUzdBN2xGajVtcnNQV3RkQ2RyX3NBVEF6X3dhVHRCRF9kaFJFdS1SbVZNRTRyZkFDMlpvUm1DYnNJeU1tQXRaT2QwOFJBdUpneVV3Ulhlc2lfVXlPcXJEeXMwbUNYbjloMVowUzlnTWtzdHBIOEFRc2ZZVWVveHhjQ3phRG5xbC1HUi1KUXRRVGR4UklBODlUQUdjeEVsQUE?oc=5",
-          "source": "El Tribuno",
-          "date": "Sun, 29 Nov 2026 05:29:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Batalla total en el Congreso: Milei suspendió el gabinete y soltó a su mesa política para aprobar un megaplan de leyes - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMkJFb0R3cFFQQmw3M3RmU3hFTE5tbHhMS2JodHN2ekU5cEc2bWJkNE9Fc3FTY3VCRkZSS0dUUFRwV0JybmlGV1p6UVdkWjB0WXUzbWRMdENjUWhQaFhUSWJzblhJcWxVc0FnV2ZQcnBhampva3Q2SW9kYUI5U3RLZG9jUUhYdENkN3ZteWVLZ09tay1WQUs0N1dmOGtwRVJ1Q3h6Y3FMNDRYV3dGYjRpc2I5MEZiMFZQSW1YR2N3akVBR1FmMXVBdVdJbU1rUGxXZDQ0Vm5PejQ0clV0UXV5Z3pweXl5LWp3ZHpMeWtBMVNSOHdQaWpwRjVxamItLWlYQ1NrQjlub2gyaTBqdmJpcNIBnwJBVV95cUxNX0pqWXVDTFd4cl9yTExLVmNkZHlNQXpzTEo5dW1IOUJOaHZiNUVzUHcyQTdKbHo5V0J6THpCSnhPRjhwZUljMmFPb3JCN1U3X0JsMURlcTNXRXhWa3AzSEFTQVdsdFE2cmhOa0JXQ3FuNjNEQzczaGkyaGxIaHQyUlVfRmVZQ1g1WUlLT3JMMGJyVlZkaHhFMFVVZXpBWnRGa3R6WGM1R2h4YjVkLVoybE9MUWRhazNfRzZwVnltYjNUT21FRHJxV2dFdkdTdXlkSm5idWdCd3prbG9HVE9oZVdSbUJ6Njl6N2JDblhYMkdraC10Q1IzRE1oUFp4aGRPOTJ6dmhzeHhpQTkxb3RYV2dKbHlxZU9JalRYeXdDUQ?oc=5",
-          "source": "Informate Salta",
-          "date": "Sun, 29 Nov 2026 02:21:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Belisario Saravia Olmos, distinguido como el mejor periodista agropecuario del país - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSjhzdWVBTFJhb093Ti1vdEZKeWctTW91WUdXbkhya1I0Qm5YVDJFWERfLWlfMzMzTkZHSmlhV2dQTjZjTGhtWHV5TG82UjBGVUdISE90MElIbkNFWTBJcG1NYjl6TzVkNnZWaU9icXJnTlJWcjZkMlh5U1BfMi1MRGR4cmt6Sy1MWU01OElTSEE0Y2JhTGlzVFpxbTRBN0U3VzNVdVNnWHlkQ0tXU1JXMm9KWVRFSTNydVFYUkZleDU4TmdsTm1KcmNYTGVwZjNZazhzaXAyUmhJeWvSAeABQVVfeXFMTXB5NUFKYmdBN1ZtVUlmSDNrdUt6MmpZWVE0SkpUREViTEd6YlVqdmJ2bjV1b253bmlsckRGdERoU0JlcnQta1FEZk1iZ0plNU1TRG91X2hwUGlWYmdzcGU2bVU3LTFxbVlBT1Rqb2dwbGFQM00wb1BhVzAwS2FxVkw5ei01Q1JseXp2aWZpdURic1phdVZ4cFUyS0hVY2ljS3pSUEk1S1VZeEZ4Rld6cC1vU0p5Z051NzdwSklJMmRjekFMZW1DaG1ybUxpaWg4TDc2dUpJRzJXNmxSOG0yVzc?oc=5",
-          "source": "El Tribuno",
-          "date": "Sat, 28 Nov 2026 09:51:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Siete muertes en noviembre y una cifra que preocupa - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2RPVkp3Tm9pWGNaS19GWUdKMi1pMkFnQkRxNzJlc0FxQVo5TG5uaTdBM2YydlJQcnUzcTRWU1ZWc2NOeV93VmlZSUpvWDBYYVExbW5PU1BENGtaTlo4VnRFOXU2SnluZkpYRzBiREZqWVdYOXJwb200NEhTODJxeTE5T1BYX3I1MWRKeXRpTlFyWHJYbnhfYTNIZmNuQnNOeGNzV0JJTmjSAa4BQVVfeXFMTXN0SUd1RG9rbjlqSDJnRzd1YnUtTDhxR0EtQ21kajV0ZllSaTFyM28wdEVkUV8yTHZHSmhUSjRWaTVZVmpqcFpUVDR5Qk1aWnlzejRyNVBWRnI0WFBnRllSVFdCWnZsWnBzNmpjRFo1dW03eHNzalZ3Sjl4VjVhZ2E2ODNoZmVZVk5TTnl3OGNtZ2twVDJoWGRMTWtsdHRiQ1YzNGVHb192aXZXY053?oc=5",
-          "source": "El Tribuno",
-          "date": "Sun, 29 Nov 2026 05:29:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
