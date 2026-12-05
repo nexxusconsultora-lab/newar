@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:41:13+00:00",
+  "generated_at": "2026-12-05T17:12:24+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-24b6b53dc03f",
@@ -16,7 +16,58 @@
       ],
       "contexto": "la continuidad de las prestaciones El gobernador Gustavo Sáenz solicitó formalmente al ministro de Salud de la N",
       "menciona_salta": false,
-      "first_seen": "2026-12-05T07:39:34+00:00"
+      "first_seen": "2026-12-05T07:39:34+00:00",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "cdsalta-fda01e1884cc",
+      "titulo": "Comunicacion de apertura para prestar acuerdo como juez del juzgado de 2 nominacion del tribunal administrativo de faltas a la abogada natalia gutierrez conde",
+      "url": "https://cdsalta.gob.ar/index.php/2026/12/05/comunicacion-de-apertura-para-prestar-acuerdo-como-juez-del-juzgado-de-2-nominacion-del-tribunal-administrativo-de-faltas-a-la-abogada-natalia-gutierrez-conde/",
+      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
+      "organismo": "Concejo Deliberante de la Ciudad de Salta",
+      "jurisdiccion": "Salta Capital",
+      "tipo_acto": "Noticia",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-05",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-05T17:10:49+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-7db43201b15f",
+      "titulo": "El Mundialito de La Paz ya se juega en Salta",
+      "url": "https://www.salta.gob.ar/prensa/noticias/el-mundialito-de-la-paz-ya-se-juega-en-salta-111470",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz",
+        "eje-ignacio-jarsun",
+        "eje-mario-mimessi"
+      ],
+      "contexto": "todos debemos celebrar la decisión del gobernador Gustavo Sáenz que hizo posible que un evento de estas caracterí",
+      "menciona_salta": false,
+      "first_seen": "2026-12-05T17:10:54+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-c5438769fcf9",
+      "titulo": "Salta Canta y Baila tendrá su primera competencia municipal en la Capital",
+      "url": "https://www.salta.gob.ar/prensa/noticias/salta-canta-y-baila-tendra-su-primera-competencia-municipal-en-la-capital-111353",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-05T17:10:55+00:00"
     },
     {
       "id": "bora-primera-613ac5ab9dc8",
@@ -1767,7 +1818,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:01:34+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-contrataciones-2e6c23935bf6",
@@ -1783,7 +1834,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:01:35+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-contrataciones-d355d25df87a",
@@ -1799,7 +1850,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:01:37+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-21d396c8ad56",
@@ -1815,7 +1866,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:01:40+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-85634804a8d8",
@@ -1831,7 +1882,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:01:42+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "senadosalta-b8b63856a827",
@@ -1947,7 +1998,7 @@
       "contexto": "ad”. Estuvieron presentes en el acto, la senadora Flavia Royón , quien realizó un recorrido temporal por los ini",
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:01:58+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-c997c2fb4cd0",
@@ -1963,7 +2014,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:01:59+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-a462d7919124",
@@ -1982,7 +2033,7 @@
       "contexto": "ación psiquiátrica. El ministro de Salud Pública, Federico Mangione , firmó el convenio junto con el asesor General d",
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:00+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-ab45b837c1a8",
@@ -1998,7 +2049,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:02+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-0c11b2bd340e",
@@ -2014,7 +2065,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:03+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-63441e8e7885",
@@ -2030,7 +2081,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:04+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-06f1116e6a62",
@@ -2046,7 +2097,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:05+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-b9f517b3cb9e",
@@ -2064,7 +2115,7 @@
       "contexto": "del organismo recordó un concepto del gobernador Gustavo Sáenz: “No solo entregamos unidades de vivienda, entreg",
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:07+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-1c24d1ef533c",
@@ -2080,7 +2131,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:08+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-523ddba25c62",
@@ -2096,7 +2147,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:09+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-8b6668286f07",
@@ -2112,7 +2163,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:11+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-38e222edaa14",
@@ -2128,7 +2179,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:12+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-84fb0e55b7f6",
@@ -2144,7 +2195,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:13+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-d9adb5cc2db2",
@@ -2160,7 +2211,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:14+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-63bcd1abe4a5",
@@ -2176,7 +2227,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:16+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-84e41c95ccfa",
@@ -2192,7 +2243,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:17+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-d1864d474002",
@@ -2208,7 +2259,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T17:02:19+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "bora-primera-540f9bb7160f",
@@ -2387,7 +2438,7 @@
       "contexto": "de desarrollo productivo para Salta El gobernador Gustavo Sáenz recibió este viernes al presidente del Grupo BID,",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:53+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-80276cf588fd",
@@ -2405,7 +2456,7 @@
       "contexto": "licos Noticias de Salta Economía 04/12/2026 17:50 Roberto Dib Ashur participó de la mesa redonda con Ilan Goldfajn, r",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:55+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-6e56f7c6c538",
@@ -2421,7 +2472,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:56+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-64589822eff3",
@@ -2440,7 +2491,7 @@
       "contexto": "de Valle Viñuales ; el ministro de Salud Pública Federico Mangione ; el intendente de la ciudad de Salta Emiliano Du",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:57+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-c0abf4b56ff8",
@@ -2456,7 +2507,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:58+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-e536a2cdfb03",
@@ -2474,7 +2525,7 @@
       "contexto": "trito de Prevención N°6 El ministro de Seguridad, Nicolás Avellaneda , encabezó el acto conmemorativo por el 35º Anive",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:59+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-b039b795afa8",
@@ -2492,7 +2543,7 @@
       "contexto": "de estos estudios. El ministro de Salud Pública, Federico Mangione, destacó la inversión provincial en aparatología",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:54:00+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-09d032399fc8",
@@ -2508,7 +2559,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:54:01+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-6a02875be9ea",
@@ -2526,7 +2577,7 @@
       "contexto": "ón del secretario de Justicia y Derechos Humanos, Javier Mónico Graciano ; el director general de Políticas Penales, Jorge",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:54:03+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "bora-primera-297631849edb",
@@ -3399,7 +3450,7 @@
       "contexto": "público y privado. El ministro de Salud Pública, Federico Mangione , dijo “quiero saludar a todos los médicos y médi",
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:30+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-29d71759409d",
@@ -3415,7 +3466,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:32+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-e0fe6ab4dbd9",
@@ -3431,7 +3482,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:36+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-f9357e7f0747",
@@ -3447,7 +3498,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:40+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-c303d57e14c7",
@@ -3463,7 +3514,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:41+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-8e2fe2679a9f",
@@ -3479,7 +3530,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:42+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-bf2de30c6265",
@@ -3497,7 +3548,7 @@
       "contexto": "proyectos conjuntos para la provincia El ministro Roberto Dib Ashur se reunió con representantes de la institución fi",
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:45+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-5a5246c3937d",
@@ -3515,7 +3566,7 @@
       "contexto": "proyectos conjuntos para la provincia El ministro Roberto Dib Ashur se reunió con representantes de la institución fi",
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:46+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "justicia-salta-prensa-fa7654d2bcbd",
@@ -4404,7 +4455,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:01:47+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-1545987b6a02",
@@ -4420,7 +4471,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:01:51+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-eea7aac42f1f",
@@ -4436,7 +4487,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:02+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-365479b04c21",
@@ -4454,7 +4505,7 @@
       "contexto": "alta y será un referente para el NOA. El ministro Dib Ashur en el Foro Regional de Innovación y Desarrollo Te",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:03+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-dec8a8bf1c73",
@@ -4472,7 +4523,7 @@
       "contexto": "ón, el secretario de Justicia y Derechos Humanos, Javier Mónico , explicó que el sistema fue desarrollado por los",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:04+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-d773dab3f90d",
@@ -4490,7 +4541,7 @@
       "contexto": "y la integración fue un compromiso del gobernador Gustavo Sáenz con los jóvenes de la región. Estiman su finaliza",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:06+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-36002d7081c9",
@@ -4509,7 +4560,7 @@
       "contexto": "erno de Cachi, Iliana Moya; el senador provincial Manrique Burgos; el diputado",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:07+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-d9c0a05e3c47",
@@ -4525,7 +4576,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:08+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-54e6e62fe380",
@@ -4541,7 +4592,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:09+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-a3925724fb86",
@@ -4559,7 +4610,7 @@
       "contexto": "icias de Salta Salud 01/12/2026 13:19 El ministro Federico Mangione encabezó la jornada de trabajo en el Colegio de M",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:10+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-fcebab8df1d3",
@@ -4575,7 +4626,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:12+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-ddf42b4aace5",
@@ -4593,7 +4644,7 @@
       "contexto": "Abastecimiento. El ministro de Desarrollo Social, Mario Mimessi, coordinó junto a los municipios la logística par",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:13+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-163e6714b3f2",
@@ -4609,7 +4660,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:14+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-37272457d136",
@@ -4625,7 +4676,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:15+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-1b84f519779f",
@@ -4641,7 +4692,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:17+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-ee50389da9f7",
@@ -4657,7 +4708,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:18+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-5a1bbcebc73e",
@@ -4675,7 +4726,7 @@
       "contexto": "Los documentos fueron rubricados por la ministra Manuela Arancibia junto a los intendentes Américo Liendro (Cachi),",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:19+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-8f74383291fe",
@@ -49261,54 +49312,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-14T04:49:35+00:00"
-    },
-    {
-      "id": "bora-primera-295797056d97",
-      "titulo": "PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1166/2026 DECTO-2026-1166-APN-PTE - Recházase recurso.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348906/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:37+00:00"
-    },
-    {
-      "id": "bora-primera-aa0afd091982",
-      "titulo": "PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1170/2026 DECTO-2026-1170-APN-PTE - Recházase recurso.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348907/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:38+00:00"
-    },
-    {
-      "id": "bora-primera-cf5dada3bced",
-      "titulo": "PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1167/2026 DECTO-2026-1167-APN-PTE - Recházase recurso.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348908/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:39+00:00"
     }
   ]
 }
