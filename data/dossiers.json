@@ -3,13 +3,21 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 535,
+    "total_mentions": 542,
     "sentiment_breakdown": {
-      "positivo": 157,
-      "negativo": 99,
-      "neutral": 279
+      "positivo": 161,
+      "negativo": 101,
+      "neutral": 280
     },
     "sentiment_by_day": {
+      "2026-12-05": {
+        "total": 4,
+        "score_sum": 0
+      },
+      "2026-12-04": {
+        "total": 5,
+        "score_sum": 6
+      },
       "2026-08-18": {
         "total": 1,
         "score_sum": 4
@@ -25,10 +33,6 @@
       "2026-12-03": {
         "total": 3,
         "score_sum": 5
-      },
-      "2026-12-04": {
-        "total": 2,
-        "score_sum": -3
       },
       "2024-07-09": {
         "total": 1,
@@ -586,14 +590,14 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 27
-      },
-      {
-        "term": "tribuno",
-        "count": 7
+        "count": 33
       },
       {
         "term": "gustavo",
+        "count": 11
+      },
+      {
+        "term": "tribuno",
         "count": 7
       },
       {
@@ -718,6 +722,55 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Pensiones por invalidez dadas de baja: el reclamo de Gustavo Sáenz y cómo pedir la rehabilitación - Que Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ1hnZEtDZnpzc0dWZU5kbEdocDBPZk5tWE9DTGJWSkg0QmJXSFR6bXM0cFhQaGpjQS1mcWxrekpIanRGQk9aM2Vmc1hZNFQtNDZ3bHByMzRNcnA1blhkM2Z5Z2p3cXRvSFN3bjJnaGc1NXhWTjVKVVFBN2g5cmlVZ0dYemRVUnJvSVRwdFdBT29qUUs5V0JrSUVCQTdUR1pncjVkQW83M1JFWmkyVl83eDE0dFc3M2lwUkZPemg5WjdraTgyWXNubVdjTnFJRVlsYWw4atIB1AFBVV95cUxOQ1hnZEtDZnpzc0dWZU5kbEdocDBPZk5tWE9DTGJWSkg0QmJXSFR6bXM0cFhQaGpjQS1mcWxrekpIanRGQk9aM2Vmc1hZNFQtNDZ3bHByMzRNcnA1blhkM2Z5Z2p3cXRvSFN3bjJnaGc1NXhWTjVKVVFBN2g5cmlVZ0dYemRVUnJvSVRwdFdBT29qUUs5V0JrSUVCQTdUR1pncjVkQW83M1JFWmkyVl83eDE0dFc3M2lwUkZPemg5WjdraTgyWXNubVdjTnFJRVlsYWw4ag?oc=5",
+        "source": "Que Pasa Salta",
+        "date": "Sat, 05 Dec 2026 00:11:49 GMT",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "Sáenz recibió al presidente del Grupo BID para impulsar inversiones y proyectos estratégicos en Salta",
+        "link": "https://www.lahoradesalta.com.ar/saenz-recibio-al-presidente-del-grupo-bid-para-impulsar-inversiones-y-proyectos-estrategicos-en-salta/",
+        "source": "La Hora de Salta",
+        "date": "Sat, 05 Dec 2026 00:14:57 +0000",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Gustavo Sáenz recibió al titular del BID y gestionó fondos millonarios para la Ruta 51",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/04/229235-gustavo-saenz-recibio-al-titular-del-bid-y-gestiono-fondos-millonarios-para-la-ruta-51",
+        "source": "Voces Críticas",
+        "date": "Fri, 04 Dec 2026 21:43:07 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Gustavo Sáenz pidió una prórroga de 60 días para los beneficiarios de pensiones por invalidez",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/04/229271-gustavo-saenz-pidio-una-prorroga-de-60-dias-para-los-beneficiarios-de-pensiones-por-invalidez",
+        "source": "Voces Críticas",
+        "date": "Sat, 05 Dec 2026 01:32:41 GMT",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "Sáenz se reunió con el presidente del BID: analizaron propuestas de desarrollo para Salta",
+        "link": "https://informatesalta.com.ar/gobierno/saenz-se-reunio-con-el-presidente-del-bid--analizaron-propuestas-de-desarrollo-para-salta_a6b13426521b373160b585b9c",
+        "source": "Informate Salta",
+        "date": "Fri, 04 Dec 2026 22:45:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Gustavo Sáenz busca financiamiento del BID para obras estratégicas y apuesta a la minería y el Corredor Bioceánico",
+        "link": "https://elintra.com.ar/2026/12/04/gustavo-saenz-busca-financiamiento-del-bid-para-obras-estrategicas-y-apuesta-a-la-mineria-y-el-corredor-bioceanico/",
+        "source": "El Intra",
+        "date": "Fri, 04 Dec 2026 20:46:54 +0000",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Salta logró la restitución de 3.060 pensiones por discapacidad y una prórroga de 60 días",
+        "link": "https://www.eltribuno.com/salta/2026-12-4-21-34-0-salta-logro-la-restitucion-de-3-060-pensiones-por-discapacidad-y-una-prorroga-de-60-dias",
+        "source": "El Tribuno - Salta",
+        "date": "Sat, 05 Dec 2026 00:34:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Mesa del Litio: Sáenz, Sadir y Jalil impulsan una agenda estratégica para convertir al recurso en crecimiento - El Tribuno",
         "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZTRWSWx1WEZBVERucWhnM20xY2tmSG1GRlFoYjNnaXJNdVpOV3RzVVV1cDNxNDNLQi1hcUF4M0NPNlhfdDJzUUZVOFNERVkyZHBCZ29MdjNCSTNMempOemxzMFFfM29hTjFaa1RsamhVTmdWc2tmWWhVMG15Q1V5cVFybk93Wng3dFNEMm84a09xUzVYXzFDNmExVC0zRFQzem5qOGVGMmNvMlRFUW5TbUlnU3RudWlLQU11ZnFTdmdyUnNEZExiV0ZUamVRRVpLRnRrMUdVNE1NR044U1A1MjVReDhRYVNVUlM1cVQycGM3a3A4X1HSAfsBQVVfeXFMUDJhSDRtcXBvWTFTSmhXUVpDVHAzcHFldkREQ01rY0FBUEhEMGJOUkNKSTVGWFNGMU1CNGNLdXZ3cmtLaVp4aUdZazU2ajZoSW5WNEF5bEV1SEtGSjFuaTEwSjlqdFZfN1hIV2pVVzVUVDV1cm8taXFPaWxqTDBKdVZ1YThodC1JOHRvMDNBYlRDaC1FS0Y5cXVUdEZ5eHdkbmFEOExNN19QVTVZZlNFY0FxWHg4RkY3MHNPdjYzNmx3RmtQeGlVWUJoeXV2ZDhtSDlfWXRUX2N1R20wYW1kODk1VHBDOFlpVFBleXh0STRvekprT2s4ZXJkUkU?oc=5",
@@ -878,55 +931,6 @@
         "source": "Voces Críticas",
         "date": "Tue, 01 Dec 2026 00:51:18 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "VIDEO. Sáenz firmó un acuerdo con Nación para reactivar los ramales ferroviarios C-14 y C-15 en Salta",
-        "link": "https://www.eltribuno.com/salta/2026-11-30-21-25-0-video-saenz-firmo-un-acuerdo-con-nacion-para-reactivar-los-ramales-ferroviarios-c-14-y-c-15-en-salta",
-        "source": "El Tribuno - Salta",
-        "date": "Tue, 01 Dec 2026 00:25:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz repudió el fallo del Tribunal del Mar por Malvinas",
-        "link": "https://www.eltribuno.com/salta/2026-11-29-0-13-0-gustavo-saenz-repudio-el-fallo-del-tribunal-del-mar-por-malvinas",
-        "source": "El Tribuno - Salta",
-        "date": "Sun, 29 Nov 2026 03:13:00 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Presupuesto Nacional 2027: incluyeron hasta US$90 millones para remodelar el tramo C-15 del Belgrano Cargas en Salta",
-        "link": "https://informatesalta.com.ar/gobierno/presupuesto-nacional-2027--incluyeron-hasta-us-90-millones-para-remodelar-el-tramo-c-15-del-belgrano-cargas-en-salta_a6b0b4320c34cf90c9cfef249",
-        "source": "Informate Salta",
-        "date": "Sat, 28 Nov 2026 21:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "El Gobernador Sáenz pidió a ARCA revisar los cambios en el régimen de exportación fronteriza - El Vocero - El Vocero",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTG1ObGszZC1GTXF3WmZJUThiMHlaNjhkZGxfNEJrbGlYX3YtRUU1X0toUmhRVEtwNUktMjd4ZHBIZk9SblhMYUZock9PSUZLNzd5M1hxMEpQZWNsUkpfd0J6dG91eC1YYl9jWnl2RWphLW9zUVNXdGdRbm1nQ1F5NW9fMEk5OEtNMjlQLXdvTThzTV9iSE1iWG5wVmNYNTQxWmRuOWJudG00dnVyMTZla2gwQUc1MlBaSUNxYg?oc=5",
-        "source": "El Vocero - El Vocero",
-        "date": "Wed, 21 Oct 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz confirmó que el Presupuesto autoriza créditos por hasta USD 90 millones para el C15 - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaXRnV0VneDBESmhBd2lCRlVSY0JTSEtscFBEdDZ1TENTTVhCTlFoX0ZmMkJyeEVxVXJoTFpidzZDZEZIYlZrYTBRdElmcFQ0Y1l5ekhuZUtSMkRvRFZDNnZMREFQcUpOS0RybWZBZk9DUDdQSFF3MWwwaGZleWF0Xzd3bTVPZFd4NEU1a01MV3daN241Q1gwSDJBMWJfbnU3RE5ZZHlwZkV3R0hVQ3VOdkszWEowRVJHSWQ2OFp6NGlGQzUzTEpKQXlrQzFCeGpLQ3djVVFyTdIB3AFBVV95cUxNTVRKOHdKbG5MTDdBUnptWWhBZkNBMTlOZWpzY0hBVXdvNUI5RmdHbTMtdF9PMEphUlRSNXFrdEQ3WFJKRk5pdlF1dnF1ZG5HRUpTN25yNllmcnktVzVMT0dyQzBnMWZXa3p0Sm81ZjYwazNzTXo1Y2xkeUdXOHNkUDRfUHM4NHFDQllZV2VzTWZVQlc3cWVPUVdqd3ZVQ0RPMGhIV2RpOXRPS1AxbzNNUTRYVVpHZVBlNUNqcE1fQjdCWFVXcl9NUnk1NzFlN0Jxa3NwdVNBS2c1d3VC?oc=5",
-        "source": "El Tribuno",
-        "date": "Sat, 28 Nov 2026 17:41:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "San Carlos sigue sin el acueducto que prometió Sáenz pese a la emergencia hídrica",
-        "link": "https://salta4400.com/salta/2026/11/28/san-carlos-sigue-sin-el-acueducto-que-prometio-saenz-pese-a-la-emergencia-hidrica/",
-        "source": "Salta 4400",
-        "date": "Sat, 28 Nov 2026 13:30:00 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Ninguno de los diez legisladores de Salta votó en contra de Milei",
-        "link": "https://elintra.com.ar/2026/11/28/ninguno-de-los-diez-legisladores-de-salta-voto-en-contra-de-milei/",
-        "source": "El Intra",
-        "date": "Sat, 28 Nov 2026 14:02:35 +0000",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -2507,13 +2511,17 @@
     "id": "sen-mashur-lapad",
     "name": "Mashur Lapad",
     "role": "Senador/a provincial por Rivadavia",
-    "total_mentions": 12,
+    "total_mentions": 13,
     "sentiment_breakdown": {
       "positivo": 0,
-      "negativo": 1,
+      "negativo": 2,
       "neutral": 11
     },
     "sentiment_by_day": {
+      "2020-08-20": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2026-10-15": {
         "total": 1,
         "score_sum": -1
@@ -2574,6 +2582,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Crisis Sanitaria en Rivadavia: Mashur Lapad solicitó un hospital de campaña - Aries On Line",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWZKR0NmdWs1czVOWm9jVEE4dzMySjNKTnMweFNXOHV4MG0xV2Q5M21vSC1LTWhseDVIci15bEJDVW1ZM1NwVXVCVjhjbC1UUEliRzZXMWw3VDRuV0RuNlFvTDZ3NU9TN1l2TjhOT3FqSkRWTTNLa2RXT2xweHFwU1lZTldobHRVYXUtbFdfYTZZalVTVzhTb2JVc0RXV3lCY05nNUd0VEd2VEx2cXVqWGhHQdIBqwFBVV95cUxOek9hb2N4WW1kY3ZNUFQ0a2RwdXJ1SUlHblVlZjRRUW5iM1VHWlFfOHJPdmVWc21XYkN6MjdxNlJTNGRfNmJKLXE1eUNmMi02Nnc1TFR4TjFVRi04ZUJHaEx6c2pQUjBaM1Q2ZlAyejFhVEhhczNlRk45UFAwZ1dkcUtNSnZJVk1xWXBvTVpUcFBXWDhpR2c2MURxR0Rab3hRV19kNE5oSGxrOWs?oc=5",
+        "source": "Aries On Line",
+        "date": "Thu, 20 Aug 2020 07:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Curá sobre los ramales C-14 y C-15: “No podemos mirar al costado”",
         "link": "https://informatesalta.com.ar/legislativa/cura-sobre-los-ramales-c-14-y-c-15---no-podemos-mirar-al-costado-_a6ad122497f0e2f8050c70963",
@@ -2664,11 +2679,11 @@
     "id": "sen-leonor-minetti",
     "name": "Leonor Nieves Minetti",
     "role": "Senador/a provincial por Rosario de Lerma",
-    "total_mentions": 29,
+    "total_mentions": 19,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 1,
-      "neutral": 28
+      "neutral": 18
     },
     "sentiment_by_day": {
       "2025-05-11": {
@@ -2728,7 +2743,7 @@
         "score_sum": 0
       },
       "2026-05-29": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2026-05-28": {
@@ -2740,38 +2755,10 @@
         "score_sum": 0
       },
       "2026-07-31": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2026-07-19": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "2026-07-11": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-02-12": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-11-07": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-02-27": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-07-03": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-03": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-14": {
         "total": 1,
         "score_sum": 0
       }
@@ -2936,76 +2923,6 @@
         "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa2szcWxGSUVyd0VBZEdyV2tWUHRFa0ZfUjNCcWRxVWhDU01CSUpsTHdRdi1qT1BweEYzcUl5TFEtT0g2TFdzZERobTNlSnYwUnkwN2dhQWNqYlhMcXJvMDlxX0x2eU9rUGlzM29VVHR6ZDhWNUVHVFFNaVBlVnRhRGhodjR2SjNXelE3a3JLcE5XLTNleFlYa1daNVN2MF9BTHpsRC1GMnJhc3l3cmpVUW5uZ05SN0h2SDlGUGRoSy1DVHJZSzBvS2M4R3l6ZFd2Z2RMUEZIbGUyY3ZBWGFhR3J4VUZNSGF3aUozcjJ6UEVuTHpiRXBJ0gGGAkFVX3lxTE5veXJQZjctTGJ3dVEtZ3lfRHpqTHBkQTNWUmFtUmpLTEhWLXZiZFNIbE1YNHNENUdBdFBLWnRubnotcF9ydHFWZlVxb0llcXl0ZDlNWFZjaDV1Mm9aUlphT3ZTMUFDTzhxQ0ltNWZLMkNXS3BpNjN2aFZpdUdUUHVWR2RZcjJJVy0wT0VSRjZFOXZmNkxqdi1tRVdoZTJsTHFLRzVkR0ZWeFJmbjJMa2JiSFB1TWhZb084NzQ0YTZPa2ItWkVNU3Q5QTZsSFk2a25pR05mRUVodktxRW1fbS1nV2hDeTJFVWhSZ2RhdGZsS29fTGFUbERsUWJ2UEpsMzQtN3p2dHc?oc=5",
         "source": "informatesalta.com.ar",
         "date": "Sun, 19 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Rosario de Lerma: la primera EXPOFERIA reunió a más de 130 emprendedores y consolidó un nuevo espacio para potenciar la economía local - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPa21rRWRQcVpiMFU3T21WcS12UEFKMFNwdV9SWVhXU25TYUlNclZDMEtwMVNheTB6eW5xM2lDbVg3SUc5aUdiVVRMTEZOcGFhN3JqS0llOW1fWHh2Wm5SQ2ttR2ViOUpkUzM1M0JkTi1oUUlieWF0amVhQk5DS0c1RlYwMG9sRVp0Q1liWWNWQW9peW9vZzVrRGF3VE9Vcl9oYXlIdW9KU2RhV2JnMFB1cV9hUjVFMHBBT2xnUWVvbGFiSmZzOVRJSHBVYVgwaHUxVWRFcXVtQmFFVkxZVnhQUFZSR25tVjZlQVVtNjFtVGlOY0RVN1FvUGJUbVpZdEtCSkJzM0hoTnNBZ01KMS1mLThyVWE0cFIycVBheC1LRExGUm9zd2fSAbQCQVVfeXFMTXJHMTJpZHVJLWZId1NVNFh4VE5DODdRR3BtWjE2UDZhRjdHdlNXdUsxWUJ1aUl5Tk9hdmlQX01hQTlKV3VOcElhRXpkY0Z4el9iZmxueWVpWWJhUEpiTXo5c00zSktaZ1doS3N1QW15WlIyT2toLU1OREVrdno3N0RNbm11T0dDTGhxQ3pfV2ZOTnlkbFhHS0N3RGRNLWRzSTlkMTU0VWN3Z1VLTGlsXzVZd3RvaVp5VmM5ZTlRTWdybnNkczBQb3pFajZua0NSVjhKa3AxcXpWQXpXZlM4d2JIRlp2dTdxYzRyRGRHbS1acFVsNGlSUUI4Sk5hSEx1ZThLZ202RGpMMXMyZENwc0dKUmdMNWZkMUNYMzlnNE5NNjZRWTlvNnlsRUNKWEZseTNIOUU?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Sat, 11 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Rosario de Lerma inauguró Parque Norte, un nuevo espacio para familias y emprendedores - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQTdRemVwODl2YjNsaW8wWVFWSVpjVUFRQkZOVWpIOXo3aGVySmxKVlFMZkNYQTlFWERIcHQzVFRvVVExVk1Ra1kwZDRldHd3ZFI4ZWVpWlJ1MS1KTWd1UHBSQnpTbXdJQnZhcWtCWnA3NXJxRmt0SWVISEdkWjR2NTQ4S1pJVWZuREhQRFNCNHVJM09Pd2dnYUV1dXBBb2o5ZktKMThVWkNaRFRpb1Q0X0c1Q1k0MkNBbXRJaHo2Vm92eXVhQksza2g4R0k0dGx2WEVUaHN4MHFKcDlJN28wRV9WQlBaZ9IB9AFBVV95cUxNSzhwTXFMTjhtYzR1SF8xclpscjZ3VzdXWWhlS0pkbjB2cUxndmZFeUlsNDVjb1FWR3BZeFZWNmFXTXNMR1pwN2FhUURMVE45RHFXc3A3YTluZjIzQjVkbGljeUxwSU1MMHpYeldBYm10QVlPTE9EamcyR3I4VHNnWGJ3VmVFS2pmMGxCQ0t2aHltRG1nanFaSDNYU1JkTVhjWlJ2NC1ya05feEVFTGxjT25DWXkzV1JVZXZVX0M3d3I3MnF2YzJJUVp0ZEtwNXQ1ZGdUU0dOSndyVkZQeHcwX2xIbFFyZlQzZEpCQ2RZRGRNcjM2?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Fri, 29 May 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Rosario de Lerma reunió a empresas mineras y estudiantes para formar el talento que demandará la industria - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQ0pkVXQ0OTFSU0VWZk16TENRZnpEMjNxZmEtaDdIQ2M5bFpEMkZvcWd4YVJSZ2FJRGpLYzhLZDczRzYxRDZSUzVpYVJnNW5xenpueklscDAyWVFNNmlyOGUwUkh3M1hveTRvRUNBN0t4NXJDR0ZUY3dtUHF5aXBMWmp6VzNHVTF2TUZWa2RJMWFYam5aeUVFb1JreHpKQXZLUjVqRjZWU0pJWExIM0NqRWNpUzhCV1JzYnFVVlRJMDhxOFF3RW9YSXoxUVJMRlo5YjVqMm45Znd3U2tndHVWYjVqNEdfSHd3REFhYnlLQ1A4OVlMMXNqbDQ2Ujh2VEHSAY4CQVVfeXFMUGc0ZTUzT1h1RjE0aVZHX3hRUURrNW9oVXBQaWpwb3R4aE1ZcVFNQWMyQWVQMEhmTjlnbjlRbEllTXZSQzFSTXFxWUdmY2NpME5jX0ltelJudmVkU2lrT1d6bldqSk1DWGk5UXlHcFgwa25BZVFfZ25wem5pNWZLbml4WTZKXzF0X0NvS0JUeENDczVTREtYLXo3eHJLc1czTFZ2T25Sbl8zbDUzem1iSXhHenJMaXJHUHFGcnFpZzFmV0FMY3lKaFpsSVV0YUVwUGNDLWNXUHRha211ZnIxZ0ptekZYQW1jZzBybWR1NWZrZENzMGxab2l2X1hGMFFTdUQzWDd4MVRacEpUX2NR?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Fri, 31 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Rosario de Lerma: El hospital recuperó el quirófano tras 8 años de inactividad - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUk85Mm1FSlZiZlppcFRpUWY1STNadng4eHJMRU4tNHBLbmRyd0EwRVZEUUNHU2VwSXFrR21mQzdGOGdSeDdsNUk3Sy1KMDMzOGNzX1pQLW5DQUtxcnlEWGM0cmxET01PMy1vYzV6bm1nYm5YVEZLYzlkOG1fZ1RVMl9la0JicVpLR2xuY3FsYm5kREFiUzR1TFVlalhCYXpGbFZMb1VFRDV3RU9vb21fVk1WaFVYamw1OFcwOTB1bVRGS1ZtRnN6US1B0gHPAUFVX3lxTE13U2Z5N2hCZEVtVzR6VTUxOTZqNXpZQjJBRXh6UkxNcXVWMllEdTRFNllIOG9JbzlRb2FNWE9NWWJ1WE1sODdhalVtT2x0RlhtaHhPVjhHUVJhdDhMeTVYRkxTNVBLY3l1STlWNkZjY1JDTGtWN0ZZTzFqSTA3cXR0VzRpV1RuenFhMzFjYXRRNDFSVzZ0Y09qNXU3Q0FsTTZLZWdKUjhodFc0YUo0VDlJRWlMRWM0aGI3VlUwWG9EMFI4XzJ6cVA5VUp2ZWFJdw?oc=5",
-        "source": "El Tribuno",
-        "date": "Wed, 12 Feb 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Alarma por deserción escolar en la secundaria: llega al 14% - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnRJUm9WYko0UEhXX2dMemtYVXppOEpnR091azdmZVZ5bkJZMFhoYU9oZ1pueHJaSDkydFYxYzg1Ym9uRnp3cWMydHA1ZHVBMWY2OFdPcWh1OWt3VmZjNmk0ZXByZ0dZa2JidUdTTmgzR0R4cTVhdm80WGtkRDVSWnlIVWxfRGdFNzI4Vm1BTmw1VkNyUDdFRmsyOUk2VkxCU1gtSEQxbmPSAa4BQVVfeXFMTnVHOFZCYnI4NjJDc24ta0tuMXVNQnFjS1g1UHByOG9QMmNVc2VEYWlXOUVWVDVhbmdmSEtWcWFVZzNGWUZXNWQ5cXhMSDkzUXRHYXZXR0hjTUVHOWZRTUFvczR2Mnl0VnJxWWp4eGJQbjlES0pib0xrUHFnQmZoRlJSQUpUQ3VVU0NKR1RfUW82RkJNNkNDNk56b0xLUjBfUmdtcTJtUGd3amEtemZ3?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 07 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Ya rige el narcotest para todos los funcionarios provinciales - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWlVMndFRHJveFFPVkNuVFdwOVVTNmJVN0pEWWRUYm9EODRxLWhkVjA0dzY1ektsQUdvMmlDeHk4SXYtQzVaMkRPY0ZWTEFCWHNiaDFlT3l4bWRyVXpGYzhMdk5EQUdZekhsa2dJbnhRR3dZODJIeU02NnFrS1FHZ3h2cm5faGh6cGNhbjc1NzRIdjA3TTFwbjRMaGo4bDVtUWp1Wi1RNWlCSzRKLWfSAbMBQVVfeXFMTmZDQTk1bjlWZ0dKOWNMa01XZUc0VzNxd1lheWVXbnMyRllIN3RTQXE3N3NxcExlVHhtNkQzalZGNEpFOG9RU2trYmxmX2NheG9WYmRSa3FVYWNjMHJ2dm4xZTlwb1VqNlhyQWhBanByOFk2QmhuLTFGdG9qVGFrRE41Q2F1NUYtVktPRFhGR0NXRll3NDhBS0g1QnJiN3VGX0JYalRSUE01RHV0NVdUWnZYRXM?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 27 Feb 2026 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Proclamaron a los legisladores electos en Salta: 11 senadores y 30 diputados recibieron sus diplomas - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN2ZSRnpWM2hBcDUtZlE1aUJOeEg4ekZvaWNmY0VMbmZjdEdOXzFnRFc1TDhMTlFyeGtITUhMMkFta1VhcjFmOTFfTlVBNnJnSTF6d2NXdzAxOHo5T2tVN2hsbDczbTlxVW1nVWplS1VMT1RCcWw2dTY3QUh1VEp2SFJwTXJPb3dpc1c3NjhKcEZLVkRvU1FtR3lSX0YtLWFNQV9NbnNNM3Q0ZnllbVpzb1d1Q3VfV2ZmNlhGSm9HUEpJLUd0dDBadENhV19FWUpCOTZpTGFMZjYyTk01Y05WcTNR0gHnAUFVX3lxTE5DQkVsRFdXYlludVJMWDE2MTdFUWpueEpHN3Jub0wtZl9Zem5ySk5aY0tUdFEwMEZNQ25OSmZjY1c3TXlmYWpER2gtdFNBc0UxeHRYU3dkMGhuM0hxcmRidF9TWmFPZUJNY09LYUdXUDFvTjEzajdRMV96QlJhckgzS3JrVVEwVTRvbUx5aGlHOFhnY1ExWU1lQ2J3ckk2VzFFMmlxNVlHcTF2ck95Q1BTeUoyM0NhNjlXME00NGhTYzdQZmV5Tl9qbDlpSmdaODNuNFBNWHJacmF2YTBJOXZwZWZQNnhIRQ?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Jul 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El 14% de los alumnos del secundario abandona sus estudios en Salta - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSll1MkxTVDQ1MXBYWHpfeW5fMV8wblJhR2lrSzdZMFJBeGxvXzBfRUl5SkVkX0FUYzFjNjg4ZUF1Z0U2OW1WTlVuWHg5bWYzdnlkd3VDaGVXazhIdlhiQnBTaVctQjB5QWZ1enlWdUhGSHdpMWN3Zkg0OVJ5TEJQblV5TjJQMTFOcHljQl9UaUJLNmRQYk1nQ0RQTkZRU0FtN0JFLTRFa3BXRkZac2NsczA5bnYwVFXSAbwBQVVfeXFMTVgzUEZ2UmM0V0k3U1lVWWE5d2ZmWV9Cb2JMbVNKWWJBMzEtMVRoSXAtdTV1aUp1Z180aU9UbEhqQXRBdW9MVXJQTl81b0t5cF9EbG5IZlItRU9hTmZCdlNOdkg3M0dpTlZPMVBkQi1IdXhnb1Zib2swbHRsM3pXZkF2XzhsREJuR1pFWVRFaTBfbWdiTWlUanZMdTJJcURZNUItcjQ4bURsclFsQjZjV1VSRzFIeHhOakowM2g?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Incendios por el viento Zonda en Rosario y Quijano: El gobernador Sáenz supervisó el operativo de emergencia - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUThJdmhIU0s3bG5wS0s3QzdHOTA2S2xhS216cUZQRjFpZTBSdFViMjVhc0h6MGphQVZjblVsamN4THpmdml2dUJqM0JocFlpODZQVmhGYTBjTmJkQ1dxWmotZjJKNjAtZjNfbkVfWnZ3dDFVSTI2ZlVUODNZZk5xTW50YzhJVzlJTFE0czFlSE5SY1NKemk2a3B0dzV5dE8yQkFyT2lGSWNvX0Q0aVNXcE5EUFgwQ1BONVpMTTFLcGNDd2NoNHNEZVI5RDFpbnQ5azhHaXBPTGJSVUk5LXdlQjJrbG43V3dTZ1Y1a9IB8gFBVV95cUxQNHhycWJEM0VJeHdCZDZNV0x2T0hqMkNfM2U0MGRVbG9uejVUem5fTUE3NHpVQ0hzSDliSlFFSGRRUi0yZmI2YURZR1pyaHFYbjlNNUFnOW82M0s4eFZjNC1zM2dGNUVRclRCY1F0NERVSWIxLThQbzV5Wnh4TE1BT2UxUm5taHA3N1JwTWpzRm9BRFFIRjl6Z2k3UHNueGZlODAzMXZSanZsUlBBaE5TendidTNEcmZKYVdnRXlVRmFDY0ROT3hUOFhCMEFtaWtsTkVDREwtS0Vfb1ZQQlIzbl9XSlU1RFo3Y01TLXNLMGVLdw?oc=5",
-        "source": "El Tribuno",
-        "date": "Sun, 19 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Deportes expuso su gestión 2024 ante los senadores provinciales - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmhWWGJFWGVka2VlR0dnXzd2YTVnSzM5VnNqZUd0MGlrOWRHaHBPMmdvT2xLbTdvUFYwUWVINm1OMkhCT0ZISzVJOGRkdjF0T241a0YxYVVtOG84ZFlqMm5zel9tMU1ZQ0xNaWZFVXIxRnprLUtpTHNtMnMxUkhuSkU2LWthUlVsQlhXSHBiWWUyeF9ZUC1RdnFWUUpSc3dubzFYM3dfNC1XaWt6U3JPaDFkdElyazVZ?oc=5",
-        "source": "El Tribuno",
-        "date": "Mon, 14 Oct 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -17140,10 +17057,6 @@
       {
         "term": "concejal",
         "count": 2
-      },
-      {
-        "term": "boliches",
-        "count": 2
       }
     ],
     "quotes": [
@@ -23477,11 +23390,11 @@
     "top_topics": [
       {
         "term": "emilia",
-        "count": 9
+        "count": 6
       },
       {
         "term": "orozco",
-        "count": 9
+        "count": 6
       },
       {
         "term": "elintra",
@@ -30651,13 +30564,17 @@
     "id": "dip-eduardo-jose-virgili",
     "name": "Eduardo José Virgili",
     "role": "Diputado/a provincial por Capital",
-    "total_mentions": 14,
+    "total_mentions": 15,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 1,
-      "neutral": 11
+      "neutral": 12
     },
     "sentiment_by_day": {
+      "2026-08-05": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2025-03-24": {
         "total": 1,
         "score_sum": 0
@@ -30750,6 +30667,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Eduardo Virgili quiere mantener el negocio de las chatarreras protegido y sin control - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS3dKRTYzckVmdnN6eFZSV0JEUmdUbTBjVDFZUjJrSkJCM1ZxaXVjYTJXVnp1TXR6Z2ZEbFJDbWJaOWsxWDBtZmZ3ZklFUmdyYmJfeGhxaUs5X1FybXQzRGJwcExJN3JjeG9iQUVnaXV1UXpnUFEzckhfcG02TnhWRC00NEw?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "LLA Salta competirá por bancas en la Legislatura local: Eduardo Virgili será candidato - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmhfYUE5MEtnaE40Z3dyaGpYS1hfMTBfSnZQbzJTT3lkQUFNWlBwcTVOdmFULWZHWDFxdUZzbTZYX1Bya0thSC1Sckt6QWVjbnhxQjN5YUdlYkJadEJCYlFyaFR6cGxCQjV3UXFtX3luQUFYc2s0NWlmRk9tSDZHQW5XYV8ybHcteEU4Q0JjQzdYbWhGMWx0QkhRY3hIZXNqYmZxdU5jRzdTbjhoQXJKT0dIVFc3Zlh1VDMwaQ?oc=5",
@@ -31457,14 +31381,6 @@
       },
       {
         "term": "billones",
-        "count": 2
-      },
-      {
-        "term": "sergio",
-        "count": 2
-      },
-      {
-        "term": "camacho",
         "count": 2
       }
     ],
@@ -32236,13 +32152,17 @@
     "id": "eje-roberto-dib-ashur",
     "name": "Roberto Antonio Dib Ashur",
     "role": "Ministro de Economía y Servicios Públicos",
-    "total_mentions": 107,
+    "total_mentions": 108,
     "sentiment_breakdown": {
-      "positivo": 20,
+      "positivo": 21,
       "negativo": 9,
       "neutral": 78
     },
     "sentiment_by_day": {
+      "2026-12-04": {
+        "total": 2,
+        "score_sum": 9
+      },
       "2026-12-01": {
         "total": 4,
         "score_sum": -1
@@ -32254,10 +32174,6 @@
       "2024-02-12": {
         "total": 3,
         "score_sum": 0
-      },
-      "2026-12-04": {
-        "total": 1,
-        "score_sum": 1
       },
       "2025-11-12": {
         "total": 1,
@@ -32692,6 +32608,13 @@
     ],
     "recent_articles": [
       {
+        "title": "Sáenz se reunió con el presidente del BID: analizaron propuestas de desarrollo para Salta",
+        "link": "https://informatesalta.com.ar/gobierno/saenz-se-reunio-con-el-presidente-del-bid--analizaron-propuestas-de-desarrollo-para-salta_a6b13426521b373160b585b9c",
+        "source": "Informate Salta",
+        "date": "Fri, 04 Dec 2026 22:45:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
         "title": "Este jueves, Dib Ashur brindará detalles del Presupuesto 2027 ante diputados - Aries On Line",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEhzQ2FlYUpOVTRvMld0amN3MXlXaEdVeEdWNjdINTFCUl9fRXhfR2JiV3VaWkxvV01MVUJQSDRXeUItbjBxeGh3bTNRVWFJWFNsQ3RQRlZ0V1FBbWpoV2toMFhOdlBXRU56VmdFemRJa2gwWlBKSnZXbnpGUnBmNDladE9KajBzRWZGei1DMnVyOUlpVkZKQlRsUHQwQW5tUkdxb0ZGbFNqOFVSc25leVh4N0hhZno1R3dV0gGzAUFVX3lxTE5qeHNIRndiUDl5aHgzMktrYlV1UjVyX2JqQl9UbUp4WEppd3NXeWMycERMTTBRVVNoM1ozYXBDODZhUW9Wc01wYTZ3MGlqVDJpbjdpa1l3eDFiZE1QWUxuZjdsbW16RWg2SmMxTm9pUEt5YlhMUmZuTlpMVzhtdEtQNnFELW1wajlfZkJaOUNoSF9MMW5SR0MyX3lCSVZ1UGprdVdvLXJPelJuRzRRdXl2Sndr?oc=5",
         "source": "Aries On Line",
@@ -32893,13 +32816,6 @@
         "source": "Informate Salta",
         "date": "Thu, 19 Nov 2026 00:00:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Presupuesto 2027: Dib Ashur confirmó cuándo enviarán a la Legislatura el proyecto - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbDRySEhSMXhpQ3BURHZmS3pUTkVRam1felBkNEVxaWF2LUxmaGNuX1FsaExFcU14VWttSm53Nk9qZEppdmh4WXRmbTRPUVB0MUpROXBqcWt4NUJiOHJwSEdVZW9nNkx2XzBrbmFfbzlPVlBFX3VRdEVselZwUHR2ZENfZG55bEZqSXI0QjlENzZqLTR4ekJwbVA1SVEweVoyN2RTVE1US0ljVFJZcndjTVpCUHFkWmxlX1RlcTY1SVE4bVVMUkJqczEtN2JNb1RVQUZlUTl1MzVsYU96bWlwakI0VE5KZEVBNVdwcm130gHuAUFVX3lxTE9sNHJISFIxeGlDcFREdmZLelRORVFqbV96UGQ0RXFpYXYtTGZoY25fUWxoTEVxTXhVa21Kbnc2T2pkSml2aHhZdGZtNE9RUHQxSlE5cGpxa3g1QmI4cnBIR1Vlb2c2THZfMGtuYV9vOU9WUEVfdVF0RWx6VnBQdHZkQ19kbnlsRmpJcjRCOUQ3NmotNHh6QnBtUDVJUTB5WjI3ZFNUTVRLSWNUUllyd2NNWkJQcWRabGVfVGVxNjVJUThtVUxSQmpzMS03Yk1vVFVBRmVROXUzNWxhT3ptaXBqQjRUTkpkRUE1V3BybXc?oc=5",
-        "source": "Informate Salta",
-        "date": "Tue, 17 Nov 2026 12:30:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },

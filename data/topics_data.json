@@ -1,24 +1,32 @@
 {
-  "generated_at": "2026-12-04T19:31:56.414146+00:00",
+  "generated_at": "2026-12-05T02:04:35.148852+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 716,
+      "total_mentions": 724,
       "sentiment_breakdown": {
-        "positivo": 50,
+        "positivo": 51,
         "negativo": 67,
-        "neutral": 599
+        "neutral": 606
       },
       "sentiment_by_day": {
+        "2026-12-01": {
+          "total": 8,
+          "score_sum": 2
+        },
         "2026-12-04": {
-          "total": 4,
+          "total": 8,
           "score_sum": 0
         },
         "2026-12-03": {
-          "total": 12,
+          "total": 13,
           "score_sum": -2
+        },
+        "2026-12-05": {
+          "total": 1,
+          "score_sum": 0
         },
         "2026-12-02": {
           "total": 5,
@@ -35,10 +43,6 @@
         "2026-11-28": {
           "total": 14,
           "score_sum": -6
-        },
-        "2026-12-01": {
-          "total": 6,
-          "score_sum": 0
         },
         "2026-11-29": {
           "total": 4,
@@ -407,24 +411,24 @@
       },
       "top_topics": [
         {
-          "term": "tribuno",
-          "count": 89
+          "term": "presupuesto",
+          "count": 92
         },
         {
-          "term": "presupuesto",
-          "count": 87
+          "term": "tribuno",
+          "count": 88
         },
         {
           "term": "intransigente",
-          "count": 65
+          "count": 66
         },
         {
           "term": "informate",
-          "count": 47
+          "count": 51
         },
         {
           "term": "pasa",
-          "count": 22
+          "count": 23
         },
         {
           "term": "diputados",
@@ -542,6 +546,62 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "La UNSa aprobó un presupuesto de casi $100.000 millones: Cuánto irá a salarios, becas y funcionamiento - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNQ3Vsb1NxdTk5dDlnM29POHpwb2c0SHo4bjNYMXNBRjZ2WV9adXJNRXZyd0R5NENNcVgxUlktdmp3T21SeWdxbnl4YVc1Rms1bzU0S1BZSTRxUUY3a2RzaHJxOU9PdXRjQ3AwMk5QZU9HLWs1dGtNZ2Qxa0lFVWg3T0N2RXZHeDd1LTl4U0x5SFBzMUtnTFA2NnRPX0g0ZnVPZUJzT1g5ZFhZNDFwczRoT2FWZEJDN0NoZEhZcmZBc0hpUk1qaU5iWU13U2NzUjF3RW1aVHBRRUlfR0Y1R3ItbFlhcmpWX042TTNEdU8xN2dtZ1hLV3FGS0dyQlhsT2JXVm1v0gGSAkFVX3lxTE9PM0g4VHhNUkxiYUc5OXk0RzZib1A2TWRmcUlJOXd1UDlEa2VlS21yMGliNEotakZGNFI3NDJzdDJtU0FuaU8wNGszVXhwQ2xUMzJzZjRfcnpIeGczLXAwZDhZYlZ0N09lNGZqaHE5cWF4ZFVZSVlGamtFZzdiSEpmNlpmbDVnYmVWd1VhOUtUeDN2cmRlUC1Oa05UY2FfZUpqTU1oaUR1cEZPVlNSemlHQXVVRGtuYWhIM25lOGZfeGtuVVlBRndtS2lvNXlEX0JvYjd4R3ZodzUzU0JEMk9MY2t2dHlxeGJ1blNDUzhjSG5wcmpiUkdMMExDN05TUlE5YXJLeUJ5am5DbmNHVWlIWUE?oc=5",
+          "source": "Informate Salta",
+          "date": "Tue, 01 Dec 2026 15:00:00 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "El Senado sesionaría hasta el 28 de diciembre para tratar la designación de jueces - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc2dhUlFMZXM2Z0Z2dWswTEE4cDNxSVF6T21od1FsaFJYVGRUM0NzMENtbExRb0otSC1LbnhQbktiVlZVRkdKMkh3Tm1oejMxQTFIa1lYdmJhNHBveFFzYUE3RGZobzdmMTRYU1lkNUVuTzlvb0xnN3c3UEpPam5mZnB0cEt0d0hoYjMtVndiUFhPenF2enVvSS1YQkJMb0ZwTk16SmZNQkZZWUdZOFhRbWlFSGh2ajN4WUlmcTQ5WDROcnoxZDhsanZKc2VfQlNsQ0stendGRHdJZmhBZkd5ZEtQbTDSAfMBQVVfeXFMTXdEN2prc2tTbUxHNFFwVGdIQmktLTJORFNMczJ1TTVldFRaOVRqakJnUGYwYUFjZnV5OVM1dzBMX0htUXFpMXdpNEVTUkdUN2dDN2ZjTkFaRnRfUHp1Vm9TYWUzMjkyZWpuSWRTY3ZMUE5EYnZqVWo4QW5VSDc1bERPYk41OHZWVDJEbHBFRlhUWWRrWGRGcDZyWjlrUzlfalk1YlBkNWtQZU8yamRWaVg1ZnRyY2tpRTZHZVczUVBOTWt5UjU5WDdKUmtDYU5ocnVTTV9yOTVZbDI3Y2hnWUE5N0xjOU1tVHdKSW9kSlRyNF84?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 04 Dec 2026 22:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "obras previstas - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10dTlEa19VZTdfZUlXdk9TcGFZeUxPdUJIblp5X3FNWUtZck5zaVEwUEFHVVhjVjlWdzNlenJ6VTNXZFRGSnI4X05yNXJIRlc3bE1GZ1VvVUcwbDBXTjVJZlVBUmlFVEk5NURmTWo2VUN1bi0zb0pDSl95WQ?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 04 Dec 2026 21:45:30 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Salta presentó un Presupuesto 2027 de $5,2 billones: el 88% irá a educación, salud y seguridad - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2s0VzRlQVlWWXUwQ2ZVdEZvajJWZjg0VUlzMGVNUURFeTBtaDNkX25scWdCcjFVMC1tVGhyU0JaT0RKS2dfeHkyYUhMVzM3b2FGVW9rc1VsMVZQMElaWEFzc0NndjdSeW8xbERwQ0FQUFpPeWpTWG5hY2R0Qko4SXAtTmZiWW93N0pvTkh1VEQ0LUtwMUlVNXFYNlFQMVEyRlZfc3lWUkg4a2ZoRHk5ZUtpRlBoWlhvZlZRMDJ6eE5yZw?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Thu, 03 Dec 2026 18:44:48 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Diego Santilli acordó nuevas obras con dos provincias en medio de las negociaciones por el Presupuesto 2027 - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEpnazBZd2ZESkFLeDFSaWJWblpHUlBwYVJtdEluT1BHV3VHOXg2dDN5NW9DOWUxVDR1VTN3Z3BPdVdCRkJleFJjNHVWUGxRbk9QQm5zbmZESlYzcWV1MzJLbkc5V0hGQzRJVWNpUUJwX3lkdDhYNTV6eFR4RFljaDRjVkNaSGRaZ3J5OHF2YVFKT21YUGltVm9zNGhEOGxiT2FIMkpiRzZxTWR6SktpTzZOMktKam1sWTlwR0lVM2ZBYnFm?oc=5",
+          "source": "El Intransigente",
+          "date": "Sat, 05 Dec 2026 00:06:18 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Uno de cada tres pesos a obras públicas: así es el Presupuesto 2027 de la Municipalidad de Salta - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNHlZMDlncEFqZ3lFengtQzhacUpIVFh0Y0N5VS0xVjlTRk9CZWxYYVltYm41QWpfZFZOZkh1WFVVb3gzdTVGbjRncTU0b3hUaHJOM08zaVRRZGtfbUc1NnlXd3AtZ0xmZjBYMkV3NzJ1YTNRV2JwTW1ZTEQ1TmlYc2Vrbzdma3lWTkJpdXpCTFk5V2VGRjYyLThvZWxvVTdFa2RUN2pfNGEybnNCMFBvWlFZcFViR19WMXRGdHUtR1pPZzlubmJhN1lKNHR0RlXSAc8BQVVfeXFMTzR5WTA5Z3BBamd5RXp4LUM4WnFKSFRYdGNDeVUtMVY5U0ZPQmVsWGFZbWJuNUFqX2RWTmZIdVhVVW94M3U1Rm40Z3E1NG94VGhyTjNPM2lUUWRrX21HNTZ5V3dwLWdMZmYwWDJFdzcydWEzUVdicE1tWUxENU5pWHNla283Zmt5Vk5CaXV6QkxZOVdlRkY2Mi04b2Vsb1U3RWtkVDdqXzRhMm5zQjBQb1pRWXBVYkdfVjF0RnR1LUdaT2c5bm5iYTdZSjR0dEZV?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Fri, 04 Dec 2026 13:46:53 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Presupuesto 2027 llega a la Legislatura y ya tiene fecha tentativa de debate - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSVVkSVdFZlloUk1HSEpWWTQzYS1tNGJoNmdDOHBpcnNvWFRsVV9SWmdrWmd3cnFZRGl4OTJwN2ozRlRSTjZGLTRZNTJ1Tk83ZU01VEItcURlSEVuVmMyZjBFQ2dCUUxXNE41RGhKMThGMGFfNTJ0YUhXV0thSG9KbnhhVGt0VG1YM3BuYzBJVF8wV0h3UjN4ejRyMWtfalo4X0Vpa3B3bWY4ZWZGS2tuSVUzUlZjTmJpUDUtMjYwaXhNMFNVN0J2VGJhWmx3ZUhMV0hjUW41Q19rYU54ZHJTZlZiNnV1cG1kcG9QQ0Rwb9IB7wFBVV95cUxNSVVkSVdFZlloUk1HSEpWWTQzYS1tNGJoNmdDOHBpcnNvWFRsVV9SWmdrWmd3cnFZRGl4OTJwN2ozRlRSTjZGLTRZNTJ1Tk83ZU01VEItcURlSEVuVmMyZjBFQ2dCUUxXNE41RGhKMThGMGFfNTJ0YUhXV0thSG9KbnhhVGt0VG1YM3BuYzBJVF8wV0h3UjN4ejRyMWtfalo4X0Vpa3B3bWY4ZWZGS2tuSVUzUlZjTmJpUDUtMjYwaXhNMFNVN0J2VGJhWmx3ZUhMV0hjUW41Q19rYU54ZHJTZlZiNnV1cG1kcG9QQ0Rwbw?oc=5",
+          "source": "Informate Salta",
+          "date": "Tue, 01 Dec 2026 19:30:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "La Municipalidad presentó su presupuesto 2027 con un aumento del 30,8% - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa1NPX1lCR1B5dTFBcDRLRUlGUFpid0U3ZUFoNlpmLThNQWtQcFJNeW5JWE1CWkV5YjVHV1pkQjA4WE45WHdEOEpkcG5ReEV4dVJZSHFhOTlvR0ZlVkpITHNUQ0tBRnRnNG94TkVGQVkwWFp5ZkhtU2x3ZDV6Tlk3d1VZTk1NNmxnc3ZvcG1uUTU4cmk0RzdMMjI5Zkd5bkJhTEhraE5URVBvVWFXQUVEdk9PRjU4SzJIdVYta1pERHZTRHVyZVNGU19ESHdFbnNTWUHSAeABQVVfeXFMTndGcE5VUWdpODBvNE80LW8tN3ZZUlNzX0hFeFRGWUV2NjN4U1BQWWdMaGp5TDItaGJlTVc1VlF5MmkwZDlZbWRxc1BBdG9pTUdtM3NSS1p0Smpncnl4WXE0bElzQVFGOFp2QUJldHFLcFhDOFFNYXFiclBncHR0WE1OSnAxZkVfZWpUeE5GS2NGLVp3M21zRHJJSHA0LWFxb2hNVkJfVlFsdzNRbzh0a1oyMlB4T09BbFR2bzFLZzFaWlZGWnUtVFFkSUpzdzNDLU80RVBDX3EzMzZHYm0zbDE?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 04 Dec 2026 12:44:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "El oficialismo frena el Presupuesto y negocia con las universidades - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzk4NzFWNlpZNG1nZ1RhN0JaZ1lra3NhNklKdDlUeHB5YXVqc2o4cVFKMU5NX1hIZ0MtaUtBdV9sclFSdTdiRHdldnRFZlhteTV4dHYtZmxmRjhjRlQ4MkFOdU1UUEJYR3BOc0RBc3Vkd1hVYUhDVGhqMnp3TERQMGZEd09nckVoYmk5TUE2V1FrdkVrUm5wTEwtb2lsUVlsMFI2VFJiS1UzS0lBay1oaWJ3VWJINExQbVpoU9IBwgFBVV95cUxNWWtWcnRfa2ktNWxwRmtYdU90ZXhjVlh4dGxHclBMN2ZfX1NFNDJjY3RyYkxNTHBsQTBFeV92UkpDR0Via1FGNHBaOFRpMnljcjVuSFBGQWp0b3JoVHhMT3oxd2htZndHWTZJNUpHZXk2aS0yVWYxTmxBcVhjMW1zRUNpZDVHM2hXbFBoMy00RFNWQlZDUXlpWDhFdExqT3hQUkpMckxROHhiM1MxQmV6WVdCaXlScHdUcFJWeFVCY3R2Zw?oc=5",
@@ -694,62 +754,6 @@
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb2hiLUFIMXk2Q0FHM0VldHVFbUY1VHUyaUNiSUNFN1FsbjFqZ3hRd2Q0cE9wSEMzdXFPZ1NwYll5Tkd1MzhtQWhzSXZoblFucG5faUQ3Q3JYekFmZDRyUEE5X0VkZ0tjNXpwLTVuNlRxMnI0cDZXdkV4b21WLUxHcVdOQXFyM0dsWTY5bFM3bWY4azBQZmdYRzZYeUxvQy10b29vM0VrbVRkWlpZZnk4X3pVTkdIS3BaRU9Ja1BIaEc2YnVIRHp1MnNOanVFMnM3MXBRMGhTeEx4aFgzekdYaEFSRjdHeGEzQ3BUcmZtdjDSAf8BQVVfeXFMUHdnMEVqSXM3YlctaFdjUWlFNy1FRzVCV3FDSGNEVTEtUnRGZE4tNkpyX1Y0YmVmcHFVR3h3SDNjb25kSUdhd245SXk5azZFcGp2dFRJNVRiZXpEWmRic0Y4XzYxRm1YOEk1eWtPQnVJdlBZWE5pc3p5Y2VrR2c3NlFtRnhwTktYVVhTYU9sY29PU0ZBV1JrSG42dnFsLVRIbzNValppMlJaN0xSQVBBRnVuNE9NNkM2QUE0dVRMaEllbEluZ1p5TTFYR19KTmhqZGNNcUMwek15bmZ2dl9McnRqVkxKXzQ5ckdVdlVwYlc0YUpPUXdBSnZxUGFzTUVz?oc=5",
           "source": "Informate Salta",
           "date": "Tue, 01 Dec 2026 23:30:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "La UNSa enfrenta un déficit millonario y advierten por su funcionamiento en 2027 - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdnZTYXQzbUp5NzYxclBQb1EyYUEzaWM0aWRkMW5NVUUtZW90MVhvTzY0MTBVcndoM1oyem9fV3kwS1IyY0NNQzhCczhmNHNaUXdMYUFEUWNLSzBBWmJHX2JrYk5SZXd6RFkwNzlhdndudDB6Vjc2RXlxWVNKbkhSMmphelRFTGxNMGfSAYoBQVVfeXFMUHZ2U2F0M21KeTc2MXJQUG9RMmFBM2ljNGlkZDFuTVVFLWVvdDFYb082NDEwVXJ3aDNaMnpvX1d5MEtSMmNDTUM4QnM4ZjRzWlF3TGFBRFFjS0swQVpiR19ia2JOUmV3ekRZMDc5YXZ3bnQwelY3NkV5cVlTSm5IUjJqYXpURUxsTTBn?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Wed, 02 Dec 2026 18:55:22 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: la advertencia de Bullrich a Milei antes del debate en el Senado - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVh6VlNpTGVjeEhRNGlsb0pzeVQwM1doRTFoZENHUEF2di1CUlM0RUprWmRVWWxTemJEaFc0akpSSW5ySmNKbmNvR3ZkTkJReFdQSlloVmF4Y3FOY1FJVVlpZzlvWFRtSUlaT2lXTHNUTVhSQ1ZEcVB3NGZPRzk2TmZDRUcxSkNDM29XSWJOcGFuTUE0d29sY3N5QUxGVkpVZEgxNm5B?oc=5",
-          "source": "El Intransigente",
-          "date": "Wed, 02 Dec 2026 12:48:16 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Gabriela Neme criticó las prioridades de Insfrán en el Presupuesto 2027 de Formosa - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNEJRaEJkamhETUs1TzVfQTZ2VHZQa0RfNkFjUlQ0bU0zZUphZlZ2UHJmclZhZzBGa1Y2cTJfTnRsV1hrdl9obDVRcGpBX0JTWXdCY0Jwd1pDY2Znc2Y5TFZiSTVtc1ZTTmN5Rkg1VlpDUXg5SFk3cVkzYXd3WFIyTzZ3RVhNVGJvSzZ6WENVYmhvUE5sUmw2aktBdUFtaXREb1pXVmFjeVpVZw?oc=5",
-          "source": "El Intransigente",
-          "date": "Wed, 02 Dec 2026 20:38:55 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Advierten que las facultades de la UNSa tendrán un 22,7% menos para funcionar en 2027 - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNalBfaE1pbnl2TWd6QmstZlVxalNaWXMxOGNuRDhmejV4LWZ4MWVIb2liMmxlM1Z0YWdKSHZIc2k4MnhwQ3dTY01BSGh5SXd2Rk1uT1l5c2RZRzREanZWUTRGYmszdXpjZW5Za0ZXMUdNYXdyTGdGZnE1eEZ0WldDYzlnOXVVY1pfcC1Qb0EzdVhyUG5LYXBj0gGXAUFVX3lxTE1qUF9oTWlueXZNZ3pCay1mVXFqU1pZczE4Y25EOGZ6NXgtZngxZUhvaWIybGUzVnRhZ0pIdkhzaTgyeHBDd1NjTUFIaHlJd3ZGTW5PWXlzZFlHNERqdlZRNEZiazN1emNlbllrRlcxR01hd3JMZ0ZmcTV4RnRaV0NjOWc5dVVjWl9wLVBvQTN1WHJQbkthcGM?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Tue, 01 Dec 2026 21:21:08 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Senado: La UCR anunció que acompañará el Presupuesto 2027 - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbnVmTjRoZlhLWTZUQWxvQlB5am5sMzJZd29UcHBTekcxTXhjMjVPMTRhUVJyNGp6VnZQSndSWlZGTVJhVDluNFNsT19DZHlIdVNzcTdZc2YwTXJScUIwSFJJVlN5WmdUU2pQQ19yZGZ3LWVXVC15SnktSHpobk1PcG9rUTBEUHJPd1FZNURrRQ?oc=5",
-          "source": "El Intransigente",
-          "date": "Tue, 01 Dec 2026 21:53:56 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Con la mira puesta en la Ley Malvinas y el Presupuesto 2027, Karina Milei reunió a la mesa política - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0tSbmx2bUx1S1FzXzd6UnU0VXQ5RU9aYlVIeU1NdGlrWWdQUjZfVUxvQ21YUmtKeUt5XzNCOVdqaTYxU1lWSEQ4ZEVqTU9kSlRBQTB5YlVqZnl0TWJ3c0hnZUVjZTJDMlpveXg4LXBtbmM0V2Jxc2M5UHNRbjl0X2dLSXdyWXBzY0ZWREpUbWV5T2RfLWNQNkp3RU1vUE5CZmlibFJFTGZ2LTN3Sng0ZFgtVllPQQ?oc=5",
-          "source": "El Intransigente",
-          "date": "Tue, 01 Dec 2026 20:30:22 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Milei no descartó vetar los fondos para las universidades en el Presupuesto 2027 - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUTJ6M2FBRlB6MlpxRU5FZVZ6V1d2LXRuel90ZF8za2lNY1RIN0F6WWs3S1NIZlBSSnA4RThRZFJNLS10Z1lWc2NmVWsteFFrdk1WUWhIc0ZrUmRfVmVMQ0VFeG1JMjB4d05XM0IzelJINkpHbkx6MUx0T1dRV2N1WEQxUVRodzlwSzNNT2wtSzhfTlZDSExDQWV0ZnNpcDRpNnB0N0dhN2wyaVd0clUwS25QMXM5YmV1ODNuaU4tRWJJMWtpR0RtdnVwQVlYWk9ZMnp1MGdyUVpjTWV3dmfSAewBQVVfeXFMTjNjaVNIWEt5TDBXNzNBSTZYV0RFQ04yNnhNUlY0Z1NZSFpkNHdDRkRJMVpuWkVkN2RBNlRtazRnczJ1enZISTR3Q2ZwVlNTeVA5ZDlMbzZlR09HU0djRl95anQzamdrQW1rREpidXFZeVJLOUI2ZmZXSUpfM28ySnpGeHIzS3RxUXRRazNRUnVuQjF5eFYtNDJjVy1ZdUEzTjFRM3ZhTnVtVEN1aldIMFJya1J6bTR4MHRKdVhvWWw5V0tHczZQTW5xbWtVeXVTSW1kQ2FkczA3a3NMUWVKUkFLd3NuTjQ5Snh5VUc?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 01 Dec 2026 10:27:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Presupuesto 2027 llega a la Legislatura y ya tiene fecha tentativa de debate - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2xHZ1I1WFNxNW9XcFNTQk5LdkVyQjF4cXEtejJ6STVCdGtMeEtRMi1jRmg0TXZ5SlY2eXF3UVQ1Zm1ZQlE2VERmQUhqV3BCdllmMmlsMUVPUTg4QWhrdkt3RUxFZUpSQ1VKenJVT0lhWjdIeURGc29Pem5SU1NNYmNXQmUzVXhtR0dpZzRWalUtVGcwZmh2ZV9ua3lGS280amdKMUVNSUgxZmNjdXE3VmR2U2dNczJxUl9ZM0ZqSk9yTi1YMFp4aGdRZ0VWc0NpeGpYa1NkUklqY0ZNbXMwdNIB7wFBVV95cUxNSVVkSVdFZlloUk1HSEpWWTQzYS1tNGJoNmdDOHBpcnNvWFRsVV9SWmdrWmd3cnFZRGl4OTJwN2ozRlRSTjZGLTRZNTJ1Tk83ZU01VEItcURlSEVuVmMyZjBFQ2dCUUxXNE41RGhKMThGMGFfNTJ0YUhXV0thSG9KbnhhVGt0VG1YM3BuYzBJVF8wV0h3UjN4ejRyMWtfalo4X0Vpa3B3bWY4ZWZGS2tuSVUzUlZjTmJpUDUtMjYwaXhNMFNVN0J2VGJhWmx3ZUhMV0hjUW41Q19rYU54ZHJTZlZiNnV1cG1kcG9QQ0Rwbw?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 01 Dec 2026 19:30:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
