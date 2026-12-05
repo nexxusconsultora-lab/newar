@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-05T02:04:34.019145+00:00",
+  "generated_at": "2026-12-05T10:37:31.889110+00:00",
   "by_politician": {
+    "dip-gaston-guillermo-galindez": {
+      "total": 38,
+      "positivo": 7,
+      "negativo": 3,
+      "neutral": 28,
+      "score_sum": 16
+    },
+    "snac-flavia-royon": {
+      "total": 154,
+      "positivo": 21,
+      "negativo": 20,
+      "neutral": 113,
+      "score_sum": 11
+    },
     "dip-eduardo-jose-virgili": {
       "total": 15,
       "positivo": 2,
@@ -141,13 +155,6 @@
       "neutral": 5,
       "score_sum": 9
     },
-    "dip-gaston-guillermo-galindez": {
-      "total": 37,
-      "positivo": 7,
-      "negativo": 3,
-      "neutral": 27,
-      "score_sum": 16
-    },
     "dnac-yolanda-vega": {
       "total": 28,
       "positivo": 2,
@@ -177,10 +184,10 @@
       "score_sum": -17
     },
     "sen-leonor-minetti": {
-      "total": 19,
+      "total": 17,
       "positivo": 0,
       "negativo": 1,
-      "neutral": 18,
+      "neutral": 16,
       "score_sum": -1
     },
     "sen-walter-cruz": {
@@ -203,13 +210,6 @@
       "negativo": 15,
       "neutral": 51,
       "score_sum": -32
-    },
-    "snac-flavia-royon": {
-      "total": 153,
-      "positivo": 21,
-      "negativo": 20,
-      "neutral": 112,
-      "score_sum": 11
     },
     "dnac-bernardo-biella": {
       "total": 54,
@@ -948,6 +948,46 @@
     }
   },
   "by_day": {
+    "2022-07-02": {
+      "dip-gaston-guillermo-galindez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-omar-exeni-arminana": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-10-26": {
+      "snac-flavia-royon": {
+        "total": 3,
+        "score_sum": -2
+      },
+      "dnac-bernardo-biella": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-maria-gabriela-flores": {
+        "total": 4,
+        "score_sum": 0
+      },
+      "eje-oriana-nevora": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-carlos-raul-zapata": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-gonzalo-guzman-coraita": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-08-05": {
       "dip-eduardo-jose-virgili": {
         "total": 1,
@@ -4002,12 +4042,6 @@
         "score_sum": 0
       }
     },
-    "2022-07-02": {
-      "dip-omar-exeni-arminana": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2026-09-07": {
       "gustavo-saenz": {
         "total": 1,
@@ -4124,36 +4158,6 @@
       "snac-flavia-royon": {
         "total": 1,
         "score_sum": -4
-      }
-    },
-    "2025-10-26": {
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-maria-gabriela-flores": {
-        "total": 4,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 2,
-        "score_sum": -2
-      },
-      "eje-oriana-nevora": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-carlos-raul-zapata": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-gonzalo-guzman-coraita": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-03-01": {
@@ -4562,10 +4566,6 @@
         "score_sum": 0
       },
       "sen-carlos-lopez": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-leonor-minetti": {
         "total": 1,
         "score_sum": 0
       }
@@ -6128,10 +6128,6 @@
         "score_sum": 0
       },
       "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-leonor-minetti": {
         "total": 1,
         "score_sum": 0
       }

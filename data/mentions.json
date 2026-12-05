@@ -1,5 +1,37 @@
 [
   {
+    "id": "73282d5bbb0860ec",
+    "match_in": "titulo",
+    "politician_id": "dip-gaston-guillermo-galindez",
+    "politician_name": "Gastón Guillermo Galíndez",
+    "title": "Gastón Galíndez pidió por la eliminación de las PASO: «La gente no quiere votar dos veces» - Salta 4400",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTBfSWRLZF85NmdpS3F5WTA1MUpSbjNZN0I0VnJFVnBvS3h6OFZzRGFtSU1nMzBldWZLVnFqaXZVOXJacEg5U1Z2cnlydmdMYkZZeGJ5UmVhMWpNY2pOM1d2ZzNsLVBSeUNxdnRiS3lvY0VLalRFMDRGdzJPejQydElQQW9FNG8tc0lBRkRFTnhobWNPRXF0bDBnTmdXVkx5X2N5N1NxekRtVS1nUkxnU0FyR3gzOTRTZWQ3ZXdCOTNVNGlERXVyNC1n0gHPAUFVX3lxTE5TZmxXTjk4N2FHM2V5dHh3WTFzWG4yLTB6MlItVlZCdDU2emFINGdpZnkxa0JvaFdIUUl0d1lDQ05pbENEcXN1UTBJd2J6ZmhyQ2RZSy03R2V5VUUxQndYQ09LZkJ1RXI0ZUZVNE05MmlYUEl6NGpKS2stRm1GSXl1N2g5bXJ4SUNUVFJXdktNSklEVlhqTGs4YmViQW9qSktkMXhZQXA2SFNSbFJHRlYwTkdtT1pBd3pscWphRWt3akhmeUdCY0Q3SWtwNE5Oaw?oc=5",
+    "source": "Salta 4400",
+    "published": "Sat, 02 Jul 2022 07:00:00 GMT",
+    "published_iso": "2022-07-02T07:00:00+00:00",
+    "collected_at": "2026-12-05T10:36:38.401436+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
+    "id": "21b75838feeb0973",
+    "match_in": "titulo",
+    "politician_id": "snac-flavia-royon",
+    "politician_name": "Flavia Gabriela Royón",
+    "title": "Flavia Royón llamó votar “sin miedo” con la BUP y defendió el rol del Congreso - Aries On Line",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWRLakNGZ29vTjU4VFdhRkozRWduaGNTSUFOUkxOck51RFpZWEhFM0N2b2tHQUtKNnduWEN3Q3JEUGxpOUZ0Tk9VbllhcWl4RFoxNmpnNmRMNERVa3VvR29MTFdMWTdyMENRYlZja2RLTnhrUHFhR0RzWEpwTlhicnl4cGh0ZlRzRG5RdWlwd19KSFZjenpxczJmUXIxWk13MTZ4QnlSUHhtamZDRU9abzkxQ1lFM2VwZzVORtIBtAFBVV95cUxOZkFIc0FkcTdTTjd0bWozWm1VY0RXYzNpWmRRdThxckYxZlk4RlRSUTRVeGtRWTZ0SlNkNUJPSUlKemdINDBKREF5WVRUNWRYcXhZeTY0NVhnWS03eVVmZGRFQW1ObUYzVFRDamR0S2ZCWFlCQmM2S05JaVFPUHNnWUhvMkFFS3IzWmJjNnFOdzhnMlJHWnRkdm9ra1BiYjZnYkRPSmVfbTQ4QnA2NlNqeEQ1dlY?oc=5",
+    "source": "Aries On Line",
+    "published": "Sun, 26 Oct 2025 07:00:00 GMT",
+    "published_iso": "2025-10-26T07:00:00+00:00",
+    "collected_at": "2026-12-05T10:36:17.695053+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
     "id": "91b4e5f852d7435c",
     "match_in": "titulo",
     "politician_id": "dip-eduardo-jose-virgili",
@@ -61894,35 +61926,5 @@
     "sentiment_score": 0,
     "sentiment_label": "neutral",
     "published_iso": "2025-03-23T07:00:00+00:00"
-  },
-  {
-    "id": "8cc8b570cdeb2b83",
-    "politician_id": "sen-leonor-minetti",
-    "politician_name": "Leonor Nieves Minetti",
-    "title": "Rosario de Lerma reunió a 400 estudiantes de escuelas técnicas en una jornada sobre minería e industria - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQelhvSEQtRGxpTi1iR0g3LVVTdjlZNGVUY2F1TkgxajVYSEV2ck9xRjROMnN3d21jZk54TTJvWVRjcUJ5Y1FJek5idEczRTlyay1TY19HdUplaUNqX0pFYm1Wa2N6SFFiaEEtNm1ySXJCeGk1OEtva3Z2VTNtQnprSXJYYkZjQVk3LU54UWk4TnlWN2ktaDBmeDJhVERFd1J4RlpneVVLSGNyQWpjazFmdlE4N2kyVmxhazBhOWJMMmtzTTRIMmdSd0hIb0dsNVRvS2lqUEFUSjJPZ0ZmZlHSAeMBQVVfeXFMTWZrV3gzNWFad2phcG8zR0FKbjNrNWRPUGtSdG5xZmx1cmJtOUprUzd5cVp6Y0ZRb3hJNnlZX3BqYjBUSUR4NnRZX0FVWmJ2NU4yLVpnaXhiT1FrMUtVNzNKMnBKa1ZrN3lldVpiOFBPa0luT09US3I5NTVIREZOdEZDRE1Rc3ZZQ2RuTWs3SF9Fa29ZcDFacEEwY1dDXzJLQkMtTW5tZjBqTFZUZi1xYzR6MDdZSEhGRVNPcWE2QUE4b0E4ZXdmSF93NW5pQW1MRWJkWGIxLTRtS3dVNExPYV9hYlE?oc=5",
-    "source": "El Tribuno",
-    "published": "Fri, 31 Jul 2026 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:23.370516+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2026-07-31T07:00:00+00:00"
-  },
-  {
-    "id": "4e4b8e4deaa53826",
-    "politician_id": "sen-leonor-minetti",
-    "politician_name": "Leonor Nieves Minetti",
-    "title": "Intenso operativo: bomberos y fuerzas locales controlaron dos focos de incendio en Rosario de Lerma - informatesalta.com.ar",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa2szcWxGSUVyd0VBZEdyV2tWUHRFa0ZfUjNCcWRxVWhDU01CSUpsTHdRdi1qT1BweEYzcUl5TFEtT0g2TFdzZERobTNlSnYwUnkwN2dhQWNqYlhMcXJvMDlxX0x2eU9rUGlzM29VVHR6ZDhWNUVHVFFNaVBlVnRhRGhodjR2SjNXelE3a3JLcE5XLTNleFlYa1daNVN2MF9BTHpsRC1GMnJhc3l3cmpVUW5uZ05SN0h2SDlGUGRoSy1DVHJZSzBvS2M4R3l6ZFd2Z2RMUEZIbGUyY3ZBWGFhR3J4VUZNSGF3aUozcjJ6UEVuTHpiRXBJ0gGGAkFVX3lxTE5veXJQZjctTGJ3dVEtZ3lfRHpqTHBkQTNWUmFtUmpLTEhWLXZiZFNIbE1YNHNENUdBdFBLWnRubnotcF9ydHFWZlVxb0llcXl0ZDlNWFZjaDV1Mm9aUlphT3ZTMUFDTzhxQ0ltNWZLMkNXS3BpNjN2aFZpdUdUUHVWR2RZcjJJVy0wT0VSRjZFOXZmNkxqdi1tRVdoZTJsTHFLRzVkR0ZWeFJmbjJMa2JiSFB1TWhZb084NzQ0YTZPa2ItWkVNU3Q5QTZsSFk2a25pR05mRUVodktxRW1fbS1nV2hDeTJFVWhSZ2RhdGZsS29fTGFUbERsUWJ2UEpsMzQtN3p2dHc?oc=5",
-    "source": "informatesalta.com.ar",
-    "published": "Sun, 19 Jul 2026 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:23.370462+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2026-07-19T07:00:00+00:00"
   }
 ]
