@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:12:24+00:00",
+  "generated_at": "2026-12-05T23:15:32+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-24b6b53dc03f",
@@ -17,7 +17,7 @@
       "contexto": "la continuidad de las prestaciones El gobernador Gustavo Sáenz solicitó formalmente al ministro de Salud de la N",
       "menciona_salta": false,
       "first_seen": "2026-12-05T07:39:34+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "cdsalta-fda01e1884cc",
@@ -52,7 +52,8 @@
       ],
       "contexto": "todos debemos celebrar la decisión del gobernador Gustavo Sáenz que hizo posible que un evento de estas caracterí",
       "menciona_salta": false,
-      "first_seen": "2026-12-05T17:10:54+00:00"
+      "first_seen": "2026-12-05T17:10:54+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-c5438769fcf9",
@@ -67,7 +68,25 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-05T17:10:55+00:00"
+      "first_seen": "2026-12-05T17:10:55+00:00",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "gobsalta-prensa-2e07f992cd89",
+      "titulo": "Autopista de Valle de Lerma: Sáenz supervisó los avances de esta obra estratégica, ejecutada con fondos provinciales",
+      "url": "https://www.salta.gob.ar/prensa/noticias/autopista-de-valle-de-lerma-saenz-superviso-los-avances-de-esta-obra-estrategica-ejecutada-con-fondos-provinciales-111471",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz"
+      ],
+      "contexto": "ecibir agua de las últimas lluvias. El gobernador Gustavo Sáenz recorrió esta mañana la obra de la Autopista del",
+      "menciona_salta": false,
+      "first_seen": "2026-12-05T23:14:46+00:00"
     },
     {
       "id": "bora-primera-613ac5ab9dc8",
@@ -2438,7 +2457,7 @@
       "contexto": "de desarrollo productivo para Salta El gobernador Gustavo Sáenz recibió este viernes al presidente del Grupo BID,",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:53+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-80276cf588fd",
@@ -2456,7 +2475,7 @@
       "contexto": "licos Noticias de Salta Economía 04/12/2026 17:50 Roberto Dib Ashur participó de la mesa redonda con Ilan Goldfajn, r",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:55+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-6e56f7c6c538",
@@ -2472,7 +2491,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:56+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-64589822eff3",
@@ -2491,7 +2510,7 @@
       "contexto": "de Valle Viñuales ; el ministro de Salud Pública Federico Mangione ; el intendente de la ciudad de Salta Emiliano Du",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:57+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-c0abf4b56ff8",
@@ -2507,7 +2526,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:58+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-e536a2cdfb03",
@@ -2525,7 +2544,7 @@
       "contexto": "trito de Prevención N°6 El ministro de Seguridad, Nicolás Avellaneda , encabezó el acto conmemorativo por el 35º Anive",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:53:59+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-b039b795afa8",
@@ -2543,7 +2562,7 @@
       "contexto": "de estos estudios. El ministro de Salud Pública, Federico Mangione, destacó la inversión provincial en aparatología",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:54:00+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-09d032399fc8",
@@ -2559,7 +2578,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:54:01+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-6a02875be9ea",
@@ -2577,7 +2596,7 @@
       "contexto": "ón del secretario de Justicia y Derechos Humanos, Javier Mónico Graciano ; el director general de Políticas Penales, Jorge",
       "menciona_salta": false,
       "first_seen": "2026-12-04T23:54:03+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "bora-primera-297631849edb",
@@ -3498,7 +3517,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:40+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-c303d57e14c7",
@@ -3514,7 +3533,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:41+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-8e2fe2679a9f",
@@ -3530,7 +3549,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:42+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-bf2de30c6265",
@@ -3548,7 +3567,7 @@
       "contexto": "proyectos conjuntos para la provincia El ministro Roberto Dib Ashur se reunió con representantes de la institución fi",
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:45+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-5a5246c3937d",
@@ -3566,7 +3585,7 @@
       "contexto": "proyectos conjuntos para la provincia El ministro Roberto Dib Ashur se reunió con representantes de la institución fi",
       "menciona_salta": false,
       "first_seen": "2026-12-03T11:30:46+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "justicia-salta-prensa-fa7654d2bcbd",
@@ -4644,7 +4663,7 @@
       "contexto": "Abastecimiento. El ministro de Desarrollo Social, Mario Mimessi, coordinó junto a los municipios la logística par",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:13+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-163e6714b3f2",
@@ -4660,7 +4679,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:14+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-37272457d136",
@@ -4676,7 +4695,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:15+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-1b84f519779f",
@@ -4692,7 +4711,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:17+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-ee50389da9f7",
@@ -4708,7 +4727,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:18+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-5a1bbcebc73e",
@@ -4726,7 +4745,7 @@
       "contexto": "Los documentos fueron rubricados por la ministra Manuela Arancibia junto a los intendentes Américo Liendro (Cachi),",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:19+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-8f74383291fe",
@@ -4742,7 +4761,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:20+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-6bde938171cf",
@@ -4760,7 +4779,7 @@
       "contexto": "encabezado por el ministro de Desarrollo Social, Mario Mimessi , junto al equipo de la cartera. Los recursos est",
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:21+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-49046d3042c2",
@@ -4776,7 +4795,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-02T09:02:24+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "csjn-buscador-110580ef54d0",
@@ -5672,7 +5691,7 @@
       "contexto": "recuperar el C15. Firma de acuerdo. El gobernador Gustavo Sáenz firmó con el jefe de Gabinete de Ministros de la",
       "menciona_salta": false,
       "first_seen": "2026-12-01T10:52:34+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-fb68619a7200",
@@ -5691,7 +5710,7 @@
       "contexto": "n territorio articulado que impulsa el gobernador Gustavo Sáenz , con el objetivo de fortalecer la seguridad públ",
       "menciona_salta": false,
       "first_seen": "2026-12-01T10:52:35+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-df66d1d05f4b",
@@ -5707,7 +5726,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-01T10:52:36+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-07201044b863",
@@ -5723,7 +5742,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-01T10:52:37+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-0ed8ca51465b",
@@ -5739,7 +5758,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-01T10:52:38+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "justicia-salta-prensa-f0646a374117",
@@ -7539,7 +7558,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-30T21:25:36+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-00e8af7a5160",
@@ -7555,7 +7574,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-30T21:25:37+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-7f0cc899ec81",
@@ -7571,7 +7590,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-30T21:25:38+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-c82675ea429e",
@@ -7587,7 +7606,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-30T21:25:39+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-e4f67cb6f021",
@@ -7603,7 +7622,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-30T21:25:40+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-7bb57e8229d3",
@@ -7619,7 +7638,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-30T21:25:41+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-08503c745a3d",
@@ -7635,7 +7654,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-30T21:25:42+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-85d35cd9596d",
@@ -7653,7 +7672,7 @@
       "contexto": "aís El ministro de Economía y Servicios Públicos, Roberto Dib Ashur; Luis Bullrich, consultor del Polo Tecnológico Sa",
       "menciona_salta": false,
       "first_seen": "2026-11-30T21:25:45+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-ff220e2abef7",
@@ -49296,22 +49315,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-14T04:49:34+00:00"
-    },
-    {
-      "id": "bora-primera-8c18ffbe4578",
-      "titulo": "PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1164/2026 DECTO-2026-1164-APN-PTE - Recházase recurso.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348905/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:35+00:00"
     }
   ]
 }
