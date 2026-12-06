@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-06T17:30:20.428202+00:00",
+  "generated_at": "2026-12-06T23:42:58.841777+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 746,
+      "total_mentions": 749,
       "sentiment_breakdown": {
         "positivo": 52,
         "negativo": 68,
-        "neutral": 626
+        "neutral": 629
       },
       "sentiment_by_day": {
         "2026-12-06": {
-          "total": 3,
+          "total": 6,
           "score_sum": 0
         },
         "2026-12-03": {
@@ -416,23 +416,23 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 99
+          "count": 101
         },
         {
           "term": "presupuesto",
-          "count": 96
+          "count": 93
         },
         {
           "term": "intransigente",
-          "count": 61
+          "count": 62
         },
         {
           "term": "informate",
-          "count": 52
+          "count": 50
         },
         {
           "term": "pasa",
-          "count": 24
+          "count": 23
         },
         {
           "term": "diputados",
@@ -443,8 +443,8 @@
           "count": 20
         },
         {
-          "term": "elintra",
-          "count": 11
+          "term": "senado",
+          "count": 12
         }
       ],
       "politicians_involved": [
@@ -550,6 +550,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Gaza, azotada por la guerra y un invierno crudo y lluvioso: \"Los niños deambulan descalzos, con la ropa empapa - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdk1tTmgwM280ei1EU20xOTNLTUtKU1c5V0tCUG5PZlM4dmZXMUJsazYwaFJGd1J2aHZUYTlMZ3hvTkotQ2R2aS1MLTdLdk1YdzBKYVNXcmNGMWhLbFhKbS1zejN0eDF6cEl4d0JZaHliQ2hodkxUN3p4My1mekJnUUtvaE1VekJFQnBQRzhOendsamhLbWlBTVpvQzVGZ0xNYkw5cThReERzbU9UY24tMUtlM0NoemE1V2JONUZWXzBRb1hFZE5NVjQ4ZHViR1VEa3VjRURwVFVvdXdiMlBTanVKUlV0TWVvQmM4Mk1PeEk5OXh5Tng2Y0FIRdIBgAJBVV95cUxOSEMwVklVTjRvT3NKb2o1eGlwNWZBYkJnMHpHYU1UdWVveU5MdWF5bzNVeVFwQ3pJUE9jOHJvU085N0pfbXdfSjRPSlgzUUZVOXdDVHNMcFA3WE1tRFVzUmpCU3I5RXMyRXVmWlNkUnBsS2pGYm5WbG5VLTRsUmtPVEZRVUlOODJyamFvaWIwaldaNmpicl9JSWlyQnpQa2FJQmVfblllUnhaM29rWTU5M2NodWwybXZDNjFudmJrXzd1bDdLbGxZeEt3MVJPRVpEQVA1czlKVHIzUmxJUzdQYWx4U1ZrSTZVMGM3aUh3QldISkpnRkRQXy01TkhmLVp6?oc=5",
+          "source": "El Tribuno",
+          "date": "Sun, 06 Dec 2026 11:52:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Senadores cobrarán $13 millones desde 2027 por el aumento - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMVRBSm1NQXdjNF9pSXNlTHJISTNUelV1WHZsX0dZcWp0UzF5Um8zNFhuMDRWaFZwM0R5cU9abGxWaE95MVI2UzlRRElQUFNodVQ5TVFzTDhkZHdqWU1zT2xvUFVyaUJ2d1lHWnZkT0RMWVdGeWw5NXllSmNmcjAxbXg4aW9CcFU0d2hrSHhpOFg2aV9menU4RW5raGE4eGc1ZXhxUVJrQURHeTRjTHY5YmY3djRFbE1sQk1WcjB6dlRzZWdrN2M2QlpiU1gtWnQ1eTdvV9IB2gFBVV95cUxOZHdHaTRmY2ROVzI0Y2xmNnFic0QtYnRiSWlMVG1UcjhkMlRxLURvRzhJWl9XcFBsNWZLVl9qbFMzQnNnSXlicDdjVEZtbVVHNloyRTZmRHgwNDJzd0NKVzUxV0xwQjZqM014WWp3dzVCbWJfZ1I2MDVBZXNnYU5PQU5ONlIwMzJGZDZFeG5BSTIzcWdyVXVLbWlqV0hVR1FJS3dJQWNuTWF4czU5aDhYVkViMkZmZnJMNW5SWWlIZ0ZWXzZNVGlkWlVqZm9OQ2V1NktxOHFFd0hDUQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Sun, 06 Dec 2026 00:16:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Nuevo desafío para el Gobierno nacional: semana decisiva en el Senado por el Presupuesto 2027 - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTF5Q0JtTnFvVVBGREVRTHM3bGZaekhsamlJbzlReVNocXZkUV8zQ282MHVWRmtTUFNFMWp0SzZRUGNFdDRqMTk2WlZGb0p0REJBSG1xakdLYjlGdnJUV3ZuajlaWDhJUGw3MEhWNEFIUVNuOUNCRTJIeXRsU1VWdEFsSmhtaGdwb1RyMWxLaEV2V2RuaE5RLXBRYzFWNUNhbDhFUmduOWZzelphdHhuTDFaWHh6bkNSeE9zNWVB?oc=5",
+          "source": "El Intransigente",
+          "date": "Sun, 06 Dec 2026 17:42:13 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "\"Un lote de maíz no es simplemente producción primaria\" - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWlEdXRZM21wNVBPeGZjS2I5MTFzV3pFa3RNV2hjLTRPNjBDdVNBSXR2RlZfZUVVcTRuc3kwaGJaMmZIUGk5RHZsYlhvMzBXZ1pPazNrc2MyMF9BZnAyNzVxZnZkOFc1Z2t4Y1JxVGhFRkp5elRMamRrdGxHbk80blFYNmFYSTRiNjJRQkNLaUc5d1VteE9GbFR4MldJXzNRcEpsNldBZ25CQ0hDVjR0UWZJd9IBuAFBVV95cUxNdFFFM0tQLXhjUFFlR3p3Y3g3empZZmxIS1Q0UWd4VDdQOFFfeXE4Rm5CeWhObm5KbHhCVDVqUHBBX0pDaWJXN2RqRk0yWGg0LS1ZVF9wcV9ZeDVmNkkwcEZ0MUdVU2gyZTdMaFo2UHZtV2MzS1VscXA0UFNoZWdsOXZsZEI5bGlsR2dzYkNRMWtjaExvTFlnYV9mR1B4dnhWSXRtMXRHMl9wdFdVYkx3ODV6RXV0TFlj?oc=5",
@@ -737,27 +758,6 @@
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEpnazBZd2ZESkFLeDFSaWJWblpHUlBwYVJtdEluT1BHV3VHOXg2dDN5NW9DOWUxVDR1VTN3Z3BPdVdCRkJleFJjNHVWUGxRbk9QQm5zbmZESlYzcWV1MzJLbkc5V0hGQzRJVWNpUUJwX3lkdDhYNTV6eFR4RFljaDRjVkNaSGRaZ3J5OHF2YVFKT21YUGltVm9zNGhEOGxiT2FIMkpiRzZxTWR6SktpTzZOMktKam1sWTlwR0lVM2ZBYnFm?oc=5",
           "source": "El Intransigente",
           "date": "Sat, 05 Dec 2026 00:06:18 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Uno de cada tres pesos a obras públicas: así es el Presupuesto 2027 de la Municipalidad de Salta - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNHlZMDlncEFqZ3lFengtQzhacUpIVFh0Y0N5VS0xVjlTRk9CZWxYYVltYm41QWpfZFZOZkh1WFVVb3gzdTVGbjRncTU0b3hUaHJOM08zaVRRZGtfbUc1NnlXd3AtZ0xmZjBYMkV3NzJ1YTNRV2JwTW1ZTEQ1TmlYc2Vrbzdma3lWTkJpdXpCTFk5V2VGRjYyLThvZWxvVTdFa2RUN2pfNGEybnNCMFBvWlFZcFViR19WMXRGdHUtR1pPZzlubmJhN1lKNHR0RlXSAc8BQVVfeXFMTzR5WTA5Z3BBamd5RXp4LUM4WnFKSFRYdGNDeVUtMVY5U0ZPQmVsWGFZbWJuNUFqX2RWTmZIdVhVVW94M3U1Rm40Z3E1NG94VGhyTjNPM2lUUWRrX21HNTZ5V3dwLWdMZmYwWDJFdzcydWEzUVdicE1tWUxENU5pWHNla283Zmt5Vk5CaXV6QkxZOVdlRkY2Mi04b2Vsb1U3RWtkVDdqXzRhMm5zQjBQb1pRWXBVYkdfVjF0RnR1LUdaT2c5bm5iYTdZSjR0dEZV?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Fri, 04 Dec 2026 13:46:53 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Presupuesto 2027 llega a la Legislatura y ya tiene fecha tentativa de debate - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSVVkSVdFZlloUk1HSEpWWTQzYS1tNGJoNmdDOHBpcnNvWFRsVV9SWmdrWmd3cnFZRGl4OTJwN2ozRlRSTjZGLTRZNTJ1Tk83ZU01VEItcURlSEVuVmMyZjBFQ2dCUUxXNE41RGhKMThGMGFfNTJ0YUhXV0thSG9KbnhhVGt0VG1YM3BuYzBJVF8wV0h3UjN4ejRyMWtfalo4X0Vpa3B3bWY4ZWZGS2tuSVUzUlZjTmJpUDUtMjYwaXhNMFNVN0J2VGJhWmx3ZUhMV0hjUW41Q19rYU54ZHJTZlZiNnV1cG1kcG9QQ0Rwb9IB7wFBVV95cUxNSVVkSVdFZlloUk1HSEpWWTQzYS1tNGJoNmdDOHBpcnNvWFRsVV9SWmdrWmd3cnFZRGl4OTJwN2ozRlRSTjZGLTRZNTJ1Tk83ZU01VEItcURlSEVuVmMyZjBFQ2dCUUxXNE41RGhKMThGMGFfNTJ0YUhXV0thSG9KbnhhVGt0VG1YM3BuYzBJVF8wV0h3UjN4ejRyMWtfalo4X0Vpa3B3bWY4ZWZGS2tuSVUzUlZjTmJpUDUtMjYwaXhNMFNVN0J2VGJhWmx3ZUhMV0hjUW41Q19rYU54ZHJTZlZiNnV1cG1kcG9QQ0Rwbw?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 01 Dec 2026 19:30:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "La Municipalidad presentó su presupuesto 2027 con un aumento del 30,8% - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa1NPX1lCR1B5dTFBcDRLRUlGUFpid0U3ZUFoNlpmLThNQWtQcFJNeW5JWE1CWkV5YjVHV1pkQjA4WE45WHdEOEpkcG5ReEV4dVJZSHFhOTlvR0ZlVkpITHNUQ0tBRnRnNG94TkVGQVkwWFp5ZkhtU2x3ZDV6Tlk3d1VZTk1NNmxnc3ZvcG1uUTU4cmk0RzdMMjI5Zkd5bkJhTEhraE5URVBvVWFXQUVEdk9PRjU4SzJIdVYta1pERHZTRHVyZVNGU19ESHdFbnNTWUHSAeABQVVfeXFMTndGcE5VUWdpODBvNE80LW8tN3ZZUlNzX0hFeFRGWUV2NjN4U1BQWWdMaGp5TDItaGJlTVc1VlF5MmkwZDlZbWRxc1BBdG9pTUdtM3NSS1p0Smpncnl4WXE0bElzQVFGOFp2QUJldHFLcFhDOFFNYXFiclBncHR0WE1OSnAxZkVfZWpUeE5GS2NGLVp3M21zRHJJSHA0LWFxb2hNVkJfVlFsdzNRbzh0a1oyMlB4T09BbFR2bzFLZzFaWlZGWnUtVFFkSUpzdzNDLU80RVBDX3EzMzZHYm0zbDE?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 04 Dec 2026 12:44:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
