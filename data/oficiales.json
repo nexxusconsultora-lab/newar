@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:27:57+00:00",
+  "generated_at": "2026-12-06T21:50:40+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-66e4549dccad",
@@ -14,7 +14,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-06T13:27:51+00:00"
+      "first_seen": "2026-12-06T13:27:51+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-2ab4a65f0c0c",
@@ -29,7 +30,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-06T13:27:52+00:00"
+      "first_seen": "2026-12-06T13:27:52+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-c5b2d6c0a113",
@@ -46,7 +48,58 @@
       ],
       "contexto": "D para impulsar inversiones y crecimiento Roberto Dib Ashur participó de la mesa redonda con Ilan Goldfajn, r",
       "menciona_salta": false,
-      "first_seen": "2026-12-06T13:27:54+00:00"
+      "first_seen": "2026-12-06T13:27:54+00:00",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "gobsalta-prensa-34bf5390b30e",
+      "titulo": "Con la presencia de vecinos de barrio La Paz culminó con éxito el programa “Estado Presente”",
+      "url": "https://www.salta.gob.ar/prensa/noticias/con-la-presencia-de-vecinos-de-barrio-la-paz-culmino-con-exito-el-programa-estado-presente-111476",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz",
+        "eje-ignacio-jarsun"
+      ],
+      "contexto": "miento con el vecino fue un pedido del gobernador Gustavo Sáenz. “Con este programa los vecinos se acercan, hacen",
+      "menciona_salta": false,
+      "first_seen": "2026-12-06T21:50:30+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-61d5cccfa168",
+      "titulo": "Equipos de lucha contra incendios trabajaron en las serranías de Luracatao",
+      "url": "https://www.salta.gob.ar/prensa/noticias/equipos-de-lucha-contra-incendios-trabajaron-en-las-serranias-de-luracatao-111474",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "eje-nicolas-avellaneda"
+      ],
+      "contexto": "ento. En este contexto, el ministro de Seguridad, Nicolás Avellaneda mantuvo contacto permanente con las autoridades m",
+      "menciona_salta": false,
+      "first_seen": "2026-12-06T21:50:31+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-57f1f9ef52b3",
+      "titulo": "El concurso Salta Canta y Baila completó su primera competencia municipal en la ciudad de Salta",
+      "url": "https://www.salta.gob.ar/prensa/noticias/el-concurso-salta-canta-y-baila-completo-su-primera-competencia-municipal-en-la-ciudad-de-salta-111475",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-06T21:50:33+00:00"
     },
     {
       "id": "gobsalta-prensa-24b6b53dc03f",
@@ -134,7 +187,7 @@
       "contexto": "ecibir agua de las últimas lluvias. El gobernador Gustavo Sáenz recorrió esta mañana la obra de la Autopista del",
       "menciona_salta": false,
       "first_seen": "2026-12-05T23:14:46+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "bora-primera-613ac5ab9dc8",
@@ -49267,54 +49320,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-14T04:49:25+00:00"
-    },
-    {
-      "id": "bora-primera-39708e98b8c6",
-      "titulo": "PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1165/2026 DECTO-2026-1165-APN-PTE - Recházase recurso.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348899/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:27+00:00"
-    },
-    {
-      "id": "bora-primera-890f10d6ae28",
-      "titulo": "PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1171/2026 DECTO-2026-1171-APN-PTE - Recházase recurso.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348900/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:28+00:00"
-    },
-    {
-      "id": "bora-primera-579c9fe6c473",
-      "titulo": "PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1169/2026 DECTO-2026-1169-APN-PTE - Recházase recurso.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348901/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:30+00:00"
     }
   ]
 }
