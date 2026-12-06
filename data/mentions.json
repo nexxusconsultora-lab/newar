@@ -1,5 +1,21 @@
 [
   {
+    "id": "d3617950bd8471f2",
+    "match_in": null,
+    "politician_id": "gustavo-saenz",
+    "politician_name": "Gustavo Sáenz",
+    "title": "La Autopista del Valle del Lerma tiene un 33% de avance",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://www.eltribuno.com/salta/2026-12-6-0-0-0-la-autopista-del-valle-del-lerma-tiene-un-33-de-avance",
+    "source": "El Tribuno - Salta",
+    "published": "Sun, 06 Dec 2026 05:09:10 GMT",
+    "published_iso": "2026-12-06T05:09:10+00:00",
+    "collected_at": "2026-12-06T08:35:49.430459+00:00",
+    "sentiment_score": 1,
+    "sentiment_label": "positivo"
+  },
+  {
     "id": "1a89b339c1ad8749",
     "match_in": "titulo",
     "politician_id": "concejal-gonzalo-nieva",
@@ -61932,20 +61948,5 @@
     "sentiment_score": 0,
     "sentiment_label": "neutral",
     "published_iso": "2024-10-03T07:00:00+00:00"
-  },
-  {
-    "id": "f06d853a96837de4",
-    "politician_id": "sen-alejandra-navarro",
-    "politician_name": "Alejandra Beatriz Navarro",
-    "title": "Deportes expuso su gestión 2024 ante los senadores provinciales - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmhWWGJFWGVka2VlR0dnXzd2YTVnSzM5VnNqZUd0MGlrOWRHaHBPMmdvT2xLbTdvUFYwUWVINm1OMkhCT0ZISzVJOGRkdjF0T241a0YxYVVtOG84ZFlqMm5zel9tMU1ZQ0xNaWZFVXIxRnprLUtpTHNtMnMxUkhuSkU2LWthUlVsQlhXSHBiWWUyeF9ZUC1RdnFWUUpSc3dubzFYM3dfNC1XaWt6U3JPaDFkdElyazVZ?oc=5",
-    "source": "El Tribuno",
-    "published": "Mon, 14 Oct 2024 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:24.118577+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2024-10-14T07:00:00+00:00"
   }
 ]

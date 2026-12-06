@@ -1,20 +1,24 @@
 {
-  "generated_at": "2026-12-06T00:56:09.315984+00:00",
+  "generated_at": "2026-12-06T08:37:59.949231+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 741,
+      "total_mentions": 743,
       "sentiment_breakdown": {
         "positivo": 52,
         "negativo": 68,
-        "neutral": 621
+        "neutral": 623
       },
       "sentiment_by_day": {
         "2026-12-05": {
-          "total": 5,
+          "total": 6,
           "score_sum": 2
+        },
+        "2026-12-06": {
+          "total": 1,
+          "score_sum": 0
         },
         "2026-12-04": {
           "total": 13,
@@ -412,7 +416,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 98
+          "count": 100
         },
         {
           "term": "presupuesto",
@@ -420,7 +424,7 @@
         },
         {
           "term": "intransigente",
-          "count": 63
+          "count": 62
         },
         {
           "term": "informate",
@@ -436,7 +440,7 @@
         },
         {
           "term": "milei",
-          "count": 19
+          "count": 20
         },
         {
           "term": "papa",
@@ -454,6 +458,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "delincuente",
+          "source": "El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPams4YVhJWlRKc0tCYTlQMjQ2aFp5bFNTX3U0eXIwekEyQ0hESm82dE9tZUQwN2VTQjZWNGlDR0NOTGp0MDlGbFJiaUFBbnZjMDVrOGdKNVJ4WGJIZFlrcmdkbTdSR255TGJaXzVLNHlqdDhDY1ZtZnpVekJBanlmMnY2OEpqbXVpVFpyRnpLZmNlbTRZSEw1OGM3MnBtNDRlMzNKU0pUVWcyem92NGw2bnpUcC1WZ19aQS1SbWhmN0V1TGFsNXZKZjlzRVVrSV85WExFRzBn0gHbAUFVX3lxTE9PSEl0Uk5oaXN2QjV5c0JxaEpfTjVsNm9veEpncHM5UlN2Yk94cV80QVFGandYQmQ3VDlfdGROWWsyQ0ZmZTVKWmJpMXJpc2dILVZTT0xwZU9jQVJBbXAxMUJuT1B5SFFDS2lTdlFaaU96UnpKaGhWcWNBVkY1cTZHMDVqQWt5dnNVaWZZNTEtRGp1WXBYa0pfSndscU9IWTZweXRBUTZaZzdrb3poc3QtSndzUm9hQmRUa2dhZjBjeE5hdXU3N2pHNWNPeW0tTlZVOS1SaHIxV25IWQ?oc=5",
+          "date": "Sat, 05 Dec 2026 05:08:00 GMT"
+        },
         {
           "quote": "La Voz de Salta Navideña",
           "source": "El Tribuno",
@@ -537,15 +547,23 @@
           "source": "Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQemlpMUF5eV9CZGRNTmxQb0JEUEx0c29PTjlFbUltcXlya1dMWGt1bEZmdk03WjJ4bE1xcVd5Ql9WMkNrZ0lIanhCbWR3ZEhUQWtISDU1VXg2Y085NEh6c2dycWlucnkxMEhxUU9qbU1YS2hqVVpGc1NyOVFaSDh2WmU1ZnAxUk9iaUxObGt6TnRXZlNQMDZ1b01fQ0h4cFY5bGFudi1kSmNkU0VmSDRlX3ppOGh3MkY5dkczemFNb1dHaEdyTUlNS0Q2akRBMndNb3ltbGVpb243Sk1ncnFoWEI0RVhjeGtoM2fSAfgBQVVfeXFMTncwRVZhZG81Z3R0QkxBNEh5V3VoSjljQWRldTRNN1RnTnNjNmxsVm1HWlp2cmE1WUo1N24tQW9Wb3haZUJhR0hWbWk2V01MNEViOEtUTWZxaXBOSUY3S0dYdnFfTmJ6Rnl3VmlqLWVtNmdUaEV6QkpGN2p0UkRIcnJXbU52RWNDSVpzR3o1Y0lFVlhhT2dONklLRjVnckd0TEhkTE03aVQxUXNMQl96WTU2SkFCRE5wUzVTcjNSbWF1Yms0ZkJuZXRPbUJzajU4bHhwQ0FTVnY5ZW9YRDRWZjAzc1VTaVZ1aUd1aXZPRnlRdjV0MlBNOE0?oc=5",
           "date": "Thu, 19 Nov 2026 21:00:00 GMT"
-        },
-        {
-          "quote": "Fue golpeada, pateada, estaba irreconocible",
-          "source": "El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSF8taFFYMDRaUkc4cXdIcWFSOXVLRFdvdjJ5eUhRWUV1dWRCbG5yZnptUjdnemR1RW9jNmVWb0hYOVFNRFpiNjZ3VVlOUXRsUmFCQlZjby01V0NMdUYtNlFVX0lTQVMycGc5VWZoQkQ0Y21VU1pJcWxiU09xekE4aG1DdGt0WTUteW9jOVp1UjVyeFZybjBmWUJ0WTRIQjZZcHIxUUVPb1lKcXRFb2R6X1BkX1RZcS1JY3M5X0RrNUVLZTFUcl81V0dPRVB2Z1VEMUhDOU9oRVRwTTJ6eHYzQUJjOUc1QzdfS1JQNWdSMGrSAfYBQVVfeXFMTkk1LVZlNUlncC10M0tXZ1JUTHhLdFVXR0tXZURxZXVnZUVGWWUzWXFGRXk0dkVaRE4wLXpVaV9TZGhBbmJBb3liNHFGaWtvY0U4Sm91MmFKX3VENWZuWnJjRjlVTmc4eF93VFBpX3I0d0Y1eHR6LUM0aDkyUDU2THpsRllzWkJpdFNIZUdJZ1gyWmlhVVBtVG1LSUxnYmlPWmVDRFdaVzd0eVNGdHRUc2g3RUFaUWdkUWtXc0llT0xiMXgwMURVNTRjSHFnYURTTkxQckRFa1l0ZVNnTllZOWpRTUhOY0hZRmdGQTNib3UwSW9qOHd3?oc=5",
-          "date": "Wed, 18 Nov 2026 19:33:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "Milei llamó \"delincuente\" al director del Observatorio de la UCA por el dato de pobreza - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPams4YVhJWlRKc0tCYTlQMjQ2aFp5bFNTX3U0eXIwekEyQ0hESm82dE9tZUQwN2VTQjZWNGlDR0NOTGp0MDlGbFJiaUFBbnZjMDVrOGdKNVJ4WGJIZFlrcmdkbTdSR255TGJaXzVLNHlqdDhDY1ZtZnpVekJBanlmMnY2OEpqbXVpVFpyRnpLZmNlbTRZSEw1OGM3MnBtNDRlMzNKU0pUVWcyem92NGw2bnpUcC1WZ19aQS1SbWhmN0V1TGFsNXZKZjlzRVVrSV85WExFRzBn0gHbAUFVX3lxTE9PSEl0Uk5oaXN2QjV5c0JxaEpfTjVsNm9veEpncHM5UlN2Yk94cV80QVFGandYQmQ3VDlfdGROWWsyQ0ZmZTVKWmJpMXJpc2dILVZTT0xwZU9jQVJBbXAxMUJuT1B5SFFDS2lTdlFaaU96UnpKaGhWcWNBVkY1cTZHMDVqQWt5dnNVaWZZNTEtRGp1WXBYa0pfSndscU9IWTZweXRBUTZaZzdrb3poc3QtSndzUm9hQmRUa2dhZjBjeE5hdXU3N2pHNWNPeW0tTlZVOS1SaHIxV25IWQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 05 Dec 2026 05:08:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Salta, entre las más relegadas en recursos de origen nacional - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR05WVmZxVmQ4ZmljNHkwRjFjeGk1VVBLM3otUENucnU0OGE3c2lIS2k1QzNSWGI5dzZBNmdHUm40alBxOHE0RXVLMlZJX2FaNFE0Zm04aFlnOF9xdlRxb1AyREZjVzh2dkQtRktpRTBoalpBUVVTYkd6S1JqVWhrSW9SZHo5TktSSURzNzFybG83NkFkNjRtTnEybTRDanBCeDQyb2xXQ1NIVmlN0gGyAUFVX3lxTE9CTjlnMzNBbjkxMkd2bTZCeVZBdkw2dmpMeFlvXzZvUVhEVFBzbnJ6SnZJVWRjWm1XbzdSVEVJdmdlTkM4YVBxajF5M2xJdWJDUjFRd1dFVGgyUlNUWG9MV1l2S1lIMUJUQlY1S0lPZmJsOXdLeDA2c0xaczctUlFOT0g3QTUzanN2M0hTZnBxVE55bmg4bTdlYzFKdS1MajZLYnJXLXFhNHdKa3dRUk81TlE?oc=5",
+          "source": "El Tribuno",
+          "date": "Sun, 06 Dec 2026 05:09:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Prevén 1,8% de inflación en noviembre y menos crecimiento para este año - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2l3Z0JHUDJkUUxmOXZ5MGNUZzdBLVg1NWZxREZPcEFEd2xSNE1tN1ZaZHBOdjJ3NGFCdnI1U3piTDJDOXQwcl9nd3I2cW83aEhBM0llbjNkUFRSSWxlZnJ1UWdxbHlCaHo4eXZhSW53d3pSTjZncXFmWERacmlKektGOWlYSWtKRS1hT1lFUU5lbkRpWExnODQ1V2dvNV9pZ1Nya244S0lIbEU5ZUdEbWdqdXBLcWd5aGdRYm4zOUHSAcYBQVVfeXFMTXJNaTRIbVVuTEVxWXVVcmF2MmY5dkFoaXpGQm84Zm82UUxyLXZkWVJfUFhsVC1VRUM3c1lKZWtqWjlCa19CRktteWQ0aFRCbEtWRlVOX3FWWHliOEdHM1NvOHFQb3lhNTlvOVp0SW1EOWlqNmpfZzZrVWM1UmZ4bGhKdFo2aVQxV0JkNHp5aVVKSHprdHpIWXJMQnc2TTUtWkx5RjVPTVBxbnFDYVRsSUlvN053NWktTTdoVlBBVVJGbWpxM1Z3?oc=5",
@@ -740,20 +758,6 @@
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYjB0TlNMZ2dJdERIbTZmTHpHa3ZtdEhMNGhkNmVBOGJrVFJiSjJYdFJmTmt5NE5kRFV4YVV2OWN1WUlSMmFreDFoUnJwYV9oNXBvbmRxQTl5R0QyVXVkMFZ0cDdYeGVkLVoyM1hKdHdTRW1YLWU5ZVF3eFFsVmFuOTV6ay1SMkZwVFhQWm1wWlFQa0pBbEtUdjFzbjBwZm9TMGJfOUlBdVRTRlRWRVczRkI0UVkxYzBYSVpLVnA1dkdFSEFqMHhpSzkxX19xNkVP?oc=5",
           "source": "El Intransigente",
           "date": "Thu, 03 Dec 2026 22:36:50 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Gobierno presentó el Presupuesto 2027 y dejó abierta la posibilidad de un bono de fin de año - Informate Salta - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNWNJMS05eTBxZU5wM2ZocHFkQmNpV2trcnhaSVkzSmF6bmpDa1NEZ0tua3otbExuWGRYUEtvOGlkWXhNZnZLLUJmVjJXT0RWY044S2RCaXI0dEpSblBseGtwWjVTbkprTkZOWWtFVm5ZQWhma0FST19XN1ZFd1l1Ni1hd1QyWVNvMFFqbmY2RV9lcmowLVlORnlsbHdMcVhuN3hiRHN5X0RrTGdHMlhjX05iaDVUU2ZvVlBBbGZDM2RqSldRTXZIR0I4UFY2MkVScnZieHNDamxQVExsekdNaG1iZ1pDcjNSYkFDZG5TNUF6Q1Q2d0tpVndmOHBhSWRVSkhXMFZudm1YS1lF?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 04 Dec 2026 00:04:53 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Galíndez sobre el presupuesto 2027: “Es equilibrado y con responsabilidad fiscal” - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQdIB8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQQ?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 03 Dec 2026 23:00:00 GMT",
           "sentiment_label": "neutral"
         }
       ]

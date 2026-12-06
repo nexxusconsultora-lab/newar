@@ -3,13 +3,17 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 550,
+    "total_mentions": 551,
     "sentiment_breakdown": {
-      "positivo": 166,
+      "positivo": 167,
       "negativo": 101,
       "neutral": 283
     },
     "sentiment_by_day": {
+      "2026-12-06": {
+        "total": 1,
+        "score_sum": 1
+      },
       "2026-08-18": {
         "total": 2,
         "score_sum": 6
@@ -590,11 +594,11 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 35
+        "count": 34
       },
       {
         "term": "gustavo",
-        "count": 15
+        "count": 14
       },
       {
         "term": "tribuno",
@@ -722,6 +726,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "La Autopista del Valle del Lerma tiene un 33% de avance",
+        "link": "https://www.eltribuno.com/salta/2026-12-6-0-0-0-la-autopista-del-valle-del-lerma-tiene-un-33-de-avance",
+        "source": "El Tribuno - Salta",
+        "date": "Sun, 06 Dec 2026 05:09:10 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Sáenz y gobernadores del Norte Grande avanzan con Nación en una solución para las tarifas en zonas cálidas - El Tribuno",
         "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWnh5NUNkc3otbmNnd3Z6VW95Y0ZZc2ZkLWlpQVJsUnhxV1dPeGNpaWdqZWd3WWswUUNWNFlIR0xMdkRkbGtXWHN0V19yUUFnZGdCaTVWZ3ZVUHJ1Ny1RenEzTHFmVEx5RTN1R1p3SGNmYnZBbU5EQ2liSGU4VGF3SXN1aXFJV1FDUmxpSHNNc1NkQzMyQnMtRE1hZk94MnZnNjJ1b3NkYi1PV1pMUHdRaXBPMy1jYTAyZ0E4YlNsYklkR2trVVI3U3ZpUlpOYlR5OGNvenJiaDcySGtoVy1UWDNSdjZnSGJSd1pYUNIB8gFBVV95cUxOYnhHSHJ2YlFhM1JDMGNHTVczaDIxYmZYVkRqV3dmbTAwWW1vS2lKNHVvYVpsZ3JOWGcySU9qd2tZLWV0alU0WkZ6T3hSejhESks0MGpTZEFDbnVxWEhiTEQzM1RzOXBKQkt5M2c2SkEzNlFvcEZ3MXdCQzF5amxHMUhicEhia0N3dnd4ekhRU0lYX2YtTkxzSXQ4c0Z1UXN1Unc2ZnRlNXRuTmhobnkyeUExN1hnbk5QYnRLdU03UVhoR2t4SHl2Tll0akhsd2JDVzU3dDQ4T1l3TmxjN2ZJenVYQV9uVDJBenBiVVhZZndrdw?oc=5",
@@ -924,13 +935,6 @@
         "source": "Voces Críticas",
         "date": "Wed, 02 Dec 2026 16:26:33 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "¿La de laburar te la sabés?: Alba Quintar, la peor funcionaria de Sáenz, ahora es humorista",
-        "link": "https://elintra.com.ar/2026/12/02/laburar-te-sabes-alba-quintar-peor-funcionaria-saenz-ahora-es-humorista/",
-        "source": "El Intra",
-        "date": "Wed, 02 Dec 2026 15:22:00 +0000",
-        "sentiment_label": "negativo"
       }
     ]
   },
@@ -2824,11 +2828,11 @@
     "id": "sen-alejandra-navarro",
     "name": "Alejandra Beatriz Navarro",
     "role": "Senador/a provincial por Anta",
-    "total_mentions": 30,
+    "total_mentions": 29,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 1,
-      "neutral": 29
+      "neutral": 28
     },
     "sentiment_by_day": {
       "2026-03-06": {
@@ -2940,10 +2944,6 @@
         "score_sum": 0
       },
       "2024-10-03": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-14": {
         "total": 1,
         "score_sum": 0
       }
@@ -3173,13 +3173,6 @@
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSll1MkxTVDQ1MXBYWHpfeW5fMV8wblJhR2lrSzdZMFJBeGxvXzBfRUl5SkVkX0FUYzFjNjg4ZUF1Z0U2OW1WTlVuWHg5bWYzdnlkd3VDaGVXazhIdlhiQnBTaVctQjB5QWZ1enlWdUhGSHdpMWN3Zkg0OVJ5TEJQblV5TjJQMTFOcHljQl9UaUJLNmRQYk1nQ0RQTkZRU0FtN0JFLTRFa3BXRkZac2NsczA5bnYwVFXSAbwBQVVfeXFMTVgzUEZ2UmM0V0k3U1lVWWE5d2ZmWV9Cb2JMbVNKWWJBMzEtMVRoSXAtdTV1aUp1Z180aU9UbEhqQXRBdW9MVXJQTl81b0t5cF9EbG5IZlItRU9hTmZCdlNOdkg3M0dpTlZPMVBkQi1IdXhnb1Zib2swbHRsM3pXZkF2XzhsREJuR1pFWVRFaTBfbWdiTWlUanZMdTJJcURZNUItcjQ4bURsclFsQjZjV1VSRzFIeHhOakowM2g?oc=5",
         "source": "El Tribuno",
         "date": "Thu, 03 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Deportes expuso su gestión 2024 ante los senadores provinciales - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmhWWGJFWGVka2VlR0dnXzd2YTVnSzM5VnNqZUd0MGlrOWRHaHBPMmdvT2xLbTdvUFYwUWVINm1OMkhCT0ZISzVJOGRkdjF0T241a0YxYVVtOG84ZFlqMm5zel9tMU1ZQ0xNaWZFVXIxRnprLUtpTHNtMnMxUkhuSkU2LWthUlVsQlhXSHBiWWUyeF9ZUC1RdnFWUUpSc3dubzFYM3dfNC1XaWt6U3JPaDFkdElyazVZ?oc=5",
-        "source": "El Tribuno",
-        "date": "Mon, 14 Oct 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -34160,10 +34153,6 @@
       },
       {
         "term": "escuelas",
-        "count": 2
-      },
-      {
-        "term": "fantasma",
         "count": 2
       },
       {
