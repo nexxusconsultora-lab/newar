@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-06T08:37:59.135548+00:00",
+  "generated_at": "2026-12-06T17:30:19.423109+00:00",
   "by_politician": {
+    "eje-javier-monico": {
+      "total": 16,
+      "positivo": 2,
+      "negativo": 0,
+      "neutral": 14,
+      "score_sum": 8
+    },
+    "snac-flavia-royon": {
+      "total": 155,
+      "positivo": 21,
+      "negativo": 20,
+      "neutral": 114,
+      "score_sum": 11
+    },
+    "eje-nicolas-avellaneda": {
+      "total": 36,
+      "positivo": 18,
+      "negativo": 4,
+      "neutral": 14,
+      "score_sum": 27
+    },
     "gustavo-saenz": {
       "total": 551,
       "positivo": 167,
@@ -21,13 +42,6 @@
       "negativo": 10,
       "neutral": 54,
       "score_sum": 22
-    },
-    "eje-nicolas-avellaneda": {
-      "total": 34,
-      "positivo": 17,
-      "negativo": 3,
-      "neutral": 14,
-      "score_sum": 27
     },
     "eje-ana-paula-benavides": {
       "total": 28,
@@ -84,13 +98,6 @@
       "negativo": 3,
       "neutral": 28,
       "score_sum": 16
-    },
-    "snac-flavia-royon": {
-      "total": 154,
-      "positivo": 21,
-      "negativo": 20,
-      "neutral": 113,
-      "score_sum": 11
     },
     "dip-eduardo-jose-virgili": {
       "total": 15,
@@ -401,10 +408,10 @@
       "score_sum": -9
     },
     "sen-alejandra-navarro": {
-      "total": 29,
+      "total": 25,
       "positivo": 0,
       "negativo": 1,
-      "neutral": 28,
+      "neutral": 24,
       "score_sum": -2
     },
     "dip-rodrigo-javier-garcia": {
@@ -588,13 +595,6 @@
       "negativo": 1,
       "neutral": 10,
       "score_sum": -1
-    },
-    "eje-javier-monico": {
-      "total": 15,
-      "positivo": 2,
-      "negativo": 0,
-      "neutral": 13,
-      "score_sum": 8
     },
     "sen-luciano-elvira": {
       "total": 19,
@@ -948,7 +948,39 @@
     }
   },
   "by_day": {
+    "2026-08-25": {
+      "eje-javier-monico": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "concejal-jose-garcia-alcazar": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-laura-garcia": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-01-01": {
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-12-06": {
+      "eje-nicolas-avellaneda": {
+        "total": 2,
+        "score_sum": 0
+      },
       "gustavo-saenz": {
         "total": 1,
         "score_sum": 1
@@ -7640,24 +7672,6 @@
         "score_sum": -1
       }
     },
-    "2026-08-25": {
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "sen-roque-cornejo-avellaneda": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "concejal-jose-garcia-alcazar": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-laura-garcia": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2022-05-07": {
       "eje-manuela-arancibia": {
         "total": 1,
@@ -9218,10 +9232,6 @@
         "score_sum": 0
       },
       "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
       }
@@ -11654,10 +11664,6 @@
         "score_sum": 0
       },
       "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
       }
@@ -15526,10 +15532,6 @@
       "sen-hector-dauria": {
         "total": 1,
         "score_sum": -2
-      },
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-02-15": {
@@ -15580,10 +15582,6 @@
         "score_sum": 0
       },
       "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
       }
@@ -19420,39 +19418,31 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 23
-    },
-    {
-      "term": "tribuno",
-      "count": 9
+      "count": 19
     },
     {
       "term": "gustavo",
       "count": 9
     },
     {
-      "term": "presupuesto",
-      "count": 8
-    },
-    {
-      "term": "críticas",
-      "count": 8
-    },
-    {
       "term": "nación",
-      "count": 7
+      "count": 6
     },
     {
-      "term": "voces",
-      "count": 7
-    },
-    {
-      "term": "elintra",
+      "term": "tribuno",
       "count": 6
     },
     {
       "term": "pensiones",
       "count": 6
+    },
+    {
+      "term": "presupuesto",
+      "count": 5
+    },
+    {
+      "term": "elintra",
+      "count": 4
     },
     {
       "term": "presidente",
@@ -19467,15 +19457,23 @@
       "count": 4
     },
     {
-      "term": "paso",
-      "count": 4
-    },
-    {
-      "term": "mónica",
+      "term": "quiere",
       "count": 3
     },
     {
-      "term": "juárez",
+      "term": "fondos",
+      "count": 3
+    },
+    {
+      "term": "discapacidad",
+      "count": 3
+    },
+    {
+      "term": "días",
+      "count": 3
+    },
+    {
+      "term": "invalidez",
       "count": 3
     }
   ],

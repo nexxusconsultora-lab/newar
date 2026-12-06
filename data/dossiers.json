@@ -1552,26 +1552,22 @@
     "top_topics": [
       {
         "term": "roque",
-        "count": 5
+        "count": 4
       },
       {
         "term": "cornejo",
-        "count": 5
-      },
-      {
-        "term": "elintra",
-        "count": 3
+        "count": 4
       },
       {
         "term": "dijo",
         "count": 2
       },
       {
-        "term": "tribuno",
+        "term": "elintra",
         "count": 2
       },
       {
-        "term": "quiere",
+        "term": "tribuno",
         "count": 2
       }
     ],
@@ -2828,11 +2824,11 @@
     "id": "sen-alejandra-navarro",
     "name": "Alejandra Beatriz Navarro",
     "role": "Senador/a provincial por Anta",
-    "total_mentions": 29,
+    "total_mentions": 25,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 1,
-      "neutral": 28
+      "neutral": 24
     },
     "sentiment_by_day": {
       "2026-03-06": {
@@ -2928,22 +2924,6 @@
         "score_sum": -2
       },
       "2026-05-06": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-05": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2021-09-29": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-09-25": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-03": {
         "total": 1,
         "score_sum": 0
       }
@@ -3145,34 +3125,6 @@
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTERjM0NiU0lUTk5mTEpNSFhMTi1BekdzZGFEbVN4VG1PU0hqRUtIemNVS0lPcXk5enZLZDdnQTZqbmFOb1ZpeEZrc1hNcEI5a2JtaTdPdHRXa3JLLTkxQnprM1JEZmNfREpiblZ2N3FkTTlXN2dCakFMaV9pUkNGajRvSXVfLWRXcWhlU0p5TW5WVVdCRkE3Q3VpbmozdzIyVm9KaVFNTzFOLVRCWGxDTWxzNXhuNXFOa3I4NDI4Nmoxc2VwaUJpdWk3YlhTN2fSAd4BQVVfeXFMTjRGWWt3Q2JJb2FxcmNCd3ZaZTJlSk9mVHBteUMxUnlaa1JUZ2F6dlBKa3kwX1BqRVhaeU1oLWZKVEN0RExaZk5DRGpiTF9veXVoS1VacDFYVmdOdUQ3dDRqaHdFek1yV0NJMkU2Q19ZaUQ1MnlsdDlYbUloT2JlaHBUODBfNHY0Mmh6cFZRZHJlSy0xNkphR3Zrclp1dFpwUUVDVGlMVFNqb1gyQTdxamVNNHEzNzVsQVduNEpHSzVLN0ZWQl9hSG9UN251MEpmSnNUMjhyV2hva1JTa2JR?oc=5",
         "source": "informatesalta.com.ar",
         "date": "Wed, 06 May 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Adicciones: Preocupa el consumo de pasta base que hay en la provincia - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTFXMENPa3puM0dybEZhbFpjQmY4NW14Y003UVFtUDlYQjBoWjZxZUdaaFV1T3dPaTVMak10NGRmNWJLc3NKemFWOFhiOFh6a19SVkduTkdKUHV1N0p4WTFwWHE0YnFBZ2RUVmRTR3NFcy1waVpYWWFYN2Ria0ZaZ2NDWC1LWFJ5aWJkbHNYeElxMTd2N2ZCdGpid1pYU1NBMndZelhtdUbSAa4BQVVfeXFMUHRJbVNlOU90QThzRlBzQl9JbDQ1ZTJnckh0bFJRc1ZOdmU2R1JYR0FscHRndEV4YkNIcWhyYXNMenBuLVYxSFB1TDQwV1lWMWg2b0pVLXpWajdaN2RDVHFURDFIeURCeXhrVjgwZmVRQzBIaDBLU0JrSklfaTRjZ2Fyd1owcE1NeGZuZ3NZdV9iczcyY0VSdndwWVZIMzVnWi1hQ0ZGaDhDOEFkVmJ3?oc=5",
-        "source": "El Tribuno",
-        "date": "Sat, 05 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Analizan un pedido de jury contra el juez Soria - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVERLY0dSaUpsWEQ0QlVSMjItSVRnMEZSVGRpbXlBeDVYd1V0M1hWNmpLUmUwNmVIeDNIbi1DUXMzdUh4NDlaeHZCa1dCbUk0ZnpnQVZCei1uRGZBeFhvNFpqTmdxYU9Bd1lUS2ZQeGNxdnFTSUw5RzNkTkpxaGdWT3lnUW13dHNQZlliWjl6VktpcmNHeEFKSEdoQnAyTktlNUpjR0t1clVZaWQ2SVhvTml30gHAAUFVX3lxTFBjaGtCTXA2RE55dlRkdjlseVZIbDRWNWVHMmtTbjdSdHBYRWFtRUx5a2EwYlVHZEF6Y2ZTMHJUV0tEM0RLYmZOUTl5ZDNNNm1ERDJId296cDFvWWI3aWFpN2dKZE9aOEMycnhIMFM1aHFoUTFDRHc5dGE4RUE2WHpqVVVITjBJeHEySGFDY0lUMFctVFRLU2c3R2lhNDB0WGgwSFRDSHRmS2dmd1Bydnh1SGowYUNXNFozQnFfUDczYQ?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Wed, 29 Sep 2021 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Educación: Salta comenzará a alfabetizar y formar en IA a los estudiantes - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQTlUbzB3bmQtbDRubF96eVZhQmhDLW9vMjFpcF95SkxZX01FWkpLempEMExfNHM3WVpIcjNrOWFxbWxQZTV4bzgyUVotajExNWxRZkVHR3NKeC1MRlJKSjk3THFnblB1VHk2aDRsTTNJUEo3TXFYUGVYQy1UMWpxTWJsRVk2S1dEQzdSTkplVExZT1pMcTdCTXhuM1dINW9vdU0xaHpOWXBFWTZIQUxpQ1RuY1YwWWlIRzBCR01vSDd4UWY1Uzl0cUxaRXZCRmN1cXRUakJB0gHkAUFVX3lxTFA3THZrR2FRTS1yWFVPSms3VkdOM1F3Q2JUT0NvVlR6alBfWGJoZ1NlODFQc1NzcWRKelJoYzlnNmJGcW5QamF1a1Y1U2FBandvRS0xSThDMUsySDBOdXhfdjUzc1dFdGx5azZabnJNN29rcXhCTGNNamN3SG1fSnRXVGlGNG56NzdndGZlT0hrZzRKT05KLUV5REN2TjZ2cGdjV1V4ZU4zbUVwelBFT3F4Rl9qaEZBai14SGxBYXB4QnoyWUFjS1NyaGVITDF4YXNlbnoyWXVQOWthOF80V0ZRWW1xWA?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Thu, 25 Sep 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El 14% de los alumnos del secundario abandona sus estudios en Salta - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSll1MkxTVDQ1MXBYWHpfeW5fMV8wblJhR2lrSzdZMFJBeGxvXzBfRUl5SkVkX0FUYzFjNjg4ZUF1Z0U2OW1WTlVuWHg5bWYzdnlkd3VDaGVXazhIdlhiQnBTaVctQjB5QWZ1enlWdUhGSHdpMWN3Zkg0OVJ5TEJQblV5TjJQMTFOcHljQl9UaUJLNmRQYk1nQ0RQTkZRU0FtN0JFLTRFa3BXRkZac2NsczA5bnYwVFXSAbwBQVVfeXFMTVgzUEZ2UmM0V0k3U1lVWWE5d2ZmWV9Cb2JMbVNKWWJBMzEtMVRoSXAtdTV1aUp1Z180aU9UbEhqQXRBdW9MVXJQTl81b0t5cF9EbG5IZlItRU9hTmZCdlNOdkg3M0dpTlZPMVBkQi1IdXhnb1Zib2swbHRsM3pXZkF2XzhsREJuR1pFWVRFaTBfbWdiTWlUanZMdTJJcURZNUItcjQ4bURsclFsQjZjV1VSRzFIeHhOakowM2g?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Oct 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -21935,13 +21887,17 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 154,
+    "total_mentions": 155,
     "sentiment_breakdown": {
       "positivo": 21,
       "negativo": 20,
-      "neutral": 113
+      "neutral": 114
     },
     "sentiment_by_day": {
+      "2024-01-01": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2025-10-26": {
         "total": 3,
         "score_sum": -2
@@ -22537,6 +22493,13 @@
     ],
     "recent_articles": [
       {
+        "title": "Tres objetivos centrales para este 2024: Flavia Royón se enfocará en el litio, cobre y proyectos de exploración - Salta 4400",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNczlwS2FXUHYzelFKWDZtMkhJSks0VFNFRnZvYy1ybmpFNE16WTl2TVM4QVZJSVFXd2FvNTR1N2NwcTNBUlpMaVVtcTlBQU5WSFZMM25rNWwzNUtqd3JjTHpKa2otLV9pc1I4dlp2OTBGLVVGY0NQQVBwc1BmLUpzeHRGR3JnSGRMV243ZkRJMHBlVXhyUGJKMVZDV2dPOEswd0swUUFwUzZ5bjNncWZGekh2UFNhTjByNGgwLUw1UkxkemxIVGxrc1lTWmxxNFQ5ZUlKY19wNHp4X1QzRXdxeDNZZWpoMm_SAewBQVVfeXFMUEhKUzV5RG11ampjeU1PRS1GbTl1Mlg4MjFXNGJoanJHM1R3OWk4QnZNQmlPblBJRzVacFcxSVVYSXpfSDB3RUlIZ2pSdzdHZkVWTUduV3hDNEFHYm1wbmZnR0lfZUdRbkJvbkVCZUwyeGVaRkFoZm1acjVSWkJOZG9Hb09OMnhvQy1SLTY4TFpGQnMxVzBQQXg2dVFzdnBFRFZuT1JjSEt3ZnRMM3ZmU091Q0NsT2tRQ3NMb0FXYzVXT1JpYnlCaDNfY1ZCS2U1THFSODZtOUxWeS04Z3RNNXo1akFhMmhQOEFGNEE?oc=5",
+        "source": "Salta 4400",
+        "date": "Mon, 01 Jan 2024 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
         "title": "Flavia Royón llamó votar “sin miedo” con la BUP y defendió el rol del Congreso - Aries On Line",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWRLakNGZ29vTjU4VFdhRkozRWduaGNTSUFOUkxOck51RFpZWEhFM0N2b2tHQUtKNnduWEN3Q3JEUGxpOUZ0Tk9VbllhcWl4RFoxNmpnNmRMNERVa3VvR29MTFdMWTdyMENRYlZja2RLTnhrUHFhR0RzWEpwTlhicnl4cGh0ZlRzRG5RdWlwd19KSFZjenpxczJmUXIxWk13MTZ4QnlSUHhtamZDRU9abzkxQ1lFM2VwZzVORtIBtAFBVV95cUxOZkFIc0FkcTdTTjd0bWozWm1VY0RXYzNpWmRRdThxckYxZlk4RlRSUTRVeGtRWTZ0SlNkNUJPSUlKemdINDBKREF5WVRUNWRYcXhZeTY0NVhnWS03eVVmZGRFQW1ObUYzVFRDamR0S2ZCWFlCQmM2S05JaVFPUHNnWUhvMkFFS3IzWmJjNnFOdzhnMlJHWnRkdm9ra1BiYjZnYkRPSmVfbTQ4QnA2NlNqeEQ1dlY?oc=5",
         "source": "Aries On Line",
@@ -22737,13 +22700,6 @@
         "link": "https://www.eltribuno.com/salta/2026-11-12-0-0-0-tras-el-papa-que-cambia-en-la-politica-legisladores-saltenos-dieron-su-mirada",
         "source": "El Tribuno - Salta",
         "date": "Thu, 12 Nov 2026 04:35:29 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Flavia Royón habló del veto universitario: “A los jóvenes salteños les va a costar terminar sus estudios” - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPXzJMMFpxNUl3YmlObUFtRTZwYUJHMmJEV2tzLTNRNU5fNmFBOUV0TjQzVHVDRVZpMTRVTUVKaFZYc2djT3FFUFdLVTRYenN4TG9KYWg3MFBmV1EwWU1KOHRlX3NTQzVRZ3pEYkZRRGtlb19VUk5ueWpYOXkydXVXaDdfNWlwX0hFdTBOY3pJOEZXaXpLT2d5OVlwbWtscXF0cUl4V3dYWUdrTHRKeERVQjhtWjNsZDhaeUUyYV9rbGJ5aHRfNTNicjMzMHd4cEY5RFNr?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Sun, 14 Sep 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -34145,11 +34101,11 @@
     "top_topics": [
       {
         "term": "cristina",
-        "count": 3
+        "count": 2
       },
       {
         "term": "fiore",
-        "count": 3
+        "count": 2
       },
       {
         "term": "escuelas",
@@ -34774,13 +34730,17 @@
     "id": "eje-nicolas-avellaneda",
     "name": "Nicolás Avellaneda",
     "role": "Ministro de Seguridad",
-    "total_mentions": 34,
+    "total_mentions": 36,
     "sentiment_breakdown": {
-      "positivo": 17,
-      "negativo": 3,
+      "positivo": 18,
+      "negativo": 4,
       "neutral": 14
     },
     "sentiment_by_day": {
+      "2026-12-06": {
+        "total": 2,
+        "score_sum": 0
+      },
       "2026-12-05": {
         "total": 2,
         "score_sum": 4
@@ -34888,6 +34848,14 @@
     },
     "top_topics": [
       {
+        "term": "plan",
+        "count": 2
+      },
+      {
+        "term": "güemes",
+        "count": 2
+      },
+      {
         "term": "policía",
         "count": 2
       },
@@ -34913,6 +34881,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Plan Güemes: Prefectura trabaja en un salón municipal y con menos efectivos que al principio",
+        "link": "https://informatesalta.com.ar/interior/plan-guemes--prefectura-trabaja-en-un-salon-municipal-y-con-menos-efectivos-que-al-principio_a6b13449021b373160b588b72",
+        "source": "Informate Salta",
+        "date": "Sun, 06 Dec 2026 11:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "Incendio en las serranías de Luracatao: dos familias evacuadas, dos viviendas dañadas y 40 hectáreas afectadas",
+        "link": "https://informatesalta.com.ar/policiales/incendio-en-las-serranias-de-luracatao--dos-familias-evacuadas--dos-viviendas-danadas-y-40-hectareas-afectadas_a6b157dc121b373160b725f2f",
+        "source": "Informate Salta",
+        "date": "Sun, 06 Dec 2026 15:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Armas de electroshock y vigilancia aérea: Salta prepara nuevas compras para la Policía",
         "link": "https://informatesalta.com.ar/policiales/armas-de-electroshock-y-vigilancia-aerea--salta-prepara-nuevas-compras-para-la-policia_a6b1426fc21b373160b61244d",
@@ -35107,20 +35089,6 @@
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uNlVDQ1BCaFMySDJMcjRMYlJtY3FhdnNKTGk2SGpwLXdsMEN4NTU1cE1qYXJva3djODNDaDlsVXdsejZuSUNhN0FxVWFDLXVyOGJYUk1Zbl9VRmI4OUNmWVFsNHROR00wOEYzWnFPUWVabnRWZGlqcEQ3akZwdw?oc=5",
         "source": "Elintra.com.ar",
         "date": "Wed, 14 May 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Nicolás Avellaneda anunció más policías en las calles y evaluará cambios en la cúpula policial - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ0Y0c2dkNWdxeTY5Z25PZlVrWVJsMm04YktrSklvNEw3Ui01dXhtSS05c0RmNWNqZU54aENqNG9aV3NHTkptNzVvZVNrb2lXV2x2NkZGdFJ6elhvRld1dXNYU0dBa3lERklrV1NNNUQ0Rm04bjh0c0UtVkU1dkppcWFOczlSTVk4b2k2TjhXYzNPY3VHNC1qVlg5M1dCUnlFaE5HLUgwWEl5TlZadk95YW9qVEY1Y29qY3NDSGVlU1NDSjRGTkdtaEw2eGFKY1U5bC1La0xycFpiN3fSAeABQVVfeXFMTWR4UHNCR1RZbldDeTdJYXVJeGQwQXJvMVJweEtNY0wwUzNJWWtUMHJFaWQtYzNuZmZEYmxxVnlFMTFtRzdlUjcxd0NFbDVjaldmWFFZRVUwMG5SbFF3ZldySXg4d1BaTzc4cGdTRUcyRlpYN2VMWmlwTUtZbkFfTWxfUEw5UE9TMjYxNUpHWWt0NlBZdGF3T2ZhajFOVnNLcXdqWnJmZFhtVUdvRF9fOGstRXJTVG9mYU9UUmNOYXJNa0RzOFU3aF9QWEFBaHVYc3lzbGthU2ZwTlZ6NkplZDU?oc=5",
-        "source": "El Tribuno",
-        "date": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Se confirmaron los reemplazos en Seguridad: Nicolás Avellaneda será ministro e Ignacio Vilchez asumirá como se - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN3doYXBJWFBpalk1RElJZU53VU50SjA1Yk56a2VmeE5jWUNTM2ktLW96SDFpVzBrNzV3MXUtaDFIS2ZGZGViZmpBUG1RTVpwcFFUZGN5c1RsZTloMlhvTVA2YWNvNlJYM2JmU3RYY1pHTTR1NlpNd29JaEFQaHE3QWd0S1k4WjVkU1FQZGJpcmEtOG9vRTlJRFVlNzJoOEF0eUk5dDlsVFA5Tm5hYmhxUkFpdnhucFBqY3VrNFVBMk9xc245OGU0TTdOX3d6OXVfeklIUWx6eldIWkNyYnlQUHY2M3F5S0dlSnlsSVZMdGxaQ19sejh1UEVn0gH_AUFVX3lxTFB6cnkzeHl3Z2JJS0I1d0x6Y09pZGNaWGE4dHlpcjF6d1hZbERvU0VhQzNmb2JDbG1xSVNHbjIxcjZBWGotNHlzRDZTRVhnVkJETEg3eGE3VElBbUVrTFdxdFROMmpaWFBENF9VRlhfSDZJVnFUcWlVRUhfazB2MHRyQTdQQ0ZUcUswamNpVkhKT0liaDI2V24wVGEtMXA3Wkk3SnlHNnE0Q2VSbjdydnRnOGo5bGE0Z0E1TVd0MHpPbElUem83M0ZPaFI4LW1NcXlVWV9ab0NJVTBYb1FTbEpPbEh6alVjUDE5VzVZdE9UNUdTWDBtdVdsVTNLWF9hTQ?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 02 Jul 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -35576,13 +35544,17 @@
     "id": "eje-javier-monico",
     "name": "Javier Mónico Graciano",
     "role": "Secretario de Justicia",
-    "total_mentions": 15,
+    "total_mentions": 16,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 0,
-      "neutral": 13
+      "neutral": 14
     },
     "sentiment_by_day": {
+      "2026-08-25": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2024-08-12": {
         "total": 1,
         "score_sum": 0
@@ -35647,6 +35619,12 @@
     "top_topics": [],
     "quotes": [
       {
+        "quote": "No tenemos registros de que haya intentado atentar contra su vida",
+        "source": "Voces Criticas - Salta",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdXZkMm1faGR4Mlo5c0xTNVhqUjlUbEZlOXl3WE9RMDN5UTFab3J2QnMxLW5PcUJpcEdwNkY1bUY2WGNVXzhzalJVQ3lLQXRMekRMX3REZWJNSG1FaGl3X1ptZkZBTVZfU2hYc2RxY2ozMFVQZFo5NUM1Z3ZJZk0tZ1d3cGgtWVRuVjhkTzZ0bzRPQXh4RHY2dUJ0VWxHYXA5YWxaZFZSTTB6ZWNyZ29MM2N1ZUR6dDhDdmVSN1R0ZVlRMzM0MXlTbUxPbU5SZ1I5WjBxQk1qdzQySEFqa2JvRlp5ZE1IR1lTRDd0LXJZTGNiQ00zWTBGMV9tYXPSAYICQVVfeXFMUFdMSFV5MlEzMENTZHhxcEI1cFJnMXNZaVQtUlNwYWZjblVRLTl4SUJ1MzBDeDczYlViNU45Y3pZZXdCbHlqYV9rWC1ScDkzMVFzUzN1Tkp5MVRpNUxYUUNiZC1helZRRWVJNzl2ZlVVbmNSZVhuQnNGYnp4WE0tbHJXbFFFYnlBamF5NVU3dzBiMjI4dkJZNk9Tam1CWUx6RE54LXVHTlRFSFgwazJJU2FIS19VNDZqdmJlQzVtczVmRExndEhRZmRWa1p4bWJSUEJ0SWl0RmNkeEYtc2hEeUFyNHcxbURmbVIyYndHcFpnQmVlaFJPZ2pfTzBOT210a3p3?oc=5",
+        "date": "Tue, 25 Aug 2026 07:00:00 GMT"
+      },
+      {
         "quote": "Es un orgullo y un compromiso",
         "source": "Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamdLRDlZd0F1V1U4VWN3OUFkZVFmdm9DUlluS25OamhXNUFMbEtod3F6LVY3U1JTN08wcDhBVWhLOExfeW5ubmEtcC1WMkZzcFZ2MlNITFdSbHlzUlVyUTAyYXVXVDFhdTNWbjNZd3A1cWNFT1E1NFpfcExoY290MWprOU1LSFQ5US1Nc0gxVHF2eGJoZk5kX2p4ZElOcHJfbGxqM1QtMTJuUHdoV1ZVNXFLc1piNlM4MHJXRnZsUUZMdw?oc=5",
@@ -35661,6 +35639,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Javier Mónico Graciano sobre el caso Figueroa: \"No tenemos registros de que haya intentado atentar contra su vida\" - Voces Criticas - Salta",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdXZkMm1faGR4Mlo5c0xTNVhqUjlUbEZlOXl3WE9RMDN5UTFab3J2QnMxLW5PcUJpcEdwNkY1bUY2WGNVXzhzalJVQ3lLQXRMekRMX3REZWJNSG1FaGl3X1ptZkZBTVZfU2hYc2RxY2ozMFVQZFo5NUM1Z3ZJZk0tZ1d3cGgtWVRuVjhkTzZ0bzRPQXh4RHY2dUJ0VWxHYXA5YWxaZFZSTTB6ZWNyZ29MM2N1ZUR6dDhDdmVSN1R0ZVlRMzM0MXlTbUxPbU5SZ1I5WjBxQk1qdzQySEFqa2JvRlp5ZE1IR1lTRDd0LXJZTGNiQ00zWTBGMV9tYXPSAYICQVVfeXFMUFdMSFV5MlEzMENTZHhxcEI1cFJnMXNZaVQtUlNwYWZjblVRLTl4SUJ1MzBDeDczYlViNU45Y3pZZXdCbHlqYV9rWC1ScDkzMVFzUzN1Tkp5MVRpNUxYUUNiZC1helZRRWVJNzl2ZlVVbmNSZVhuQnNGYnp4WE0tbHJXbFFFYnlBamF5NVU3dzBiMjI4dkJZNk9Tam1CWUx6RE54LXVHTlRFSFgwazJJU2FIS19VNDZqdmJlQzVtczVmRExndEhRZmRWa1p4bWJSUEJ0SWl0RmNkeEYtc2hEeUFyNHcxbURmbVIyYndHcFpnQmVlaFJPZ2pfTzBOT210a3p3?oc=5",
+        "source": "Voces Criticas - Salta",
+        "date": "Tue, 25 Aug 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Javier Mónico quiere prohibir los celulares en las escuelas - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0tib3AxdHNJVXl4THpDa3AtcUc0SVktcm14TVpaZjNmR2gteUtxTnJLM2RfSzFjdXJTSHQyM3h0T2lYR21SRjdIaFctV21paFc0TUc2QWI1dnBVeUhENzkzNVJ2MW92MXBiMWdoRWNkYjNTVXNEVVlvS19lVF93enZRTkVnd2gtSWxVbDRZQ3VuYmZHQU9vSVZ3?oc=5",
