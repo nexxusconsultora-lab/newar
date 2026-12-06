@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-05T19:00:14.389388+00:00",
+  "generated_at": "2026-12-06T00:56:09.315984+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 738,
+      "total_mentions": 741,
       "sentiment_breakdown": {
-        "positivo": 51,
+        "positivo": 52,
         "negativo": 68,
-        "neutral": 619
+        "neutral": 621
       },
       "sentiment_by_day": {
         "2026-12-05": {
-          "total": 4,
+          "total": 5,
+          "score_sum": 2
+        },
+        "2026-12-04": {
+          "total": 13,
           "score_sum": 0
         },
         "2026-12-03": {
           "total": 18,
           "score_sum": -4
-        },
-        "2026-12-04": {
-          "total": 11,
-          "score_sum": 0
         },
         "2026-12-02": {
           "total": 8,
@@ -412,7 +412,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 97
+          "count": 98
         },
         {
           "term": "presupuesto",
@@ -424,7 +424,7 @@
         },
         {
           "term": "informate",
-          "count": 51
+          "count": 50
         },
         {
           "term": "pasa",
@@ -439,7 +439,7 @@
           "count": 19
         },
         {
-          "term": "senado",
+          "term": "papa",
           "count": 12
         }
       ],
@@ -546,6 +546,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Prevén 1,8% de inflación en noviembre y menos crecimiento para este año - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2l3Z0JHUDJkUUxmOXZ5MGNUZzdBLVg1NWZxREZPcEFEd2xSNE1tN1ZaZHBOdjJ3NGFCdnI1U3piTDJDOXQwcl9nd3I2cW83aEhBM0llbjNkUFRSSWxlZnJ1UWdxbHlCaHo4eXZhSW53d3pSTjZncXFmWERacmlKektGOWlYSWtKRS1hT1lFUU5lbkRpWExnODQ1V2dvNV9pZ1Nya244S0lIbEU5ZUdEbWdqdXBLcWd5aGdRYm4zOUHSAcYBQVVfeXFMTXJNaTRIbVVuTEVxWXVVcmF2MmY5dkFoaXpGQm84Zm82UUxyLXZkWVJfUFhsVC1VRUM3c1lKZWtqWjlCa19CRktteWQ0aFRCbEtWRlVOX3FWWHliOEdHM1NvOHFQb3lhNTlvOVp0SW1EOWlqNmpfZzZrVWM1UmZ4bGhKdFo2aVQxV0JkNHp5aVVKSHprdHpIWXJMQnc2TTUtWkx5RjVPTVBxbnFDYVRsSUlvN053NWktTTdoVlBBVVJGbWpxM1Z3?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 05 Dec 2026 05:08:00 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Presupuesto 2027 en Salta: el bono de fin de año sigue sin definirse - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZURJeG9LUU9nTkFxd2psNDBsR05hUGdYdHlOeG01YXUtLUc1bWhPYXlrNWlMcUJ3TnBKc1o4Q3NKYlFKV1FTVnB2WlFJRmtERnRKeEFfUTZ2QjMzNUJGRl82RTlTOXB5ak9NczMweTFEcDdwbmlCdkxYN1BJLVBHTTJRcVdkcXVMNGlsS2hIZDN1MXZwcUYySFlrQXZJaHI5?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El 78% de los recursos de Salta en 2027 llegará de la Nación - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnRkam9IYVgyMUtEMlF6ZzlIVFQxNktSNjJSclBIMktQYVZDZV96akZXanQ5ZGhIUVhMQkoxSC1pZmJIUUkwWGlfZ21OQmt4b1J4SkdpZTQ2YkF0OHhxTVU0SkhVS0dxc2t4V2NVS3lsQXo2MFlCWk8wY2FFcV9JWmk5czE4eG50NWdWY1YzRmRvTjhGVEVDNGJ3NkhQdUxlNnU2VWVIVExKU3o1czVqLXhR?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 04 Dec 2026 04:58:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Dictadura: avanza la identificación de desaparecidos - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnBqN1BHVXgtRmJxcWE5NmpranhVNjZqdjExcmYyZFJSWHJfTzJJYlZlaWoxMmY2bXBhX0VSaEFhdldVUWo5Q1oxa19xdUFXa3JVc0w5R1J3eTQ5MWozckhlcjVuVGhFNHN6V1BvaDdxNGIwbEllU19FTF95aUs4R3J5STNaQTlJV1I1cllTeGxsZ3BjVXdjbVhmUkQ0TDF5cFJfOWVicGTSAa4BQVVfeXFMUFlZOUh1bXQ5SFhZbU03YlcwakZvLWM0RDZxV2FzR1dvU3F1RDFRbVl5ck8zc1pTVnNPTk1RaGdrLWFRWE5nSFgxLWwtQkJob3lHM0huVWVZR19rbjN1NWhyN2owNWVGWm9PWGpzODE2cFJxNDNVQmFxYWFiaS1RNGNfa1AzWE1sR3dTUWVrNUtuR0ZraXU0MW1ienF2aFR2dVc4S2x0V19GRFVXS2Jn?oc=5",
@@ -733,27 +754,6 @@
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQdIB8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQQ?oc=5",
           "source": "Informate Salta",
           "date": "Thu, 03 Dec 2026 23:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Gobierno presentó el Presupuesto 2027 y dejó abierta la posibilidad de un bono de fin de año - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3l0Y1VUcEFRS0VhaHI4bGZ5ZVFRRmlMZ2dOaDB4SGc2S2lxeGI2dGg4eUt1S21oM3NRUEMxbS1lRUJybFNrU29QX256cURJamxXczNxQ1dSWnYtVWNPaDUtbjZZU0dPdFZEcndVRGcyN0VTb29YaFk0VHNCcTFFQlFOeHhFTl9YZ0tWZzBUZnNyeHB5dEtxenQ5eVBoVHBfNWsya0ZieEM5Rmd1YVhsaHRuVFpCVlhzNzhTYW5HcDZTaVB3YVNySlhEZk5PM2VXREJXX0FNcHRXeUphWGFVUVNfY05saXJtUzRaWkFpcGdmeHBfakHSAYQCQVVfeXFMTkE5LU9wTkc0V1YwZGhIVWU3d3hITXVaem1TMldzQ1hTN0tCOWxKQ1Y5Z2N4dlNmOVhYdVlCSVI2WFllSG5jbkRLV1JfcnhjdFRGbWpPMllGREhYQ3VYSXl6ZkZtOFdNcUpWMnR3WnNWLTYxVy12MUJJb3hjX2ZEZzF3R0VGcVJ3NjE4ZWNZYmRwXzdTcmlIaV90bjQ4OXNpcDVjazl3QTF2dGNjLVJ3NUtxb3JHLVNfRm1NUzRPQ1hGVG5MenBPa0FkTDBHejZNbW9XaUpiWVJ2OS1xMGVQMi16X3hsRGFNX2xKelBnRGNLckRmZ0dNM3VYeUhJNHc5OF9aeEo?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 03 Dec 2026 14:45:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto provincial 2027 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiN2paYXNUSUxzNUM1UDFCMGk1dG90OC0wbkxvVDhscFFRTEsyQU91MXlfMzRSWTlMZFlHdmFXajhrOVl0dXpkVFhhSTV6cnVGZHZXVTlXYVphSjRuVTJfSUFrU2d1UGRxOHc?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 04 Dec 2026 05:06:05 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Avanza la transferencia de predios al municipio de Orán - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGdWSnpMekViVlhmT2hEMWo3NW50aDd4MGVER1dvVGM1b1JJdjFMNmpTZ1V5SWd1VXczYjNKRUF2UWNPZHZFQnh1V2FnSGZjUzFIbnh5bEZCcDNEVUkteDFzT05vZEpfaWZ5cGJtbXhUeXcydDJ5TzN5TzhoQmNYX1R3dlltUVdyZFEtY2ozandpVHNkQ1dUeWl1aXdTSy1ISmg2NDJn0gGrAUFVX3lxTFBfaElXMXdoS0REWldUUlU0OEJ6eXhZbEZZTGRJOXJscXdORnA0NEdoR1g4OGwzOWxLalVyX0NSdHR0X053UWtWbHpBSUtUQjdyRVVaT2VUdl9TSFBEanRvN1hvZ2NWNXdDbHp4YkFWeVU4SXV6NzNwTHE2UjBJLWdqc01xQmZyNVk2X0JHRGxFMzdjVkxZVEpTNHN1TTVBclJnMTA2OTQ4Y3lBaw?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 02 Dec 2026 04:44:00 GMT",
           "sentiment_label": "neutral"
         }
       ]

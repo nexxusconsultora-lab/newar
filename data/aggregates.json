@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-05T19:00:13.394555+00:00",
+  "generated_at": "2026-12-06T00:56:08.406251+00:00",
   "by_politician": {
+    "concejal-gonzalo-nieva": {
+      "total": 58,
+      "positivo": 0,
+      "negativo": 9,
+      "neutral": 49,
+      "score_sum": -20
+    },
+    "dip-monica-gabriela-juarez": {
+      "total": 79,
+      "positivo": 15,
+      "negativo": 10,
+      "neutral": 54,
+      "score_sum": 22
+    },
+    "gustavo-saenz": {
+      "total": 550,
+      "positivo": 166,
+      "negativo": 101,
+      "neutral": 283,
+      "score_sum": 219
+    },
+    "eje-nicolas-avellaneda": {
+      "total": 34,
+      "positivo": 17,
+      "negativo": 3,
+      "neutral": 14,
+      "score_sum": 27
+    },
     "eje-ana-paula-benavides": {
       "total": 28,
       "positivo": 0,
@@ -15,13 +43,6 @@
       "neutral": 49,
       "score_sum": -24
     },
-    "dip-monica-gabriela-juarez": {
-      "total": 78,
-      "positivo": 15,
-      "negativo": 10,
-      "neutral": 53,
-      "score_sum": 22
-    },
     "sen-mashur-lapad": {
       "total": 14,
       "positivo": 0,
@@ -29,26 +50,12 @@
       "neutral": 12,
       "score_sum": -3
     },
-    "gustavo-saenz": {
-      "total": 548,
-      "positivo": 164,
-      "negativo": 101,
-      "neutral": 283,
-      "score_sum": 216
-    },
     "eje-roberto-dib-ashur": {
       "total": 110,
       "positivo": 22,
       "negativo": 9,
       "neutral": 79,
       "score_sum": 76
-    },
-    "eje-nicolas-avellaneda": {
-      "total": 33,
-      "positivo": 16,
-      "negativo": 3,
-      "neutral": 14,
-      "score_sum": 25
     },
     "dnac-yolanda-vega": {
       "total": 29,
@@ -394,10 +401,10 @@
       "score_sum": -9
     },
     "sen-alejandra-navarro": {
-      "total": 35,
+      "total": 30,
       "positivo": 0,
       "negativo": 1,
-      "neutral": 34,
+      "neutral": 29,
       "score_sum": -2
     },
     "dip-rodrigo-javier-garcia": {
@@ -455,13 +462,6 @@
       "negativo": 0,
       "neutral": 5,
       "score_sum": 34
-    },
-    "concejal-gonzalo-nieva": {
-      "total": 57,
-      "positivo": 0,
-      "negativo": 9,
-      "neutral": 48,
-      "score_sum": -20
     },
     "dip-rogelio-guaipo-segundo": {
       "total": 13,
@@ -948,6 +948,74 @@
     }
   },
   "by_day": {
+    "2024-07-03": {
+      "concejal-gonzalo-nieva": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-jose-miguel-gauffin": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-gustavo-farquharson": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2023-01-24": {
+      "dip-monica-gabriela-juarez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-08-18": {
+      "gustavo-saenz": {
+        "total": 2,
+        "score_sum": 6
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-pablo-emanuel-lopez": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "concejal-jose-garcia-alcazar": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-jose-miguel-gauffin": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-05": {
+      "gustavo-saenz": {
+        "total": 10,
+        "score_sum": 4
+      },
+      "eje-nicolas-avellaneda": {
+        "total": 2,
+        "score_sum": 4
+      },
+      "eje-roberto-dib-ashur": {
+        "total": 2,
+        "score_sum": 12
+      },
+      "dnac-yolanda-vega": {
+        "total": 1,
+        "score_sum": 1
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-maria-florencia-leon": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
     "2024-12-04": {
       "eje-ana-paula-benavides": {
         "total": 1,
@@ -1052,32 +1120,6 @@
       "sen-juan-cruz-cura": {
         "total": 3,
         "score_sum": 0
-      }
-    },
-    "2026-12-05": {
-      "gustavo-saenz": {
-        "total": 9,
-        "score_sum": 3
-      },
-      "eje-roberto-dib-ashur": {
-        "total": 2,
-        "score_sum": 12
-      },
-      "eje-nicolas-avellaneda": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "dnac-yolanda-vega": {
-        "total": 1,
-        "score_sum": 1
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-maria-florencia-leon": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "2022-07-02": {
@@ -1266,28 +1308,6 @@
       "eje-sergio-camacho": {
         "total": 1,
         "score_sum": 3
-      }
-    },
-    "2026-08-18": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 4
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-pablo-emanuel-lopez": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "concejal-jose-garcia-alcazar": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-jose-miguel-gauffin": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-03-03": {
@@ -11698,10 +11718,6 @@
       "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2022-03-25": {
@@ -12784,16 +12800,6 @@
         "score_sum": 0
       }
     },
-    "2024-07-03": {
-      "dip-jose-miguel-gauffin": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2025-03-29": {
       "dip-jose-miguel-gauffin": {
         "total": 1,
@@ -12888,10 +12894,6 @@
         "score_sum": 0
       },
       "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
       }
@@ -15336,10 +15338,6 @@
       "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-05-24": {
@@ -15974,10 +15972,6 @@
       "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2020-08-10": {
@@ -15988,10 +15982,6 @@
     },
     "2025-06-15": {
       "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
       }
@@ -19428,34 +19418,18 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 24
-    },
-    {
-      "term": "presupuesto",
-      "count": 15
+      "count": 23
     },
     {
       "term": "tribuno",
-      "count": 10
+      "count": 9
     },
     {
       "term": "gustavo",
       "count": 9
     },
     {
-      "term": "nación",
-      "count": 9
-    },
-    {
-      "term": "ashur",
-      "count": 8
-    },
-    {
-      "term": "patricio",
-      "count": 8
-    },
-    {
-      "term": "peñalba",
+      "term": "presupuesto",
       "count": 8
     },
     {
@@ -19463,28 +19437,44 @@
       "count": 8
     },
     {
-      "term": "voces",
-      "count": 8
-    },
-    {
-      "term": "pasa",
+      "term": "nación",
       "count": 7
     },
     {
-      "term": "pensiones",
-      "count": 6
+      "term": "voces",
+      "count": 7
     },
     {
       "term": "elintra",
       "count": 6
     },
     {
-      "term": "ante",
+      "term": "pensiones",
       "count": 6
     },
     {
-      "term": "diputado",
-      "count": 6
+      "term": "presidente",
+      "count": 4
+    },
+    {
+      "term": "pidió",
+      "count": 4
+    },
+    {
+      "term": "prórroga",
+      "count": 4
+    },
+    {
+      "term": "paso",
+      "count": 4
+    },
+    {
+      "term": "mónica",
+      "count": 3
+    },
+    {
+      "term": "juárez",
+      "count": 3
     }
   ],
   "comentions": [
@@ -19534,16 +19524,6 @@
       "count": 10
     },
     {
-      "a": "Alejandra Beatriz Navarro",
-      "b": "Manuel Oscar Pailler",
-      "count": 10
-    },
-    {
-      "a": "Alejandra Beatriz Navarro",
-      "b": "Dani Raúl Nolasco",
-      "count": 10
-    },
-    {
       "a": "Roberto Antonio Dib Ashur",
       "b": "Gustavo Sáenz",
       "count": 9
@@ -19586,6 +19566,16 @@
     {
       "a": "Gustavo Farquharson",
       "b": "Malvina Gareca",
+      "count": 9
+    },
+    {
+      "a": "Gonzalo Caro Dávalos",
+      "b": "Dani Raúl Nolasco",
+      "count": 9
+    },
+    {
+      "a": "Gonzalo Caro Dávalos",
+      "b": "Juan Cruz Curá",
       "count": 9
     }
   ]
