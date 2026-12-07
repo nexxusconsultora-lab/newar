@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:27:08+00:00",
+  "generated_at": "2026-12-07T15:15:35+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-1ae5405a7883",
@@ -18,7 +18,8 @@
       ],
       "contexto": "ón de la feria “Futuros Egresados”. El gobernador Gustavo Sáenz participó esta tarde de la segunda edición de la",
       "menciona_salta": false,
-      "first_seen": "2026-12-07T03:26:59+00:00"
+      "first_seen": "2026-12-07T03:26:59+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-3afcaa1ef29c",
@@ -33,7 +34,53 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-07T03:27:00+00:00"
+      "first_seen": "2026-12-07T03:27:00+00:00",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "gobsalta-prensa-d90c490ee3ab",
+      "titulo": "Nuevo operativo de ablación multiorgánica en el Hospital San Bernardo",
+      "url": "https://www.salta.gob.ar/prensa/noticias/nuevo-operativo-de-ablacion-multiorganica-en-el-hospital-san-bernardo-111481",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-07T15:15:22+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-3a4de106f99c",
+      "titulo": "Salud realizará jornadas de atención prenatal integral en Apolinario Saravia y Pichanal",
+      "url": "https://www.salta.gob.ar/prensa/noticias/salud-realizara-jornadas-de-atencion-prenatal-integral-en-apolinario-saravia-y-pichanal-111480",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-07T15:15:23+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-c89acad771ae",
+      "titulo": "Operativos de Protección Ciudadana Integral en Capital",
+      "url": "https://www.salta.gob.ar/prensa/noticias/operativos-de-proteccion-ciudadana-integral-en-capital-111479",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-07T15:15:25+00:00"
     },
     {
       "id": "gobsalta-prensa-66e4549dccad",
@@ -49,7 +96,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-06T13:27:51+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-2ab4a65f0c0c",
@@ -65,7 +112,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-06T13:27:52+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-c5b2d6c0a113",
@@ -83,7 +130,7 @@
       "contexto": "D para impulsar inversiones y crecimiento Roberto Dib Ashur participó de la mesa redonda con Ilan Goldfajn, r",
       "menciona_salta": false,
       "first_seen": "2026-12-06T13:27:54+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-34bf5390b30e",
@@ -102,7 +149,7 @@
       "contexto": "miento con el vecino fue un pedido del gobernador Gustavo Sáenz. “Con este programa los vecinos se acercan, hacen",
       "menciona_salta": false,
       "first_seen": "2026-12-06T21:50:30+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-61d5cccfa168",
@@ -120,7 +167,7 @@
       "contexto": "ento. En este contexto, el ministro de Seguridad, Nicolás Avellaneda mantuvo contacto permanente con las autoridades m",
       "menciona_salta": false,
       "first_seen": "2026-12-06T21:50:31+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-57f1f9ef52b3",
@@ -136,7 +183,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-06T21:50:33+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-24b6b53dc03f",
@@ -49277,54 +49324,6 @@
       "menciona_salta": false,
       "first_seen": "2026-10-15T22:15:26+00:00",
       "fecha_intentos": 3
-    },
-    {
-      "id": "bora-primera-a6fcb1ef418f",
-      "titulo": "Ver anexos",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348894/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:16+00:00"
-    },
-    {
-      "id": "bora-primera-b246b60b658b",
-      "titulo": "Ver anexos",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348895/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:20+00:00"
-    },
-    {
-      "id": "bora-primera-f7834ebfa5f4",
-      "titulo": "Ver anexos",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348896/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:21+00:00"
     }
   ]
 }
