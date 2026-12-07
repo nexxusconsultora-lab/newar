@@ -1,6 +1,40 @@
 {
-  "generated_at": "2026-12-06T21:50:40+00:00",
+  "generated_at": "2026-12-07T03:27:08+00:00",
   "items": [
+    {
+      "id": "gobsalta-prensa-1ae5405a7883",
+      "titulo": "Futuros Egresados: Sáenz destacó el esfuerzo y el talento de los jóvenes salteños que participaron en una nueva edición de la feria",
+      "url": "https://www.salta.gob.ar/prensa/noticias/futuros-egresados-saenz-destaco-el-esfuerzo-y-el-talento-de-los-jovenes-saltenios-que-participaron-en-una-nueva-edicion-de-la-feria-111478",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz",
+        "eje-ignacio-jarsun",
+        "eje-oriana-nevora"
+      ],
+      "contexto": "ón de la feria “Futuros Egresados”. El gobernador Gustavo Sáenz participó esta tarde de la segunda edición de la",
+      "menciona_salta": false,
+      "first_seen": "2026-12-07T03:26:59+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-3afcaa1ef29c",
+      "titulo": "Desarrollo Social coordina acciones de asistencia para familias afectadas por un incendio en Luracatao",
+      "url": "https://www.salta.gob.ar/prensa/noticias/desarrollo-social-coordina-acciones-de-asistencia-para-familias-afectadas-por-un-incendio-en-luracatao-111477",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-07T03:27:00+00:00"
+    },
     {
       "id": "gobsalta-prensa-66e4549dccad",
       "titulo": "Se realizaron Operativos de Protección Ciudadana en distintos barrios de Capital",
@@ -15,7 +49,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-06T13:27:51+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-2ab4a65f0c0c",
@@ -31,7 +65,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-06T13:27:52+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-c5b2d6c0a113",
@@ -49,7 +83,7 @@
       "contexto": "D para impulsar inversiones y crecimiento Roberto Dib Ashur participó de la mesa redonda con Ilan Goldfajn, r",
       "menciona_salta": false,
       "first_seen": "2026-12-06T13:27:54+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-34bf5390b30e",
@@ -67,7 +101,8 @@
       ],
       "contexto": "miento con el vecino fue un pedido del gobernador Gustavo Sáenz. “Con este programa los vecinos se acercan, hacen",
       "menciona_salta": false,
-      "first_seen": "2026-12-06T21:50:30+00:00"
+      "first_seen": "2026-12-06T21:50:30+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-61d5cccfa168",
@@ -84,7 +119,8 @@
       ],
       "contexto": "ento. En este contexto, el ministro de Seguridad, Nicolás Avellaneda mantuvo contacto permanente con las autoridades m",
       "menciona_salta": false,
-      "first_seen": "2026-12-06T21:50:31+00:00"
+      "first_seen": "2026-12-06T21:50:31+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-57f1f9ef52b3",
@@ -99,7 +135,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-06T21:50:33+00:00"
+      "first_seen": "2026-12-06T21:50:33+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-24b6b53dc03f",
@@ -49288,38 +49325,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-14T04:49:21+00:00"
-    },
-    {
-      "id": "bora-primera-14adcc81c560",
-      "titulo": "MINISTERIO DE SALUD Decreto 1162/2026 DECTO-2026-1162-APN-PTE - Designaciones.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348897/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:23+00:00"
-    },
-    {
-      "id": "bora-primera-5e09958c2014",
-      "titulo": "PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1173/2026 DECTO-2026-1173-APN-PTE - Recházase recurso.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348898/20261014",
-      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
-      "organismo": "Boletín Oficial de la República Argentina",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Decreto",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-14",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-14T04:49:25+00:00"
     }
   ]
 }
