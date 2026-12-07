@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-07T04:40:41.555143+00:00",
+  "generated_at": "2026-12-07T16:24:03.111001+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 753,
+      "total_mentions": 760,
       "sentiment_breakdown": {
-        "positivo": 52,
+        "positivo": 53,
         "negativo": 68,
-        "neutral": 633
+        "neutral": 639
       },
       "sentiment_by_day": {
+        "2026-12-04": {
+          "total": 17,
+          "score_sum": 2
+        },
+        "2026-12-05": {
+          "total": 8,
+          "score_sum": 2
+        },
+        "2026-12-07": {
+          "total": 3,
+          "score_sum": 0
+        },
         "2026-12-03": {
           "total": 21,
           "score_sum": -4
         },
-        "2026-12-04": {
-          "total": 14,
-          "score_sum": 0
-        },
-        "2026-12-07": {
-          "total": 1,
-          "score_sum": 0
-        },
         "2026-12-06": {
           "total": 6,
           "score_sum": 0
-        },
-        "2026-12-05": {
-          "total": 6,
-          "score_sum": 2
         },
         "2026-12-02": {
           "total": 8,
@@ -420,11 +420,11 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 103
+          "count": 109
         },
         {
           "term": "presupuesto",
-          "count": 94
+          "count": 95
         },
         {
           "term": "intransigente",
@@ -462,6 +462,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "90 minutos de libertad",
+          "source": "El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWVhcGRuNC1ZYnZPbml5ZjRnRWhlMVoza0h1SzlqU1FtUFZtQ0FQNWdGQnIteHV4QWF5cVRrWGpkeHMtLWlkVHM3NVVZUHFHTXhpTFFQNG5oSkk2MWYyS3dISXY4OWY3SHllRm5Sbno3Z3MwTWotRGVuN1BCNEh1b0RPSkt1TzRpTTBoUlNHMnNQTDFhTjBQbFVnb1pZbF8wMTFZb2hWS1dWMHJJX1VYRTI0dkxHX3ZQRk1fNy1n0gHDAUFVX3lxTE1FUl9kMTE4U2ZDaWJiUzZmbW5hdGh5Z096ak5BZklkeW9VOUZFSUVsVl92X0RUT0lhZWdYZ3RKdlhQRUJkWnlJaFFTdGVoQVM3empjY3dFbl9vSXlNRkJCMEtSOWh5eU5CRHBLME15YWd2Q0lDcVFwMGZQSUNtQ0JrdG1jT215TVI4OEY1dm0wOGdxaHJFWk9pdmRlRnBxVWVacFo1Z2NDcG1GY0FTREE1cHNCX0pYeXJOUEtmQU9zY2t4aw?oc=5",
+          "date": "Sat, 05 Dec 2026 13:21:00 GMT"
+        },
         {
           "quote": "Tenemos fe en que Cachi va a ganar",
           "source": "Informate Salta",
@@ -545,15 +551,58 @@
           "source": "Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNmdKV1draU85SGlQQng1NGp6V1BYSE14dDFrV0pKQ3VucklwYzVhUXNxYlJNV3lzZV9ZbnZtYUxraU5GU1RJNjRrWWR2ZEpIZzdYdEptSEFNVmJRZHREZUdUWnJMWW04V3hhcFJmSEpMQWdPS1B2OUxydWlsRkQ0NEFiU0hJLTFsQnlhNEQ1NUdQUUU4Vno4ZFd3dEdjdm05MGFVZEZFd2dMd2JYVVE5S3dEcWlNUnNEMDBfYkVQZm5SYkNTRmQ4YmFHbDBScFVYQWF0VlBJWFZ0NEplMGhERUxpN0fSAfMBQVVfeXFMTnh5YnpzdlpWclFGR2ZiY1lqMW9zWVlTcW1WVHpGWk05RXRfeElfUzZkSGNYQzZiZWk0NXBpNm41Wm1jM0EyOThHWEZpWWg3UGIzQUFIVENxTE9SZ0h1WEFHYmx2ZHdoRnNWREluM09mc1B0VWpSRmVSMmdoOURiQmdzeVBnbi1USU5KSUNhOGpwdmNHVkNuYVFpN1RkMTZ0Um1kRmhBRW12OUtBbFIwaV9UUHpYTWpGZENWd2tLdUNMV2ViWW9JdTlMcWFVR1poOUp1Ul9uR2dwemU3R2pteVQzeU5rczROQmU4MmVnbW1DeHpV?oc=5",
           "date": "Fri, 27 Nov 2026 14:15:00 GMT"
-        },
-        {
-          "quote": "Se están incorporando al presupuesto 2027, 90 millones de dólares para el ramal C15",
-          "source": "Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHlienN2WlZyUUZHZmJjWWoxb3NZWVNxbVZUekZaTTlFdF94SV9TNmRIY1hDNmJlaTQ1cGk2bjVabWMzQTI5OEdYRmlZaDdQYjNBQUhUQ3FMT1JnSHVYQUdibHZkd2hGc1ZESW4zT2ZzUHRValJGZVIyZ2g5RGJCZ3N5UGduLVRJTkpJQ2E4anB2Y0dWQ25hUWk3VGQxNnRSbWRGaEFFbXY5S0FsUjBpX1RQelhNakZkQ1Z3a0t1Q0xXZWJZb0l1OUxxYVVHWmg5SnVSX25HZ3B6ZTdHam15VDN5TmtzNE5CZTgyZWdtbUN4elXSAfMBQVVfeXFMTnh5YnpzdlpWclFGR2ZiY1lqMW9zWVlTcW1WVHpGWk05RXRfeElfUzZkSGNYQzZiZWk0NXBpNm41Wm1jM0EyOThHWEZpWWg3UGIzQUFIVENxTE9SZ0h1WEFHYmx2ZHdoRnNWREluM09mc1B0VWpSRmVSMmdoOURiQmdzeVBnbi1USU5KSUNhOGpwdmNHVkNuYVFpN1RkMTZ0Um1kRmhBRW12OUtBbFIwaV9UUHpYTWpGZENWd2tLdUNMV2ViWW9JdTlMcWFVR1poOUp1Ul9uR2dwemU3R2pteVQzeU5rczROQmU4MmVnbW1DeHpV?oc=5",
-          "date": "Fri, 27 Nov 2026 14:06:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "Mercosur: Brasil amenaza con negociar por su cuenta con Canadá - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3NtZ0MwWVktSEc1amFPbDktaXZ6TFU1dzh4aWt4cmFtN0dMQURJTUVrYmJSTHpLSDU0NHdBT3NfMXdZcy1ObHQ5cGx1blExdC1ET0lIVFJwZ0dBN0trajJHWGdGVHA2MGtKRy0wbGxZcGw1SjVDY0NvY0ZDMmp4QWU2ZkpWaDhCUjFDUEJpVzl1Yjk5cENCUTFUNXVQM2o0YlhuOXB4SGJvOUIwUVNSa3paYWPSAboBQVVfeXFMTlNJLUx5c05RNnhKYnh6czlscE1tUzZnREZTV0ptY3RYQ2lKOEFLOFdUVGlYS0Z2OTVVMVdmUlNyMGh3T2tFXzExNkxkc0NpR0NHVmdVX1k2LVVSbDBlZ1l4Wms5bFBvWXoxZkx2RUl2LUxIUGxrUGJMdk4xMmJ2MHE4N3FPcl9rMXRRc1JXaURld09DTGV3d0JnaExrV3c3T3lkSVFsbjgzRmJ3M242S1N0Y0plV2RvcWJB?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 04 Dec 2026 04:58:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Colapinto largará 13° la última carrera del año de la F 1 en el Gran Premio de Abu Dhabi - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNekxzQnU3VmlHelpHYXdJTHNkOVRGZGdicm9XNXhUZmV6d1NwV0lMSjlCdFZYUXdTSnJwYURKcHNWMzUxS0lhRjNBOUNwM2Yzc2tMOFY1UldOdlNwTGxtNjZJUVdLZEhEenBITmNyTjF0aEcxOWd4b2xKRG5zUUt6RHFmNTgyS2FPQ0lsc0RnMjNfS1V2V2diY3JEUEtDTGF5VERNX3NrYkRwaWltSUxYUU93Mm1SaFZXWU5yQ1FQTTV5aVp2bS1mdnk5dTBMLTE2SnZhTHJkRUEyZ25KOHlSZHlqQdIB6AFBVV95cUxNMTd4SWZ0WERQTlFYTWZNSDFqcVhfNThRWmM3R0MwZ1ljM0p1WjdFUU1PLVRDMG81TVNtRW5oRlRMcXo2aWNrdklfQ1VYZ2ZzVXlkRUd1U0M5VHBfeG5fQmtMTGVXTnRaVmlCbUU1TzZUUlZuZFB3LVhiWXBTZWxjYUhwWWtiSDV4Rk1oN1RDX3o2WjRDNFprc2xIZExVNVhseU9KMVctZUxyYzFfRjEzSDZKOTRMUElSemdlSGY1bnE3WFYxVlBpMEZmeWV6bFNDdWdSS3dfX3BhWjZlMmtqeUhKMEJISEdI?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 05 Dec 2026 13:07:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Internos de la cárcel de Metán tuvieron sus “90 minutos de libertad” - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWVhcGRuNC1ZYnZPbml5ZjRnRWhlMVoza0h1SzlqU1FtUFZtQ0FQNWdGQnIteHV4QWF5cVRrWGpkeHMtLWlkVHM3NVVZUHFHTXhpTFFQNG5oSkk2MWYyS3dISXY4OWY3SHllRm5Sbno3Z3MwTWotRGVuN1BCNEh1b0RPSkt1TzRpTTBoUlNHMnNQTDFhTjBQbFVnb1pZbF8wMTFZb2hWS1dWMHJJX1VYRTI0dkxHX3ZQRk1fNy1n0gHDAUFVX3lxTE1FUl9kMTE4U2ZDaWJiUzZmbW5hdGh5Z096ak5BZklkeW9VOUZFSUVsVl92X0RUT0lhZWdYZ3RKdlhQRUJkWnlJaFFTdGVoQVM3empjY3dFbl9vSXlNRkJCMEtSOWh5eU5CRHBLME15YWd2Q0lDcVFwMGZQSUNtQ0JrdG1jT215TVI4OEY1dm0wOGdxaHJFWk9pdmRlRnBxVWVacFo1Z2NDcG1GY0FTREE1cHNCX0pYeXJOUEtmQU9zY2t4aw?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 05 Dec 2026 13:21:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Los presidentes del Mercosur reafirmaron el respaldo a Argentina por Malvinas - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVng0aVYycUNTUTVOdkNYYXdrbHQ2cWI3RzRRWXNCVm1WMTdmQkNrWEZEV0YtWkpJU2p0Zlp2ekhtR1JIdnhJVzlwN1hLUVZLN3kydmxkLW5rNy1XLTRpdURyRXZzc2JmNDJmOXE2clNSS3AwZ0dSODhLckZxZGZkOFVSeGJBV29lUDRUSWl2aEhFRVF4U09RbWxGNi03eE45R3FGNVRVTkR3czlfLVJ6dnB3LXdKTHRwTGdPeDZvRmViREt0QnlZT3pBODJ6ZkQ5QXgyUmIxajVJb0lwWnFUbDBMQQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 04 Dec 2026 22:56:00 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Fondos de Nación - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94MmtyX1RFRkRDU1RuLUh4alBGcEdWMlZmSkZ2M2VnY0tBcWhQOWw0SE82dEpsVUZBcXJmUW5wX3hBUHVKajhKOTNJQ2hjMjdMc2pFU2VYRS1iZTg?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 04 Dec 2026 05:06:05 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Vialidad concentra casi la mitad del presupuesto de obras 2027 - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0dxYk1nSU5WSEtPWHlveWxxVDhSXzFKcDJybElnTGhDRVVZNFZaS01ub1VycF9lOUx2RlZYSjBVYnRpSlBJUmMwMVZjSDY5aXd4eXA5Ty1WT3JsLWV2NWQ3dDNxSmo5bjJZaS0xdmRmNzNJa1VnU2JxVlRwbW9yc0N2Sk5XUDA4UDlLbS1ZY1RGOTRoLTIzbG1RQlZxUk56YWRtSS1xWEZaREdrYkJudXBR0gG3AUFVX3lxTE54S2hZYjV5NUFNc0RXX0ktQ2lCS0NIeXpzUE1UNkExdVNhUTJPY1RzX2M0bW5tOG91SjVxNlJhYTZVcmFOUGctN1haY1NpSzlzSVZZck1wdmxhYUNIUjVGYWpBQWx4NFh5bGlScFVvNmRBaUUwbi1Va3BrNkwteVpINTN6eVVwQ3hId0dsdXFVU0FwbjNTQThDVWRpQTZDeGxqYU11Rm9mWWIxWnJnLUNfQ0kzclRIVQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 07 Dec 2026 04:12:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Este miércoles el Concejo Deliberante analizará el Presupuesto 2027 - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc01GNU8yUm9RWmY3TEZkTFp0UXJGTkFoZUtQUXIxQmxiQm02bVJkWi1UR0pxcEVNMTR1OHREalBLVlJxdTJPWHd4bTVPWXZFbmRsbUlNNzlzSUFGaTk2XzJ2NTB4anZBdk95U1RDTUVveWVaMFhPLXR5cUhVT3FyMVhZLXZsakJIdTB6eFYxTGfSAZABQVVfeXFMTXNNRjVPMlJvUVpmN0xGZExadFFyRk5BaGVLUFFyMUJsYkJtNm1SZFotVEdKcXBFTTE0dTh0RGpQS1ZScXUyT1h3eG01T1l2RW5kbG1JTTc5c0lBRmk5Nl8ydjUweGp2QXZPeVNUQ01Fb3llWjBYTy10eXFIVU9xcjFYWS12bGpCSHUwenhWMUxn?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Mon, 07 Dec 2026 12:16:20 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Best Tourism Villages 2026: “Tenemos fe en que Cachi va a ganar” - Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDNNMzBDX1B6eG14UXFLV3pQOGF2QlJHZ09zYUhLT0xIQ2swUEdQNzN6NWFVZWMxd0NkbG1tRnZUbUcyVkZLUjJfV1hsa3FvRTlQRkkwa3ZoSVdTMEdzVGxicDBRVm1ucTVTalJpTml4Ym9seERBeDdxZ0RxUVRrLUVPQ1pLUndaN0pGTXpyeHhYV0djV1RSNzZKajdMV3pvSmJBYl9ZZFJOdWdaV2F5eFVsZ2RMUnNZM09WODZMUEVnYnVydlNWS193SXXSAdsBQVVfeXFMTUFIdEhHaXlzcXdFSFVPd1lmM08zM2FHWkJIdzMySEhVaTM5WDJEeGVEWWN0U2RYVkpGXzhjaGhGXzg3aDE1X0F0SFFzOE43WTk0X1B0VFFVMWJhcG5WZno2YmxNNmpsVHB5MnZoTDJhY2tGN05HMm55bmtJWlE1OWMwUTd5TGJNTzlzUVQyLWlOU2lUV2JGSFo5ajJBb0ZFc01jMnp2UFl2RUJkN3JtZk1uZVpTbUJZTXRER3FPYm9YXzMyeXoteEMyZ3JkTHBIY2E3amdHVzJaSUJN?oc=5",
@@ -714,55 +763,6 @@
           "source": "El Tribuno",
           "date": "Thu, 03 Dec 2026 18:56:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "La tormenta puso a prueba las obras preventivas y las fallas - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlEyaDhacUczUmxsLWNXWDdibjR2clVKMERlM3V1OFh5YUYzYVdMaFYwTFk4b0xKeHhTVmxxLVlCZzhmelcwd0NKTm9jaTZVRG5wWnh3b0JyandVbDZKdDEyWnQzU3RqRXEwSjBDelV2eTF0Mm5rQUJZTDFzNkZNM3N4SzU2NkJlX0E1bDFBSy1CaDNIVEVhZHd4ZnJGQkQxU1hubmZrRGU1NG12NGRvUGNxUdIBuAFBVV95cUxORlAtNk82VndfSWQ2aEU4LTJKNzc2RUE0YndNRWljUHlSWlAyV1MydVlSQXYtR05zcFZ4RURDZkg5TFVrOTdCUUhmQjZwSkxDTFJSQ3hVS1lwWTA2dmF2eV9sR3BIQWdlUnpDcFpFVmlDWVVYNUs4cmVXekFDUklUV2t3OEN6ZkZqU1FrNjgzbDBmYXNuR3FJQmxUZmdiTkV3S3AzODQwWGR6Q2tSUW0xQ3ZnMVBYSlF1?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 03 Dec 2026 03:25:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Amplían el Centro de Tratamiento para personas declaradas inimputables en Salta - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHlfeWc2MkhPTDNnZ0Y5MUhvaGszdEVOMnBLNEhnd2tVNXBidEZxNUwyREhjNDFWdHVzN3htOVV5SVBoeWJQejEtVDhib2pyV25wLURTd2N5ZnpQWHlidUdzWEJnSnFjb2lhYko1XzV6SDFERXVtMWZ3M29CM0hyOWNhTEZaTmpHeXFjcmZIZS1OZk16N1NQTndrVTVsZWctZ0ZmUjRNU21Ic2xIUkHSAbMBQVVfeXFMTlRfRmxxWWNzZzNyUXBpTXhZeXpmbVhvS3k5U3pFWkhqLUVwN2lTdHJDWVV1YnRQNmJfQVlrYWhlVUxBU2F0OWJSS1pvWUxubENTeUYzQ3NwYzMxVkYwaUNkMlpqc0dYS3RYVXFFYk9LeHRtUGN5aS1Db04zbXZxLS1adUtGcElWNEc0UzQzXy03OXpjT0xZSDdLUzJVZlZ5TUtmTnRjVW5VZl9JTGhpWXN1TjQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 04 Dec 2026 14:17:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Paro en Banco Santander por despidos y el cierre de 50 sucursales - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmNmWlZSV1pCVVlBTm5McmxFQ3FzMUV2ME1GM3JZN3R5ejJqNlN6b0QweFJxUDQ3QWRJOEZKV2pvYmxNc0JCOG5fWEcwSVpxOWxWckdGN3hNaG5SRW44d05RWk9HUUtHdFJwR2xqRUcyVjhueUt2a0xCTThUUlpSbnBFcU9Bb0hCaGpKNWc1bWw4d18xRmhEUFJBM2RvOHU1aTNaNm0zU1JWSGpvczhJYTJwQkNURFnSAbwBQVVfeXFMTm1GSXh0QjlSZmVvRlpmQ3lpWHBVQ2N0cGRtWUp4UmRqSUJkTjB3SV9ZbWRvR1oxMGVmX0ktTDVrcGpZbjZOUHNQZ2RTdWMzZWdhTUtHanJQWjFjaTJLc0VUSFRJOXVaVmFVdEtDRnRqUUx1V3F3RmR0SmU3c1hwQWRBM21rd1pjaExQS1FoWVl6MVkyR1dnakVxdG9LdnRDRWVEa1BqZjNnNlB4Z1N3SVJPMnNLUHUwTWUzVVE?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 02 Dec 2026 10:02:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "VIDEO.El Tribuno recorrió parte de la ciudad tras la tormenta: árboles caídos, daños y testimonios de los veci - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWtHN2tvY2pTdmFnYm9FSmpsSGh1UHhFSzM5bkVncS1iR3NTTUNEaGhhSENMLXNUdWRMZW5ZTDd5OWcxSFh1c283VGVKbEhGNWVZUlkyZ2lLZmdhMWc4cjNacm4yOUNYak5zdjZmMUFFV0pvSEZ4X1VScnRzYUtqQjBoTnJTZks0dTQ2ellTN1JMMEVUN1E2OExrV053MVlPWHhJX2tZRDBpTE1LTnI4Mm9iOEZjUGdmeG43ajFOakt2akZoV0JEZXZXOFdzWGxpR2dhZWh4Vzd4Z9IB3wFBVV95cUxNUmJBRVJnRk1MRDR0VEF5cVFrbzF5YkVJSGc0Ul95UDk4SF9uekk0Q3hxLUpPXzRfTTEwY3lieUc0UmZpcG9yZ1pBYXRLd3dWZ2k3WnRkTlotcEpZUi01Wm50R3V5NGcyRnRObC0zVjhoS19GcjE5MmlrbG9ab2xKcTAtREVpdnF4MmI2bWJnVTBkZkE3eDFjY00zeG9fdHREQV9IbmVuaVVDenR2WDFDTWtzc0c5UFFHR3o3WUp0ZlJQNHdjdzh5VTlfbkVzX2JlaFhMVDE3SUJ2MGNnU3Jj?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 02 Dec 2026 15:54:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Juan Carlos Giordano criticó los acuerdos para aprobar el Presupuesto 2027 y suspender las PASO - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWI4aVZxQVlJQm5Lc0xUdE14YlVmUlM5SnhIREktZ1pBcEF1MTEzbUNLemRjNVhrVkV4WFA5MXEyX3ZqRDVtZkpnb3Z4MlRhRkFOUTBBMm5tSWUwbGNQTlE2STJJb1ByZTdVdmFGNXZ0ZW9LNmFDMWVkNW1IX1Z1Z0pleW9LVUZ0T3dSR0FET3BuelBqeUlOUnVuOFdoOHM5UlFNdEFiSEhVWFcxQ2I2UlU5OTc5X0ZL?oc=5",
-          "source": "El Intransigente",
-          "date": "Wed, 02 Dec 2026 22:44:54 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Entre elogios y cuestionamientos: Qué dijeron los diputados sobre el Presupuesto 2027 - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN1hweDM5bHpBRXlSemF2TmJmTEpKOWJRaHg3djZkeDI0bVNyb0FGRDUyZFhqVS1CWGlSQTdfMjE4OHNMZnM5U0lHbG1rZjBhUUVVQXYwRWRHaUZFU2RPaUFIT2xLbzB6Z1dDMW9vYTRvY1BYSG5NajAta1FWUFRoeTVDa09USU9NVmhmYms1b0k3QXhlZjdQQTVJaFRaZUFvU05Cak9lZkFIZlNpNEJSWnJwSGdOUjQzOTdaQmQ5VG5tR01oRlVMdXpqMDdaYVdJbmt2MEFIQ2FlOWVhT3pxSFlrV2PSAfMBQVVfeXFMTXdHeHdBU0UxaHY1NktiQWtiV0x5cUVvVTFISkdWRHBuTkJpMmJjTDBmWktOa184bXJXZzNSUS1FM05ReVIyMnlyNEVqYkx4UHROY0dheHVqT0lTdy1yQVlTYTdoc1lwNTQtZUZSZWRHYXdwSUt0UHd2TTFnaVg5Q1duQWRueGF4blBZMm9RMjg4NEcxOWxabmdIWFZSMHYyakdYUHNKcDBIR0xiYm9ELXhnbWVTeEtsWFRkaTZIRTdNOHl4VThZNnBCMmsyUElDc0xuc3g1MUR4eklJNzhqczBqOEtKd3lsTVdTX1hlREsyd2pJ?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 03 Dec 2026 15:00:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "La UNSa aprobó un presupuesto de casi $100.000 millones: Cuánto irá a salarios, becas y funcionamiento - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNQ3Vsb1NxdTk5dDlnM29POHpwb2c0SHo4bjNYMXNBRjZ2WV9adXJNRXZyd0R5NENNcVgxUlktdmp3T21SeWdxbnl4YVc1Rms1bzU0S1BZSTRxUUY3a2RzaHJxOU9PdXRjQ3AwMk5QZU9HLWs1dGtNZ2Qxa0lFVWg3T0N2RXZHeDd1LTl4U0x5SFBzMUtnTFA2NnRPX0g0ZnVPZUJzT1g5ZFhZNDFwczRoT2FWZEJDN0NoZEhZcmZBc0hpUk1qaU5iWU13U2NzUjF3RW1aVHBRRUlfR0Y1R3ItbFlhcmpWX042TTNEdU8xN2dtZ1hLV3FGS0dyQlhsT2JXVm1v0gGSAkFVX3lxTE9PM0g4VHhNUkxiYUc5OXk0RzZib1A2TWRmcUlJOXd1UDlEa2VlS21yMGliNEotakZGNFI3NDJzdDJtU0FuaU8wNGszVXhwQ2xUMzJzZjRfcnpIeGczLXAwZDhZYlZ0N09lNGZqaHE5cWF4ZFVZSVlGamtFZzdiSEpmNlpmbDVnYmVWd1VhOUtUeDN2cmRlUC1Oa05UY2FfZUpqTU1oaUR1cEZPVlNSemlHQXVVRGtuYWhIM25lOGZfeGtuVVlBRndtS2lvNXlEX0JvYjd4R3ZodzUzU0JEMk9MY2t2dHlxeGJ1blNDUzhjSG5wcmpiUkdMMExDN05TUlE5YXJLeUJ5am5DbmNHVWlIWUE?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 01 Dec 2026 15:00:00 GMT",
-          "sentiment_label": "positivo"
         }
       ]
     },
