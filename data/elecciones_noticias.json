@@ -1,6 +1,22 @@
 {
  "noticias": [
   {
+   "id": "790a6dd06de0b7a4",
+   "titulo": "Peronismo. La inédita tarea de definir a un candidato presidencial - La Voz del Interior",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa081bWxWOVZYU3JkMFhjcEdNVGRlRy15c3hJa2NiT2NCY2pwZGlFRE1ySzBYdlNoNDZ3QkF3SWtpTW91SlhXTHZjSHVrX1ltLTdwOUJ4ZjhDS2tyMWdtX01CeEo2MXBvbW5KRmF4Y01IMmVBUmNReWdPS1VsRTBDRVhMSk5XWUhHc25LdzV1X0EycmdQdFVTM2JvUEk?oc=5",
+   "fuente": "La Voz del Interior",
+   "fecha": "2026-12-06T20:15:15Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "1f78283b3a122910",
+   "titulo": "Waldo Wolff: \"El límite es que el candidato a jefe de Gobierno sea Jorge Macri\"",
+   "url": "https://www.gentedesalta.com/politica/waldo-wolff-el-limite-candidato-jefe-gobierno-sea-jorge-macri-n14713",
+   "fuente": "Gente de Salta",
+   "fecha": "2026-12-06T17:07:00Z",
+   "nivel": "argentina"
+  },
+  {
    "id": "060b3b75252c7193",
    "titulo": "Sintonía fina rumbo a 2027: el pacto silencioso que empieza a tomar forma entre Milei y Macri",
    "url": "https://informatesalta.com.ar/politica/sintonia-fina-rumbo-a-2027--el-pacto-silencioso-que-empieza-a-tomar-forma-entre-milei-y-macri_a6b15739521b373160b71b2bd",
@@ -9,43 +25,99 @@
    "nivel": "argentina"
   },
   {
-   "id": "10c4ae99c80a534f",
-   "titulo": "Guillermo Michel volvió a pedir una interna abierta para elegir el candidato del peronismo y resaltó la figura de Sergio Massa - Infobae",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObEtLNHQ1djdWaGJySXNPSG5RRFRRaEVfYlh2RHk2QW9wMEdPWUdfMmhsajdQVjdOcll6QlplVWFWVDdfWDlVNGozMVd1UEd6U3hPenc3dW9ZY2s1by0xcDg1YXNjT2M3a2Z5b3JhLVhVMzBlbjFpeF9pTU81U3V1MGZwdnJhQmFka1c2WEw2WkJ0VUo5RGlQcVlrNkt5QkFGUmhsT2NFdHE5OTNadHhqTTZHR1ZmSE5nY21maTlLM25LbGxxOGMySjV5cGJycWNtOXF4dnFmeVUwcDkxZ09ocEdGQXZGdW44UHp5LXBSazRPX09wNkFnNTRzV2VSaDRl0gGbAkFVX3lxTE02dmdoYUNvRUxtQjJFZ3lVaHYzcndBakp0QlVwSER6WWdEUGxNNWQyNW03NW5lT1oyTGZsNGdhMzVtNWE0dmx3U0YyOVlBWnlNMU80R2RyV0U0bW9wVEJkQ3E3VjU5eS02Q2tqUnpsT3NrV1dCcDJEVGV2bGJZU3hLVm5HUlhqQkRVeG9aSHg1SFNlVWRWRzBBNGVkTXJBQUVFajd1Z3ROWk5wRzhraUY4eEVfQkd6OURrZzhmcnRXcDJwRlRjeEhMRTY2ZHI0MmxLNDVSNXg2ZU9RcmVJVzNubkUwYTZlQVFqNjFZSExJazNQalhjbEVTSWE3VWVveHJfNllDVEdJR044NmlMMjZzNzhMNEhXZXFMQUk?oc=5",
+   "id": "37c44ba1891950e3",
+   "titulo": "Desde el PRO marcan la cancha ante una posible alianza con LLA en la Ciudad de Buenos Aires: “El candidato nuestro es Jorge Macri” - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQd05FT2lxYmVnYVBoTHpIYUlFXzZKVWY4eFl5TnQ1WjZ6TVZOSmF2bWxsUzlIT1hLX2huZU5aNFprenBqelJpR1g5SWtFSlpCdDczS0RPRy03ek1OcDBsQjV2MjlubW1MWEF1SWdQNG5mTjIzWlJ6bTFoU2ZDb0F0bVY1Vkhwb3pJbEhQNG9ZZW12OVhGR1BId1hReWI1bW9QX3g5cThTWEkzRnlndzY0ZGJTeWw4djBNMVMtRlFqSnY3THFVUENIY3RZbm42eER4UW9mM2JzT2FWcG16WndnQmtvS19fbmdGSzJ3SER6NGdHcUtUV1ltenRzUFdUYlFNNWfSAZwCQVVfeXFMTmtRZUFzVGlLNlRVZ0h4Qkg2UmJvb1NwZFFJcE1heVpXOEhDemlYUFI3MTJpUHFxa0RYRjFCWjF6VnNHUFVpVFhnU090ZUxqSXRZcTVVWDJEWDUxbEE3aTZDakFWUUYzSGVwbkpwTTVvSkZ5S0pXZmxvWnB4UjQwV1k0SjNhLTFJNmJhSy1TbVhrTERjRGpRWVlyUndvZVBZRmhQN0U0TkZQNU1kQjBzWWRmcHlhM2tzd0xKa1RuY3NIWEZKNm9BcTZxeGU3aUhKRm1WQlE0S1VYaG1sR3V5RURWX0ZhQVE4dVR4RDcxeWxHdURWY0hMODRzY1kwSGNlT1doY0V1WjhkZzhsbi1vUmwtaEhxYWxpRVJla2k?oc=5",
    "fuente": "Infobae",
-   "fecha": "2026-12-06T14:20:00Z",
+   "fecha": "2026-12-06T14:23:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "99f208146e2e7c74",
-   "titulo": "Las PASO, salvadoras del peronismo - Letra P",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQTRlWmhwZVRmenlmVnFCTG1OUTczbkVjblNjdl9DY2VJTU1iVE0tVTRHY1FLWnJzUjJ0WGFCb1VwV21pTWVEcGx6SWFkekdTUndPLTV4UlZFdkNOZU9XY0N3UFpFSGo5SmFqYm1mWVFhT3pWbEE5bDh5MG9tS3BUakVoNNIBiAFBVV95cUxOWGpCM3RDMXNMb2NZTjFjczdJM0FXZXhEd2Z2QUF1bEdHck1Zdm02N0J2Y0VpLXMyUDRNWHN5WUw3YTBPUVFPaFdOSFhqVEpvVV9QeU1IMEx4Yjlod0ZvU29BWGZaNC1hYlpta1dQN0VuTGY2VFpBZWowNTVZWDBQTFVaNjRBQlRY?oc=5",
+   "id": "24a5a2d42b4eddaa",
+   "titulo": "Milei habló de su reelección en 2027 durante el congreso de La Libertad Avanza en Rosario - Que Pasa Salta",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVW1adkdTN1VwRmJ2MGRtNGNxMWVyOTB2LVV1aTBLTzEzUGVZVzRNcjdyRno2cjVucjh0VFFfeEE1aktWQVlhcGRDYlNqcThtWEJxUzdzX1V2WjA3QkphQUZvOVAwTXd2V012Ykk4SzlnVThVdy04MjZ4dmZLRmtkYWdNLURLVTRUcmJrWThKYk5lWWotYVdTNEFQd3pXcWZMWUczc0hDSkLSAagBQVVfeXFMUFVtWnZHUzdVcEZidjBkbTRjcTFlcjkwdi1VdWkwS08xM1BlWVc0TXI3ckZ6NnI1bnI4dFRRX3hBNWpLVkFZYXBkQ2JTanE4bVhCcVM3c19VdlowN0JKYUFGbzlQME13dldNdmJJOEs5Z1U4VXctODI2eHZmS0ZrZGFnTS1ES1U0VHJia1k4SmJOZVlqLWFXUzRBUHd6V3FmTFlHM3NIQ0pC?oc=5",
+   "fuente": "Que Pasa Salta",
+   "fecha": "2026-12-06T13:54:46Z",
+   "nivel": "salta"
+  },
+  {
+   "id": "212f43bbcad15093",
+   "titulo": "Milei anticipó que le ganará al \"partido del Estado\" en primera vuelta en 2027 - BAE Negocios",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0JoSENvd1NKZEtLQWgzNWNyNXNzWFJYajFKZDAxcmFSNHFlUWV6VkxsY0Vtc2Z6M2ZGUTVmRVAtcF92V1hZalpWbXVvRHNaTnR3aUxGdGtQYXJ2S2pNZmltMGhudTNwSnB6RzJac1dhYkx4VHA3TlN5VmkwSHJDdlBySlpWWl83cEJLbzhpUzlza2hTLW1nblBQT2IzOGJNajFsaUhtbThJMGIwMXJyatIBqgFBVV95cUxOV2x6ZlB4UzF3WTdtalI1bHliRkw1OXhDcGpTb2UzQ1FVdjg1cGFPSk5ncXBOMm90akNYYjU5ajRUR2FMZDZGR2ZiOU50TWdiSGZ2anQyTFZ1ME9tUTNxaTM4TEhWMUNPRDZiVHVDMTF1ZDhPWnpHMHpyLVNSWlhQYmpOU0pyY29zd2Y0Znh6RkMxNGF2ZERIUkFpLTB1Q0djc1pOLU4xR2RYUQ?oc=5",
+   "fuente": "BAE Negocios",
+   "fecha": "2026-12-06T05:30:24Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "40f91b615907c71a",
+   "titulo": "Juicio Los Sauces-Hotesur: las indagatorias a Cristina y Máximo Kirchner serán en 2027 - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY2NJRlI1enNMSUZpUE90cEdURWpqSXMxRXEtWklkWVdmTzJYbzdhazBRUUpXSVl3cG1wd21XRDlJYWlCSnlTaW1KZTBzV2ZTWF92ckI4MU1teXpOUmJJaUtlUnlQYVFNU3dDeFl0QjVrYmRkYlNVV0ZFSVphTnNSYU5RT3RhTHpyNkp2dFBZekFSY2lNdmthRkEzUXBhNWZoQThyX3JYSzhJeWZ3b0hrOU1QTlRJTzJUNWlfMlA4YkJsQXR4cGU3NlFNa1DSAecBQVVfeXFMTl9BZDgxTmVpTjgwUkhtYl80OVRUMVhIYmEtaTdYdnFCa2Rqd1NCdnNKT09UZHdKT0lHT0F5R1BTMkxjbEoyMUh1UWx2c1BaYWNWY0t6OTcydmx1T0xSY282THRucTFVNzlYRXdUMlVRVlZyOFhLcjU5Tk5ET2VlSXNhZVhPb21ONVVwcThVa0tLU1A5dnhyLVI4Wlg0MWNUUFhBNGNmdFRhUXdMb19XWDZES1p6OVV5bHEtM1FqckNXNWhhR0xNLVBwQnpwR29qc2d6c3k3cWVNTHVFTHhLTVlaUW5wVjhr?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-06T03:58:00Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "86868e503da2fd3c",
+   "titulo": "Por qué Gustavo Sáenz pisa su candidatura - Letra P",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGs0cjd2NmludVJiWnp2bXpBZjB0M1o1cFAzRVBtU2VqRGdqNXNuakhqOFFUNE1JVlBINzFLeU90MVNZT09MSVZyMnFmVFNHTFkzYUt4aF9zNnZrc2pZWXlNU05nV3RzNHlwZm5adUg5NXRtTk1pZjh3dUJQSkgwbjYtMnlFRVpLSFJYbEpNNzUyek3SAZMBQVVfeXFMUHBrNHI3djZpbnVSYlp6dm16QWYwdDNaNXBQM0VQbVNlakRnajVzbmpIajhRVDRNSVZQSDcxS3lPdDFTWU9PTElWcjJxZlRTR0xZM2FLeGhfczZ2a3NqWVl5TVNOZ1d0czR5cGZuWnVIOTV0bU5NaWY4d3VCUEpIMG42LTJ5RUVaS0hSWGxKTTc1MnpN?oc=5",
    "fuente": "Letra P",
-   "fecha": "2026-12-06T13:43:00Z",
+   "fecha": "2026-12-06T03:00:00Z",
+   "nivel": "salta"
+  },
+  {
+   "id": "98fe00cbfb6de60c",
+   "titulo": "Milei encabezó un acto multitudinario en Rosario y lanzó su carrera hacia la reelección: “No podemos volver atrás” - Infocielo",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcFIwWGlBaGt5TjREMFY2cG5WV3ZZMV9ndWNHbHdYY21zSkoxUllzMlJQcWtyRHgzVVYxTWtFRVllckNrbkllbEFVbkV0QmRYdUFmeEM5ajIyUUNrSGZHUDBjcDdwczBJRVdDVkdENGh5SFQ0eUtuRDZTZ09RX1hqZHNnR2paV0l6YlZVeGRUM2JjM3M2a1NuTzRIaWJIZ254MDZ0azJPQ2dxbS1HMGx3clM1cXROb193TTJ2T3U3VWo1VFNRak4zYmxaT1RCNGpzOW5IbmVpOWtzNlh1Vkdv?oc=5",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-06T00:52:39Z",
    "nivel": "argentina"
   },
   {
-   "id": "97191950f4a97d65",
-   "titulo": "A la medida de Rolando Figueroa: al igual que el MPN, el PJ no presentará candidato a gobernador - Letra P",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUUxYVWNNb2dRZTdVWFpVQjRaejJZMU9hUWR1WTJsTUxLLWRhVjk1LXpLYjZmbUVlbUFuWGRfcl9oQ19QeGJnVmx5WUtMcHh6eUlBNmpDT09CSHZNa09wOXd2bVc0WllOa3dLcUZIWEhuZmNTRThrZExxNW5mbHVPLXhUWlk0OVdZZVlCLWtGV0x6LUowYVNXcFpfSjBEM3g4MnpVMUp5ME1oQlc3dy15OXdwRnJFbVhPZjk4T9IBwgFBVV95cUxNYWYtcFpRbTllYnpMWlNBeGJxOFdlbEJuZmxEc2dKa0RWYkxoSkkzNzFrTEtsUi1SdV9KdDNmeXVQX25yS2h4ckk4MUNVbTJHZnVIUk5pdWlYeWxrVkdNWDFpckx6SlpwZmR0VG5qaGc1VFJ6WExIZnZWQjZ4Nko5VHRWWFlqTUI0MlRid091MmFDdDJJb2hYNlpCVVo4MFZNV1lnbWVRZ1BDR19lQUJfZjhXRGFFNnlOVGRfamxHVm8xdw?oc=5",
-   "fuente": "Letra P",
-   "fecha": "2026-12-06T01:51:00Z",
+   "id": "90035894fe963cb3",
+   "titulo": "Kicillof espera la definición de las PASO y Massa arma una nueva foto transversal - Tiempo Argentino",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQzI5S09keksxRERUWkI1bmpGbE1laHY0eUd5MmdPcHpMV3kycnVZTWpNNU9RN0YxZlljaVh0SVc1NC1INEFtRlQwdmxBWW1QaDdBQUNpWU1JMXBZeDBwX0Nsd0d4RlRWR0NUa0x2WS1lYzJxOTFCQVRHdkFOT1VLRDRScHF6V2MzQlEyR3llZUZSc0ZtUDJNQ0ctTWh6M05WdU5UeHo0R2x6aWc2c0F1YVNfeFhLeWRELW5ZUXl30gHDAUFVX3lxTE1JYzdib25zWHJUb0U1YUtyVjFLMUZEWnBxY3J1dUVoUUpoYkhWeUVrR3NQeFlmZmNObldfdkVqNldqM3FjNUd4UERnQ3RBS2ZLYV96NEZ4eHd0cnpNMlFiaTVwZ2ZDc1hueldZNGZQZl9raXNUaVdRVjFvS2V4NHBqRm5YVGw0UjZaY1NmYjdsMksydUdWSjYtaVEzUnptdlF4RmpoS2JvdHlqRXR4RUlBUFhjZDZkLXdRYVdRcG9kYVRPcw?oc=5",
+   "fuente": "Tiempo Argentino",
+   "fecha": "2026-12-06T00:45:15Z",
    "nivel": "argentina"
   },
   {
-   "id": "ede6824fa5dec16a",
-   "titulo": "“Saquen al pingüino del cajón”: Milei cargó contra el kirchnerismo, prometió ganar en primera vuelta en 2027 y seguir hasta 2031 - El Tribuno",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZk81SHdHS1h3YkZtYkdQMTFGZEVkcS1xNTRoSjZaN0tqaWNRUVVSWWpRMmxPSk1KaHdPVXVQNDNwZ2Nxdk5TekhBX0VITnRObnBGamZEbDdyS0JBOXdTYkpKVHRMeDM0Y1R0c05iU081VHZZRnBoX1ZMa0FqOTdrVms5U05DOGN1VFlJVnVyUjFVZjhHZjlWSHVULXVLdE9EQk9XVDVrZXZ6b2JKSlhWLVFjLVRfdFhzZ3c0dE5idDB2REdncGhOU2YwcHVQa0JZT3VOUE1TWEF5cFFkRjBsbUh6WlprR056ekptVHA0NW1FdFVaajluWVJ1UjdhenZWcjVCZXV0NXFUTHM?oc=5",
-   "fuente": "El Tribuno",
-   "fecha": "2026-12-06T01:24:00Z",
+   "id": "4b878206ec5b4bae",
+   "titulo": "Elecciones 2027: el plan de Axel Kicillof para subir los salarios si llega a la presidencia el año que viene - El Destape",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbUV6UmtkZmtyV0U3LU5VaVpFVl9YU2dMcnpwckotb0hCcTdNNW13cEt4STFGU2RTR3dXbjUtRU5yMmp3Rk1RVDJrTGpPX1dESkRrdzRzU1lzYWxKaldLZmpRTGVTV2UzX1NCazFrNk5CdzNpMXRIdFl4bHd6N0NjeldvN1V5OGJoYnVBTjBhVHljRThPZTRqMXdDTG03QkY4azFFNjV4OU9LVEYxNjBqcURwUi14UzU1QVgxcXhsSWZrLUJ3bGJMZWh5STdNd9IB4gFBVV95cUxPcE1aczF4Rm5COFh1c3dtY3FhNHlmZ3MxQTdaOGF5X0o5d0ZwemF2V3VLbjRPR3F4eEdVWTBFc05NaXJYQ29FNjlRdmpmMXkzRXVDamJld0NRdUo5b1dhZDB6VzNwRUU3Nko5d3FtaUxtQzVVVWQyaHJNMDZDZVRnUkNOUV9TY3hRMExIQnpySnBJNzduTFVoeTRiMnZJemFLcDRWWHZMa1J5TXVJNWR5c1kzcXhtTUljQjlJNEE0Y3pPRlFTcHB2ZDFqT0RyeEZ0RjRLX3N3dV9BdWdWczN6SnZ3?oc=5",
+   "fuente": "El Destape",
+   "fecha": "2026-12-05T21:40:44Z",
    "nivel": "argentina"
   },
   {
-   "id": "bb0191abfe86d639",
-   "titulo": "Milei calentó la campaña ante miles de jóvenes con una fuerte apuesta por la reelección: “Vamos a ganar en primera vuelta” - El Cronista",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTHNsaFJ3dkRPX1ExQUVhQXhWTFJSLXItYzhXZy1GY1VVWmRzRlBGa1hEbWtvR3NnYUlEMWJ2UEJxVXpTOGhMWDd5SEMxUVA3VE9tRWtjUi14azhjS0NfZGJ2MU5TM25BUnYxY1NrN2ZqNjY3Yk52b1otSHE4ek9OZHMzbG5Da2ZSWk04aFBma1RLNDAzbEJ0ckk2MVo0bnNOTzdZaEtEdGlmd1JLb1RnSmRTcTZ4MENiVzJhdDczZWJycU5KeFA3N2NCMm1ha3NxM0syZFpKNWotdDBzcFhScjJyak5OQVE20gGDAkFVX3lxTFBsWkZYQk9UOWhRUWlWOVdrUmEydUJhZHlUOEQ1clNWWm8yRTZrcEpWN2xKampJcTNRcUp5cy1aZzNySUF6VFFWWm5jWGJiNlhUWmhjUlE0T3FWNmNXdjNxRnJ2dkRkM3hrNnAxTnpWb0NKdkE2QWg1eDVRY3VZQjhENGVibFlfQ3BYVkxsRlRBWFo2TG5mZU9WY2M4Z0tVczlvTExhVkY3TU5MdWN5ZEVtTWRBZnB1Z2FPeDBOOVJkY2VjZEhGUHA0WTh2QW1KTlFnU2RQd3U2Z2MyZ0RMYkVIdGdoOWpoVEFweXg1dEdJVzJOMHJkZG01dTM4dzJpbHFzSFU?oc=5",
-   "fuente": "El Cronista",
-   "fecha": "2026-12-05T23:54:27Z",
+   "id": "bdfac8494dd2c76f",
+   "titulo": "Alejandro Catterberg: \"A principio de año Milei ganaba en primera vuelta, ahora iría a un balotaje apretado\" - Clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNm9wOEl1dzM1eGFlZl9hQWRUTFlma3NLVTEyNTlhMDJpeGRtRXFVbGxzdmZyZjhaU1dZbjdsWmMtaWVLLWRCNmgxYTRNM3RSRnIzbml2M2xyLVNlSmdIY0R0ZG44eEJCeFZiczB0RVNLVm5ya25XeC1DYjZCenRCYjdHWWxCN2xNQkVTd1pXY0VHQlFZeFluNGpIcDNtTnd2YU84ZHNXOENfbXhyR1ZDbmtkOEY1bTBCb2paRGFGTHZCcTFnb0FqbWJQMlhIajg4dkkzY3pHWVU?oc=5",
+   "fuente": "Clarin.com",
+   "fecha": "2026-12-05T20:36:10Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "9758d8851417c62d",
+   "titulo": "Elecciones 2027. De febrero a octubre: el mapa electoral empieza a tomar forma - La Voz del Interior",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFFpdWRZV1RkZlNHWEFpNFBpMkx0OS1MSG4wMWRaNnR0dXpDRklCRDNFdGxETVJsV05RT1VueGNQZHNIeFozc2N6WUlsQ1dMRE1fazBkQ2p5bVFLeFJKVnpvMWkxLWZtSW4teUMxR0ctZkd0MWR5ZGpHdlZrTWdoUmdwZnJKbTBHQkhVNEZmTEZlZDVVcFFsVmdkUzJ5SFNIU3BGbg?oc=5",
+   "fuente": "La Voz del Interior",
+   "fecha": "2026-12-05T19:41:57Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "fb3ec32233f9306c",
+   "titulo": "La juventud karinista tendrá su primer acto con Javier Milei y busca ganar poder rumbo a las elecciones del 2027 - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS19rcmlDSmh4NmZUZUl6dFJRSnVOU01yeGNjZkpYSEZEcHFoNk10QzM3c0ZlclVBVzRkdmtTTEJuVGI2N3JDWEZRSnFmaTBZTWNqN2JjM3FnRURwZjBkNzNieXhNU0ZmMEgzcktpUGk2bkwzREVET0FKZ0V6Nm1aOHNUMk42VVRjQXpTV1VUQjFaczRvYVJfczIwbjRtYTlsZDlrSkdhU0NVSGIyMTRqdzJzZ3g2dEdIS05zNWpXbi1aNm13UXFKaWJqU1RUS3pzVGNFdVRPa1owZEZZVE5BODA1VFZYZ1g1WEJaTWg5WdIBigJBVV95cUxNWGRaRldiLWFaTUxHdmZIN0JBWk5aYi1YOTlKZVdEYUZqMzNlM01kaDZDc0N5ZjF6SFFDeW54MEtKUmVPUnEtblBGa1JDbEl2T3o0S1dydjhSd2ZRdFlDRW9zaFUwTlJuRVd4cGdhMUdQYzA1UEFmVWZiUHlWN2dOZWU5aGRKdlFNY2ZwRUVXODFjQW04Q3lwaUItQTExUFhrUHB3eVBaWnY0anMyc2Z0Z3JhSXk2dFJPNHJ5VFlMNmdTWnlTdWU0U0loN3JzTFlSMlI3b3VXUFRmeUtaWTZ6Ml9vVUxIMzg4VWdQbTlPLUN6cUZIalVxVW4xYnVDRkNFeXZMZ0dkYXlEZw?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-05T16:48:09Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "3de6ea1efc55b827",
+   "titulo": "El gobierno presiona a Kicillof para que no desdoble la elección y amenaza con trabarle el financiamiento - La Política Online",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdHZDd2MxdmdTaTZLLWhNeFI0OGlaU3NCdjhhNEphOG5scFFaNDlIUnNISkhzeC1tSE93OVVSWDVmZ2J4aFMwZEJsUUlXQmhETlFkbnplZWpEbXNzSEoyYnQybTB2MlhPYktNb3h6cWNIMFdGRG5CbHdpXzJyc0pQQlJnYVpxQVpBZDA5b01jVlYwdlRLZExrVkJjdURpMklTWUVuOGt0ZnJWM1FleGRCa2lLa2cwUHp6THhlamJ5WEpPbFhGalVsdG1ZX05ZaUXSAeQBQVVfeXFMTTkyR0pMSUZ6eFE4UE8xRFJOUS1pQ1RtVlI4dlJ1YnJWNzB4bWJ0SmxIZW0tc3UtRlEwcHFUV3FkRUE5cy01a1FRVXZaQTBpcHN2VlotazNyNmpzUDZOcWE3ak5hSkYxckhzY1lZN2JYWXdmTW5mNEs4Y3hxOE5LSHY0SVBtd0J5S09GSVQ2aGFkZkx1X2EtbmlObHFDMXJMdVdWMFpvVEFteTk2MUVPTTlIY19SNGtkcVkwSVNPYW5lUmFhV0s4NmZsVi1UWncwbElqN19QcmhYeXlheDFnMXltT3FW?oc=5",
+   "fuente": "La Política Online",
+   "fecha": "2026-12-05T14:12:00Z",
    "nivel": "argentina"
   },
   {
@@ -57,19 +129,35 @@
    "nivel": "salta"
   },
   {
-   "id": "9e5a1c8ca7476164",
-   "titulo": "Javier Milei cierra el Congreso de la Juventud de LLA en Rosario con la mira puesta en 2027 - El Liberal",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSXRvNlRZbzJaWE1OME5FSUd3UmhDNUd0OHl3OEVaeV92MG5DeXgwczFxR0IwQmhfSU9kMkNmUkFBNXZwLThwT082QnBicmphYUVuTGpqa0pkUHJON3J1bHBjNzJRT0xHb0xDczlJeUYteFBpN1NFem5sVWpHT2gxVlVEVThaelJyX2NSbmJXYXROS2daOGwwQ1NPU3BpNkkzZWxvMkVvV0tFWWQ3Q19lZ3VyaURZTHZQNWdLSV9rQ3l6UE95aHlrdnk1RGpHM1dvakpGUXpWSdIB4AFBVV95cUxQN1ZDcHlzbnc5Ul8wY3FMU0hPeHE5Y2JnTnpOTGRZbWJMeVA3Mm9nczdRZmZnMWJjVHlBNGMtSjBteE1UZEZxMVlXYmtCeHA1N2prS2JQQ0FGUEkwQVdZbmZaeWhnQWRuaFJLT2ttMWlTRXB5RUpSQWFfQ25VRjN2emMzUnhQWEJhUGluaVF6LUJpdjQ4eV8wd1E5UTRha3VnVGEyRVZ1S2k5YnFlMGkzLWRTUjR5WmZSenY2eWtQV1gtSWVWSDNHOHk2SG5DZ05hdGdLNWgxRTZZZTAxMmkydg?oc=5",
-   "fuente": "El Liberal",
-   "fecha": "2026-12-05T10:26:00Z",
+   "id": "b1b379967552ad4b",
+   "titulo": "Los movimientos de Kicillof, Massa y Uñac que aceleran la discusión de candidaturas en un peronismo fragmentado - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT1FzODQ2ZVRhRFQydlRNdWxPQ29MSVBwVGZsb2EtRFhtcXphRHBIbURCbjNxdDBSMjRqcDJ1ZWs2OVg2YndkTGh5WWtCbUNiUGhNVk8zaUJGREdicERIcEs3c0IxSDEtaTIzQTQtZmJZTVF1dnpOSzhSQl9UVWpkM3lsZVJCVzc5bjJkWDU0R2E5cGg5NUZaNGJNYlNSbHpfUDFNM3VPVlZFb21SZURfOWhUZUVEZzkwSUJNblFKU0JQOVBaMXQyUFBDRXZ4UC1vbzJEaFBXdUtLOHpuRGVrYmRuOE02dXVNdnFv?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-05T12:58:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "cc53431b951c7763",
-   "titulo": "Meloni recibe a Le Pen para formar un frente común ultra frente a los comicios de 2027 tras años de distanciamiento - elDiarioAR.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNE9RWHhWY3ZYeV9ZZlFqZThhaDF3VzlDSmlMNGN3aGIxMlJDTnl2WEZ2V3pFUm1KTDVyTUdkZ3Q1eGRhbXpSWGQ3NGJ5Y3BRcy1FT1BUczVTYWdwOTMwRkNvc3RSLUJRallyYVdEVWhGZ1hEZi05T2RLcUllMzc1NnR5YXZOXzVQQnJYV3E1aTNRTHdjeEpSdS1vLXZCazBJbVBfRFViUXdwZlQtWmpzN08teEhhOFM4eGxQaGtnV01sekgwdWxNdVlSbi1XRlEwN2dB0gHYAUFVX3lxTFBibU5JUmFXRjAxQVV3NmtKeFdUNUMtbFJQRkhDSDZONDI4WVNxcTJWdGR6SUhELTBxUUtrS0lmdmdNdGRZQ1VVSDhfQjBYNFVNbklLS0xsTG9mQklsWVc2dXg1TDJocmhYdHB0enctUTE5T1d3SFlTRWRfdG10a0x1ejMweEdDWjJ5YUpaWERhakNyZ3JHT0UtOTNlbGdfMDdhdDA0UlNpMFVicGJ2UmRBRFRlMUxtLTRiRWZDVkpUWXlTamdBSmN0Mm1FcFdiUWFUY2VxUE5oeQ?oc=5",
-   "fuente": "elDiarioAR.com",
-   "fecha": "2026-12-05T03:02:02Z",
+   "id": "f0a8655baecd1b4b",
+   "titulo": "Con más pobreza no hay reelección - Letra P",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNjZMdkpSMGl5NWVfOFEycFZWZTl3azJJTHl0QmJ0Yjlyd1lrc2x4M0IwOERueWF1ZVhiZHdFRG8zaEZ1N2Vaa3IwUFBxNkJJU1VRbmF4TGg4MWNxZ3ZwNTdpN01MLVBNQml4c0ZCYWJmb1dYYWhIb3RQOXM2NE56eVBSWWg3b0VZcVI5MkZ6ZWxwUHFOTWFUcw?oc=5",
+   "fuente": "Letra P",
+   "fecha": "2026-12-05T10:00:00Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "7df9fcc60404b134",
+   "titulo": "Sergio Massa apuesta a la unidad para el 2027 - El Tribuno",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUXBNWmdWaDR1eWVrZDdNUmxmRDUzc1NjNzZoU3lKb19QTUFqNHJxeDMzRXZ6UVpCVTNhR3B0UjZzTC1lc1U4QVRKenhJUWlLcW0wbHI0aUk4enlMLTNvTEtGcU40RnRYby1pODhMTHVtbThwd2QyZUdoR3V3aEstWm5UcFpJc2diUjBmRkdzRXBwQjh6NVVzbnpUbTU4ZW_SAaQBQVVfeXFMUExNY0gwMEgtZGhkRjJJZ3FzZG1kREQxaEZaSjdOWjdHeXhRbnZveEphOU5vOE5oX3JkOWg0VkZ1QnBuUk1fanc4M2xab1RMS04xZjZYN2o1bUZuYTlJQUMxc2hNUktMRmR0anFTanY5UjlzU0pGT3JOdUZrOWo2ci01LU5ib3JMYktneTJnNWsxaHVvZ2htendFZ2JOME90VU1MeUY?oc=5",
+   "fuente": "El Tribuno",
+   "fecha": "2026-12-05T05:08:00Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "943db6c4d1a67997",
+   "titulo": "El factor económico detrás de la suspensión de las PASO: qué busca evitar el Gobierno y el antecedente que sacudió al dólar - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQakxFbEo3RDBMWFlvZXBEaFpSOWZwMnQ2dG1mRmZTckpfZ0hkT1JrX1Z2Vlc3c3ZSWENVWHA5a01WenJRdDF1SkJOWjJ1OUhzVHNfYXpaaWttbFlRdGcwazZPMFUxZTVrS2lRb0NSYWJEaVl6Z1VaR19RWVN5SEpXTzBPbWhVSDI2RTRhOGw0cF81aUhZQUpwU0xILVE4QVU0T2psZTA1bmZldDFGVFNtZ3hOaVUzQ012akNyMEpFeFJUS0RHUExISUdUd0VQRjZXZTFmQllPQ1lSV0VYVXNjekxTUVRxRU9hbEhVOFdXbWJsajk5Q1MtOVFuY9IBlgJBVV95cUxQOHA5VDNNc2JvU1hkWF8teVF3b01NbGRobDlZNmdMeHY4aVlQMURMbVhRekt3al9RZi1xX1pWNVRJRWJrcFZOdUxwQnE5eHgyXzMyQVpYNHdFczlMT0tuYW90eV96XzV5TzItbXNQdWVqYXpsR2tyOXYxMXctUXQzRm1ibldDeGl4Ml9XZTM2UmY2dlZrYU5GUHRPNmJucnkzWlJnbjZXVlFUWmN5Y094WWMyV3V4T3liemVXTVoxaXlsYmN1RWJUbmNMZldZMDVlMzdaUGJXWGdHNDBCMExZRzhTYXZqSlFWMXN1UXd6NjMyWEtTd1AzN1JhUlRUVWo0Z1dmZTR6NXhYUWlmaENoLWNCNlIxUQ?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-05T04:47:00Z",
    "nivel": "argentina"
   },
   {
@@ -81,67 +169,107 @@
    "nivel": "argentina"
   },
   {
-   "id": "b590e90f82cc069b",
-   "titulo": "Javier Milei apuesta a la juventud de La Libertad Avanza de cara a 2027 - El Liberal",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTM3LTVjNGR1Rnc5eHB2NVY4NjV0QzZFWXV2VjZma0xzVTBkNFh4Zk1rX2duLVBQSEJOSkF0eG80V0xISThQMmZubnJ2V0lZUVlPTDlJUFhHMVZTSzJqZzU2N0pEdnRLQVFSNnVjN2QwMmJYWEEzbWhuYlA4a3JCX2tES0c0YV9fZGFZZ1QzTW90cXBGc1VMNTZoTmV3cEZnSlFFcWtGbUhoMGh0dENkUERaWW9mRWZmWnNVdtIBxgFBVV95cUxNMWVTakNzWUkybmVpVHlRSkVqUkVVcW9jbDQ5Vl9CODQ2cFEteVdTVFdULXY2Vm1rSUZlcUFyZnI2ZGVjWlhfTUVFd0pjeXBPUGlPNnloai03TDhpcWtzYi1Za0o0bG9MaXk5ZW1VRWxmbzRjd0M2Q1ZydHZpTC1paXg2U2ZWUlBIWmtkU2tBOXRTS0JLY3pob1Zsb2MwSnVubU5WNjFIa21WY2lJUi1lR3RNd1YwRHNWaHJNeE91UmpwZDRPVnc?oc=5",
-   "fuente": "El Liberal",
-   "fecha": "2026-12-04T23:43:00Z",
+   "id": "bb1388da7733ab54",
+   "titulo": "La Corte aceptó tratar la reelección de Jaldo y hay fuerte incertidumbre en el peronismo - La Política Online",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU29ZVU9JZ3dGSjV3US1KY0RYQUZvcGstUVlIQXdMQkhZU1ZqRWc4SERVVlV3ZEJ0My1QRE1PQmFBU2d5S0Zka0VPaHJLb2s2UGc4dnJPLS00RGcwR1k1YXhZU05FQ21GZFNaQUQ4Zm4xdlQ1b0wyQjhqMDlDdzllNmNGX2xuLWhCMHg5c3E1WllfLWE5VFkwSXZsa1haZzJXdUxiUy1RYnFnbm5HTkx0WTJxbEJVWXQ2a2d4NkM1amtpVURtd194aFBlWEk5d9IBzgFBVV95cUxNU29ZVU9JZ3dGSjV3US1KY0RYQUZvcGstUVlIQXdMQkhZU1ZqRWc4SERVVlV3ZEJ0My1QRE1PQmFBU2d5S0Zka0VPaHJLb2s2UGc4dnJPLS00RGcwR1k1YXhZU05FQ21GZFNaQUQ4Zm4xdlQ1b0wyQjhqMDlDdzllNmNGX2xuLWhCMHg5c3E1WllfLWE5VFkwSXZsa1haZzJXdUxiUy1RYnFnbm5HTkx0WTJxbEJVWXQ2a2d4NkM1amtpVURtd194aFBlWEk5dw?oc=5",
+   "fuente": "La Política Online",
+   "fecha": "2026-12-04T22:14:49Z",
    "nivel": "argentina"
   },
   {
-   "id": "e09272a52e288ca1",
-   "titulo": "La Corte Suprema intervendrá en la causa contra la reelección de Osvaldo Jaldo en Tucumán - Informate Salta",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUERyRUNxNENnTHlJbEtXTHhHd2RUMnd2VkdjR0pXSWRyRnhWUGUxdWQ2NmdFRkxWVXR5RjhQOWZHZlVEZnFIQnFEaDdmVVFzZkJoN1VyQlkwVmFYV1ZKVkxOZmltY3hxbk9SRk84cGh5VmQ3WEtfc2x5Wkp3N0FCQm9QWEktUi13VXViVnZiNTBORnFPQUdvU2lFMVY3ZkNZVGwxeEdzZzdUVE12ZnZTVTlxdk1UUjNPYWJFUk9Cb21kemVQR2V1Vl9rVjc5TWtYYXBDbFY3QkFRSDhDMTVHMFU4N2MyZVA4eHfSAfgBQVVfeXFMTUtHREFIZjYtdzZheTEyeDFyNUc1QmFsaEdNSjQtd2N4T19YblNmUG83RENuZ3VWUUIzbmtzRnppQWdlNTI4cmhKNklrQjEyRTNSVU5IQjQ5aDdmaloxWDRmU1pDNmhEdmVPaDNtVV9JNWFiclgxajdJZXM1VG5CRGJtQmJnQmRvUWlhU3lvVWRMNXIteG1uM09UX3VPYUdTeGY1OW5VMmwwLWNDeUdsQ2JONHVYcFFKOTQybEJYVGI3Q3pwYzNRLVFJZ2ZvRTZJdl9GLVlFY2VFX1B6S01SQlZlYVV0cmdMZ1BuODVDaERKNnlwTzIxam4?oc=5",
-   "fuente": "Informate Salta",
-   "fecha": "2026-12-04T23:00:00Z",
-   "nivel": "salta"
-  },
-  {
-   "id": "d8b8b92ee388f62d",
-   "titulo": "La Corte Suprema analizará la reelección de Jaldo en Tucumán - El Tribuno",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVU5IbnY5Rl9WX29iMzdBM0VOZ0NBSl8xeTVORjFSX2REZWZTd1Zkd09GTEM3Q3BzQk9sU2FKT1JMQk9TTHZzbV9LM3JpQ09qMk10RE1sOFVOei1tLVh1aFd1M1EwRm1WUGIxaURWMTlacWQ2eWYtdUU3WGRTSTZhcHRXSVhmT01rQkVZc3JiNmJMTDNEM1k1UDRMTzc0M3B0dVhJMGlqeXdfblJnQVhPQ2NHZHpiUHBXTlZTVVdwa2dMcmxGZ3IybGJHbzJDMkhHX3gwV2V0eXJEUk9YVlRpVVgxUEtoUdIB6wFBVV95cUxNTTNqUUZJb01qSS1pMmJNbHlYT2pPcFdFMDBQZWkwTHdadlFiRWk5SWhWQTFJZFlBdHh0NkFNbGtrWW93OXlDVGJHMGMtWjlNNS1DSmV0cFF4ZHMzT2FMM0FvbWZyeXo0akx4d0U4b3hMUXFpTENCblZTZFhDTC11Q01aZ0JCZHVZQ01VWHZRWmllVXQzV2ItQzJhbFloR3dldEpPZERVTXkxa2FWaDR3OGRXX3RHQThLMVhLcDFhYV9qLXR3eWVpSDVDaldFbldiOUhUM1pwRUowaHNUU01VY1RuWkNIOVpqaWFV?oc=5",
-   "fuente": "El Tribuno",
-   "fecha": "2026-12-04T21:25:00Z",
+   "id": "3df4b365f3755a81",
+   "titulo": "La Corte Suprema tomó la causa contra la reelección de Osvaldo Jaldo en Tucumán - Cadena 3 Argentina",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQjZrNzNTamJObkhSVWpETGxZSkVnY05qWHI4TEZDY09nVHlWcDY5Z3NlNWR2UkNrU1E1Q0NLWllVempDUG4tbHdNaDRzRS1wQjBFQm9hNDVxalpyRkxMWjRJOFIxWVJyTGxEOS1zcG4zem94cTJCU3dBYkdlSE5iU3pGNWpsYUxHTlR1TUJDZG91MDZUVC1jeFd6QW5idjZCeUlnQkVfYWRRYU5rcWh1dm5TOFU4bzR6SktjcjBOWHlTMVdjZE5RWWV1aHJnTHNaWnVEMkZGWdIB3AFBVV95cUxNeHlLWkJUNGo0THM1eVZsajkwdVphOW5qa0IyWkxSQ0gzLUZ4UV96c2hCTzM1b0g3cmkwd1Uzbm16dS1fM2FLOEFmcmxmUGhSajd4QWVWWTJlSEVsTEd2WlpTVEdpbHI3cmxuaWJpX1Z6OEp0VVNjc21xeEc5OFB0eksyY1BxQXY5U1VIa0NUdWxKY1F1aGtRM3MwLVRCU1ZmR1FLWE9QemlycXk4bGZEQjlfaXl3SGRkbzREV0N2U1R3eU16cmZEODhrVWxBbE0zN2hNMDM1c2NuME1t?oc=5",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-04T21:40:11Z",
    "nivel": "argentina"
   },
   {
-   "id": "7110a6ea6c607141",
-   "titulo": "El PJ de Entre Ríos le puso fecha a una interna para dirimir candidaturas: 21 de febrero - Letra P",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT0otOTVRdFlYanBtdk51Zml3M2phX1N5QkRZY1NUUXJ0aWlWSVZVdUdkUzlHbjNZTl9mOUZrZW56QzhJRFRwYjdjM2xuNEhramJ4d2xOdG9CYXh3cUVhaTg4amloTHhucl9USnpCT19qUHpYcU5teEVaNlVKN3NUU2Nwdjl4cDQzV0xQTG13WTVZUVM4MXRmb2RlamMtRTFydnllSW53STNKMUtKS2pFM0VB0gG3AUFVX3lxTE42WVFpWnRhVUdPejBMQUdMaVZfdEwzNnU4WW03WXlXNDlUMkh1V2JDdTMtM1c0SHdieUljQU9NTlBiX2ZzdFJ5eFlWcUJBMEt2aEUwNk01anc2NUQ2MGJTYmdMazVBeXdBdm4xWUx3MU9leW9Qa2g3X3paci0wVGxLcFdUSVp0ZUZWYi1aTEdoSk8ySkpkYnpRcTNwcVUtTGpERWxTT3Y2WUFJZ0RlajF0ZlFCaE9CVQ?oc=5",
-   "fuente": "Letra P",
-   "fecha": "2026-12-04T16:12:00Z",
+   "id": "93f53758836f2574",
+   "titulo": "Calendario electoral 2027: cuándo se vota en Neuquén y cómo consultar el padrón - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcklKalN0RUZGRll5UHhzMm1JMUVjcG5IcHR5NHNuOEF5b0xYaXNWR2lSdzBsMGxuZEZmMVp5dkdzUGtJUG53TUZZaUZrM0RLU0psUVBkUkNMUkQ3b0tQbGY0OVBvOGp4MVJuSFd1UzdFMy1YeFFjUGxHRlN4ekRlcE95T1RSM09lcERGbFpLeTBGY0ZuWWprZU1hcVVObUhQWWtDbWx6NEFGOWNMaF8xWHRMQnJkd2xXVVpaRXBGMm7SAdsBQVVfeXFMTW1leFJpTUtJMGJTTzJ3ZEZKcmY1YTVjU2tRc0NGOWpRNlMwMzB4UFh0dXBhdm0tQnBHQ1RIcDFJT2ltZ1Y4Mm04aVJhSFoydjVmLXBrcXJxTFBlWHdoU1FYWGIyUnBkYzN2QnE0VUNnamxpTE9CWmVzNFVHVWhEODJLRF9Tc1VJeXNIdlo5dzhEOWgxYXdTYWNGZW1tUXZWVW1rMElLZlhJZE5hZDROX0pZWW54SlBxbXNjbjktRlR1T04yNEdibTRTalNpaW1vNGRtLTdvNnRxWFJJ?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-04T16:31:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "61d242f0580883a2",
-   "titulo": "Eliminar las PASO: eficiencia electoral o cálculo político - El Tribuno",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTBIZm0xUkQyR2NkRXV3ZTNQRXNlNm9kSmRwa09hUU94Z19wMDJFTXhtU2RsM1FmU3VCTDZtVk5RR2Z2Y1AyRk83TXdpWThSajVSWXI5MkJtV0g1X0R1R082U3J1ODJHNFZvQURBY1NzX2F2NXktc2VCbE5LZUZCYWUwaWYwcHhLWGkzSWk2MzZ4U09zLUtoZnhHX0Y5RVdNckUwY0lKbmxBU3Yyc3fSAbMBQVVfeXFMUHpXNUdaSGRFTDBScXQtaGh1VGFSU1pXamU4OTYyWkR1Tjdpc0pYcTVZQ2hfNmFHclR1aGZsNnRDT1VPNVhub3ExWElXekg0Y2FQekJnbktDOGwtaEdkWFB5SlBSN2p1N24wZGI0MFgwX2paM2ZPUTl5SDNrS2RJN0p3S1pxak04NnZkUFFGR0FCTmhRSFhReUhLMkNwUVMtbllERjEyQXA0QmJaLUlpVlFWbTA?oc=5",
+   "id": "b6171f534184c9ad",
+   "titulo": "\"El gobierno se hace los rulos equivocadamente\": Sergio Massa prometió un peronismo unido con o sin PASO - Infocielo",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUENpRUxFN3JHOVoxLS1Wbzc1eFFFUVRvcG54TlpNVnlURG5wdXlNeDdDdzUxSFZEYmkwdVhsSlJaU0pWcExUc2xFSVNUcnlVdkJMbEtiMGQ3UU1RM0I2RTY2bEF5T1R4M29vVUFOREFwRnJUTWlUSjZpUXprcHd4SmN3VGhzZHczMHptZGJRWW1ucVhVZUZXUktjdGdMbE5zeGI2X0V3WnloaWpzQWU5MlBWMWV4QWFZRmk3dzE3czc1cnlqM0J3WWEyd19PcmFTVGJrLVJZOEoydVUzVnVkdm0tUk9KS1E?oc=5",
+   "fuente": "Infocielo",
+   "fecha": "2026-12-04T13:11:39Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "63ec89a080885b7f",
+   "titulo": "Massa afirmó que el peronismo irá unido “con PASO o sin PASO” - Agencia Noticias Argentinas",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZWZDLUFZQVh0bW9sQ1U1ZjJoRVl2WEI0SWM4MkJhTC1GVEtaOHVGWXF4aUNLWGQyM1N6SzNCeEgtclliVEtzcmZQSnNSZlpVREt1QmxlNURIeVIzZkZvYUFKU0w3OHhiZE5nbWNjckRJT0h5RDRYY2I3d2g4NlFuRy1ma0dwYkxvUzlpbk9GN3dhVTA2OWlMOE4wVmJZbkRORFI3YWliTExOM3hJTDVKLS1VT0U1VjY0ZnBqVlVnUmxwLUIyVXfSAdQBQVVfeXFMUHR3UXVtam9qVFFLWlpJSHlWa1ZUeGFEQ05qd1RtSTZLU3d3VXc1YVFuU3RmcmhrUVRHRWlxbnFrMnIxNDVmX05HVHVvTjhwNjJEUTRTM3hiTk5WNnowUEFvcXJtSUt4a2dLSWt5VmpkdnVZYXFmVFNpdjU5YTRCYnl2bTBsTlNOMUJMMWFPbVdpTS1nR2JNSTJwV1RkSUNadS1BVENCMFVHeFkxLS0wYmh4NU1UWEtIRVhWdXlPNG5nTF9ZSEFPY1g0cldXTFJXcFAxUno?oc=5",
+   "fuente": "Agencia Noticias Argentinas",
+   "fecha": "2026-12-04T12:59:29Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "1e996922f13cccf0",
+   "titulo": "Adiós a las PASO - elDiarioAR.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpbU9MWDdJbWpKMUZkZXVsVF9MLUlTcXpCOHIwbmwySzRDNGRrLXFiWnNSZVZSTTR3cF90ZTFyVHo0VnRlMEhwb08yZWxjTG0wTHdtU1A0N2FBLVlnTVViV2NDMmhVY3hnN3kxQjdkT3rSAXZBVV95cUxOMUdSNHB0Q2Q4ejhSTVhvdGVNeGJscG9ibThWVi1YLUV6QUI1aUE4ZThTMW9rYjkxOG5ZcWhlZUVnODZnaFhrRnZNQ2dOQi1ORkdDNkpmS01OU1EwUzExLVNveHBkQUgzQkczcEtHcnh3VzhIME9R?oc=5",
+   "fuente": "elDiarioAR.com",
+   "fecha": "2026-12-04T09:35:03Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "f630bc09e2b84ca5",
+   "titulo": "Osvaldo Jaldo, más cerca de buscar la reelección - El Tribuno",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTRKUTVLaUhfVEc2ZkNmTW1PWVJ4cWZDLXAwLW5zNVFOUndsZVZ5d1dROXNIbm5sZHIwNWx4OG8zQjNBM09NcUk4VGt0cURWS0k4bkJkclRYdWJiT1ZDdEVQMkxlOWg4QTVtX293RklFUlNHYnpVbUIxWUNFeG1meEdHbmxMWWRBdnZ0cTIwTlBwNzdiZTR5VEVJR04taklUa1HSAacBQVVfeXFMTjFTYWwzODZOdTU2bjZmaW1YRzZsLXpucG9HNHlQTGcyMkFjS0JvaDhHZV9VM3lOY1FRYldJT3BLbUZTQk9BR0RxSTYwUnlDdTI2QmY0eUpuSU9QT01TTi02LUY1RVVHbXZRVW50SnI3aGp2TGswTjJscHk5cjZ2ckFjTUk2Qi16ZU0waHQ3bmY4V1cwcEJzQ3BqM2FpbUZwSU1rLUZpLW8?oc=5",
    "fuente": "El Tribuno",
    "fecha": "2026-12-04T04:58:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "75137781fd544eb5",
-   "titulo": "La procuración le recomendó a la Corte Suprema rechazar el planteo contra la reelección de Osvaldo Jaldo - Letra P",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQWlPWG1mdjRUV2MyR0lreGx0VXVsVWpZZXFoOFBDNUVHWkVIdHp5YUM5TWtDMHpzc1hSYXlJUmJNMmhyZHZtSG1wZWVaYWFLbDFRV1ZQYl80Y05PckZDVzZmWWdOZ3FBZjE2QkNTSXdreXREaW8xNVZkdGZlVTVOUGN2UWlBc1ZSd3JoV21PZ014Y2FZSDBOR3QwWFdZVXNwZV9DZW5hbUZqMWp5M0l4NldnZDk4YXh0Rmh1cnZfRFdyX2RkOXAzeUNrS21Pbl81d0hzbnRwMnJkdkXSAeABQVVfeXFMTy1oczBZR2VoSXUwcWpOQTdNbGszejloNm94MGRqWlBBWkYwUTlVaUlwenVGSnV4aTFJR3AtQlpVX2dtZGpjQ09haGJpQjVaTVMtTE0tek5qa0Y3NGVoMm1JUktfUFJqYW1MX1hjUFlyWGdjd1ZibHNGekZ2SGt3cEdfeFl2T2luOEdXU1VEM1MwQUJVTEx0dUR4VTl6VXJaeExCYVFRVzZZRnFLUXVKcFh4dm81NFlmUHJIeWdmY21uVVNlX3lOeVEzNDlWY3dtczlveTdqQnl1Mlp2UDF6OXY?oc=5",
-   "fuente": "Letra P",
-   "fecha": "2026-12-03T17:08:00Z",
+   "id": "28981ad16ef6127a",
+   "titulo": "Calendario electoral 2027: fecha confirmada para votar presidente en la Argentina - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeHhsRy16RWdiU2hvU0Q2NFVhU1llYlJNeTNfcFl3OUp0OXgzYVptVHRuelluLUY5RDVzM1dieWJFa3pXekloNWV0TE4xUjZRVTN3bDdIQ1VfQWpZVUh2SDhqLVBuWEZlVjV2TS1tSTFrelpDYW1vVFEzVW1vaHo5eFJSUHhMUjRhRm1tRkczcmRfUEFET3UzekRGOHpsbzZOTDBMTGpfSDVWU2RqMGwwU01vNnVESUxPU1Y0WThDZExfR1lXWVRqZ3hn?oc=5",
+   "fuente": "La Nación",
+   "fecha": "2026-12-03T15:06:14Z",
    "nivel": "argentina"
   },
   {
-   "id": "ea6e2b9c36cf2f83",
-   "titulo": "Reforma política: el Gobierno avanzó con la suspensión de las PASO y busca sancionarla en dos semanas - Letra P",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYVJELVJKR19fX092Z05JTU1ZaWZNWHlRU2Z0QTNmS3VjcS1jdG9DSjhsOEpWeXFKemloWVlVT3plSXFlaTRWNFd4MElGUHoxT1JfaWptc2FrV2w0dldCelRkcFNaczZCa1NSanRlUzJJbjRBc0I1Wjc3RlNpck9EX0NWd2ZSd3JGZ002X0JFVmFQc1QzS2dyeHVfd2F4NVRjbTlpbVhKLXAtSDVfUmQtRU1HMGwtMHdTdHZ2NzVMb0gtblFxUWdVRkR5REcyUGPSAdQBQVVfeXFMUFR1bS1fTl9mSVB5T0tnNDktS2I1VEROOXlHNnhUSDNsMVBhRXJoemp3ak1ISU5DZmdJMGhjQ0l1MVIwaVc3elBBX2J6WU9JMnJlUnEteWpLajRMWUF1ZXVIYVdYMXBTVWJuN0RpTmJJRjl3N2JwVldGakFzdklKdXhuLU1uVTR0RXdZVWZWTkNVak5oQlNVSDJlZGJ3WGVpZ2JrOGgtRWNwaVJzdWRHQzhvbUNVcGg1ZWhHOU13dkdhNUoycW85QmlnamRuNFBObzU5ZUk?oc=5",
-   "fuente": "Letra P",
-   "fecha": "2026-12-02T22:53:00Z",
+   "id": "97d2e7b6d0d4ca45",
+   "titulo": "Diputados: el oficialismo obtuvo las firmas del dictamen de la reforma electoral para sancionarla este mes - Política Argentina",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd3VXakpBM09LTTAtVFk5YVdwV3Q3TDlrNnNPdjdPNGRMb2o1U1g4VHA1Qk9IR09uTFhhRTdRTk9JQ3Rab2dva3VaWFNkNlVBNWtRYzVnX3kydEp0bGdxZGVKVFEwMDhheEk5VlVzM1lYa2d4Q2kyLXBRZ09NV2JGckRzV2otQ3Y4RXBaUkdTazk2X1pZbERnM3dTWTJwVW9pcXh6R0FSaTJsdk1IdmpxV1FxUm4xckl6ai1TWjRZY3hpejB2OUN6QlE3WXpfeVBRUW1OYkZJOWZaTjh3aUdSNTFOU2dLOHpiMmtiOS1ZUXhjNzdW?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-03T13:51:26Z",
    "nivel": "argentina"
   },
   {
-   "id": "41f0e94532bba0e3",
-   "titulo": "Diputados dictaminó la reforma electoral y avanza la suspensión de las PASO en 2027 - BAE Negocios",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOclY1WHdEY0VNeHR5QzVVYzlGbEZzdlZoTzk3cTJnOFZFWXpWVDc1eTdSYzFaQUItb1MwWkphcl91eWFyUFl4dGxIZ0lNamtNZ3Y2MHA3azh4Z3p4TTRBZGRwbWM1RFUyWjdrR3NlNnJFUVpBWlJwN2Z1Vm1vZmlCQjk5Yi1tbk1MRUVlS294cklLZElRX2s5bHFzd2tPZXFmZE16cUpPc0h3Qm5XaFB6RnM0LXhWZ2JuRGl1YXZB0gG3AUFVX3lxTE5SVHhQRmo3eHdsZlRrakpEWmhMTXB0SjhreG9zUTB0MTNTbkhWMDNXWlNvX0t6a2t0eWVUeWt6ZnY2MllHWVdFcVFuNXpQdGtLNkF4V3R0WnhvNEZHYkRrZ2ZPQlBCMzB4OWNlMXdlVUNPeHJyX3FqaF8wTFQ2bHBkMHppeHFVcE1QZFlScFROcVVFa3ZidzJGalJfWXpKOTEtWk1IeWRJbUlxUWtYY1lKZHNMNk9XVQ?oc=5",
-   "fuente": "BAE Negocios",
-   "fecha": "2026-12-02T21:34:00Z",
+   "id": "d5b37de7027d8b37",
+   "titulo": "El Gobierno logró dictamen para suspender las PASO y la reforma electoral se votará en diciembre - El Liberal",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV2owa3NzTk9jZWxfMmVOdTgtZ0FZbWdDcXhkbkJEeVJBNUNGNXRnY21ycFlmcVcxSFVxNDRxNFoxU1dxdkoxQTAxTmxyNkM1c3F6di10RnFkdHJWalVZdmxnS0tsWHpFQnM0ZlhZX1M5bnMyV3FESGw2Z01QdEwyUS1rYjExUHpScUxfQm9PWEVMYWwyNHBwb3FscFFxcV9zOF9WSGU5REN2TUh3OVluQ0pYTy1uUEZOM1V0RUVMb1BQcnR1Tnk3T1RDemlBT2dwdWpjR2ttVEhycjk40gHmAUFVX3lxTE9GWlRfSnVlVWw2TktRX0lEWldXOG5iRmpXY2VLVURYdXpqNHhCeURqUjM3aGFDMjl0NkgtaU9DVnhoZURGZHYyZEt1cS1IZFJZaUwtMlJpRVVDVTduc1RocVBVckRGZXRuRmlDeWZfczNzTFE5OE1XVzJ3Z2JvNDh1QlZ4MmpCMEl2akhNZ2ZUQ01FamxhWlkyNktCaFR2WEdjR2ZPVXBJZW4wNi1ZMnBRV1hiUUJ6dGxkOFZyTl9vdUx3RmFCMEl6TEtFQUc3WHhDTW0xcDBUbnlzQjVZUjhiTVNzRHh3?oc=5",
+   "fuente": "El Liberal",
+   "fecha": "2026-12-03T09:00:00Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "6175f19eabbb581a",
+   "titulo": "REFORMA POLÍTICA - Política Argentina",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VQzhQSzY2bHpnRW1walJmc0hrYXhiMEp3cTd0aE5JRjhfWjZYbTZ3ZDI2RTd4SDVvaV8yRDEweTJ1dlE1bGwyOFc5VTZBYmFKUTFaU05CeGFuN0k?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-03T03:01:02Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "92692908348c0555",
+   "titulo": "Karina Milei candidata y el comienzo de la temporada política de verano - Clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQk45STlsb1hqSC1Xb1VuRW9tRmZPNU9vVlozaFp5QVROQ1NlSWxzT1NjSm5QSUVyZFNUTGlFOF9CdndkVFpFNy1zTmwtOS1PSHZnMElpSVFPNDFBZF9qSVRmajJhQUY2cFJNeldpY2FfNHhRYU05Q2tXY2VFQ25NX2xlRzNMOEF3MHlXQXJ0OEdMSjJnUHd0dlBSTVZYaEVOQUxoN2xQMkl1bUk?oc=5",
+   "fuente": "Clarin.com",
+   "fecha": "2026-12-02T23:45:46Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "44b320fdd3688294",
+   "titulo": "Plan reelección: el Gobierno allanó el camino para suspender las PASO - elDiarioAR.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcG53Q0FZM3cyRENTby1zQ1BSRnVhQUkyaExlQk94Uk5UellzemtNbEpLc2xOUkRzTEo0VERxNS1vM20wOXBOTHd2d29Ya2Q0OFJnSmhzeG9LcGs3ck1udnBzMmpFbGwwd2VuQ21faXRqaXQza25GN0VZTzNnZ0pZWlV5OFZRVXhfdVprRi1sekxtZ3Q3RWVBWnBoVFNhYmpTV3hFaFB0VVrSAa4BQVVfeXFMTTM3ZU1sWlRYQWRBTW1VTllzQmRIbm9tWDlEZjdzLWhaN19fX0xCSkc2eG13R3pHMUF1bjRoSkt2c1NkVFJ6TXBOMzNIMDV4ZlFnTHZYVXlvdlRrNS1zbmJLZnNZcE55bmIwUWxuSncyWWJyd29UU1RuTmM0WjN1SUZzVmRfSDlRM1ZYQ1IyYzBSZmctemt3NUhXQ240ZFZMMFVlXzNBMXgtZjZfYzRn?oc=5",
+   "fuente": "elDiarioAR.com",
+   "fecha": "2026-12-02T22:52:43Z",
    "nivel": "argentina"
   },
   {
@@ -161,27 +289,35 @@
    "nivel": "salta"
   },
   {
-   "id": "e20b6b3377a4b81f",
-   "titulo": "Ledesma anunció que votará en contra de la suspensión de las PASO - El Ancasti",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdy1XNDRUMGxUeWhJLTVsOF9BSUNGakk5R3l1ZTFYZnRFbEF3YWJ2c1JONmtaT3U4MDhVV1llZldNMWlWOXo2SkZWY1Bnc1I5VHBESS1aRzE5X05NbzVkOHdFM2VEeHJOTUUyTm1CMldKeGRiQ2YzMG9rSTZPZTZ6R2l3YlgtS1pSR0lpZ1dCSjJlMnF6TkdjU0E3S2NxZnM3R2huaEFodkMtbDYzNGRTN0lpTdIBuAFBVV95cUxON2ZweENaempsYUU2S0xSU3lFZ3pMRVJEWDBJaU8yb2NueVQ5dXh4Q0RxOENqdDhkMTZMOGVGQTZISndBRGY4MDRPOWxqbGtNdjN2VEdWQ2tfSXNlbXI3VGk2RF9FZmY1R3V4RVUwc3VHOVBRWjRsdEpaRndkc2VlbWI1WXdqZzhUQzUyTzMxemZKRXNVTmM3V0o3cmV5UTl4SDUxQTJNbDRKN1d4QklKa2xPVHdwVTdR?oc=5",
+   "id": "b15108066d8c80f0",
+   "titulo": "Abal Medina: \"El peronismo no puede tener más un candidato que surja por el dedo, una idea o una unidad rara” - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSUt2U2dqQ3JzRnFYQWxRNnVZdzhrZ1owc2phamcwaTZlbGNZUmZacEFjRWw5ZUh2ZjctbkF4azlCTmNOaUFxYVJSTzBMM08wSjFDRFo5ZFZWMF9VeEw5TkhJV0ZfQ2o3bm5abTBuVkhKZzJjZXFzQk0xNGVvMmRzUkg5UDZkMVhGdzhFNTNlTmZBS1hTWWF0OHBfMkxfU2RjakJkSndBTS03Ri1VUHhac2VYZzdqbVYxSDdBZk9vT0xZZVEwRUFTVlVRZUtkazZjRzdraVRjVU1WeEJiNG1GVGxwX3PSAf8BQVVfeXFMTUV6THhvZFdqSzM4ck5HY2VnYjF4LWVNSWNzQ0lfcTVkTmRHcDBkc1FJbUdGNzZ2b1h5RWgwVzdXTVNOZFo1a3ltNWF1ZUZwQS11cThEaUdwNnREc1VldGhsdmlKbTQweVFlQTM3YVJucEdISy02VmxhalBOLUgwamZvNHc1VjJqNWtyZmVSMC15WldsMWpYWThxV3Fwa1RmWDc0OW5sSnNlVFJSMHZXV0tGanBTMjZDRFJjb0VKS01uTnNsb2p6TlZPZEpTazN2dHJfS0JlelBLWGgyQ1Z5WXplM2FZV2RucW1IdkJab0ctRTQxaDdPbXRmbkgxRlJV?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-02T16:59:00Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "84bd72b4c92f6205",
+   "titulo": "Javier Milei defendió a su Gobierno de cara a las elecciones de 2027: \"Los argentinos cambiaron, nadie va a votar para atrás\" - A24.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNWVzQXhfYTZzMmxOd28wd21xM2tqMFZRQWcwNEJGcXZQcW1FY21MV1hnb0gtcGVTOWpWUnB2clhla0JqSkpEbXFUUTcxU2ZvaDk3N1oyU2E4dzl5RUFqMldobl9YaFdJbTU0Y1ZFSERUU0ZEQVdFOENNaGpCTjUyYlZCYkVmT2tFUGhrZ19fWjRGMEpsLTRycUZ2Y1BLbEFEc3VnbEp5cHZGU2ZzM1hVTlVENExpX0trMTQzcFVyVjZxdEJnTGo0c1Z5OGtRTGJxdi1Ebm85OVZBd9IB3wFBVV95cUxPUnhkQW5FYTlLZ1RJcFFOalB4OVRXbjlJS3FobGNNTUs0ck9WbV9XZWxIQThCNEFoZERrazhTRGF4dEtlcExtLW5TM1MxWFlpclEwYVppTWxpWWNWaE5oYjJYV0RCNzM5R1hRMFpGYmNWaGdVVkhlU3RlMmhpRFc1aEZrQ29OclhFVUZTSmFLVmI4QWVxcGRCZ3Uwb3l1YkdLd0xaZ1o5MkRNVXJiVnh6czRvNnc3czNYSkRWV25NOTQxNVlwc0FzdktsZGt1clpkTmlmU3V4LUZuN1Rhb2ZN?oc=5",
+   "fuente": "A24.com",
+   "fecha": "2026-12-02T15:18:00Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "cf6f45bff3141bb2",
+   "titulo": "Milei se mostró confiado con el respaldo electoral de 2027: \"Los argentinos cambiaron, nadie va a votar para atrás\" - El Ancasti",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX0NZdEZXZmRJdGtWVVNZSWlVbkpLb3ZoQ3p2aWRGbmlPTzRHMEhsaWl2SHBwYTJpdFRhWmRTUS15T2VUVEJfclp1RHZwRkJUZS1rLVhNbGhvMi1nblJ0STFURTZRZENFdkp3bk5ocjlLalpjRG5idkRBMFR1VXpDZGNGLXBZR3pzVlJELTI3Y2RFY2Q0X0otWW9GbE14U1lfLVd5MmV3TEhFc2ZVZG5IdGR6c0tUNUpBWGpWR1dZTDdRVElYbTJpcHh2N0NTRlJ1TDNYYWd6eG9rNnNJWEtPanhqRm90VkIxSlHSAe8BQVVfeXFMTjZrT09kaHBFenIwVEhGeDg5aWtJQkRmQ1JKSlpORlJ0SkFfak1iaG1YUExFTUl5VzlxdzN3bTVPNlVtMEt3Y3hFeGVHYnFhUl9Ba01pSDdlZjNLd3dTMGZTT3Jad3NDWkprLTdINHFvcG4weVk3TTU3VWpXUWtqUzRsSW44ZTRXNm9TS2RpTklXWkx6ank1YmYxbWhYNkUtV1lNLWlDSHVqdHdBM20wU2xhVS1NamNzaWxfeDZZY3VoUWVXX3ZocW56MWNGNFR2RmpzWk1YQmRka19PYTN1aXd2dDFfblB0VHpGNnVrVlE?oc=5",
    "fuente": "El Ancasti",
-   "fecha": "2026-12-02T17:54:00Z",
+   "fecha": "2026-12-02T14:57:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "b53b251b0a564c5b",
-   "titulo": "Santa Fe oficializó el calendario electoral 2027 y tendrán las PASO el 18 de abril y las generales el 13 de junio - Política Argentina",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONWw5NHppbGJEcGhmbE10bDBmSTZXY21tQ3ZIcGhjcmptLWdzX3p0YXBLdW5tVlFNN1I3ck8yMmF6NUxxWl9acjk3ZnlUWUc1S2lXWFZaV3g1WF9qc0h4alBZRjlJMzJwZXJ1R3piYWVqOEhPTEhTTlhGSkNFejdSX2dSNlVXS0pBWUFOSTZDdFJvSUFCNEFXSXZEYkFWMmdlNjg3OFY2MFJ0d2h2QnBZeDhEZ09GMldtak02MjR6TFNGSEtpTW5OeHdrNEFNY2xncmdYYjItWi1BOC1HbWN6WEkxeXVqU1lBNWc0SFZzNmpKTnFzNGlTd0FuLUluLTg?oc=5",
-   "fuente": "Política Argentina",
-   "fecha": "2026-12-02T14:12:54Z",
-   "nivel": "argentina"
-  },
-  {
-   "id": "57373cc4ba82b0ea",
-   "titulo": "Diputados debate la suspensión de las PASO y espera sancionarla este mes - BAE Negocios",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVMyNEgwR0NxYnl2LU9XMndsX2pVR2VHcDBlMW95ekFXQ1k3X2d1UzctSE00a1hWV1BOc2VRU3FhSTBZSFJvc1RrMnk3YTF4MXBVTC1WZk9rcFJKYmlTSERZY3ZKMzQwaVNKanNXNHFWQkxIVl9yRXRyLVZ3dVhHUU1ETlA4ODMtdE1zbmJadDBoRVBrbnY4NzNFYVlPWHJYV3M2aUhrd0hxbjlGSnNZ0gGoAUFVX3lxTE1nLV93UURWRkVLUnZtUFNzYkFka00tOUt0ZWVNOHlOSE9MSC0wdU9oVDdEc1VkVXViMzY3azM1Y0JGRXF4SEJwZEJPeG84emNLaDhJOENxaU8zQzBpVmJqR1RwcGtXYUZnZVB6NGhWRVNwNlphUWRwVHk0enB0T1Q5cEhvR0dnNV9OWFVmc2tESXJFSURvRldaX0ljYTNQZ0pKdVBvOE84UA?oc=5",
-   "fuente": "BAE Negocios",
-   "fecha": "2026-12-02T13:13:00Z",
+   "id": "250177c7cf69926d",
+   "titulo": "Milei defendió su proyecto político y se mostró confiado rumbo a 2027 - TN",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc3VtcFZVZEpKLWpCSmZ2OU1Demkwa3BnRWtFZXhuV3dzdmduUWU1RGE1ZUljN2pDWW45d0hTVTcyMkVPYXl3b3l3WTQ3TWF1RFRRc2JHVmstQUVzeXBNeFpWWWFnbnpDRVRDbWNkdFI1NFpBU1MzMC1FajB5bXB2a3hnN3JGZU8yVnBBTVNUUGlwcU1lNWw4TFpRQXlGUG1WMjhyN010eHJ3dmlVVkNzTzVsSVhCbDhHVFpCejBkM3F1T0tvLXVTWmFzd3NGY2RUS3VaaGttajVEZnNpYk53Ul9vTlVzWjMtYWRFVXpHR1ZiZmPSAYcCQVVfeXFMTlctcEliRE50dWtGazRnY1RmN2MxZ25kUEx3TWtnU2U1VUtaandjaTV1eXBSQ2RSb21kRWEzdk5QQXc2dllWamI4RHhKZkZvVk9yUV9HT0d5a1dmVU0yalBzZUpTbzFOWHo3aENoZXZRcDNLZG1xTjFoY1FFWUFndU9FY2Z1Mkg2aFVaWTJpeEV2LXRleW56ck1OOU9zbnltMzZzc3BiQ3lPbEhsMlV3TkZKYjR1WkFubEhqXzJvdWJRaFdLSC1VdUpENGllYVR6d3d6bzE5a2E3SEE0Z1hPUGRJSE1DTFk4TnljckRIMGlyTDVfbzJtQ1RPYlg1UThsZTFIeVFoX2s?oc=5",
+   "fuente": "TN",
+   "fecha": "2026-12-02T13:24:04Z",
    "nivel": "argentina"
   },
   {
@@ -193,43 +329,27 @@
    "nivel": "argentina"
   },
   {
-   "id": "512076637b388822",
-   "titulo": "Costos y beneficios de las PASO - El Ancasti",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53QjIxZ3V1UG1lNVhyOXBtS29CeGZDNUJjYnUySUpRUVRaNl9BcDl0TDZYRWxwZ0xxUXRsWGkyb0xCbks0U2ZqbnBqZkdaZDJCUVlNbFhZOE5MSmtiLXRiaXB0Z2s2MUZRLXZrWXUwNlZpU2E0RjhkTHJ3SlNCd9IBgwFBVV95cUxQbmlFdUZNOG5iU2dvZ0hTRVFjRjNvQTRTTmowWGRCcERSRUl2OW92VGwzWmg4RDZHYmtBU1BEak1UT01fRVk0UUJjRXgycEh6TGJhTmxjVGRhZzFkQkpfbDYweHpBRTBwMXRBRG9RMzdwZFJfRVNoTVhuWWx5V2k1VkxHSQ?oc=5",
-   "fuente": "El Ancasti",
-   "fecha": "2026-12-02T03:22:52Z",
+   "id": "9e4cfa78ca5ceb16",
+   "titulo": "El BID suma u$s 6000 millones para Argentina en 2027 y eleva el respaldo a Javier Milei - Letra P",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSWlFc2phajRaU09SMlQ5Sko5Z2I0eWJHbllEVXI5bHd6bDJkXy1ZVmRnVlpVZkkzZHFLN3lBTHJobmtRVmRFTVFWUVJNT2lHM2NNeGEwMDFsSTlZNVd6U25UZDFIZGxwQUtwQ2tGRFI5ZnhCUVVDRWZHUFd0UnNCLW9JQ2ZwN21ESkxJQnI3OTMwT0pNVi1xVHZUN1pieFJqQmJKcWhWQl96dnAtMmp5d1plNm5wWGtORkNJdXN2MklQd1hrc2wtNEJ3WU8xV2NDOGc?oc=5",
+   "fuente": "Letra P",
+   "fecha": "2026-12-01T22:35:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "db326cd2220556ed",
-   "titulo": "Macri presentó su documental junto a Bullrich y Karina Milei, con guiños a las elecciones de 2027 - El Tribuno",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcjE1ZTFVQ2FLeXNtMjhBTEV5WjIyNlNIVzY5SUQybEtFTXhkSm80a2ozSUZPZHl5UlQ3S3BEUGJ4aF9DOVhPcndMbTRRYU5pbHFoTDFDaUluZUhKb0hkM1p6bi1CZXhmeFZuRndsMDZmS0c3a0EyRXJTWTZTX25CSmkwM1FVX0pvVDNROGdKOW5Ta21VN3lDaHZCVXBqNThVRTBON080eGdLektQM0lHa3AwSGdBTnpnelFtdEYyamI3eHV3Rk1feHBVLU8zLXhpRUE1T1kwU0w0OTlrSS1CckpMejnSAeoBQVVfeXFMT1FYNXNTZkI1Wm1MMUlBM3RQWkxDUTNNZE1WajdJeWdTVUktR1luRjlXbjJlSTZzSmRUd1A0V0NvdndaM2xPaXJ6OFlqby1aaVYzSGNoNU9TTEdObUx1MXJNZmdzWUpVaWo4b3NQUUNUeUl5cFFreEw2MEF2aWN4WjZ6ZlFwRjdxMkhwc0JnYUp4NmpuZU5ocUZJQk5GX0NnQTA3dWxuS1hDTHpHS2l6TFJPaXJ0bks2ZllmOW9QZXpjTkc2ZjNzTi1sNXI0TGhpZnpBcW9fTlpudnVrdWs0Q3lBOGtCNHJXZzd3?oc=5",
-   "fuente": "El Tribuno",
-   "fecha": "2026-12-02T01:08:00Z",
+   "id": "27fb3eb4a9457b85",
+   "titulo": "Maximiliano Pullaro confirmó el calendario electoral en Santa Fe y ya son cinco los gobernadores que desdoblarán en 2027 - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYjR0UWNqd3VLVldNbm9paEhFenNUdGN1WkVjcVNQQlU0VFdacTBtdS04azhqZkJLLU0yX0t0eUtSMjdzeklIUWltbGROSy1fMWJONUF4X2VKbXdwaEItd3JLUS1IcFNobkZmQXEtNmZWVnI5ZVV1U0ZLRkVZRWJSaUM1bjFZa0Y2aEJoNzJnaTBXa09nMkpYbjBqZXRCUnp5MGFQUUI1dHZwaXdZT3hIYTNHSU5HMWRsQm5fQlNyN1FXeEUtUmp2OXJOMFI0dm9ub205ZFlRYTNFOWRIREo4d1diTGw?oc=5",
+   "fuente": "La Nación",
+   "fecha": "2026-12-01T19:42:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "81d34a728a73db08",
-   "titulo": "Diputados realizará una megasesión con la reforma electoral, biocombustibles y Ley Malvinas - La Voz del Interior",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd3hUNUFCcGd5MUNjd3hLTmdHRVJodlREMTBRdlNtYl9HTnVvdWx3UGgwd1U4RUNqUlBmSGJ2MnBkYUNWMnFpbGZrYUdXUnNhZ1dyNk1SZkNqSzFxVmM4UFlWVUJidFRIdDZrcmFFU2ZBakxzbk1kbVRwV3U0ekJsRUlLYjV6RXgzREZhTUlrNHhlVllOT2ZOWGZjWmZpXzB2dGZhS051UUM0dzEzaGJJX25NUzJfdU5rN1ZpUkxUQUVpcE1IbjdLd3Zn?oc=5",
-   "fuente": "La Voz del Interior",
-   "fecha": "2026-12-01T22:07:31Z",
-   "nivel": "argentina"
-  },
-  {
-   "id": "aec7294805e3bcad",
-   "titulo": "Diputados debatirá 15 y 16 diciembre la reforma electoral, la ley de Biocombustibles y la defensa de la soberanía - Agencia Noticias Argentinas",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVF9UdGtpTWlwR1N6X1JDWEotdEtpUzVwbWFJRGhPcHAzQ01KVDFMaERLV181QUtsVXBoOVBfUnRjOTFsOTVLLTZsZDBCNGpJOVNkS21yX1Nvc1NWNmhsVUIwSUZPMkFCeG9OX3lOMmxpRHNNQkRyZi14TXBlRDYwQkl0MV8wTkpBa0w0STI1Z1NlMnJBaUdBaFN1X3ozc1B5MGZ4YUV2MVFaMVlMeWx4aEFRM2xGSFdyRW1PQnpLV2hyLThOQkFYQVVzRU5Cb1VybTB2d3dfY1B0VzVSU2U3elRndC1VUzFQNUhKZEhMTWJCZDdGai1N0gGGAkFVX3lxTE4tUlB0ZEl2aGZfWmd4ZWcxRzFkNjB2S0dIeWhkbE94SVc3Ykx5MzlwR2lLdjl2SWNpRHlqOWZjRjNkMlNIbTgtQVdFLTRrYUlqTmcwRFZ1QXloVDdfY0JjbENtU2Y0WHY4WkI1Q0RIcE92Y3FnbXBsNFhRak1YYUh6dFd4ZFNvOEJkSFYyZUJzdnlockM5SHlvdlRwc0VpamNPWEM5S1RxVmlJM0dBcUxCdW1vTEhwY2ZrOG9OVEY4R2RGWjVZM0pZU2dkcjByYTdRWG44UnpGTlQ2cWN0ODAzeFNMcndqdzM2NWxBM3RDeVl2OVdWWTRlbWx1U0VMVHl0SkpONEE?oc=5",
-   "fuente": "Agencia Noticias Argentinas",
-   "fecha": "2026-12-01T21:25:17Z",
-   "nivel": "argentina"
-  },
-  {
-   "id": "75c4858d365f21fe",
-   "titulo": "El BID le tiró un salvavidas a Javier Milei: USD 6.000 millones de financiamiento para 2027 - Infocielo",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNallqc1RjVUpKT2ZZYmR1UjdZakktcXdTQmNTbW9NSkh5WTdBMHBWMkhtdzlGS0c5WjNQU0p5SjFDY3hHYlh5MmtSc0ZjN2tCeHRsNTZ3cVBfTmYtQy1Qb1ZqR25mYmY2NUdVcFh1U0xwWFpEZkpBemd0QkNfd3VhMVRoVklFbkplYk40V21OMUJnVUhRSTJIRjcxaHFnX2Uwc24tWDN0bFdlWnpWbDQtUFRNdEpFTGs3MVNsUWRwZW5nSG8ybDNSa2hiZm9YTEs5VGc?oc=5",
-   "fuente": "Infocielo",
-   "fecha": "2026-12-01T21:10:43Z",
+   "id": "76ad4b62e15257fb",
+   "titulo": "Pullaro confirmó el calendario electoral de Santa Fe para 2027: cuándo serán las PASO y en qué fecha las generales - TN",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOODdKaTFQdVN5eTUwb1lJRDI3bEpEdmI3OWpDRFVjVEVHMWFwcXlyZGw5cjRKQWl6M25tazczN2VsRW1pSlotU3JfZ2dNS1RrUDFKcXRIbUFqUlRiWjNEa044bktrYUo0WDB5Z1Y1YjFSeC1fZmtBZ2xscVBBZThyV0JYTm9MQWhPSFp0SmxucU1HcEswYkhLMHBiMm42U1V3cXQ3d01pdUFYMlJNWWNFQkxlcmJvS24yY2l3M24zRnhOZ2RJcHdGUXdJcnpBVGMzY1pTREpVRUx1X0FQVms2akN6OGpIcVnSAfsBQVVfeXFMTk1XOWZRbm8ySXBGZndSRFRRY2hRbXBfbm83MHZOd3dwX2VzUjJyM0ZBRUxqNTR6NjB0RTMtcmdzOUZ5LUZlWVFScmNkOHRpQXc5NDFBdEl4Vm9tbFJfbVJ0LTdBaWRZS25CZDdGV2s1VW9RX2tpT3dRbEZrZ2E3Sk1rV1k2X0lhZ1FnSjlFeVpYMUoxTENyQnZnbGtQQmZKQ2gwb1FLTzBQYVA0dklvcWt0Y1h6NXpQMW1RUXF3aW0zVkhFNGdQX3F6UWxSWnIyaFhtcDN6cGZqVWlJRFlEbUkwWUYyMXMtUUFTSHJEVHV2YkpuZ1ZLMWV4ZjA?oc=5",
+   "fuente": "TN",
+   "fecha": "2026-12-01T19:08:00Z",
    "nivel": "argentina"
   },
   {
@@ -241,35 +361,59 @@
    "nivel": "argentina"
   },
   {
-   "id": "f8360002ceec156e",
-   "titulo": "Una nueva encuesta revela que el 60% de los votantes prefiere la Boleta Única también para cargos provinciales - Clarin.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1lRZG5XSjhwWDE0S1BKVVJzZGZ6aExiR2txbGhVSDlmRmhwdlVXX1RGSklWZlNNeG85VXNuN0xkNktrdTNzQ1pFLU1TbmRyNzM5dTNNWmx1TjhEWWQzREJfTW83c19NR2dXVDFTV1V4N0dMMFAwajBFdGVCTWo1eXBZUE9Ob2JpZ2dGbzA3YWk5N2hoXzdod3FRcUFHNzZUWnpxdEFvRWgxTmE0ZExIQzcxVlVlakIyc1c1SW5TUU5CREk?oc=5",
-   "fuente": "Clarin.com",
-   "fecha": "2026-12-01T15:28:24Z",
+   "id": "c81fe6d46263f94f",
+   "titulo": "Por qué lo que Milei quiere lograr en 2027 no tiene precedentes - Cadena 3 Argentina",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2U3d21meWxrclVsZmFpaWJDSXZWYVU1dUNBTm1NMklWLUlKdlRnWWhtVHhCSTBpVnR5T3JON0pUYmg2RGpQazQxcHZQbl9oSnczN2M1eXBieXhqSlA3M1JPZGZCUUVvNmo4ZWpFQ3c1Y1NJZ2YyUE9MdTF3eDBTUUxQV3A4UnEzLW5oamJQREFuN2Z1QS1GRWUxbDdIWXJhU3VrcWJfdHVlZHdPeGdDQVdCSVpGQQ?oc=5",
+   "fuente": "Cadena 3 Argentina",
+   "fecha": "2026-12-01T15:32:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "2a56b848dd73a154",
-   "titulo": "Milei habló de las elecciones 2027: \"Nadie va a votar para atrás\" - iProfesional",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDNVT2VvNkZ5ZHNWR0EzTXI0amV3NXpjNlc2aUh3SlF0dWtKbGt3S1d1cGNXT0dCejBqcWo5VEhyZnpiVUk2WHhtcERHUlJYT1V1ZDhIa01nZWhSQ3h0OGlJaUJnSWYyWTF0UURNZjdXcXNYR1k5VFdsQlpKbEItUV8wcVh1VHJyWkdMSUstUjZySWs5ejRKVVVETVMwSzdzWUoya2ZHZUd0NUHSAbABQVVfeXFMUEVXZXlPMHVISHpiUGcxNVMtVEhsV0xzRU1oYkxhYmF6eExLV21sN0VuRVExMzVSZjA2TTNRbUo1WnhMeDUxV3V6cUpSQnJ5VWxfRjZkOHAtTm9hZlQ4a3FvSWI2U2doM2RqSUxiTkpFc3hnXzJCcEtFSkY0aU5PWGQxbHRoeDk5WG9aeGFqbm9KUExEdlMxRDFpb1k1QjQ5WGdXcGVNWWVqbkVNc0dUM1k?oc=5",
-   "fuente": "iProfesional",
-   "fecha": "2026-12-01T08:00:00Z",
+   "id": "19c6a2452cb1887b",
+   "titulo": "La definición de la Corte Suprema sobre otra reelección de Gildo Insfrán podría impactar en las aspiraciones de tres gobernadores - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa0dPbnNRazVybE5VZEFkTl9PcHVIZm96d2pGNDZ3bzd5cEJ1SEVzRHFzSnNSX1JhYkszc2t4NEJyUFR4UkFFb2dSYWxkSUpwT1ZncExCVG1MYlVYRk11a1gwdUxIODVCUmUzQnlPc3BSZjdMUGxiYWRRUjdkMklyLXEwZlpOcnRNcnJ6MTFHU1ZyVEZCS3hETEI1Wm9PclJqOW5rSHJUeGlaQ0dwcUJuRHRJODZJVkJoUDVWVENqZFcyeXQtNmNEb2hfa1o1TkE0eUlzN2RzU3RzZDRvcGc?oc=5",
+   "fuente": "La Nación",
+   "fecha": "2026-12-01T13:50:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "cf9a64a02b425410",
-   "titulo": "Elecciones 2027: Horacio Rodríguez Larreta le abrió la puerta a un acuerdo con el kirchnerismo - Letra P",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWnQ2bVRQcVV6SGd3WFdPd3hWLURFMlpYSjJ0WXBNZl95UEJzbEFJREFrNHhDX2tvWGFMUFBpWlllYnN4cXFYRlpzX2VxLWJmOExPY3ZjNW1mMkd3Z2ltWkVmV1VQTndVQTNXT3Y5ZnMxRGFOZHVxWHgzdGhNcFkwVHJuRzR4bFBTZjJJc3MyZHJiY2xEV1hld3dkZnN3aTNNNkFUZ2ZNdkpEMFkyT0tvV1lHNS01bF9Mbk9vZ3lOdVBzS2E0SlRUMmFRQdIB0AFBVV95cUxPbldkT0V2S19iNTV5NEp2SlE0SWVEWWdoRGFkb2otQkMzM25IdUx5N1VVdW8xallHaXNOaXQ5dmVfS1JqR0FwdWhkNXJ3MU5uQXVJR19UckhmNmVTLXluWlptUnYxNVFqZlhsRjNfd1F5QjV4ZzBsU3pvUGpuWnlYSGlITzI5aVRNSngyekpBdXhuOFlKX1paRkhORDcyQVdCWXRSUDZvbnYxbk9fSkFCeXdmWXZiT1hfRlJpX1hOeWEzbWc4d3Z4aWRQZUdxV3c1?oc=5",
-   "fuente": "Letra P",
-   "fecha": "2026-11-30T22:56:00Z",
+   "id": "450cff3ce8597690",
+   "titulo": "De cara al debate por las PASO, Malvinas y el Presupuesto 2027, Milei otorgó más beneficios a Sáenz y Jaldo - Política Argentina",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdEFkOXp1SlRiaVh1dGxmdGpEZll0UlR2UmdXX3ZNUHBJZzhOOEtWLW5qdllmZ21UTEN0cHcyNFdLXzd0bEJOcHE0MEtrUVVYWUJpQ2IzZlFRTTR0QkdrLUlDNTBBa0tEUGhzRVk4YmRfVnNMR09EdUFZNUFoWTB3WW9CN1lxUk5TT2RrS0NJbjFZZkU0dW5WSEJyM2s4QVAxWlhJM2JSSmFmenFMS2czcHNSSjI3QUdIQmRyUFFZSkY5S1NSV1NQeTJIY1JQVzhNZ3BYSGJHLU5PRlpSRGpicGJYb01sVmdrMGhPTzB0b2FaZFVK?oc=5",
+   "fuente": "Política Argentina",
+   "fecha": "2026-12-01T12:59:36Z",
+   "nivel": "salta"
+  },
+  {
+   "id": "3f316564bc5c2a21",
+   "titulo": "Apuro por las PASO y presupuesto universitario: el oficialismo negocia y expone la falta de un sistema de alianzas - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTjQtLWtVSEpIcE1vMHA4NWw2REw2Z3lhT1otS3U5Z1lub1BmVG1wTmhIM19RbnNKVnlhamFubEUxRlBiUjVpNUhjRTRlNWxUY0EyVUJOcDlNMDZrbVg2RzZyQ0dkRlp0Y3R2bHJjcXZYUnROODFVQjF1cXBsaTViSVRobVduVG42NXdjbVRTdXd6R24xT2FJa2dnc3I5ZGhmdTlseGlpYXJHcms5d2pZNG1HQ0k1NVg5RWVkc2F2RkdUWi1nbEZndE1fTkRCSHBnNmNXVV9raXRtdnlmalhTN3lUdm43bndrUUNJTEdoMNIBigJBVV95cUxQNWZKUlpTWkFHV3QzVUJLamNvc0xLSS1QN0F6cW9JdVVCVEl4T1dNRmpBbmpXVUI3MVEwYTZVSEhLMC1lQlFCMGxWbU9VOTRPUDg5Zi1TY2FJbVY2RHNkTEVmcHU0N2dfcGxYTU9PYmh5QXNPbFlMZl9XdEdEVHZWWDY1WGMzNk1QZ0F4V0tadThaVzVQb1NWY08yMlgxcjhtNDAxU1h4ei1aVEZmd2tNVEQ2YU9YaFhEZGJKcDVfZTBOMlAxQm5Cakx0TUt5UmZnejdwU1Boc1FFR1NMeW1iWjQ2X2tZYWNZb2xBVVpFeWs0RUdQU3AyY2lYZzJ3MDhiVEIyOVM4aVlhUQ?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-01T06:13:00Z",
    "nivel": "argentina"
   },
   {
-   "id": "d9230704cc5a8f74",
-   "titulo": "Quiénes son los primeros candidatos de Axel Kicillof para cubrir vacantes en la Justicia bonaerense - Letra P",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeGJHdnJoVjZUQnhLM1VWZlVSMDJoWVZ6N051SExOUjAwYVVBdjhJZVBhZTlaNFp0TkZYNFBscklPYTRkMGNUSUZaemFzS0EwVDB0elBpbTl2emxxanhnbnYtUlJXdXVCcmZtREduU2VqelBWcmoycGJmSkdDRW0xTkdVc0dzeDBJZUVrbU1BNXY0VkI3TW84M0NPbkNPVmFWeXJJNFBmQ19EYTZ3VmpDUTV5cHJIVUhncV9ydm1fVmMxTnRMNEhJRWxVeExubTDSAdQBQVVfeXFMUFVKaWJDMFdVWjZwTU8tQ0NXUFd2MHlCREI3U0p6ZmYxT1VVQ0JuR0RSbjd4d29ieGdIWWF0eGpLX2NpVkRkb1dhV0NpTXlZSnpON0lpNFB2dWhSN2pab1A3SjQtcW92dGo4SFJWN3BkZnNyc3phWUwwU3BUcDVObjlyX0hCZ01tVVdzN3BLdkxBa0dHUG5tMUtQUUV5YUZMTl9naTNnbnU0RnVrQTJqdjVqVEFKUGFSa25pVHdkNVFWWjRJVThkY3p0czB1OENKNEtCaHk?oc=5",
-   "fuente": "Letra P",
-   "fecha": "2026-11-30T19:46:00Z",
+   "id": "03a2cfcd3bdd6d3d",
+   "titulo": "Milei habló de su reelección, ninguneó a Posse y Mondino y aseguró que lidera “el mejor gobierno de la histori - El Tribuno",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMXBaRzVyNmhNTl92dV9iMEo2dmVhU0ZKUVlrZkUyckYxb2hhSUdvaU1RSVVrcWxJN01ITVN3R1FKNEt1VkF5UlhkT045QU55Z1B5a0phSXYwSExwcFJnYkFVeGdhX09oVHh5bjQ5a1RFN2JfQ2lfbEp0elF4ZlV1cGZWQ3FiWTBOdUUtd211dDF4MDVJUldyOUIyaVEtYWt2NUF3SWJnTGRJVGpiLWVvOTJteWV2ci1sU0JvZjhlLWZvTzFpaDFoQm9FczlDMTJDVlVjNnlxbG9nRTBheU94RjE1a0xFcW5xcGtxNWFBc1k0TFgz0gH6AUFVX3lxTFBUSGpKeGdxSEl6bi1HczBCalR3bzBlYWZTZVg3RlJybXEzUHRYa0wtOGo3T2gxVzVtV3RzYnhrQUFsZ2pMcEdZamlSUDNCM1ZyZnJ3UlJXTVZWQnRWOXN5MHVxYTJUVWlMSUNaNFVMeFJLUExKR0pYMENKMFBWQTd2T1ptTGpRdmJTaFl3VU5rZTVSbDJ5SnFQVkR2SDZ5bHBpSVVvTkswMDlORXZpYXRXYTdDWW12X013LTlkOE1udkVudDZpSXZQczhnNDY4SVJsbERENW9zZjZMVEtiSnN3Rkl6VVpvQ21pM3ZCUlU0MTBEWC1BWVB6Qmc?oc=5",
+   "fuente": "El Tribuno",
+   "fecha": "2026-12-01T04:02:00Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "77e9cdba01309312",
+   "titulo": "El Gobierno quiere aprobar sin cambios la suspensión de las PASO y apuesta a Biocombustibles para negociar con gobernadores - Perfil",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMEkxR0NHc05GalNKRUdxU3hzY3dkcU5XaGtZZXZzY2Z4UnJxYU1HQk1LLU9nX29OY0lvOFRMM0x4aHhVX3JfeTRTeEswckV5dnRWZEI0LW9fc1BqSXR1WUs4cTRfQXZDbHNTVENCRzFoTzZYREIzSmZDcGYxSjhydW1SMmJ0YXRBTmRjZFVkZkJIaUV2TTJyQXVMaGNRV2R5X3R5bC1HVmctOGNFQXVQbmhjeEFtYm53WmZDbnlLNG5fTzVHT1owYW83bGZkaWREbUk5clRlVGI1cGVPdmlzUkdIMkhoc3FKNnhDWGx4d3ZSMGNSMllISFNPN28?oc=5",
+   "fuente": "Perfil",
+   "fecha": "2026-12-01T01:33:16Z",
+   "nivel": "argentina"
+  },
+  {
+   "id": "d987a261d1ade725",
+   "titulo": "Insfrán recurrió a la cláusula que permitió la reelección de Carlos Menem para justificar la búsqueda de su noveno mandato - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYjZ6aF9CRC12bzJuakJsQmptWlk0cTRrVklzb25NNjFhckdXckR3R3ZfR0xpLWNYRXZucFZsRmRqSVpSOFZpcUFJM2FteTJnam5iTnNlQUI4MV94N0x4NHVHMWNUMFR3Q2VRQkhocF9uaHo0Qnk3Nms5MURJRG9sdy1PenJNUVhtNnF0cnNmUVlSTnNPTF95OWVFbWpLNTR1c25rUlY2Z0F0Q1MydlRBSGxTWl9SYWluMGo4TGRrQVJjR1dSVG1QeEFocUZqdHZZX1pyZDRQZlpJZw?oc=5",
+   "fuente": "La Nación",
+   "fecha": "2026-11-30T22:41:00Z",
    "nivel": "argentina"
   },
   {
@@ -281,19 +425,11 @@
    "nivel": "argentina"
   },
   {
-   "id": "bc84cd0499c1dafc",
-   "titulo": "Karina Milei activa el armado electoral de cara al 2027 - El Tribuno",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlF4aWI4dFV1ZDFIcTBzSEV0d2ZCc1BkTkNkTEdDWHNocEVoSTU3cFA3TjJVYXJsR2hkV1Q1MGVkbTc1THpEYXk2MEg5NmtlVXFNcjhjdU5KQW5qVURFWEV4dzRNbGZKLXU0OFk3Zm1QUERmMWd2N3RLM05OclBETFB2alpObjNQckQ1TWxRZGtZd1VnVzFxbThIbmx6WHhxOWduU1lwanBUR2VkTWfSAbMBQVVfeXFMUFdJdGFIbV9BUC1MbkVaS2QxSURvV044R1NLQlh6bEpST3hHaDBlUGdJU0VJdkxMdTlTdHpmSVpzZnVIQkFseHhZZDAzWkVJTHdzZFZOdlliN3J6UHUzQ24tY0FsY2RaeC1INEVadzBnZmtfVzRFa19jeHZicTdTNHBEckYwUzNnaGd6aEVtV1RmVHBnR3JlSkxtNHh6c2U2V19rVzRoYlB1UGsxQlhYQUNKeE0?oc=5",
-   "fuente": "El Tribuno",
-   "fecha": "2026-11-30T04:27:00Z",
-   "nivel": "argentina"
-  },
-  {
-   "id": "be9fda2ee833f9a9",
-   "titulo": "Elecciones 2027: cinco provincias ya definieron cuándo votarán para gobernador - BAE Negocios",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTHNZZ3Y4empfS2pTdW9zODh1Ni1oejdmTlU1enJsWEsyRUhoTEQwTGxidXlCSkdObHJkZE5ZTFoyaVBQNWtWeVNtajllZTA4dmFvZXBoM01CQTdCUGZIVkUxOERYSTVsbEgxbmxRNnFPVkhyQnh4cnE3NHhmbDRYVTNqZ0R3M040WTFMekU0Z2F0NjQxcWxVNXlUYnc5TjFtaDFEa1U1RFhTdV9LNVR2Mk40SXZNUdIBrwFBVV95cUxOWUNDcVRUU2FtdnF3SWw4SEZpU2U4QXF2TUhkR0tmMDdPTzREa3RBS2NSdWNQWDlTTncydm9QTEZyeF9JWl9YdlhZRjlycW5zZFpZZktkUW9aQ1hHZUxqUmpIVDYwYXpBRnA1VGNmLW5sWXE1Vld3dl9rWnloTzRObHo5QTZZVW0xVlJVUU8xc3FFZkVaOEs4a2VWSnU2dWNqb0d4ZFdjeFFZOU1aZS1r?oc=5",
-   "fuente": "BAE Negocios",
-   "fecha": "2026-11-29T18:46:10Z",
+   "id": "4804409692efde0d",
+   "titulo": "El Gobierno confía en suspender las PASO, con una mayoría ajustada y negociaciones abiertas en Diputados - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbHNBeEVicE5tV3dWTlVWd1RwWHRNY1FuOHdFSlJ1cDhpZ3drdEpNVzFrTmFLMVNxUWc0THRxRzU1eHBoei1LajRDdXhWbXdHM1dfVFpvb3EzSUQtcC15S1RHYTN1TDdwWFF6Y0lTUDBMVjRJeUZpQk5CZ2NZYklNaXJCNXFtd2RsdFNRTmdDOF9YaXNEWkIxbi1pZVJVb2o4a3pNb21VTVUwOHd5MW5ueTFqWTRDMm5oVVRJcmRGam1OVUFvSFlUcHVuX3NQZm5yMlFobE41bzZIMVU?oc=5",
+   "fuente": "La Nación",
+   "fecha": "2026-11-30T12:07:00Z",
    "nivel": "argentina"
   },
   {
@@ -303,22 +439,6 @@
    "fuente": "El Tribuno",
    "fecha": "2026-11-18T08:00:00Z",
    "nivel": "argentina"
-  },
-  {
-   "id": "04de5007ef069bbe",
-   "titulo": "Salta se suma al desdoblamiento electoral y elegirá autoridades provinciales en mayo - Política Argentina",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLTRSWkJDVXJkTFZkYWgtVTEwUXIxbHpydko1dXgxYTdSQl8zdlBScVFhR3FBSzlSZFM1ZG9pTVUzRWdsZEpOS0M1Ykpib0dteTVhQlpzbmdtSVZEYmtjTWtxNW1KQ1dVTlpRelkzSWFCZ0l5SmJxTXZzWHVKTThMaGtjcFE0cmFkZWFyMDY4XzFHZDUwUmtrQVhlVWcwZ2ZRYU1JczVSeFhMRW00YW8ydlVFZDA4TlJhUFAwNU5Qc3ZIZmlkMUdrV2kyX0VBa2NVbjREa3FsQ20?oc=5",
-   "fuente": "Política Argentina",
-   "fecha": "2026-11-17T15:28:53Z",
-   "nivel": "salta"
-  },
-  {
-   "id": "2994f6c289e92407",
-   "titulo": "Gustavo Sáenz convocó a elecciones en Salta y activa una puesta en escena con aliados para blindar su re-re - Letra P",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGQtRVRxdWZybXU5cXFzaUh6ZXN3UjNXaFNJM25UeE5xSXpKY0YzaHgyTnVXZVFSMEo4UHpJVEVOakpOOHpmN08ySU5YQS1GNnctelV1R1p0TVVGV082ZWQtSkVBRUI3aEY2MFdHZ0R5Y1hsZF8tUTZEVjNaTkRjMExtVjEydFdSQjE5dXdYQVZwVllvdlp5UjAxWnFBTmZEbkFSSlh4djZNaHJqa0pEbTBuN2psdFd4dmtIVnY1bm00MmlDbTJFUWZvOXd1TkHSAdQBQVVfeXFMUDNOZG5tLVFlQXYtYVZHMTFzM09JekxZaFhzS1JIVlFiYjZOM2hRaVpFb25SeTBoaVowYUxlMkRudkNLNEZQZDJwenh0SDkzQUpycGlFbUE2MXphajNRb3publM2bTdhUDVJeHRQSk10c2hLdkhpemVEbHpIalhDNmNYVmVpeENNUnNOSkw5dkFQMjI0OVdPSHhQaXk2WFN4dFMtdDJiVVJEbVhBcWtmT3lZLXl1ejJMTDZiVnZRVkwwSXpWM0F4bzlTY29EUHVNOEEyUVM?oc=5",
-   "fuente": "Letra P",
-   "fecha": "2026-11-16T08:00:00Z",
-   "nivel": "salta"
   }
  ],
  "oficiales": [
@@ -347,5 +467,5 @@
  ],
  "convocatorias": [],
  "criterio": "Titulares de la última etapa que mencionan elecciones argentinas, filtrados automáticamente (se descartan deportes, espectáculos y elecciones de otros países). Puede haber omisiones y, raramente, un titular de más. Una convocatoria detectada es una pista para confirmar, no una fecha oficial.",
- "generado": "2026-12-06T18:56:05Z"
+ "generado": "2026-12-07T01:00:04Z"
 }
