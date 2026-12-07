@@ -1,32 +1,36 @@
 {
-  "generated_at": "2026-12-06T23:42:58.841777+00:00",
+  "generated_at": "2026-12-07T04:40:41.555143+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 749,
+      "total_mentions": 753,
       "sentiment_breakdown": {
         "positivo": 52,
         "negativo": 68,
-        "neutral": 629
+        "neutral": 633
       },
       "sentiment_by_day": {
+        "2026-12-03": {
+          "total": 21,
+          "score_sum": -4
+        },
+        "2026-12-04": {
+          "total": 14,
+          "score_sum": 0
+        },
+        "2026-12-07": {
+          "total": 1,
+          "score_sum": 0
+        },
         "2026-12-06": {
           "total": 6,
           "score_sum": 0
         },
-        "2026-12-03": {
-          "total": 19,
-          "score_sum": -4
-        },
         "2026-12-05": {
           "total": 6,
           "score_sum": 2
-        },
-        "2026-12-04": {
-          "total": 13,
-          "score_sum": 0
         },
         "2026-12-02": {
           "total": 8,
@@ -416,19 +420,19 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 101
+          "count": 103
         },
         {
           "term": "presupuesto",
-          "count": 93
+          "count": 94
         },
         {
           "term": "intransigente",
-          "count": 62
+          "count": 63
         },
         {
           "term": "informate",
-          "count": 50
+          "count": 51
         },
         {
           "term": "pasa",
@@ -444,7 +448,7 @@
         },
         {
           "term": "senado",
-          "count": 12
+          "count": 13
         }
       ],
       "politicians_involved": [
@@ -458,6 +462,24 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "Tenemos fe en que Cachi va a ganar",
+          "source": "Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDNNMzBDX1B6eG14UXFLV3pQOGF2QlJHZ09zYUhLT0xIQ2swUEdQNzN6NWFVZWMxd0NkbG1tRnZUbUcyVkZLUjJfV1hsa3FvRTlQRkkwa3ZoSVdTMEdzVGxicDBRVm1ucTVTalJpTml4Ym9seERBeDdxZ0RxUVRrLUVPQ1pLUndaN0pGTXpyeHhYV0djV1RSNzZKajdMV3pvSmJBYl9ZZFJOdWdaV2F5eFVsZ2RMUnNZM09WODZMUEVnYnVydlNWS193SXXSAdsBQVVfeXFMTUFIdEhHaXlzcXdFSFVPd1lmM08zM2FHWkJIdzMySEhVaTM5WDJEeGVEWWN0U2RYVkpGXzhjaGhGXzg3aDE1X0F0SFFzOE43WTk0X1B0VFFVMWJhcG5WZno2YmxNNmpsVHB5MnZoTDJhY2tGN05HMm55bmtJWlE1OWMwUTd5TGJNTzlzUVQyLWlOU2lUV2JGSFo5ajJBb0ZFc01jMnp2UFl2RUJkN3JtZk1uZVpTbUJZTXRER3FPYm9YXzMyeXoteEMyZ3JkTHBIY2E3amdHVzJaSUJN?oc=5",
+          "date": "Thu, 03 Dec 2026 22:30:00 GMT"
+        },
+        {
+          "quote": "Síndromes Clínicos en Medicina Interna",
+          "source": "El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNldLbUlyOXRkekZySjdveDJ0b1ZnVFRuUFN0aEZxSnZxUkVCYTlEd0JqY3ptWG5MVk0ySnhzZWZGX3ZyQ0Z3Z0owUXVWTWpBbjJXTW03S2pUREI2UXZxSERqN3NUNDltOWRuNlFiVXZCdGNnZXBSVUZ2WnRiNTRWMUFPR3hfWW1UYXhWNmhGWE9EdndfX2czOUh1bUtOaGVvZGd2bV85U05QU1FjeXBlRlRDRDhsMWN4Y09ocGZGOUJ4OXJN0gHKAUFVX3lxTE15QWpyelJ5b3NqRGtKS0l4LVBjZTB3TGUyZks1ZHU1NUtWRGRPd0VNN3VfY2hpbXp3U19pcTB4YWhfZDNKX25RZHRmSWNhNV82VGNBWFE2Y3FtX3VubGY4bkZrX2lVanRyQWI5QXY3MzBJOWlpUU9haWU4ZmEtM2V2bl9iMkRtNGZVTEVpbjN5MkNBU1V1ejRZUVVxeGxrMVRjQThjV2w3TWptZnZaSEtEcF9XRWN5UW4yYlR4NENKc3AxeEFENTNkTGc?oc=5",
+          "date": "Fri, 04 Dec 2026 01:50:00 GMT"
+        },
+        {
+          "quote": "La Ciudad está muy endeudada",
+          "source": "El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTU9GbnlPb01zUXlzYlJnU0FsbjR1REg3WWdfNkVza0NKVDgzUnRuQU9lVU1yWUljN0lMblAyNUVGWGdraVV3OEtHZzZHR3c1enNZaUVHSjBwZEJvcU5LZ2E2anVSdDlabjlzUndZMnA1WXdaQ3FKS2dkeVNzSjdyYUF4aDhxQXFHVzNIaTFmU21pM2RIaW1rWmdSWGx3b0I5NjA3LTJzdjM1eG51TDlYSElZU0U?oc=5",
+          "date": "Thu, 03 Dec 2026 15:06:59 GMT"
+        },
         {
           "quote": "Un lote de maíz no es simplemente producción primaria",
           "source": "El Tribuno",
@@ -529,27 +551,37 @@
           "source": "Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeHlienN2WlZyUUZHZmJjWWoxb3NZWVNxbVZUekZaTTlFdF94SV9TNmRIY1hDNmJlaTQ1cGk2bjVabWMzQTI5OEdYRmlZaDdQYjNBQUhUQ3FMT1JnSHVYQUdibHZkd2hGc1ZESW4zT2ZzUHRValJGZVIyZ2g5RGJCZ3N5UGduLVRJTkpJQ2E4anB2Y0dWQ25hUWk3VGQxNnRSbWRGaEFFbXY5S0FsUjBpX1RQelhNakZkQ1Z3a0t1Q0xXZWJZb0l1OUxxYVVHWmg5SnVSX25HZ3B6ZTdHam15VDN5TmtzNE5CZTgyZWdtbUN4elXSAfMBQVVfeXFMTnh5YnpzdlpWclFGR2ZiY1lqMW9zWVlTcW1WVHpGWk05RXRfeElfUzZkSGNYQzZiZWk0NXBpNm41Wm1jM0EyOThHWEZpWWg3UGIzQUFIVENxTE9SZ0h1WEFHYmx2ZHdoRnNWREluM09mc1B0VWpSRmVSMmdoOURiQmdzeVBnbi1USU5KSUNhOGpwdmNHVkNuYVFpN1RkMTZ0Um1kRmhBRW12OUtBbFIwaV9UUHpYTWpGZENWd2tLdUNMV2ViWW9JdTlMcWFVR1poOUp1Ul9uR2dwemU3R2pteVQzeU5rczROQmU4MmVnbW1DeHpV?oc=5",
           "date": "Fri, 27 Nov 2026 14:06:00 GMT"
-        },
-        {
-          "quote": "Es un garca",
-          "source": "El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVVPNWgzRk8wWHlNT3B2TTI2SV82c1dCa3JEYXkxb296Q2FSeVROcWNEVUJydEU0VnUzeElKUGVrV0ZlMEotUHBweTd0RTI4SFdROWg5cl9RdndmVHRXMkw1NWhXcFoxOVNTaWdreTZQXzE3dzVQSGJleU9GUGUwc2lPVldrU2htT3J6cXlSZFI0aGh2RnB3TUtGdG5QVHVhekRPS09tN2hrbEFTNm85QlVkQVZrXy1HRFVB?oc=5",
-          "date": "Fri, 27 Nov 2026 03:42:33 GMT"
-        },
-        {
-          "quote": "Hablan de soberanía, pero las decisiones se toman en EE.UU.",
-          "source": "El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFRrak4zbHI2ZnlUZlhKS1E0Y3hvS3BfZGZ6cFBfd255cDNmQV9tbkxLWXF2YXZGS2lsN294SUF6QzcyUEl0N3BsaGlHTVhDT0J3VTJhS3Bsekt5V1hGbHlEa0xZRDh0X3pqVVhwMVVnVzhoZjY2MUtFWlZEUmlWdjl1RFRMTk9UaDB5NXVieHdkX0lKY0JiU2dMRG14dVo5UTVHaHRSeGs0SmFnenV3V1FDUEkzM1AtV3pzb2J3VlV4dw?oc=5",
-          "date": "Fri, 27 Nov 2026 04:31:33 GMT"
-        },
-        {
-          "quote": "Se terminó con más de 90 años de estafa",
-          "source": "El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObnNreWtRcWcxV0xtcHFnTm44Qm9IU2ptdmJlNmxRR241Wk92WDJmMTFrYkQ0aVIyS3lvaDFCZTdVVHdoUDRRcEFtc18xZzZCZGdxdHNoQnhBSzd6Y09YNWs3U3ZHbFZCdkphYTNORXhGYVpid1BSV0dvOHF3UVFKdnYwbG0yQkRmVU1mRFFFeS10RFhVWU5mdTRpT1JjTFhvalNjZHNuQXJ0eG9IR1VrZG9zQVhrX1h1ck9Cc0JlSUt3TDFESHVkOFBNS1VJYmhxZm5rQ1JpYXlZREZPVkhhSzRkN3JBZXpBSHRSSENjVFpXenhfRVNrUF80eWtDT1B3MFFlQ1hfYmc2NlJkM1U4?oc=5",
-          "date": "Thu, 26 Nov 2026 19:09:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "Best Tourism Villages 2026: “Tenemos fe en que Cachi va a ganar” - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDNNMzBDX1B6eG14UXFLV3pQOGF2QlJHZ09zYUhLT0xIQ2swUEdQNzN6NWFVZWMxd0NkbG1tRnZUbUcyVkZLUjJfV1hsa3FvRTlQRkkwa3ZoSVdTMEdzVGxicDBRVm1ucTVTalJpTml4Ym9seERBeDdxZ0RxUVRrLUVPQ1pLUndaN0pGTXpyeHhYV0djV1RSNzZKajdMV3pvSmJBYl9ZZFJOdWdaV2F5eFVsZ2RMUnNZM09WODZMUEVnYnVydlNWS193SXXSAdsBQVVfeXFMTUFIdEhHaXlzcXdFSFVPd1lmM08zM2FHWkJIdzMySEhVaTM5WDJEeGVEWWN0U2RYVkpGXzhjaGhGXzg3aDE1X0F0SFFzOE43WTk0X1B0VFFVMWJhcG5WZno2YmxNNmpsVHB5MnZoTDJhY2tGN05HMm55bmtJWlE1OWMwUTd5TGJNTzlzUVQyLWlOU2lUV2JGSFo5ajJBb0ZFc01jMnp2UFl2RUJkN3JtZk1uZVpTbUJZTXRER3FPYm9YXzMyeXoteEMyZ3JkTHBIY2E3amdHVzJaSUJN?oc=5",
+          "source": "Informate Salta",
+          "date": "Thu, 03 Dec 2026 22:30:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Daniel Rallé presenta su libro \"Síndromes Clínicos en Medicina Interna\" - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNldLbUlyOXRkekZySjdveDJ0b1ZnVFRuUFN0aEZxSnZxUkVCYTlEd0JqY3ptWG5MVk0ySnhzZWZGX3ZyQ0Z3Z0owUXVWTWpBbjJXTW03S2pUREI2UXZxSERqN3NUNDltOWRuNlFiVXZCdGNnZXBSVUZ2WnRiNTRWMUFPR3hfWW1UYXhWNmhGWE9EdndfX2czOUh1bUtOaGVvZGd2bV85U05QU1FjeXBlRlRDRDhsMWN4Y09ocGZGOUJ4OXJN0gHKAUFVX3lxTE15QWpyelJ5b3NqRGtKS0l4LVBjZTB3TGUyZks1ZHU1NUtWRGRPd0VNN3VfY2hpbXp3U19pcTB4YWhfZDNKX25RZHRmSWNhNV82VGNBWFE2Y3FtX3VubGY4bkZrX2lVanRyQWI5QXY3MzBJOWlpUU9haWU4ZmEtM2V2bl9iMkRtNGZVTEVpbjN5MkNBU1V1ejRZUVVxeGxrMVRjQThjV2w3TWptZnZaSEtEcF9XRWN5UW4yYlR4NENKc3AxeEFENTNkTGc?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 04 Dec 2026 01:50:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Guadalupe Tagliaferri dejó en evidencia a Jorge Macri: “La Ciudad está muy endeudada” - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTU9GbnlPb01zUXlzYlJnU0FsbjR1REg3WWdfNkVza0NKVDgzUnRuQU9lVU1yWUljN0lMblAyNUVGWGdraVV3OEtHZzZHR3c1enNZaUVHSjBwZEJvcU5LZ2E2anVSdDlabjlzUndZMnA1WXdaQ3FKS2dkeVNzSjdyYUF4aDhxQXFHVzNIaTFmU21pM2RIaW1rWmdSWGx3b0I5NjA3LTJzdjM1eG51TDlYSElZU0U?oc=5",
+          "source": "El Intransigente",
+          "date": "Thu, 03 Dec 2026 15:06:59 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Semana decisiva para el Presupuesto en el Senado - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXVfLWx3X1B4WFdGMmkzeS16WFRKalI4a0xzRXZNUFFlcWRRRlcyQXhBQWVta24yaEdYZGJwckM1em00czJTM3FyVzZFcl9kV3ZBQS1HQXJxMzFuLTFldGplQXY3eFF3bnlwNmtHTGlBWGpmZWlySTIycVRCMXhMckM4QnA5TUlmTEhlMWRjUTh5WjVwalk1T185ZVM4d09RS2RZ0gGoAUFVX3lxTE1oZVB4bFhMZ0VRTF9Hak85ekNXVHBldE5jbDVNOVpnNkZmbnpGU0N2MkhES1NJZ1JwSTBhMFhGMDI1TjV2VTNmS1lmY2lMMlhpb0RZWUZOLWZGNUNmelZpbnM5Z0Z1aTNNRllTaGJraFVRX2hNd1lCM3Zid2hzTmxIYmlOd2xSTTVYVmdwdEhKdmFYeWQ5OEwydTczRHVyUkhvX1Qxb1dERw?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 07 Dec 2026 04:12:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Gaza, azotada por la guerra y un invierno crudo y lluvioso: \"Los niños deambulan descalzos, con la ropa empapa - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdk1tTmgwM280ei1EU20xOTNLTUtKU1c5V0tCUG5PZlM4dmZXMUJsazYwaFJGd1J2aHZUYTlMZ3hvTkotQ2R2aS1MLTdLdk1YdzBKYVNXcmNGMWhLbFhKbS1zejN0eDF6cEl4d0JZaHliQ2hodkxUN3p4My1mekJnUUtvaE1VekJFQnBQRzhOendsamhLbWlBTVpvQzVGZ0xNYkw5cThReERzbU9UY24tMUtlM0NoemE1V2JONUZWXzBRb1hFZE5NVjQ4ZHViR1VEa3VjRURwVFVvdXdiMlBTanVKUlV0TWVvQmM4Mk1PeEk5OXh5Tng2Y0FIRdIBgAJBVV95cUxOSEMwVklVTjRvT3NKb2o1eGlwNWZBYkJnMHpHYU1UdWVveU5MdWF5bzNVeVFwQ3pJUE9jOHJvU085N0pfbXdfSjRPSlgzUUZVOXdDVHNMcFA3WE1tRFVzUmpCU3I5RXMyRXVmWlNkUnBsS2pGYm5WbG5VLTRsUmtPVEZRVUlOODJyamFvaWIwaldaNmpicl9JSWlyQnpQa2FJQmVfblllUnhaM29rWTU5M2NodWwybXZDNjFudmJrXzd1bDdLbGxZeEt3MVJPRVpEQVA1czlKVHIzUmxJUzdQYWx4U1ZrSTZVMGM3aUh3QldISkpnRkRQXy01TkhmLVp6?oc=5",
@@ -731,34 +763,6 @@
           "source": "Informate Salta",
           "date": "Tue, 01 Dec 2026 15:00:00 GMT",
           "sentiment_label": "positivo"
-        },
-        {
-          "title": "El Senado sesionaría hasta el 28 de diciembre para tratar la designación de jueces - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc2dhUlFMZXM2Z0Z2dWswTEE4cDNxSVF6T21od1FsaFJYVGRUM0NzMENtbExRb0otSC1LbnhQbktiVlZVRkdKMkh3Tm1oejMxQTFIa1lYdmJhNHBveFFzYUE3RGZobzdmMTRYU1lkNUVuTzlvb0xnN3c3UEpPam5mZnB0cEt0d0hoYjMtVndiUFhPenF2enVvSS1YQkJMb0ZwTk16SmZNQkZZWUdZOFhRbWlFSGh2ajN4WUlmcTQ5WDROcnoxZDhsanZKc2VfQlNsQ0stendGRHdJZmhBZkd5ZEtQbTDSAfMBQVVfeXFMTXdEN2prc2tTbUxHNFFwVGdIQmktLTJORFNMczJ1TTVldFRaOVRqakJnUGYwYUFjZnV5OVM1dzBMX0htUXFpMXdpNEVTUkdUN2dDN2ZjTkFaRnRfUHp1Vm9TYWUzMjkyZWpuSWRTY3ZMUE5EYnZqVWo4QW5VSDc1bERPYk41OHZWVDJEbHBFRlhUWWRrWGRGcDZyWjlrUzlfalk1YlBkNWtQZU8yamRWaVg1ZnRyY2tpRTZHZVczUVBOTWt5UjU5WDdKUmtDYU5ocnVTTV9yOTVZbDI3Y2hnWUE5N0xjOU1tVHdKSW9kSlRyNF84?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 04 Dec 2026 22:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "obras previstas - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10dTlEa19VZTdfZUlXdk9TcGFZeUxPdUJIblp5X3FNWUtZck5zaVEwUEFHVVhjVjlWdzNlenJ6VTNXZFRGSnI4X05yNXJIRlc3bE1GZ1VvVUcwbDBXTjVJZlVBUmlFVEk5NURmTWo2VUN1bi0zb0pDSl95WQ?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 04 Dec 2026 21:45:30 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Salta presentó un Presupuesto 2027 de $5,2 billones: el 88% irá a educación, salud y seguridad - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2s0VzRlQVlWWXUwQ2ZVdEZvajJWZjg0VUlzMGVNUURFeTBtaDNkX25scWdCcjFVMC1tVGhyU0JaT0RKS2dfeHkyYUhMVzM3b2FGVW9rc1VsMVZQMElaWEFzc0NndjdSeW8xbERwQ0FQUFpPeWpTWG5hY2R0Qko4SXAtTmZiWW93N0pvTkh1VEQ0LUtwMUlVNXFYNlFQMVEyRlZfc3lWUkg4a2ZoRHk5ZUtpRlBoWlhvZlZRMDJ6eE5yZw?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Thu, 03 Dec 2026 18:44:48 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diego Santilli acordó nuevas obras con dos provincias en medio de las negociaciones por el Presupuesto 2027 - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEpnazBZd2ZESkFLeDFSaWJWblpHUlBwYVJtdEluT1BHV3VHOXg2dDN5NW9DOWUxVDR1VTN3Z3BPdVdCRkJleFJjNHVWUGxRbk9QQm5zbmZESlYzcWV1MzJLbkc5V0hGQzRJVWNpUUJwX3lkdDhYNTV6eFR4RFljaDRjVkNaSGRaZ3J5OHF2YVFKT21YUGltVm9zNGhEOGxiT2FIMkpiRzZxTWR6SktpTzZOMktKam1sWTlwR0lVM2ZBYnFm?oc=5",
-          "source": "El Intransigente",
-          "date": "Sat, 05 Dec 2026 00:06:18 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },

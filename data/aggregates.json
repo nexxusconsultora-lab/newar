@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-06T23:42:57.861955+00:00",
+  "generated_at": "2026-12-07T04:40:40.666154+00:00",
   "by_politician": {
+    "dip-gaston-guillermo-galindez": {
+      "total": 39,
+      "positivo": 8,
+      "negativo": 3,
+      "neutral": 28,
+      "score_sum": 18
+    },
+    "snac-flavia-royon": {
+      "total": 156,
+      "positivo": 21,
+      "negativo": 20,
+      "neutral": 115,
+      "score_sum": 11
+    },
+    "dip-german-dario-ralle": {
+      "total": 28,
+      "positivo": 3,
+      "negativo": 2,
+      "neutral": 23,
+      "score_sum": 2
+    },
+    "dip-monica-gabriela-juarez": {
+      "total": 80,
+      "positivo": 15,
+      "negativo": 10,
+      "neutral": 55,
+      "score_sum": 22
+    },
+    "sen-enrique-cornejo-saravia": {
+      "total": 37,
+      "positivo": 2,
+      "negativo": 11,
+      "neutral": 24,
+      "score_sum": -21
+    },
+    "gustavo-saenz": {
+      "total": 554,
+      "positivo": 168,
+      "negativo": 101,
+      "neutral": 285,
+      "score_sum": 222
+    },
     "eje-roberto-dib-ashur": {
       "total": 111,
       "positivo": 22,
@@ -43,13 +85,6 @@
       "neutral": 14,
       "score_sum": 8
     },
-    "snac-flavia-royon": {
-      "total": 155,
-      "positivo": 21,
-      "negativo": 20,
-      "neutral": 114,
-      "score_sum": 11
-    },
     "eje-nicolas-avellaneda": {
       "total": 36,
       "positivo": 18,
@@ -57,26 +92,12 @@
       "neutral": 14,
       "score_sum": 27
     },
-    "gustavo-saenz": {
-      "total": 551,
-      "positivo": 167,
-      "negativo": 101,
-      "neutral": 283,
-      "score_sum": 220
-    },
     "concejal-gonzalo-nieva": {
       "total": 58,
       "positivo": 0,
       "negativo": 9,
       "neutral": 49,
       "score_sum": -20
-    },
-    "dip-monica-gabriela-juarez": {
-      "total": 79,
-      "positivo": 15,
-      "negativo": 10,
-      "neutral": 54,
-      "score_sum": 22
     },
     "eje-ana-paula-benavides": {
       "total": 28,
@@ -120,13 +141,6 @@
       "neutral": 5,
       "score_sum": -5
     },
-    "dip-gaston-guillermo-galindez": {
-      "total": 38,
-      "positivo": 7,
-      "negativo": 3,
-      "neutral": 28,
-      "score_sum": 16
-    },
     "dip-eduardo-jose-virgili": {
       "total": 15,
       "positivo": 2,
@@ -140,13 +154,6 @@
       "negativo": 3,
       "neutral": 37,
       "score_sum": 17
-    },
-    "sen-enrique-cornejo-saravia": {
-      "total": 36,
-      "positivo": 2,
-      "negativo": 10,
-      "neutral": 24,
-      "score_sum": -19
     },
     "eje-ignacio-lupion": {
       "total": 12,
@@ -358,13 +365,6 @@
       "neutral": 12,
       "score_sum": 52
     },
-    "dip-german-dario-ralle": {
-      "total": 27,
-      "positivo": 3,
-      "negativo": 2,
-      "neutral": 22,
-      "score_sum": 2
-    },
     "eje-juan-vilchez": {
       "total": 19,
       "positivo": 3,
@@ -415,10 +415,10 @@
       "score_sum": -9
     },
     "sen-alejandra-navarro": {
-      "total": 20,
+      "total": 12,
       "positivo": 0,
       "negativo": 0,
-      "neutral": 20,
+      "neutral": 12,
       "score_sum": 0
     },
     "dip-rodrigo-javier-garcia": {
@@ -948,6 +948,70 @@
     }
   },
   "by_day": {
+    "2023-11-11": {
+      "dip-gaston-guillermo-galindez": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "eje-mario-mimessi": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2022-08-08": {
+      "snac-flavia-royon": {
+        "total": 5,
+        "score_sum": 0
+      },
+      "eje-cristina-fiore": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2021-11-26": {
+      "dip-german-dario-ralle": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2021-10-19": {
+      "dip-monica-gabriela-juarez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-03-07": {
+      "sen-enrique-cornejo-saravia": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "sen-leonor-minetti": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2015-02-19": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-07-11": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 2
+      }
+    },
+    "2026-12-07": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-12-03": {
       "eje-roberto-dib-ashur": {
         "total": 11,
@@ -3970,16 +4034,6 @@
         "score_sum": 0
       }
     },
-    "2022-08-08": {
-      "snac-flavia-royon": {
-        "total": 4,
-        "score_sum": 0
-      },
-      "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2025-03-27": {
       "sen-daniel-moreno-ovalle": {
         "total": 1,
@@ -4620,10 +4674,6 @@
         "score_sum": 0
       },
       "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
       }
@@ -9474,10 +9524,6 @@
       "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2019-11-13": {
@@ -10395,12 +10441,6 @@
     "2023-02-02": {
       "eje-federico-mangione": {
         "total": 2,
-        "score_sum": 0
-      }
-    },
-    "2023-11-11": {
-      "eje-mario-mimessi": {
-        "total": 1,
         "score_sum": 0
       }
     },
@@ -12352,10 +12392,6 @@
       "sen-enrique-cornejo-saravia": {
         "total": 1,
         "score_sum": -2
-      },
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-03-19": {
@@ -12572,10 +12608,6 @@
         "score_sum": 2
       },
       "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
       }
@@ -13620,10 +13652,6 @@
         "score_sum": 0
       },
       "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
       }
@@ -14696,16 +14724,6 @@
         "score_sum": 0
       }
     },
-    "2025-03-07": {
-      "sen-leonor-minetti": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
     "2011-07-30": {
       "sen-mashur-lapad": {
         "total": 1,
@@ -15710,10 +15728,6 @@
       "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-06-10": {
@@ -16013,18 +16027,6 @@
       }
     },
     "2011-08-10": {
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2012-11-21": {
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2013-07-31": {
       "sen-alejandra-navarro": {
         "total": 1,
         "score_sum": 0
@@ -19416,22 +19418,18 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 16
+      "count": 12
     },
     {
       "term": "gustavo",
-      "count": 10
-    },
-    {
-      "term": "pensiones",
-      "count": 6
+      "count": 7
     },
     {
       "term": "nación",
-      "count": 5
+      "count": 6
     },
     {
-      "term": "presidente",
+      "term": "tribuno",
       "count": 5
     },
     {
@@ -19439,40 +19437,44 @@
       "count": 5
     },
     {
-      "term": "prórroga",
+      "term": "pensiones",
       "count": 4
+    },
+    {
+      "term": "flavia",
+      "count": 3
+    },
+    {
+      "term": "royón",
+      "count": 3
+    },
+    {
+      "term": "mónica",
+      "count": 3
+    },
+    {
+      "term": "juárez",
+      "count": 3
     },
     {
       "term": "elintra",
       "count": 3
     },
     {
-      "term": "quiere",
-      "count": 3
-    },
-    {
-      "term": "tribuno",
-      "count": 3
-    },
-    {
-      "term": "fondos",
-      "count": 3
-    },
-    {
-      "term": "discapacidad",
-      "count": 3
-    },
-    {
-      "term": "días",
-      "count": 3
-    },
-    {
-      "term": "invalidez",
+      "term": "prórroga",
       "count": 3
     },
     {
       "term": "suspensión",
       "count": 3
+    },
+    {
+      "term": "paso",
+      "count": 3
+    },
+    {
+      "term": "gastón",
+      "count": 2
     }
   ],
   "comentions": [
