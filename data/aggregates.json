@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-08T05:19:42.459567+00:00",
+  "generated_at": "2026-12-08T16:58:30.770467+00:00",
   "by_politician": {
+    "eje-antonio-marocco": {
+      "total": 48,
+      "positivo": 6,
+      "negativo": 3,
+      "neutral": 39,
+      "score_sum": 33
+    },
+    "dnac-pablo-outes": {
+      "total": 32,
+      "positivo": 0,
+      "negativo": 4,
+      "neutral": 28,
+      "score_sum": -9
+    },
+    "snac-emilia-orozco": {
+      "total": 146,
+      "positivo": 10,
+      "negativo": 31,
+      "neutral": 105,
+      "score_sum": -42
+    },
+    "dip-luis-gerardo-mendana": {
+      "total": 13,
+      "positivo": 2,
+      "negativo": 4,
+      "neutral": 7,
+      "score_sum": -4
+    },
+    "gustavo-saenz": {
+      "total": 561,
+      "positivo": 175,
+      "negativo": 101,
+      "neutral": 285,
+      "score_sum": 235
+    },
+    "dip-gaston-guillermo-galindez": {
+      "total": 41,
+      "positivo": 8,
+      "negativo": 3,
+      "neutral": 30,
+      "score_sum": 18
+    },
+    "eje-oriana-nevora": {
+      "total": 17,
+      "positivo": 2,
+      "negativo": 2,
+      "neutral": 13,
+      "score_sum": 0
+    },
+    "eje-ignacio-jarsun": {
+      "total": 57,
+      "positivo": 12,
+      "negativo": 7,
+      "neutral": 38,
+      "score_sum": 14
+    },
     "dnac-julio-moreno-ovalle": {
       "total": 10,
       "positivo": 1,
@@ -21,13 +77,6 @@
       "negativo": 0,
       "neutral": 5,
       "score_sum": 0
-    },
-    "snac-emilia-orozco": {
-      "total": 145,
-      "positivo": 10,
-      "negativo": 30,
-      "neutral": 105,
-      "score_sum": -40
     },
     "dip-gustavo-orlando-orozco": {
       "total": 57,
@@ -71,13 +120,6 @@
       "neutral": 46,
       "score_sum": 15
     },
-    "gustavo-saenz": {
-      "total": 559,
-      "positivo": 173,
-      "negativo": 101,
-      "neutral": 285,
-      "score_sum": 231
-    },
     "snac-gonzalo-guzman-coraita": {
       "total": 49,
       "positivo": 7,
@@ -106,13 +148,6 @@
       "neutral": 6,
       "score_sum": 9
     },
-    "dip-gaston-guillermo-galindez": {
-      "total": 40,
-      "positivo": 8,
-      "negativo": 3,
-      "neutral": 29,
-      "score_sum": 18
-    },
     "concejal-agustina-alvarez-eichele": {
       "total": 74,
       "positivo": 4,
@@ -140,20 +175,6 @@
       "negativo": 10,
       "neutral": 79,
       "score_sum": 74
-    },
-    "eje-ignacio-jarsun": {
-      "total": 56,
-      "positivo": 11,
-      "negativo": 7,
-      "neutral": 38,
-      "score_sum": 12
-    },
-    "eje-antonio-marocco": {
-      "total": 47,
-      "positivo": 6,
-      "negativo": 3,
-      "neutral": 38,
-      "score_sum": 33
     },
     "dip-griselda-edith-galleguillos": {
       "total": 32,
@@ -267,13 +288,6 @@
       "neutral": 27,
       "score_sum": 49
     },
-    "dnac-pablo-outes": {
-      "total": 31,
-      "positivo": 0,
-      "negativo": 4,
-      "neutral": 27,
-      "score_sum": -9
-    },
     "eje-federico-mangione": {
       "total": 64,
       "positivo": 10,
@@ -343,13 +357,6 @@
       "negativo": 16,
       "neutral": 36,
       "score_sum": -35
-    },
-    "dip-luis-gerardo-mendana": {
-      "total": 12,
-      "positivo": 2,
-      "negativo": 3,
-      "neutral": 7,
-      "score_sum": -1
     },
     "concejal-laura-garcia": {
       "total": 64,
@@ -498,13 +505,6 @@
       "neutral": 14,
       "score_sum": 4
     },
-    "eje-oriana-nevora": {
-      "total": 16,
-      "positivo": 1,
-      "negativo": 2,
-      "neutral": 13,
-      "score_sum": -2
-    },
     "sen-jose-guaimas": {
       "total": 2,
       "positivo": 0,
@@ -590,11 +590,11 @@
       "score_sum": 8
     },
     "sen-dani-nolasco": {
-      "total": 31,
-      "positivo": 5,
+      "total": 22,
+      "positivo": 4,
       "negativo": 3,
-      "neutral": 23,
-      "score_sum": 11
+      "neutral": 15,
+      "score_sum": 7
     },
     "concejal-camila-lobo": {
       "total": 12,
@@ -948,6 +948,62 @@
     }
   },
   "by_day": {
+    "2024-07-09": {
+      "eje-antonio-marocco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 4
+      }
+    },
+    "2024-02-03": {
+      "dnac-pablo-outes": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-10-14": {
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-dario-madile": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-08": {
+      "dip-luis-gerardo-mendana": {
+        "total": 1,
+        "score_sum": -3
+      },
+      "gustavo-saenz": {
+        "total": 3,
+        "score_sum": 5
+      },
+      "dip-gaston-guillermo-galindez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-oriana-nevora": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "eje-ignacio-jarsun": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 1
+      }
+    },
     "2024-12-03": {
       "dnac-julio-moreno-ovalle": {
         "total": 1,
@@ -1034,16 +1090,6 @@
       "dip-monica-gabriela-juarez": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2026-12-08": {
-      "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 1
-      },
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 1
       }
     },
     "2026-12-07": {
@@ -1726,12 +1772,6 @@
       "concejal-ines-bennassar": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2024-07-09": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 4
       }
     },
     "2025-10-06": {
@@ -11796,10 +11836,6 @@
       "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-11-20": {
@@ -13016,16 +13052,6 @@
         "score_sum": 0
       }
     },
-    "2025-10-14": {
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-dario-madile": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2025-04-03": {
       "dip-griselda-edith-galleguillos": {
         "total": 1,
@@ -13091,10 +13117,6 @@
       },
       "sen-juan-cruz-cura": {
         "total": 1,
-        "score_sum": 4
-      },
-      "sen-dani-nolasco": {
-        "total": 2,
         "score_sum": 4
       }
     },
@@ -13772,10 +13794,6 @@
         "score_sum": 0
       },
       "sen-jose-guaimas": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
       }
@@ -15352,10 +15370,6 @@
       "sen-sergio-saldano": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-12-09": {
@@ -15390,10 +15404,6 @@
         "score_sum": 0
       },
       "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
       }
@@ -15977,24 +15987,6 @@
       }
     },
     "2013-10-08": {
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2019-08-25": {
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-09-22": {
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-11-22": {
       "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
@@ -19385,23 +19377,27 @@
   ],
   "trending_terms": [
     {
+      "term": "sáenz",
+      "count": 9
+    },
+    {
+      "term": "elintra",
+      "count": 8
+    },
+    {
       "term": "gustavo",
       "count": 8
     },
     {
-      "term": "sáenz",
-      "count": 8
-    },
-    {
-      "term": "elintra",
-      "count": 7
+      "term": "orozco",
+      "count": 5
     },
     {
       "term": "diputados",
       "count": 5
     },
     {
-      "term": "orozco",
+      "term": "personas",
       "count": 4
     },
     {
@@ -19417,32 +19413,28 @@
       "count": 4
     },
     {
-      "term": "contra",
+      "term": "nación",
       "count": 3
     },
     {
-      "term": "flavia",
+      "term": "emilia",
       "count": 3
     },
     {
-      "term": "royón",
+      "term": "voces",
       "count": 3
     },
     {
-      "term": "agustina",
-      "count": 2
+      "term": "criticas",
+      "count": 3
     },
     {
-      "term": "apuntó",
-      "count": 2
+      "term": "juventud",
+      "count": 3
     },
     {
-      "term": "laura",
-      "count": 2
-    },
-    {
-      "term": "cartuccia",
-      "count": 2
+      "term": "universitaria",
+      "count": 3
     }
   ],
   "comentions": [
@@ -19487,11 +19479,6 @@
       "count": 9
     },
     {
-      "a": "Dani Raúl Nolasco",
-      "b": "Jorge Pablo Soto",
-      "count": 9
-    },
-    {
       "a": "Jorge Pablo Soto",
       "b": "Manuel Oscar Pailler",
       "count": 9
@@ -19527,6 +19514,11 @@
       "count": 9
     },
     {
+      "a": "Ignacio Jarsún",
+      "b": "Gustavo Sáenz",
+      "count": 8
+    },
+    {
       "a": "Flavia Gabriela Royón",
       "b": "Gonzalo Guzmán Coraita",
       "count": 8
@@ -19542,8 +19534,8 @@
       "count": 8
     },
     {
-      "a": "Dani Raúl Nolasco",
-      "b": "Juan Cruz Curá",
+      "a": "Jorge Pablo Soto",
+      "b": "Sergio Rodrigo Saldaño",
       "count": 8
     }
   ]
