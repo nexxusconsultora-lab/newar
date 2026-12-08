@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-07T15:15:35+00:00",
+  "generated_at": "2026-12-08T04:23:08+00:00",
   "items": [
+    {
+      "id": "gobsalta-prensa-db4b68f3e034",
+      "titulo": "Alerta amarilla por tormentas en Salta para mañana martes y el miércoles",
+      "url": "https://www.salta.gob.ar/prensa/noticias/alerta-amarilla-por-tormentas-en-salta-para-maniana-martes-y-el-miercoles-111484",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-08T04:22:54+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-1da67af271d9",
+      "titulo": "Refuerzan los controles preventivos y la presencia policial en Metán y Rosario de la Frontera",
+      "url": "https://www.salta.gob.ar/prensa/noticias/refuerzan-los-controles-preventivos-y-la-presencia-policial-en-metan-y-rosario-de-la-frontera-111483",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-08T04:22:55+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-0512a1dfa581",
+      "titulo": "Mantienen las guardias preventivas en las serranías de Luracatao",
+      "url": "https://www.salta.gob.ar/prensa/noticias/mantienen-las-guardias-preventivas-en-las-serranias-de-luracatao-111482",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-08T04:22:57+00:00"
+    },
     {
       "id": "gobsalta-prensa-1ae5405a7883",
       "titulo": "Futuros Egresados: Sáenz destacó el esfuerzo y el talento de los jóvenes salteños que participaron en una nueva edición de la feria",
@@ -19,7 +64,7 @@
       "contexto": "ón de la feria “Futuros Egresados”. El gobernador Gustavo Sáenz participó esta tarde de la segunda edición de la",
       "menciona_salta": false,
       "first_seen": "2026-12-07T03:26:59+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-3afcaa1ef29c",
@@ -35,7 +80,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-07T03:27:00+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-d90c490ee3ab",
@@ -50,7 +95,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-07T15:15:22+00:00"
+      "first_seen": "2026-12-07T15:15:22+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-3a4de106f99c",
@@ -65,7 +111,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-07T15:15:23+00:00"
+      "first_seen": "2026-12-07T15:15:23+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-c89acad771ae",
@@ -80,7 +127,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-07T15:15:25+00:00"
+      "first_seen": "2026-12-07T15:15:25+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-66e4549dccad",
@@ -149,7 +197,7 @@
       "contexto": "miento con el vecino fue un pedido del gobernador Gustavo Sáenz. “Con este programa los vecinos se acercan, hacen",
       "menciona_salta": false,
       "first_seen": "2026-12-06T21:50:30+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-61d5cccfa168",
@@ -167,7 +215,7 @@
       "contexto": "ento. En este contexto, el ministro de Seguridad, Nicolás Avellaneda mantuvo contacto permanente con las autoridades m",
       "menciona_salta": false,
       "first_seen": "2026-12-06T21:50:31+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-57f1f9ef52b3",
@@ -183,7 +231,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-06T21:50:33+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-24b6b53dc03f",
@@ -49268,61 +49316,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-15T22:15:23+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-8207d2e36ab5",
-      "titulo": "Educación Especial presentó ofertas educativas y laborales para egresados en Rosario de Lerma",
-      "url": "https://www.salta.gob.ar/prensa/noticias/educacion-especial-presento-ofertas-educativas-y-laborales-para-egresados-en-rosario-de-lerma-110579",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "eje-cristina-fiore"
-      ],
-      "contexto": "presencia de la ministra de Educación y Cultura, Cristina Fiore Viñuales; el Intendente Municipal Sergio Ramos; l",
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:24+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-ac8f80270ddd",
-      "titulo": "Sáenz presentó Impulso Salta, un programa integral para fortalecer el turismo provincial",
-      "url": "https://www.salta.gob.ar/prensa/noticias/saenz-presento-impulso-salta-un-programa-integral-para-fortalecer-el-turismo-provincial-110577",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "gustavo-saenz",
-        "eje-manuela-arancibia"
-      ],
-      "contexto": "ra fortalecer el turismo provincial El gobernador Gustavo Sáenz , junto a la ministra de Turismo y Deportes, Manu",
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:25+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-c25c615d14cb",
-      "titulo": "Vuelve la Copa Argentina a Salta: el estadio Martearena será sede de una de las semifinales",
-      "url": "https://www.salta.gob.ar/prensa/noticias/vuelve-la-copa-argentina-a-salta-el-estadio-martearena-sera-sede-de-una-de-las-semifinales-110578",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "gustavo-saenz"
-      ],
-      "contexto": "de los finalistas de la Copa 2026. El gobernador Gustavo Sáenz anunció que el próximo 28 de octubre, Atlético Tu",
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:26+00:00",
       "fecha_intentos": 3
     }
   ]

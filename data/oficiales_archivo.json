@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:15:35+00:00",
+  "generated_at": "2026-12-08T04:23:08+00:00",
   "items": [
     {
       "id": "economiasalta-noticias-9a0f27f38c07",
@@ -14948,6 +14948,61 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-14T04:49:21+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-8207d2e36ab5",
+      "titulo": "Educación Especial presentó ofertas educativas y laborales para egresados en Rosario de Lerma",
+      "url": "https://www.salta.gob.ar/prensa/noticias/educacion-especial-presento-ofertas-educativas-y-laborales-para-egresados-en-rosario-de-lerma-110579",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "eje-cristina-fiore"
+      ],
+      "contexto": "presencia de la ministra de Educación y Cultura, Cristina Fiore Viñuales; el Intendente Municipal Sergio Ramos; l",
+      "menciona_salta": false,
+      "first_seen": "2026-10-15T22:15:24+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-ac8f80270ddd",
+      "titulo": "Sáenz presentó Impulso Salta, un programa integral para fortalecer el turismo provincial",
+      "url": "https://www.salta.gob.ar/prensa/noticias/saenz-presento-impulso-salta-un-programa-integral-para-fortalecer-el-turismo-provincial-110577",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz",
+        "eje-manuela-arancibia"
+      ],
+      "contexto": "ra fortalecer el turismo provincial El gobernador Gustavo Sáenz , junto a la ministra de Turismo y Deportes, Manu",
+      "menciona_salta": false,
+      "first_seen": "2026-10-15T22:15:25+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-c25c615d14cb",
+      "titulo": "Vuelve la Copa Argentina a Salta: el estadio Martearena será sede de una de las semifinales",
+      "url": "https://www.salta.gob.ar/prensa/noticias/vuelve-la-copa-argentina-a-salta-el-estadio-martearena-sera-sede-de-una-de-las-semifinales-110578",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz"
+      ],
+      "contexto": "de los finalistas de la Copa 2026. El gobernador Gustavo Sáenz anunció que el próximo 28 de octubre, Atlético Tu",
+      "menciona_salta": false,
+      "first_seen": "2026-10-15T22:15:26+00:00",
+      "fecha_intentos": 3
     }
   ]
 }
