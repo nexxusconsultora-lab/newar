@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-07T16:24:03.111001+00:00",
+  "generated_at": "2026-12-08T05:19:43.496996+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 760,
+      "total_mentions": 764,
       "sentiment_breakdown": {
         "positivo": 53,
         "negativo": 68,
-        "neutral": 639
+        "neutral": 643
       },
       "sentiment_by_day": {
+        "2026-12-06": {
+          "total": 7,
+          "score_sum": 0
+        },
+        "2026-12-07": {
+          "total": 6,
+          "score_sum": 0
+        },
         "2026-12-04": {
           "total": 17,
           "score_sum": 2
@@ -20,17 +28,9 @@
           "total": 8,
           "score_sum": 2
         },
-        "2026-12-07": {
-          "total": 3,
-          "score_sum": 0
-        },
         "2026-12-03": {
           "total": 21,
           "score_sum": -4
-        },
-        "2026-12-06": {
-          "total": 6,
-          "score_sum": 0
         },
         "2026-12-02": {
           "total": 8,
@@ -424,19 +424,19 @@
         },
         {
           "term": "presupuesto",
-          "count": 95
+          "count": 91
         },
         {
           "term": "intransigente",
-          "count": 63
+          "count": 58
         },
         {
           "term": "informate",
-          "count": 51
+          "count": 49
         },
         {
           "term": "pasa",
-          "count": 23
+          "count": 24
         },
         {
           "term": "diputados",
@@ -444,11 +444,11 @@
         },
         {
           "term": "milei",
-          "count": 20
+          "count": 19
         },
         {
           "term": "senado",
-          "count": 13
+          "count": 14
         }
       ],
       "politicians_involved": [
@@ -554,6 +554,34 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "VIDEO. Alerta en Corralito: el puente está taponado y los vecinos temen quedar aislados - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTjM3eEZKTnlteGQ1RmRPakdPTnN3bko5cENDeEtScjFaalJBZlRoTHBIbGlhaXJORjFoS0tYRVJfckUyNU9fOXVPcUw4NE9sMWE2ei1IZ0N2YmN6RnVMSnRKclF2a1ROUG1wUkRzWmdWRlJoSW5ORjlKRlprTERQRi1pa1NfTVRUOGVYSjhOR21fM3BIVUpkTHR4UWtaZEFBb1V0NS1yV19FNm5Ja3J0U2FudWZuRFB5Sngwc2lPMWlCU2JISWMwRzlyQlBZcHE2QXlGQWJn0gHbAUFVX3lxTE41QXljanNoN256SGxJdzRHTG9UaDdkdUpwM0xVcjFaUm5iYXB5eG1lOExSX0w1d2JsMkFmSDBNM2RMYkdwT2Rhd29vYnFQcFM1YVZjb1ZiR1BuZzFaWVJKRU9GcDZseXpTS1pjOTZfLU5UX3E0YmRtbzBmS1o3Qk8xS0FEQzVaX1d6aWNCMm1aTDN2VFpXQ1lRZkJOTXdNUEk3UWxXVFdUQ1hKSEJNQXhQem56a2xYN01fbVFVTl9OQmxWWUlQYTFFcFhRWGd0MlJub2dqS05mQ090Zw?oc=5",
+          "source": "El Tribuno",
+          "date": "Sun, 06 Dec 2026 09:50:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto universitario 2027: negocian $9,3 billones antes del debate en el Senado - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlqREs4NldRNFcwWjVTYURCZVdDcUdHQWF1YlpWTWVXaEZ5TkJ0S2dNNzBpRFhidUJaZEc3NjBTbUxILXNtMkJWZVVzNHdiaU1nRl9nd3pjTmszWTNQUlEwcWVfTTl1Y0luOUZhMXZCbTBkeFM2MzhXR0RBTXdWZVUySVBOX2d5WnExRWxwUzc3Y1NvbW5hYVZPaGNnUW800gGgAUFVX3lxTE54aWpESzg2V1E0VzBaNVNhREJlV0NxR0dBYXViWlZNZVdoRnlOQnRLZ003MGlEWGJ1QlpkRzc2MFNtTEgtc20yQlZlVXM0d2JpTWdGX2d3emNOazNZM1BSUTBxZV9NOXVjSW45RmExdkJtMGR4UzYzOFdHREFNd1ZlVTJJUE5fZ3lacTFFbHBTNzdjU29tbmFhVk9oY2dRbzQ?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Mon, 07 Dec 2026 20:48:06 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Concejo Deliberante de Salta inicia el debate por el Presupuesto 2027 - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGdxSGhpV0xzaVJOZGR4a1I0MzYwa0JfcVFKdzE3aG1ZS3BFU00zcjJ3azFzNXlQaHFmeGx0TFdQdFpZalozTFdVUjA3RDNLcFdHWmctSTZwN3FONkhiUjZEYjh3cjRVY2lyX1RPeEVhOWVXRWRqOE1kT2JZS2FYeXoxbldzdzcyMHVTVTRQdTFzT1c4eHc?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Mon, 07 Dec 2026 23:49:24 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Universidades en alerta: El Gobierno prepara una contraoferta para evitar el veto presidencial - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeDJaTDJXWG9FQjkxQXY5TEc3bXZ5TEhKWFFIak1scVgwdDNNVnZzWEhpZjNNVmVvS0k1REZzUEotZklIN2VPSXFLdjV1UUlKaHJPT29wbU9aWnZMTG9zUmVzdk9SSzlQbERkVFdvaXFMTms1cVBtZ3hfUkN6VlZIdGN0aWF0N0lFYWNUQkJOZDZKc3gzUUZiZ0JQMjVqWklrTHNucmlaZllFaUlvbFVPQkF6ZHRHSlE3SU9mR3ZhbWdWQU93RzhTbTVsSzhhT2d5VjZncUxNcldvaUtKSU92ZHN1T0xxamJaU2o3R3Q3eGjSAf8BQVVfeXFMT3FURmJTemlLM3JBLXU3X0I2d1pLWV9UcnRZOWI5cUhaTlRQSkl6RXdXX0NsRkJUa19xRllCUkRJam8xM2dnQlNnT3NoYmtoWWlSMGg5bU5UNWNNUU1LMmVHcjUwNS1kQTE1OF9UV043bnNBcEwtQlBWS1p0dmc0RnFtd01xYXZ2X1hjV1Z2cElRTWM1c0Q5TWNDcVpqakpqT2d2cWlWU3VqMjJKVTFXWENlamw1cGtjSEJXdHR0Z2JSa3I3WEJBb3gyaEJkXzQ1N1BYa3ZTTmRHSTl1Y1FieVVVWmhXcVRocEVlWlRVaXp2RU1scllwcFZnLW9iZFpV?oc=5",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 14:15:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Mercosur: Brasil amenaza con negociar por su cuenta con Canadá - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3NtZ0MwWVktSEc1amFPbDktaXZ6TFU1dzh4aWt4cmFtN0dMQURJTUVrYmJSTHpLSDU0NHdBT3NfMXdZcy1ObHQ5cGx1blExdC1ET0lIVFJwZ0dBN0trajJHWGdGVHA2MGtKRy0wbGxZcGw1SjVDY0NvY0ZDMmp4QWU2ZkpWaDhCUjFDUEJpVzl1Yjk5cENCUTFUNXVQM2o0YlhuOXB4SGJvOUIwUVNSa3paYWPSAboBQVVfeXFMTlNJLUx5c05RNnhKYnh6czlscE1tUzZnREZTV0ptY3RYQ2lKOEFLOFdUVGlYS0Z2OTVVMVdmUlNyMGh3T2tFXzExNkxkc0NpR0NHVmdVX1k2LVVSbDBlZ1l4Wms5bFBvWXoxZkx2RUl2LUxIUGxrUGJMdk4xMmJ2MHE4N3FPcl9rMXRRc1JXaURld09DTGV3d0JnaExrV3c3T3lkSVFsbjgzRmJ3M242S1N0Y0plV2RvcWJB?oc=5",
@@ -734,34 +762,6 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOExaWjlaN0xFNjJRUmZqZnhDWkk1UHBvRzhhd0xtZmRQMXZOVlExMU8yU0hQaTJ3emtsb21BTlBCbkZhNlZBY2loY2VsazktQXl6Y2FuOWRoYXRXcW1ybWRuOGRuMXJKUGZjcndhTm5BOENqelJKdHhpY2hUOUFtS2JkTkfSAYQBQVVfeXFMTzhMWlo5WjdMRTYyUVJmamZ4Q1pJNVBwb0c4YXdMbWZkUDF2TlZRMTFPMlNIUGkyd3prbG9tQU5QQm5GYTZWQWNpaGNlbGs5LUF5emNhbjlkaGF0V3Ftcm1kbjhkbjFySlBmY3J3YU5uQThDanpSSnR4aWNoVDlBbUtiZE5H?oc=5",
           "source": "Que Pasa Salta",
           "date": "Thu, 03 Dec 2026 13:55:06 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El municipio destinará más del 30% de su presupuesto 2027 a obras públicas - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjl3dUxNTmhUZjZRLTM3ZTlXbnIyVE54aUhtM2paVU9OSDB3Z2luTVh5TzN5MlhaM2xXZVlKYkk2VV9TS1prY2xwakZQNFNKc3ZwVmVDbkhHUlktcF95VnpUVkpRd2NfR2haRzNuY3R2R2VjeE82dmx4bi00bG9laXZ4bVhiUWswYW1RNURCN2NrNDZzc3RtWkU5SDNqcHdzbGZIeFBSNXcxYmVwUG5OVlZ3alZqVlozQjh4T2lR0gHDAUFVX3lxTE1IMWdpaUg2TVFwM3d0eVhfTzJJcGNHY2p4TmxtOFV2Sm51N2ZHZjdMYTVWT1JaTTVYNlRzaksyMVFDdDZNLVRtbFk5NlM0RG55Y29waHBGNWR0U1FWT3hzNUpVNjRoSWdFZEpua1A5Z2RWMXdHNGt5ZXJYOGtOUzY0VW16SXBMTXBKRm5GSkRwUXVDUUZQNDhFS1JUd205VnF4QzRPekxzaGcxRklSOXdDazZOX2hTTFZkQU55cnpOWnNVcw?oc=5",
-          "source": "El Tribuno",
-          "date": "Sat, 05 Dec 2026 05:08:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "VIDEO. Constanza Lee, tras el veredicto de culpabilidad contra su exesposo: “Hoy somos libres” - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0FDV2V4djZKWUpURFVtV0tGek5veU95TzNXY0tqRUlIQmprXzc1TUtoMnhSeFJBa2R6MFBHY01VWGc5SG84Ni1NRWhKUGZXVEI5WktabzQ2NVlSNmh2d0YyNHl2SFVSbVdyZ2w2QTVydDMtTFU0c2FrZE9wS3BQa0RXTFc1OThCclczemVJOGYtWUg1Q19GUndxTGFXZDVhNHp2ajcyWEZOVVNVREcxNUcyN0Qzejk1WExlZVNR?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 04 Dec 2026 20:02:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Eliminar las PASO: eficiencia electoral o cálculo político - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTBIZm0xUkQyR2NkRXV3ZTNQRXNlNm9kSmRwa09hUU94Z19wMDJFTXhtU2RsM1FmU3VCTDZtVk5RR2Z2Y1AyRk83TXdpWThSajVSWXI5MkJtV0g1X0R1R082U3J1ODJHNFZvQURBY1NzX2F2NXktc2VCbE5LZUZCYWUwaWYwcHhLWGkzSWk2MzZ4U09zLUtoZnhHX0Y5RVdNckUwY0lKbmxBU3Yyc3fSAbMBQVVfeXFMUHpXNUdaSGRFTDBScXQtaGh1VGFSU1pXamU4OTYyWkR1Tjdpc0pYcTVZQ2hfNmFHclR1aGZsNnRDT1VPNVhub3ExWElXekg0Y2FQekJnbktDOGwtaEdkWFB5SlBSN2p1N24wZGI0MFgwX2paM2ZPUTl5SDNrS2RJN0p3S1pxak04NnZkUFFGR0FCTmhRSFhReUhLMkNwUVMtbllERjEyQXA0QmJaLUlpVlFWbTA?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 04 Dec 2026 04:58:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Mundial Sub-17: Argentina goleó a Croacia y se clasificó a los cuartos de final - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGpydTNXbnkybHpPWm80UE5TTC1uYWJVQ1I2VVpYdWZpMEFabmctVm1fOHFnS01KbUNkbDNrdDVhbXpkVzNmNjRNY2pFQk4yTW1TMDh1ZTllNWVUUFI4WWZURTQxQW8yTHVNU2lqUlgtQllYMWNpNTZSU05iLTJxeTNBeFkyWm5KcTBqNVZ6WEF4ZDV5S2RsM21oTjhxQk5BbFNLWkI1OWg5VW1tbFlnSHZWZXNray1OeEdwRllBZ0MzcllqODJETXdVONIB0AFBVV95cUxQcllPcUx2T0stTGRlc0dMdV9HUURycEtYcXpoT2ctemZKSGZhYXZibVEwUkJQa01BSmlNS3VaRXVodkVuYmJRTjY0ajdWY2VRV3V6bDJPVWVQR18yZ2xLR1FlX3cyV1ptdjRzWFlYZkF4QVN6eGFyUzBzS29oQW1IU2h3azdGVlY4LVE5UXN4cnFlbDZhazdyUnNRSjN0dFRaVGZIajFNWkZzU2hDY2ZBMzVxbzF1MlFsSi02TmdLR2hfQnIyM3NGU29PZHRjQlh5?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 03 Dec 2026 18:56:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
