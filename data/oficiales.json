@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:23:08+00:00",
+  "generated_at": "2026-12-08T16:39:35+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-db4b68f3e034",
@@ -14,7 +14,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-08T04:22:54+00:00"
+      "first_seen": "2026-12-08T04:22:54+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-1da67af271d9",
@@ -29,7 +30,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-08T04:22:55+00:00"
+      "first_seen": "2026-12-08T04:22:55+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-0512a1dfa581",
@@ -44,7 +46,83 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-08T04:22:57+00:00"
+      "first_seen": "2026-12-08T04:22:57+00:00",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "gobsalta-prensa-ea092b376120",
+      "titulo": "Ampliación y refuncionalización del hospital de El Galpón",
+      "url": "https://www.salta.gob.ar/prensa/noticias/ampliacion-y-refuncionalizacion-del-hospital-de-el-galpon-111486",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-08T16:39:20+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-584516b8275d",
+      "titulo": "Abrieron las inscripciones para la capacitación en el abordaje de problemáticas psicosociales",
+      "url": "https://www.salta.gob.ar/prensa/noticias/abrieron-las-inscripciones-para-la-capacitacion-en-el-abordaje-de-problematicas-psicosociales-111485",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-08T16:39:21+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-8c28d529f1c1",
+      "titulo": "Cómo funcionan los organismos de Salud Pública durante el feriado",
+      "url": "https://www.salta.gob.ar/prensa/noticias/como-funcionan-los-organismos-de-salud-publica-durante-el-feriado-111456",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-08T16:39:23+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-8b56385edab3",
+      "titulo": "Mañana se presentarán los detalles del Fondo de Garantías de Salta en Orán",
+      "url": "https://www.salta.gob.ar/prensa/noticias/maniana-se-presentaran-los-detalles-del-fondo-de-garantias-de-salta-en-oran-111448",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-08T16:39:24+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-53138ab939ff",
+      "titulo": "Inscripciones para la Diplomatura en Liderazgo Global destinada a jóvenes salteños",
+      "url": "https://www.salta.gob.ar/prensa/noticias/inscripciones-para-la-diplomatura-en-liderazgo-global-destinada-a-jovenes-saltenios-110966",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-08T16:39:25+00:00"
     },
     {
       "id": "gobsalta-prensa-1ae5405a7883",
@@ -64,7 +142,7 @@
       "contexto": "ón de la feria “Futuros Egresados”. El gobernador Gustavo Sáenz participó esta tarde de la segunda edición de la",
       "menciona_salta": false,
       "first_seen": "2026-12-07T03:26:59+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-3afcaa1ef29c",
@@ -80,7 +158,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-07T03:27:00+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-d90c490ee3ab",
@@ -96,7 +174,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-07T15:15:22+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-3a4de106f99c",
@@ -112,7 +190,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-07T15:15:23+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-c89acad771ae",
@@ -128,7 +206,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-07T15:15:25+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-66e4549dccad",
@@ -49229,93 +49307,6 @@
       "contexto": "inisterio de Seguridad. El ministro de Seguridad, Nicolás Avellaneda , encabezó la misa de homenaje a las imágenes per",
       "menciona_salta": false,
       "first_seen": "2026-10-15T22:15:17+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-f748fcd56ebd",
-      "titulo": "Se inauguró el Primer Congreso de Artesanos del Fuego",
-      "url": "https://www.salta.gob.ar/prensa/noticias/se-inauguro-el-primer-congreso-de-artesanos-del-fuego-110585",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "eje-cristina-fiore"
-      ],
-      "contexto": "la apertura, la ministra de Educación y Cultura, Cristina Fiore Viñuales, destacó el valor de la artesanía como e",
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:19+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-78c0cdad207f",
-      "titulo": "Mañana se realizará un operativo sanitario en Las Lajitas",
-      "url": "https://www.salta.gob.ar/prensa/noticias/maniana-se-realizara-un-operativo-sanitario-en-las-lajitas-110584",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:20+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-3d7e2fadcbff",
-      "titulo": "Reunión de trabajo con la Cooperadora Policial de Rosario de la Frontera",
-      "url": "https://www.salta.gob.ar/prensa/noticias/reunion-de-trabajo-con-la-cooperadora-policial-de-rosario-de-la-frontera-110583",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "eje-nicolas-avellaneda",
-        "eje-juan-vilchez"
-      ],
-      "contexto": "Rosario de la Frontera El ministro de Seguridad, Nicolás Avellaneda junto a integrantes de la Cooperadora Policial de",
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:21+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-81caa11668ea",
-      "titulo": "Familias de Capital recibieron los títulos de propiedad de sus terrenos",
-      "url": "https://www.salta.gob.ar/prensa/noticias/familias-de-capital-recibieron-los-titulos-de-propiedad-de-sus-terrenos-110581",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "gustavo-saenz"
-      ],
-      "contexto": "ios el saludo y las felicitaciones del gobernador Gustavo Sáenz y les agradeció a las familias beneficiarias por",
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:22+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-6689a87f05b3",
-      "titulo": "El NOA realizará su primer Foro Federal Argentino UE-Mercosur para impulsar una agenda de desarrollo e integración regional",
-      "url": "https://www.salta.gob.ar/prensa/noticias/el-noa-realizara-su-primer-foro-federal-argentino-ue-mercosur-para-impulsar-una-agenda-de-desarrollo-e-integracion-regional-110582",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:23+00:00",
       "fecha_intentos": 3
     }
   ]
