@@ -1,12 +1,47 @@
 {
-  "generated_at": "2026-12-09T02:31:27.556755+00:00",
+  "generated_at": "2026-12-09T15:23:01.787007+00:00",
   "by_politician": {
+    "eje-ana-paula-benavides": {
+      "total": 30,
+      "positivo": 0,
+      "negativo": 3,
+      "neutral": 27,
+      "score_sum": -13
+    },
     "eje-cristina-fiore": {
-      "total": 78,
+      "total": 79,
       "positivo": 10,
-      "negativo": 15,
+      "negativo": 16,
       "neutral": 53,
-      "score_sum": -32
+      "score_sum": -34
+    },
+    "dnac-pablo-outes": {
+      "total": 33,
+      "positivo": 0,
+      "negativo": 4,
+      "neutral": 29,
+      "score_sum": -9
+    },
+    "gustavo-saenz": {
+      "total": 563,
+      "positivo": 176,
+      "negativo": 101,
+      "neutral": 286,
+      "score_sum": 237
+    },
+    "sen-enrique-cornejo-saravia": {
+      "total": 38,
+      "positivo": 2,
+      "negativo": 11,
+      "neutral": 25,
+      "score_sum": -21
+    },
+    "sen-juan-cruz-cura": {
+      "total": 95,
+      "positivo": 16,
+      "negativo": 8,
+      "neutral": 71,
+      "score_sum": 18
     },
     "eje-roberto-dib-ashur": {
       "total": 112,
@@ -36,13 +71,6 @@
       "neutral": 39,
       "score_sum": 33
     },
-    "dnac-pablo-outes": {
-      "total": 32,
-      "positivo": 0,
-      "negativo": 4,
-      "neutral": 28,
-      "score_sum": -9
-    },
     "snac-emilia-orozco": {
       "total": 146,
       "positivo": 10,
@@ -56,13 +84,6 @@
       "negativo": 4,
       "neutral": 7,
       "score_sum": -4
-    },
-    "gustavo-saenz": {
-      "total": 561,
-      "positivo": 175,
-      "negativo": 101,
-      "neutral": 285,
-      "score_sum": 235
     },
     "dip-gaston-guillermo-galindez": {
       "total": 41,
@@ -91,13 +112,6 @@
       "negativo": 1,
       "neutral": 8,
       "score_sum": 0
-    },
-    "eje-ana-paula-benavides": {
-      "total": 29,
-      "positivo": 0,
-      "negativo": 3,
-      "neutral": 26,
-      "score_sum": -13
     },
     "dip-marianela-ibarra-afranllie": {
       "total": 5,
@@ -175,13 +189,6 @@
       "negativo": 10,
       "neutral": 55,
       "score_sum": 22
-    },
-    "sen-enrique-cornejo-saravia": {
-      "total": 37,
-      "positivo": 2,
-      "negativo": 11,
-      "neutral": 24,
-      "score_sum": -21
     },
     "dip-griselda-edith-galleguillos": {
       "total": 32,
@@ -386,13 +393,6 @@
       "neutral": 21,
       "score_sum": -6
     },
-    "sen-juan-cruz-cura": {
-      "total": 94,
-      "positivo": 15,
-      "negativo": 8,
-      "neutral": 71,
-      "score_sum": 17
-    },
     "dip-luis-fernando-albeza": {
       "total": 19,
       "positivo": 2,
@@ -590,10 +590,10 @@
       "score_sum": 8
     },
     "sen-dani-nolasco": {
-      "total": 18,
-      "positivo": 4,
-      "negativo": 3,
-      "neutral": 11,
+      "total": 11,
+      "positivo": 3,
+      "negativo": 2,
+      "neutral": 6,
       "score_sum": 7
     },
     "concejal-camila-lobo": {
@@ -948,6 +948,48 @@
     }
   },
   "by_day": {
+    "2022-08-04": {
+      "eje-ana-paula-benavides": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2023-05-31": {
+      "eje-cristina-fiore": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2023-08-16": {
+      "dnac-pablo-outes": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-09-13": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-roberto-dib-ashur": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-09": {
+      "sen-enrique-cornejo-saravia": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": 1
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 2
+      }
+    },
     "2024-06-06": {
       "eje-cristina-fiore": {
         "total": 1,
@@ -2044,10 +2086,6 @@
       "sen-edgardo-guaymas": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-11-27": {
@@ -2164,10 +2202,6 @@
       "sen-luciano-elvira": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "2025-02-17": {
@@ -7260,10 +7294,6 @@
       "dip-gonzalo-caro-davalos": {
         "total": 3,
         "score_sum": 0
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-08-27": {
@@ -7555,10 +7585,6 @@
     "2026-04-29": {
       "snac-emilia-orozco": {
         "total": 3,
-        "score_sum": 0
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
         "score_sum": 0
       }
     },
@@ -10678,10 +10704,6 @@
       "dip-esteban-amat-lacroix": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-05-18": {
@@ -11257,12 +11279,6 @@
       }
     },
     "2024-09-18": {
-      "eje-roberto-dib-ashur": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-09-13": {
       "eje-roberto-dib-ashur": {
         "total": 1,
         "score_sum": 0
@@ -13848,10 +13864,6 @@
       "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 2
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 2
       }
     },
     "2026-06-07": {
@@ -15980,12 +15992,6 @@
     },
     "2021-04-09": {
       "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2013-10-08": {
-      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
       }
@@ -19375,20 +19381,16 @@
   ],
   "trending_terms": [
     {
-      "term": "sáenz",
+      "term": "elintra",
       "count": 9
     },
     {
-      "term": "elintra",
-      "count": 8
-    },
-    {
-      "term": "gustavo",
+      "term": "sáenz",
       "count": 7
     },
     {
-      "term": "diputados",
-      "count": 5
+      "term": "gustavo",
+      "count": 6
     },
     {
       "term": "orozco",
@@ -19411,15 +19413,19 @@
       "count": 4
     },
     {
+      "term": "diputados",
+      "count": 4
+    },
+    {
+      "term": "cristina",
+      "count": 3
+    },
+    {
+      "term": "fiore",
+      "count": 3
+    },
+    {
       "term": "contra",
-      "count": 3
-    },
-    {
-      "term": "flavia",
-      "count": 3
-    },
-    {
-      "term": "royón",
       "count": 3
     },
     {

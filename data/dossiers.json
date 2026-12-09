@@ -3,13 +3,21 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 561,
+    "total_mentions": 563,
     "sentiment_breakdown": {
-      "positivo": 175,
+      "positivo": 176,
       "negativo": 101,
-      "neutral": 285
+      "neutral": 286
     },
     "sentiment_by_day": {
+      "2024-09-13": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "2026-12-09": {
+        "total": 1,
+        "score_sum": 2
+      },
       "2026-12-08": {
         "total": 3,
         "score_sum": 5
@@ -610,7 +618,7 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 37
+        "count": 38
       },
       {
         "term": "gustavo",
@@ -642,6 +650,12 @@
       }
     ],
     "quotes": [
+      {
+        "quote": "estilo Rosario",
+        "source": "Aries On Line",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFR4MDF5aHNaT0FueDVvaEdKQ3FaQ2xrM1Qwdnl6MWlELTF0czJlTm00NWZ3UUQyN1N3b0d6RzkxTExyTWtEM2ZGd2QxM21JNU13RHNjTmtRTWEzbHlmUzc2ampLSEQ5Uy1NbkNVZjRfUXhmbFlUT0hmOHlFbnZVU1VCazJIdmZQUUtLcDVSZDRkNHpheUtQVGRzRzNFcXd5ejhZZTNWTmFrUzBuWXlRWk5wd9IBqwFBVV95cUxQQ05LaWl6Z2Q3Y3lCRUN1elc0SUx5QTlHU3hkeGhsaUQwWUc5NFUzMEdpY193alVURmgtT2l1U0Y1NDZTRmJaMlFwNXhhRndNYlg2cFRNWFE5am9QdjFFV2ZCQUVzNXJBRGVVaHhpaGc1T3NhSW54WnNNYTJXaTd3bGtNNnBKVmRTdXlid2VuazBEUmZseEJrU1cydEo4RnhfSUVhV3dYQ3J4QXc?oc=5",
+        "date": "Fri, 13 Sep 2024 15:09:41 GMT"
+      },
       {
         "quote": "comienza una nueva Argentina",
         "source": "El Tribuno",
@@ -725,12 +739,6 @@
         "source": "Informate Salta",
         "link": "https://informatesalta.com.ar/lup-94-7-salta/-sin-intromisiones-nacionales---jarsun-defendio-el-desdoblamiento-y-respaldo-otro-mandato-de-saenz_a6afc6d6142fa9d9e6e374044",
         "date": "Tue, 17 Nov 2026 15:57:00 GMT"
-      },
-      {
-        "quote": "Nunca estuvo en duda mi acompañamiento a Gustavo Sáenz",
-        "source": "El Intra",
-        "link": "https://elintra.com.ar/2026/11/17/franco-hernandez-berni-nunca-estuvo-en-duda-mi-acompanamiento-a-gustavo-saenz/",
-        "date": "Tue, 17 Nov 2026 14:17:26 +0000"
       }
     ],
     "legal_mentions": [
@@ -742,6 +750,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Es inminente el operativo en Orán al “estilo Rosario”, lo adelantó Sáenz - Aries On Line",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFR4MDF5aHNaT0FueDVvaEdKQ3FaQ2xrM1Qwdnl6MWlELTF0czJlTm00NWZ3UUQyN1N3b0d6RzkxTExyTWtEM2ZGd2QxM21JNU13RHNjTmtRTWEzbHlmUzc2ampLSEQ5Uy1NbkNVZjRfUXhmbFlUT0hmOHlFbnZVU1VCazJIdmZQUUtLcDVSZDRkNHpheUtQVGRzRzNFcXd5ejhZZTNWTmFrUzBuWXlRWk5wd9IBqwFBVV95cUxQQ05LaWl6Z2Q3Y3lCRUN1elc0SUx5QTlHU3hkeGhsaUQwWUc5NFUzMEdpY193alVURmgtT2l1U0Y1NDZTRmJaMlFwNXhhRndNYlg2cFRNWFE5am9QdjFFV2ZCQUVzNXJBRGVVaHhpaGc1T3NhSW54WnNNYTJXaTd3bGtNNnBKVmRTdXlid2VuazBEUmZseEJrU1cydEo4RnhfSUVhV3dYQ3J4QXc?oc=5",
+        "source": "Aries On Line",
+        "date": "Fri, 13 Sep 2024 15:09:41 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Con 750 partidos en ocho canchas, Salta cerró el Mundialito América 2026",
+        "link": "https://informatesalta.com.ar/deportes/con-750-partidos-en-ocho-canchas--salta-cerro-el-mundialito-america-2026_a6b19498621b373160ba19cf3",
+        "source": "Informate Salta",
+        "date": "Wed, 09 Dec 2026 12:33:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "La Juventud Universitaria Peronista de Salta respaldó una posible reelección de Sáenz",
         "link": "https://informatesalta.com.ar/politica/la-juventud-universitaria-peronista-de-salta-respaldo-una-posible-reeleccion-de-saenz_a6b170b4521b373160b88af7e",
@@ -936,20 +958,6 @@
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXhockNhNGJpako1U0wwcTMzeXIzLUd1bXVCMTEyaFAtUnhoNzhkdnpzUjNWcWdJdEh3enNxQk9EYTlQX091Z3JUWnhHMnZTOTduZ1c1a2V0a1hiQUlZelRyM3JpRl9BMHpLdVltN2hsTzQxVWpGYkUxdXNTLURsWnJCRHc2VEhWNktGaXp0TTRvWUhXeWxMZGR1WGwxRm5Gbm93bFRPUEdZaVlWWnZrUWp30gG3AUFVX3lxTE96dmk1a3hHWmFwdVo0N1NaUHdjemFLU2Q3b2djVWtOSndGSnprOW1fVkxyajRHY3JrNm1nVXlHZ0xUbHFtMDJUa2VXcUduTFNSZGlkaXhGM2tSaWlhek5UZkllRDdha0NESTJnYzBJbDVZM2FNdjl0UWxDLWNqZXJkWlU0U1diX1lqVFlrNEpjVXZGMUJRQjRMNTVlWVpCTm9wNEdyd0VsN3FLRnRUM285b1h0UzMwbw?oc=5",
         "source": "El Tribuno",
         "date": "Sun, 03 Mar 2024 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz acompañó a estudiantes en la Muestra de Robótica - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2NpT1I1S3RTSXhiVUU3cnlXQ2FVVEtDcU5kV2NWUDYzTmdOSHFSQThWanRxaEl3T2FaQjN3eU1iZ1A5RGNfT09WSWo0UTFqQ2xpR1dXYWUtemJVbTliY0UwT284OFRPRGdjMTF4ck5hOUZSQ0Z4azNyZ1RzRnVRU1VjblNhaUdaanY3anZSWlIteGJKUG94NzhkMXp3ZTdQOHV1T2ZEbzhXZ9IBrwFBVV95cUxOMEE0TXZzdUlhcG9TcHhvS005MTZwSVY0dEd5aDNKWjFCazljM2tENUV6bi0yeVRjamVPUl9YU20wY1FyWVRFVURHUXVBZmhUcGdKTGxJdXVHa3ZISVVMZEl1Z2x1bHhkQ2J1NV9HUkFKSlhqcVB4WDVieXdQTGVvWjg0enB2LV9KUXpERHA5NWNfWW9CWWdmN0c5aG1IVGRhR1p5T1kzR1lvdVExQlZ3?oc=5",
-        "source": "El Tribuno",
-        "date": "Sat, 04 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "La presentación de la Corte Suprema por Formosa reaviva el debate sobre la reelección en Salta",
-        "link": "https://elintra.com.ar/2026/12/03/la-presentacion-de-la-corte-suprema-por-formosa-reaviva-el-debate-sobre-la-reeleccion-en-salta/",
-        "source": "El Intra",
-        "date": "Thu, 03 Dec 2026 20:19:00 +0000",
         "sentiment_label": "neutral"
       }
     ]
@@ -1903,13 +1911,17 @@
     "id": "sen-enrique-cornejo-saravia",
     "name": "Enrique Antonio Cornejo Saravia",
     "role": "Senador/a provincial por General Güemes",
-    "total_mentions": 37,
+    "total_mentions": 38,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 11,
-      "neutral": 24
+      "neutral": 25
     },
     "sentiment_by_day": {
+      "2026-12-09": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2025-03-07": {
         "total": 1,
         "score_sum": -2
@@ -2042,11 +2054,11 @@
     "top_topics": [
       {
         "term": "enrique",
-        "count": 2
+        "count": 3
       },
       {
         "term": "cornejo",
-        "count": 2
+        "count": 3
       }
     ],
     "quotes": [
@@ -2113,6 +2125,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Enrique Cornejo presentó un proyecto de ley para crear una Defensoría Especializada en Adultos Mayores en Salta",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/09/229839-enrique-cornejo-presento-un-proyecto-de-ley-para-crear-una-defensoria-especializada-en-adultos-mayores-en-salta",
+        "source": "Voces Críticas",
+        "date": "Wed, 09 Dec 2026 13:55:53 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Enrique Cornejo planea resolver la crisis habitacional de Güemes por medio de la expropiación - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOVd6NzlDUDVKT0Mxa2xUUVhJRUVuUWdIcWpOcG02RlZRZ2pEM0RjRnpnaExUWTZXY2hqMHFPZGdrdnc5Ry1KbS04OFY1RnB0RmlfOE9Rcl9URzExdzdkMGJrbzctWFZqcU51WnhMNVhsLTBsQk5NTGxGRXM2R29HQ3llUnhnLVpickY2cHU4cjd0NzU2MkM2bE43dDV4Y1dNS3R2aTRSN21XMTFBR0tIZjlNQVpDWEhEbTRhYzhHOVhpSmZvVTc4?oc=5",
@@ -2315,13 +2334,6 @@
         "source": "Cámara de Senadores de Salta",
         "date": "Wed, 22 Jul 2026 07:00:00 GMT",
         "sentiment_label": "negativo"
-      },
-      {
-        "title": "Enrique Cornejo pidió reactivar la histórica mina de hierro Unchimé en Güemes - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlcwa19PQ3BiaEdINTBtZ0tIMEo0blpDN2ttRm5VWWgyR0k2aU1nUGtORFJFTTF4UmZGWkdadHdjQlNRcWxCaE93Rk9MRlh2TmlacGE3cjIzdVRBMlhnQTVvRkxnWk9jZVdlSnEzdnJjSThNNHd2UHZ2b2JYS002a1FBWE93dTNXbFdHWVlIaXhMR1A0aGRvQWpmMmpqRUhqY1kySmtsUzRiSGF0T0FoU0h3?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Tue, 26 May 2026 00:46:27 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -2936,11 +2948,11 @@
     "id": "sen-dani-nolasco",
     "name": "Dani Raúl Nolasco",
     "role": "Senador/a provincial por La Poma",
-    "total_mentions": 18,
+    "total_mentions": 11,
     "sentiment_breakdown": {
-      "positivo": 4,
-      "negativo": 3,
-      "neutral": 11
+      "positivo": 3,
+      "negativo": 2,
+      "neutral": 6
     },
     "sentiment_by_day": {
       "2026-11-12": {
@@ -2982,34 +2994,6 @@
       "2025-11-25": {
         "total": 1,
         "score_sum": 0
-      },
-      "2025-11-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-05-08": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-05-28": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "2026-04-29": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-07-03": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-05-02": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2013-10-08": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -3031,12 +3015,6 @@
         "source": "Informate Salta",
         "link": "https://informatesalta.com.ar/legislativa/cura-sobre-los-ramales-c-14-y-c-15---no-podemos-mirar-al-costado-_a6ad122497f0e2f8050c70963",
         "date": "Thu, 15 Oct 2026 21:00:00 GMT"
-      },
-      {
-        "quote": "Si no nos escuchan, volvemos a tomar la escuela",
-        "source": "El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT2ZWaVVpck1wUl9XVnNzX0ZMQlVBeWZmbGN1ekRKeEI0NU5jc2tGZkxJbGVFaXVKc3dKMjlYSmpXQWZXdzYxQzlJYVlfT3pLVThXM1lKTDdPUXF6b0dTS1lScFBfZmx2Mmw0YVlJbmctM0tqMVlpN0lLVkNXQzdlT0VmOHlNWVZkaVZvMzc4VlgyYUNJZkdhZWJuZlRLdVZJdmNOM1BoOUFuTzVkWTB0M1A2Qzkya010anAxRG96WjhzWmRZNnNCSm1HYXZUaFlm0gHWAUFVX3lxTFBnODMyMm1aWlZvSnVITDBCamhTUVd6LTJkMVJUZGFmVnd5Nkp6RDU1MFBUZnJCVDEwNmF4aTBLZmphWEhBMDAtZHlHeHp5eTQxUm94eU8wR3prU05KT0tIUzNXbnJ2NGNhSWsyeTZ0bC1nV09YOEJVS2VoU1Y4aGFEa295dlZwejY3VUNnWkhfNWlsOXVWM3lqX3F6R2dBemtkMkM2aTdGNkVyT3AySDRaVXhHd0I3QWZTcUwtVWpCTWRrRXQzM2ZqSDdDMXVCZXBxcjBJdHc?oc=5",
-        "date": "Wed, 29 Apr 2026 07:00:00 GMT"
       }
     ],
     "legal_mentions": [],
@@ -3116,55 +3094,6 @@
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHV0bzV3NE90RTJMM2VHd2FrNnRZZWpaNmFjYUIyMEJJVWhKajBQUHczSGp1Q3RTdlBGMER0Sjc4Y0dFb2JjdjE3Ym9xeXE3VUhKN1pIWFFWbjBPMWoxZ2szckZjbVRlZmFXOVU2V3E1RHRNcTlRLWlJbVB3eEM0TEdMS0ZYVklfSWJhZHJQNjM0aHlBSTFQUDIwN1FXZEhCSFlkSNIBqgFBVV95cUxPbHhYdmZVcE1aUUt2UVRfRlZPSnMyUm1fOVI4dGpHU0pNdDVFVG1fRFpxQ2N6eUxCbllDRjZVa1RuLTZoSXI0RHJwdElJNDM4YzkxMi13U2VscEloNm5hYTcxazJqbmJJLWRzSUI2X3pBSkNhS0VFVkZvd3Y5VTBJSDVQYU1IWElYajMtaTdPNGtoLXA3ZGczTHlHVHFsZzM2TUM1S1VLR2p4QQ?oc=5",
         "source": "Gente de Salta",
         "date": "Tue, 25 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Entre el poncho y la motosierra: las juras que reordenaron el mapa político salteño - Página|12",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTlEeW5qaHJnSEdWWXRDUTlNUHB4RFAzOXExM2pQR0N0LWFZVk9fSGdDaFpmbWNGRm9fYkE1TUZQSDY5U2VBSk1VZlZRcTFnc0p0eThDaERpekRXc0V5SUlsT3EyMnE2Umd6aGFsLXRVRXB5amh2LTFsNUY3V0NNeHZIVEROUGVYMHdZVDdrNlJFOF9UdmJHOGI2WTFCbTU0RVMyN21mejNJdkd0VmVjMDZWTmdrVTVNZnlfMlNGWQ?oc=5",
-        "source": "Página|12",
-        "date": "Mon, 24 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Legisladores del Valle Calchaquí acordaron con Vialidad reforzar el mantenimiento de la Ruta 40 - Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1NSNXctYm8zNGpDRnNIY2dhYklsUEFhYkVkY0V6MV9ZOXlVaEpGaE1NaEVEZjRjb2NkeUVvV3pOYzlOQ1hxdE1kQThlcEZEOURWRmZ1dmFILVhrUmtJY1k4TVk0bTktR1lUekxUbk5tWm9rNXM3YTRKdEFpaG55MjlUcWRHcENyaTlkaHl6S19IRFBVU0l0bmtQQ0RoQU42VVV3MjFUN3I4dE5LZW82YlY5ZmZFbGUxSV82TlUxN3k4ak8wOWhLQUhB?oc=5",
-        "source": "Nuevo Diario de Salta",
-        "date": "Fri, 08 May 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Crece la polémica por Finca Las Costas: El Senado escuchó a los vecinos y al club Tigres - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdWNWRmVUeXYzM1hVRmRXLVREQmthclhNaVB3ME5PbG9fWFoyMl9FZmJicTFRZTMwRUhWcjJKVzFyckhjUzdNY3JIT0xITHdOUWVnbzBFbWlUcWhOY2hyTkxVYWx4a0RIRGdEdDVERUJiQVczWjVwYXhqb0dIazZ5S3hDN0dSSzFTTXJqSGZKYUJUU0tMb1pHSlI5bEgtbmwyUS1WbXV2ZzlEVHdPbWN5RWZMMEFfODZvSVd6T0cxWDJSQUxzR2UyenJ5WGRRMl9VOERUcEVSaE5RbUV3WEVueEludW1FcHluWUhhS9IB-wFBVV95cUxPemdyNTB0VzQzRXFPTWtEMTRqZ0lRbWt5clhpWjJpQlJ1dnB5amJYekxMWWhHR0ZSbWZvdmROclpHcVdTa19URUdHM3VzTUpFZEVockl1ekIzRmdCRUZkYW8xUWpVVkRaLVE4OUJRVkZRZmg5Sjc2RUdDS3dvdVRPYWhLTzJtdlMyVE1wbzg1WU43ZXdSMUFkTHYyOU92djhVRnE2T0VJczdmcUIyNTZzUWJER2JQb3JrZU1Fdi1CMHBhRk13YXFVanQyUWFVSko4eE1yQjBXWnQ1R2JzVUZsOUlsUi04ZjZudEo0aEdUTUN3NnlkdGtVWVpxSQ?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Thu, 28 May 2026 07:00:00 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "“Si no nos escuchan, volvemos a tomar la escuela”: fuerte advertencia de padres en La Poma - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT2ZWaVVpck1wUl9XVnNzX0ZMQlVBeWZmbGN1ekRKeEI0NU5jc2tGZkxJbGVFaXVKc3dKMjlYSmpXQWZXdzYxQzlJYVlfT3pLVThXM1lKTDdPUXF6b0dTS1lScFBfZmx2Mmw0YVlJbmctM0tqMVlpN0lLVkNXQzdlT0VmOHlNWVZkaVZvMzc4VlgyYUNJZkdhZWJuZlRLdVZJdmNOM1BoOUFuTzVkWTB0M1A2Qzkya010anAxRG96WjhzWmRZNnNCSm1HYXZUaFlm0gHWAUFVX3lxTFBnODMyMm1aWlZvSnVITDBCamhTUVd6LTJkMVJUZGFmVnd5Nkp6RDU1MFBUZnJCVDEwNmF4aTBLZmphWEhBMDAtZHlHeHp5eTQxUm94eU8wR3prU05KT0tIUzNXbnJ2NGNhSWsyeTZ0bC1nV09YOEJVS2VoU1Y4aGFEa295dlZwejY3VUNnWkhfNWlsOXVWM3lqX3F6R2dBemtkMkM2aTdGNkVyT3AySDRaVXhHd0I3QWZTcUwtVWpCTWRrRXQzM2ZqSDdDMXVCZXBxcjBJdHc?oc=5",
-        "source": "El Tribuno",
-        "date": "Wed, 29 Apr 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Buscan prohibir celulares en las cárceles de Salta - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXFDeF9neThPUWxrTC1rQlNjeTc0LTc1S0dEeWdmX2h1dVV6NENNNGc5eWp1VXdJaTlPRVJoSmRxNU94ellRelZoWTNrSVVSQVlWNVdpRmdVd0Rwd0REbjRsME1WUlVzWExUenIxT0NqN0tiZ3g4RFBwNHZ3cnV0a25RaWR3Zjc4ZDl6LXR5RUstT0x3NkZMU2xrdnFpd9IBowFBVV95cUxNZjRBM2RGLVdBX1F6WWpPLWtMcmVIUkdhYVVWcHJkaGlKMkpSQS1NVS1MclFGV3cyRVdDeHdNT0d5NXY0T3p1N1B4YTRZZzRhTjE5d3I2LWVOd3lRcDZleEQ3cmlTVWlmOG1OQWF1TWxTTXFwdklDS1otYXJDVEJrWDVXRlR6LVlYUE84OEZCNjkwRWVXeE42SENtNGNGUFlpRWNJ?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 03 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El Senado aprobó la reforma electoral y la oposición dice que irá a la Justicia - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0ZOQUIyaGhCZlJJTFEtaXBxWGo0b3ZmdEU4MGFfck9nUDVvZGVwd3VUMmo4NWZtMGVIbVROYjV4b0hYYktPYnNURldoQnR1amQtRzZrc3pkeTZCcXF5aUh2aWhMblZPLUV3eGxGV1ExRkxpRVhSekEyMlNITUtOSEVKc3kzRThueTZXMElrM2JIQzRrSS1fd2tQSFF5Y1lkRVBQV3NKRkxGZkNKb21qM2F1S1hNSjI5b1NEa1dwTkstRTRtZFHSAcsBQVVfeXFMTWVtRHdWZEVqS1B3cnVSVVVVZmxwaTRYbTUzM195VkZFR1p4ZzVJdFFqTjQ0YzdZc1gzNlFBeTBMTlpBZmdYUnlNV2QtQ1dVT3REVERjb3ZHSGNXNlNUZS10ekZObm5DXzZjbXY3dVlVakFBbGJCM0xRdDROR0k1LTN0RlEzeE96ZVp3SFdJdGJGN1NlSzQ5V2k1dHVPbEdVQlpBdTRoM1FLaDJfMjJFRUc1U1J0NTFIRlR1LXFQQmhpZEk1M0N6eGRHR1U?oc=5",
-        "source": "El Tribuno",
-        "date": "Sat, 02 May 2026 07:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Los ochenta años del gran clásico del fútbol salteño - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR0JkTFlJSGZQRk9LYXpHMWp2UHh6VFpmYkk4S01fcHlHQzFOMUJTbEdiRmZDZTRHVHZyd1RqSlQzZndSbFl2b1VWTWkzLVlNOHozVVFNWHpjOVNfTkNGNE9rNUZwaGZhS1BwUVdEbEdNaXh5OEJ2YXdNOVRsSmM3OVczQkZCMGtVaVhZWTdfZTJ5N2k0TjZBaVB0TlhiRmhkcjNB?oc=5",
-        "source": "El Tribuno",
-        "date": "Tue, 08 Oct 2013 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -4674,13 +4603,17 @@
     "id": "sen-juan-cruz-cura",
     "name": "Juan Cruz Curá",
     "role": "Senador/a provincial por Orán",
-    "total_mentions": 94,
+    "total_mentions": 95,
     "sentiment_breakdown": {
-      "positivo": 15,
+      "positivo": 16,
       "negativo": 8,
       "neutral": 71
     },
     "sentiment_by_day": {
+      "2026-12-09": {
+        "total": 1,
+        "score_sum": 1
+      },
       "2026-12-01": {
         "total": 1,
         "score_sum": 0
@@ -5110,6 +5043,13 @@
     "legal_mentions": [],
     "recent_articles": [
       {
+        "title": "Juan Cruz Curá impulsó una capacitación gratuita en panadería para vecinos del barrio Juan Taranto de Orán",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/09/229842-juan-cruz-cura-impulso-una-capacitacion-gratuita-en-panaderia-para-vecinos-del-barrio-juan-taranto-de-oran",
+        "source": "Voces Críticas",
+        "date": "Wed, 09 Dec 2026 14:26:27 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
         "title": "Juan Cruz Curá llevó un taller de panadería navideña al barrio Caballito de Orán",
         "link": "https://www.vocescriticas.com/noticias/2026/12/01/228693-juan-cruz-cura-llevo-un-taller-de-panaderia-navidena-al-barrio-caballito-de-oran",
         "source": "Voces Críticas",
@@ -5310,13 +5250,6 @@
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2lhRkxYUEdwZXZXRjhjT3NDUFBMa05ibF9NYnF1dGJ4cko5a3hjQ0toaWdRSmg5d2pRYVlzUEMxLXoxS2dKNHg0aVd2NTFGSFlYYm9LTEJNdGJSSkRHVkQ1WWVxem1nZGc5XzQxRGNmWjFYbF9QeVJWU2lUYjZwLVVSUVRaOVY0YnMwNWtWMTB5RkVCSGh6c1NJcnlPdUo1ell1UzlCMDZ0TWxYeVEzYjJzWEZJcm9ZRmRKOW12M1M4NEIyWVhGWjlYM3BpeFc0U0lmU25n0gHkAUFVX3lxTE9XclVFaW9ldXZ1aHFTVjRsZnZDSkktWUxCZjdaZ3gxUWlzaXdOWFhYaGFDQ2lhbWJ6VGJKNWt0bEg1b2hyTG55OXlIVzIwb0tuZ3hYQVNzXzl4c1FzQ1hQLVlwM3NtVFRYMDA3aG1EaHIyLTBJaDRPNVNyZjl2eXFvT1BNTFBtV1JRV0ZzZ0NYTk1LbXZaeXB5ZHl0VGVodF9DaC1leWE2MVg4V3JIZmZzUUUxckQtOXZQcDFfNnRCNlhZRDh6Z0dBV2t1OU1hT2c3b09ycXN2YlgyUlRvY3pzT2t2Rg?oc=5",
         "source": "Informate Salta",
         "date": "Thu, 11 Jun 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Juan Cruz Curá visitó los campos que se quemaron en Salta - - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT0U1cjdVaVNWZWpudEk4dnhCRzdaSWZ6T3VTcjV2bVpNZjhOOUV5alFiWW01MU90TTFpaXR1UVBpMHhYVEFTYWZKdndBT09LcmJ4X2Y3UVppdG1ibDJaR01FOXh1N1BubzZPbFZmZ0JxVUVLbDh4VGI2MXJzVGhrVXlBdEt6OXNJVS1vYnNEOFp3Y0EtaWhB?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Sat, 17 Sep 2022 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -25647,13 +25580,17 @@
     "id": "dnac-pablo-outes",
     "name": "Pablo Outes",
     "role": "Diputado/a nacional por Salta",
-    "total_mentions": 32,
+    "total_mentions": 33,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 4,
-      "neutral": 28
+      "neutral": 29
     },
     "sentiment_by_day": {
+      "2023-08-16": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2024-02-03": {
         "total": 1,
         "score_sum": 0
@@ -25774,11 +25711,19 @@
     "top_topics": [
       {
         "term": "pablo",
-        "count": 3
+        "count": 4
       },
       {
         "term": "outes",
-        "count": 3
+        "count": 4
+      },
+      {
+        "term": "milei",
+        "count": 2
+      },
+      {
+        "term": "elintra",
+        "count": 2
       },
       {
         "term": "voces",
@@ -25877,6 +25822,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Pablo Outes teme por los más vulnerables si Milei gana en octubre - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZFF1OTMtX3JvbFprZEFXOXRPbjdpT3Q3Z2s2ajFDcnJ1cWFMQVYxVG1TWDVLTWFlWEJoOXpVYnRBMER2amg3ZENKT0xDVnp3cWRQZUlLa3p3bGJvQ2tqalp5cVBBUW1jZW12czN4SkliZDlNWGlLd1dZWUp5VUlTR0dwWDdPNVYtT29Md3NEV2l4c3Q0aUlKYmM3di02NEVkMkE?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Wed, 16 Aug 2023 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Antes de votar a favor de la Ley Ómnibus, Pablo Outes se quejó de la falta de federalismo - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXFndWZDam1QT2kyLU04THpaZXdjU1hxelNCTEtfMTFTdlB3ZjBFdW5OMGNwQnVWTVUtSWE1am92ZDZPM1VKb1NnTzNCTDJYdXZ4amo0NzJpR05GeUJsQmF4VXRwM0FMd20zRzJHQ2d5RTJULUpZMi12WXFxUVR4cTczQ0VaZFZ0aUtGcHA4YnYyOEVuNmk2QTJLRFhVNkwzQTZxRWJrTGM0MS1nMmVGemZPeFdHRlA1Z0VhdG1rUVg?oc=5",
@@ -26078,13 +26030,6 @@
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEpGUTVPSDQ5NnRzUS11Q2J5V25UQ3c4WE03TGhXSU1JTWg0Wk00cFBvRnBsVEVpTVFHSEQ5YlJJc0h1RjNyTVEtMWtvZTFYQmlMX0o5UGNMb0YyZmdqdmQzQ0JwTk9XNEV6ME1HVTlQekl6WHpYSE5UZ05PYVZWTjVwYUMwcmlYejQxcUFFSS1KcVlLNllNRHVLUnIzQU9xWWstZDYwOVROTkRpY0JoR0UwbGxGS2NOV25EQWticVU1OG1J?oc=5",
         "source": "Elintra.com.ar",
         "date": "Wed, 27 May 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Pablo Outes aseguró que Emiliano Durand y Juan Manuel Urtubey formarán un frente para disputar la gobernación - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QOGcyekp0c3BTMV8wbWdpb3dTQkFhSHh3ZFVUN1FtenlnUUgyZ3BhRmZYem9fX0I3ZDNuYmE1WU04YWJ1OGRmbE5Bbnl0QU92NGIxLU5rOUFUQXV6M2M3aU8ycElERWpDbTV5Mzg4X2tmZw?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Fri, 18 Sep 2026 19:18:57 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -33630,13 +33575,17 @@
     "id": "eje-cristina-fiore",
     "name": "María Cristina Fiore Viñuales",
     "role": "Ministra de Educación y Cultura",
-    "total_mentions": 78,
+    "total_mentions": 79,
     "sentiment_breakdown": {
       "positivo": 10,
-      "negativo": 15,
+      "negativo": 16,
       "neutral": 53
     },
     "sentiment_by_day": {
+      "2023-05-31": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2024-06-06": {
         "total": 1,
         "score_sum": 0
@@ -33897,11 +33846,11 @@
     "top_topics": [
       {
         "term": "cristina",
-        "count": 2
+        "count": 3
       },
       {
         "term": "fiore",
-        "count": 2
+        "count": 3
       }
     ],
     "quotes": [
@@ -33999,6 +33948,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Compatibilizar la libertad de manifestación y de poder transitar libremente: Cristina Fiore defendió la polémica ley antipiquetes - Salta 4400",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbTlJT29KOFZJZWNzZGRLY3p3S0Rybk4zVVVwMGhiZGZDMmJUQWlmb0xGOVZWMFJ0cTljRGkxQ2V0MVFTb0M0UDhmb2VuR21oSW9nSFVyWUN4TmsxTllIM0RpZWhRZkk2QUlqTDd0OEJfbjdTeGxBNGhzOGtKdHRSVVFnNVBFZTFRNG5DTHBIS0t1dUV5dUR1WW5QY28tbDZNSGMtblM1VlhSd1FMMFlTaWhBV0g5cnA3OVdGdGtsako4RVIzZ2R6S1JHcFd2b2pVTEJLNG9uTktNWUVtemhfZGtPZ2Zlc2FIRHVUcHlJb0JlaURVV05yMFdXRXlOM3NRbFHSAYcCQVVfeXFMTUlBY3ZybzZjY2VQeUp3UmdmcTZ0YUpGVnRqdFhKSlp4M2ZUZFJnWmVZd1RwTlFSTkpkVzBiRlk3WC1rVnZ0MWNPdDg4NVBSSmhRZ08xbC1HY1huZUtWWmlQRmxpbXlIOXNvNmE3OWcxdm5kOFhqYXhaZkFma3hBT3UyMGZ0N2l2LWVYWmZPSWpSNDJkSlMwQUdSMmowSVR6eWVBZnJDaXRkcGhTYUlTMXVWY3JCTXAwLWgzNTJydDctUUlfNGhZRDhFQU5DdzhPOFVFT0JoS2R2Sm5Va2lqY0hwTzNMdkZCLUx1Tm5zM3FvNFhKakU4aEdkd0FkWWh5X3oxYTExaEE?oc=5",
+        "source": "Salta 4400",
+        "date": "Wed, 31 May 2023 07:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Tragedia en La Poma: la ministra Cristina Fiore viajó de urgencia hacia el lugar - Expresión del Sur",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1NQRk84dkRpRFVsczFkM2t4QTAxeDBpUEhvZjNPdXh4Q3BCU0RpWWFRdE9jWHFlaktzMUVLUEI5QzdTb094WUFnUWljODY1a3MtOUd3N3R3ZDFscnNqRzREeFE5SFJFdktFamlCcnhQSzVqTDA2YmFiMnliVWVtZHZfdlAyMG55dWNUQ1ZBTlY1REppcnBzVC13b2pxNEJ3aWtua25PdDdIVzhzRXFEUVRTWHFfOFR1eklPXzY3SjRmWUJ0?oc=5",
@@ -34200,13 +34156,6 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUVdoNnhrRWlscUJIdDJ3VW91WmNhSnh1OVliQmpHY3N0MXZhWTh1bWgzejREbXZaWmw1bkp5VU1lYVluZ2tGRjB1UnN4S0xsYVlDUXlObnlOeFFDYS1MY1BjSVUwWEZ0cnlRdm5LRGdhU2lIYnhSdHlHUEUxWjdzd0NTRHBMcEJDT3NsRVhQTkpSdlRTQ2NjVWF4X3VralJxV1NyZjVNRDlkNzE3UG1fOU9zSVo3ZElvd2FsTU5CU0xDZw?oc=5",
         "source": "Elintra.com.ar",
         "date": "Wed, 05 Mar 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "La lista de cargos en la «escuela fantasma» de Cristina Fiore y Williams Becker - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sUU9TSGVhR1RiRTdHeHNWZDJkTXdvdXM0YnZRQl9QLUREU3BFU2ttY0N2TTI0bnQ0SHJwQnFlR1BlSXZraVRqNUE5bXE5TDZCc0NXazFrMGUyZVIweW5yQ1BWcl9FUTdMUW1WR294ZFFTLUN6a05qSDRZZkk?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Thu, 24 Sep 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -35729,13 +35678,17 @@
     "id": "eje-ana-paula-benavides",
     "name": "Ana Paula Benavides",
     "role": "Subsecretaria de Vocería y Comunicación",
-    "total_mentions": 29,
+    "total_mentions": 30,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 3,
-      "neutral": 26
+      "neutral": 27
     },
     "sentiment_by_day": {
+      "2022-08-04": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2023-04-03": {
         "total": 1,
         "score_sum": 0
@@ -35844,11 +35797,15 @@
     "top_topics": [
       {
         "term": "paula",
-        "count": 3
+        "count": 4
       },
       {
         "term": "benavides",
-        "count": 3
+        "count": 4
+      },
+      {
+        "term": "elintra",
+        "count": 2
       }
     ],
     "quotes": [
@@ -35909,6 +35866,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Paula Benavides trató de piqueteros a los empleados municipales - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZXBKdHZMN05KUDVTUWhBdFhhMDJsYzFXenBSZ29YalF1YUNON2dhWVd6WkNWc29pSmxHOTNxQ2hlbUhGQTFmSExqQTgyaVVKRU44STY4bW5YbThONmVCUW14RFJaeXAxbHViam85U0MxYTRpT3QxcDNwSUNSYUlpYjlxZUJEbVA0R2xid0YzakhsbnI2d2w1dU9DTFQwVTg?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Thu, 04 Aug 2022 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Agustina Gallo apuntó contra Paula Benavides y su convocatoria al Concejo: «quería la foto y no le voy a dar esa foto» - Salta 4400",
         "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaV8tNnQyRS10OVZKOFV0U3o5TFQ5eEdibEhuNUFDNjhONkJyUDVFUXFsNHZQOHc5dk9kb2VIRkR1eGVLS3VSclJSelBQX3lfaVFjUnpsb2cxRTk3MGhCV3RxckFhYUhGUFp2RnR4SXVrRWtYb2pGNWtLTzUzV1Z2cWJJVVNtdXRncWZhaDIzWm4tSXdSVFg1dHpxN2h0TGpNRnBPeFJaOGJNY0plb2JGQXFmSmlhQUhveGdVeFhGNWtoQ2YzekpEZlF0MTlNRkdPZjVaa3I4ek00Zy1IS2d1dnAwdkJpX01OZEZHX051VdIB9AFBVV95cUxPMXNHMWFiTE9xRkxRRHNZbzF4aG5fZGVuQ0VNTjQybEZVU05CWmRNQlZhYV9yN0VCUnBvcW9PY0Y3ckpOU2ZoSVY3WlpWUFd4dVVlY2lXeEtmUm82Q3YtZklYTTdyT1l1dlo3aXlPNWs4bUZNbm9CWXBDRVdoaWdJamN1SGVQcG5OSWVBNW1EX0xHNWtlNXkyTEtHekdQcjBMeFVUdmp1MWo1SF9kVGM1aEViSmJDSWRPcTdNT0dSYVFxRE81WHpfcDk2TkhXV1E4NVBjNWtscTdNXzdBRHUtTkpWRnRDOVc5Q281dU5VRS1sa1ZX?oc=5",

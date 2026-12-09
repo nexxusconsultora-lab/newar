@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-09T02:31:29.207645+00:00",
+  "generated_at": "2026-12-09T15:23:02.755387+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 772,
+      "total_mentions": 774,
       "sentiment_breakdown": {
         "positivo": 53,
         "negativo": 68,
-        "neutral": 651
+        "neutral": 653
       },
       "sentiment_by_day": {
+        "2026-12-09": {
+          "total": 2,
+          "score_sum": 0
+        },
         "2026-12-06": {
           "total": 11,
           "score_sum": 0
@@ -424,15 +428,15 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 112
+          "count": 114
         },
         {
           "term": "presupuesto",
-          "count": 91
+          "count": 92
         },
         {
           "term": "intransigente",
-          "count": 58
+          "count": 57
         },
         {
           "term": "informate",
@@ -558,6 +562,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Obras para 2027: por vecino, el municipio invertirá en la Capital $190.000 y la Provincia $80.000 - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXzNVaWFsbWVFRHRReThsU0RvVGozM2RBVzNMb0s2S1F3c3RhMmdncER4aEJYN3R0N0Noc3RLOTVSbzRfUkpJbXJVRmJjYnFiaE5UcktlQkxNMi1ZQVVJLVF0cjBMXzhNM1FRR3hGeTVLdGJzWmV3d0prSE5XSHR6b3QyNG40R1VqTzZZUmdCaEJCSHcwZlJKaFZCbnFZbXFPN0tDMXBLblZiUXBINGI1S2lScFNuWUI4ZEtfMWZwYUxSbFp4WlVJQlkwb1hyNnNrN1lqd0tkOHY?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 09 Dec 2026 04:36:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027: Convicción política o el peso de los números - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2xKOUZHbjl6YlJqY3hhcm5uWEVtaXVubnhSTG9RWmNJU1FEbk45WlV6eldhVW5sbU52RG9TUHU2Z1lsT1ZSajNGZnV5aXJseE1yWFpmd0I2dk1raUVuT0lqVU5pMlV1MG1zdTlJVFAwLWF1VHByVTBjLUZJZURJV1FRS0VGcjhhN2VaamNVblhDenFaYVoydmtCSlRuMUVsZ1liUnBoY1p6V0tPZ2fSAbMBQVVfeXFMT3QxdWJFOURvckREX2lsRkV4dXhmWWxPdjEtMWFwSDVCV2JwelZpNkVPaWRuZjhhRGVyX3k1ejllU2J2M2JWcWF6cUFKcnR5LXF1N1pRQkRNZzM1Sk9WUXRYWWl6Z3VBelpBVXFxQ2xsbWJ5Nnl3dmFvenBJVkUwaHo1a1pySzlpaXppQzNmd01heUxnb0RSdC11MTJRX01HbHZCbkxMaXNUb0FXX3Q3bDR5bDA?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 09 Dec 2026 04:36:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "El cobre podría multiplicar por 15 sus cargas exportables - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMHNSVWlFXzcwVHlJZ0ZIX3pVMUduLXY3aUJuYmd0SEpMb3haTVNhaGtYMF9WVTZDMVB1TnVmMklrRm9CckJZN05WNlV1bjN2WERORTRGTndZZ0toZTdlUW5GUzNROFQ5VU0xR0k3bXMzd0d3NTNaSGJVa1pSY0t2NHgxWWx0aEczZDVLNEdDMk9JLVRpbDhlSmJzMWV6R2lLWUZwc2lyRUhfZjBN0gGyAUFVX3lxTE82TkxrbjZqLVFQUk9PN2xhY0JtdzVLYzhRZzFwaVJtZ3U0U2ZOYlpuM0FvbG1Ya3hKNlk2TWdhdFBFekFKbnpCcFR6eFB5RFhHVFRiYlVMVWg5NUR3SXgxY19Kb2F1UGFPQnBLdFo3UzN2SmYtSFBCV21NajQyaEsyQzd6Z2dldG9XaUdCa0NsZ3E2UURtUzBVTU9wLWtRMjl3ckN3aGpHWjNtWnYxQllZQ1E?oc=5",
@@ -752,20 +770,6 @@
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2R3cG9BTjVmOXVESXRQRk53Qk9YVVZqa2t4RTY3WkRvcEtTQUFFZWFORTVYUzZqRmFSSjVldnhoWVRzOEtrNkFzN0EtdWc5cmVTdi1tb0xTWXVLUmk1RmtVLU5ZdXpHSXZuZzFqUlA5a1ItU3JaYm9HNWVmd1lTd29yZVVzSW5CTUFTcFZDSnpFdldaOEM4T0NwR1Vhd3ExdV9QSnAtV1BuUk4tYXZmV1RBQi01Z0V5YVJKOU9NYnpkVnl2Q2hxR3JGV3V2WlFXSElhWi1HUHFNSlBJUDRQbGc5RU9aUmM5ejZ0dmswVdIB_gFBVV95cUxPQ1c3Wmp5VGdKa0FRQTBESnBCc01URm1CWGZFNjQ1NVdCaGw3V1U4SW00Wk5kNUZQN1ZiT1hLTEF3Njh1b25xM3hXT3dTSHdBUzNyczNIWnl5Yzh6TzN5dWlDUnFuRTZLd1R1OGVPZUk4M3ZoeDhRSmtmRjJOaFVhRGVXQXdqRVdDVFFlVFpiUWJONHYzUnh4c0dqUjNwdzZZbkxldFRKVEJuVENINmNfdlMtWU94UHdEZ2pfdHRESGtPa18zU3hMRHZyRDdXVUVqQ3pvcDRlMHBfMVBJMERfNzFYUExxSXVOUmhlaTg0S0FjSGc0V0c1Wi01a2djdw?oc=5",
           "source": "Informate Salta",
           "date": "Sun, 06 Dec 2026 14:25:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Galíndez sobre el presupuesto 2027: “Es equilibrado y con responsabilidad fiscal” - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaEV3YzQweEhqTG96TEtaRU55emlIcUg2OVpKc05McVJIWGNYVnhaUEFSME51U0NIa0xHenJlNUFsUk1KdFVqY0xFWkZfYi0xWGpJSFBsZkdBeGpVTlVxX0JOQi1UeHlEeEIzM0pEeDIyV3dMcHVkUjVJR0xXRUZOaGN1UGVDZGtlWjBkUV85X1J5WkxrUDRzVkNUdk9NVzlnS1VKNjQ5MzFmNnJHdXJZdEhCNVREYmI4TklNek9VV0UxLVlXM3V2S2w5TzlDeVJGQ0s1ZHhyZzZYXzNRcklBYmpIRdIB8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQQ?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 03 Dec 2026 23:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Milei llamó \"delincuente\" al director del Observatorio de la UCA por el dato de pobreza - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPams4YVhJWlRKc0tCYTlQMjQ2aFp5bFNTX3U0eXIwekEyQ0hESm82dE9tZUQwN2VTQjZWNGlDR0NOTGp0MDlGbFJiaUFBbnZjMDVrOGdKNVJ4WGJIZFlrcmdkbTdSR255TGJaXzVLNHlqdDhDY1ZtZnpVekJBanlmMnY2OEpqbXVpVFpyRnpLZmNlbTRZSEw1OGM3MnBtNDRlMzNKU0pUVWcyem92NGw2bnpUcC1WZ19aQS1SbWhmN0V1TGFsNXZKZjlzRVVrSV85WExFRzBn0gHbAUFVX3lxTE9PSEl0Uk5oaXN2QjV5c0JxaEpfTjVsNm9veEpncHM5UlN2Yk94cV80QVFGandYQmQ3VDlfdGROWWsyQ0ZmZTVKWmJpMXJpc2dILVZTT0xwZU9jQVJBbXAxMUJuT1B5SFFDS2lTdlFaaU96UnpKaGhWcWNBVkY1cTZHMDVqQWt5dnNVaWZZNTEtRGp1WXBYa0pfSndscU9IWTZweXRBUTZaZzdrb3poc3QtSndzUm9hQmRUa2dhZjBjeE5hdXU3N2pHNWNPeW0tTlZVOS1SaHIxV25IWQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Sat, 05 Dec 2026 05:08:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
