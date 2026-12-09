@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:39:35+00:00",
+  "generated_at": "2026-12-09T02:34:43+00:00",
   "items": [
     {
       "id": "economiasalta-noticias-9a0f27f38c07",
@@ -15089,6 +15089,25 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-15T22:15:23+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-24b310966d4d",
+      "titulo": "Las imágenes peregrinas del Señor y la Virgen del Milagro visitaron el Ministerio de Seguridad",
+      "url": "https://www.salta.gob.ar/prensa/noticias/las-imagenes-peregrinas-del-senior-y-la-virgen-del-milagro-visitaron-el-ministerio-de-seguridad-110586",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "eje-nicolas-avellaneda",
+        "eje-juan-vilchez"
+      ],
+      "contexto": "inisterio de Seguridad. El ministro de Seguridad, Nicolás Avellaneda , encabezó la misa de homenaje a las imágenes per",
+      "menciona_salta": false,
+      "first_seen": "2026-10-15T22:15:17+00:00",
       "fecha_intentos": 3
     }
   ]

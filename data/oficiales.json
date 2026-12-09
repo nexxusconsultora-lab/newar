@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-08T16:39:35+00:00",
+  "generated_at": "2026-12-09T02:34:43+00:00",
   "items": [
+    {
+      "id": "gobsalta-prensa-19af73ba29bb",
+      "titulo": "Salta recibió más de 35.000 turistas durante el fin de semana largo por el Día de la Inmaculada Concepción de la Virgen María",
+      "url": "https://www.salta.gob.ar/prensa/noticias/salta-recibio-mas-de-35000-turistas-durante-el-fin-de-semana-largo-por-el-dia-de-la-inmaculada-concepcion-de-la-virgen-maria-111487",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "eje-manuela-arancibia"
+      ],
+      "contexto": "en Guachipas. La ministra de Turismo y Deportes, Manuela Arancibia , destacó que “el fin de semana largo volvió a mo",
+      "menciona_salta": false,
+      "first_seen": "2026-12-09T02:34:30+00:00"
+    },
     {
       "id": "gobsalta-prensa-db4b68f3e034",
       "titulo": "Alerta amarilla por tormentas en Salta para mañana martes y el miércoles",
@@ -15,7 +32,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-08T04:22:54+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-1da67af271d9",
@@ -31,7 +48,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-08T04:22:55+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-0512a1dfa581",
@@ -47,7 +64,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-08T04:22:57+00:00",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-ea092b376120",
@@ -62,7 +79,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-08T16:39:20+00:00"
+      "first_seen": "2026-12-08T16:39:20+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-584516b8275d",
@@ -77,7 +95,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-08T16:39:21+00:00"
+      "first_seen": "2026-12-08T16:39:21+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-8c28d529f1c1",
@@ -92,7 +111,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-08T16:39:23+00:00"
+      "first_seen": "2026-12-08T16:39:23+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-8b56385edab3",
@@ -107,7 +127,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-08T16:39:24+00:00"
+      "first_seen": "2026-12-08T16:39:24+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-53138ab939ff",
@@ -122,7 +143,8 @@
       "personas": [],
       "contexto": null,
       "menciona_salta": false,
-      "first_seen": "2026-12-08T16:39:25+00:00"
+      "first_seen": "2026-12-08T16:39:25+00:00",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-1ae5405a7883",
@@ -174,7 +196,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-07T15:15:22+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-3a4de106f99c",
@@ -190,7 +212,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-07T15:15:23+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-c89acad771ae",
@@ -206,7 +228,7 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-12-07T15:15:25+00:00",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-66e4549dccad",
@@ -49289,25 +49311,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-15T22:15:07+00:00"
-    },
-    {
-      "id": "gobsalta-prensa-24b310966d4d",
-      "titulo": "Las imágenes peregrinas del Señor y la Virgen del Milagro visitaron el Ministerio de Seguridad",
-      "url": "https://www.salta.gob.ar/prensa/noticias/las-imagenes-peregrinas-del-senior-y-la-virgen-del-milagro-visitaron-el-ministerio-de-seguridad-110586",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "eje-nicolas-avellaneda",
-        "eje-juan-vilchez"
-      ],
-      "contexto": "inisterio de Seguridad. El ministro de Seguridad, Nicolás Avellaneda , encabezó la misa de homenaje a las imágenes per",
-      "menciona_salta": false,
-      "first_seen": "2026-10-15T22:15:17+00:00",
-      "fecha_intentos": 3
     }
   ]
 }
