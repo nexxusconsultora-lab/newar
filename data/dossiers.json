@@ -610,15 +610,15 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 42
+        "count": 37
       },
       {
         "term": "gustavo",
-        "count": 20
+        "count": 18
       },
       {
         "term": "tribuno",
-        "count": 11
+        "count": 10
       },
       {
         "term": "pensiones",
@@ -633,12 +633,12 @@
         "count": 5
       },
       {
-        "term": "nación",
+        "term": "prórroga",
         "count": 5
       },
       {
-        "term": "prórroga",
-        "count": 5
+        "term": "respaldó",
+        "count": 4
       }
     ],
     "quotes": [
@@ -2936,11 +2936,11 @@
     "id": "sen-dani-nolasco",
     "name": "Dani Raúl Nolasco",
     "role": "Senador/a provincial por La Poma",
-    "total_mentions": 22,
+    "total_mentions": 18,
     "sentiment_breakdown": {
       "positivo": 4,
       "negativo": 3,
-      "neutral": 15
+      "neutral": 11
     },
     "sentiment_by_day": {
       "2026-11-12": {
@@ -3008,22 +3008,6 @@
         "score_sum": 2
       },
       "2013-10-08": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-11-07": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-08-29": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2021-11-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-08-08": {
         "total": 1,
         "score_sum": 0
       }
@@ -3181,34 +3165,6 @@
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR0JkTFlJSGZQRk9LYXpHMWp2UHh6VFpmYkk4S01fcHlHQzFOMUJTbEdiRmZDZTRHVHZyd1RqSlQzZndSbFl2b1VWTWkzLVlNOHozVVFNWHpjOVNfTkNGNE9rNUZwaGZhS1BwUVdEbEdNaXh5OEJ2YXdNOVRsSmM3OVczQkZCMGtVaVhZWTdfZTJ5N2k0TjZBaVB0TlhiRmhkcjNB?oc=5",
         "source": "El Tribuno",
         "date": "Tue, 08 Oct 2013 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Alarma por deserción escolar en la secundaria: llega al 14% - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnRJUm9WYko0UEhXX2dMemtYVXppOEpnR091azdmZVZ5bkJZMFhoYU9oZ1pueHJaSDkydFYxYzg1Ym9uRnp3cWMydHA1ZHVBMWY2OFdPcWh1OWt3VmZjNmk0ZXByZ0dZa2JidUdTTmgzR0R4cTVhdm80WGtkRDVSWnlIVWxfRGdFNzI4Vm1BTmw1VkNyUDdFRmsyOUk2VkxCU1gtSEQxbmPSAa4BQVVfeXFMTnVHOFZCYnI4NjJDc24ta0tuMXVNQnFjS1g1UHByOG9QMmNVc2VEYWlXOUVWVDVhbmdmSEtWcWFVZzNGWUZXNWQ5cXhMSDkzUXRHYXZXR0hjTUVHOWZRTUFvczR2Mnl0VnJxWWp4eGJQbjlES0pib0xrUHFnQmZoRlJSQUpUQ3VVU0NKR1RfUW82RkJNNkNDNk56b0xLUjBfUmdtcTJtUGd3amEtemZ3?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 07 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Abusos ocultos: Salta avanza con una ley histórica para proteger a las mujeres indígenas de agresiones sexuale - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSkFTLVBOcEdUMnpzekNxdzJ3MmZEYWhEcXpLWURRM1FrVEtScG9vUzZaUjdfY1RhdGhNVDVWLWF1NWlnSjJhWXMxVl9xM251ZUNES1hiOFpSakRGVGJyRmNkTWtvNlRwQzBGUGtxRW1pc2pOU0ItSjlzc1lDSEduNE5feWJWLWRrOTBBYWdRc2ZyWEZGV3RjUzRqRnowTmphZGFzQ2R0MlFxWFdmbTk1TG55TnRwRkhOblJVRS14eVh6Ri1iOWV4aWY2VG8zbzlvaVJYSnFIWUUza2dIUWxZ0gHkAUFVX3lxTFB5WG1hYzFZX1FramliQ2p3ajRFWE5xZFRPQnBqNXVBX3lIVlZBWUhQLWZHU0ExTjRKZlh4S1BlT3BXNE9BUVV6dFFzZkIzeGt6UXFScnJubHJ2RllzRmYwaXZWWGlpSC1KVmRmelpaOWFvRHkxV1BiQ0F2QXVqcFRxbHJvdnloN2E3ZXp2b0ZhZGlaMUt6cW5SUGx6OTJEck9od3dfbTZULVBCSUZ6YUxvRjcyMnlQcHo5dzhvNVgxTnNKTmRrSDhtYUhkS3RNNEg2TG1kSDRNcE82RFRrallMN3M5Zw?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 29 Aug 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Recambio en el Senado: asumen los nuevos legisladores - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWE9rQW13SEpmQVg3TFN1WFNQckg1blRfWkE5eGJGdG5CenVjUFdMdW1zVXY0SmlTQzJNaWJOY21mRFlfTHo1aG1uWG1PVUNIZUlxdkJRRmVqcmNQUnpZT3JZZWNnNjRtLWVhTEplZ283QU1kcVVfRllvRFBvVVJsQ1VhQTBhMFowRmM4a2xHRzN3NXRfeXhmWG5OY1Z5U25wWlJYdm1rZDN1U242S09qU1hfcWJJYmZMWlJxaXdn0gHMAUFVX3lxTE01TGtQM1Z2SUVuSWhZYzN5TTBZRVh5ekNLb1B0OWluTjQ1aDh2RnFsVFhncmhkZlBIVVFjSnVzSTFhb2ZBeXpLb0h2U3cwVl9LRERGb2FWV0ZySk5HRTVoLVlIY0h1bjVPQjNVUHZMcWRmY2xJTmU0NTBhZzEyZmE1a2JBWXd2WHU5LXV6SFJMM0tIZkJxNzdzeUhxdFR0WUJVazNsYlBVNDVBa1dJSHVMVklqLTZuYXluNlhpQmtQWFM4YTBaVk9abnFucw?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Wed, 24 Nov 2021 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "En una escuela rural de La Poma, los chicos duermen en las aulas - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajJRVEVwbnk5QVRDbG1YZTA0NDc5SHYwblVQNU5ycVVWRExpdFVpcnBFYkN0b21oMmJHMUlaQTJfcFNXd04wZThEcjhiWndONVF4b0NSV1FvcDZyZ3U0Q0tkV3BhWTJDVURYUDNNaG9XUkpsaldxeFpnQWxMY28zdTJNdGZraHVmNUlnak5fVlI2dUdrYkVRaFdia2tFX1doU3lQbWYtOXZhZnZGMTFHUg?oc=5",
-        "source": "El Tribuno",
-        "date": "Tue, 08 Aug 2023 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -15625,20 +15581,20 @@
     "id": "concejal-eliana-del-valle-chuchuy",
     "name": "Eliana del Valle Chuchuy",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 11,
+    "total_mentions": 12,
     "sentiment_breakdown": {
       "positivo": 4,
       "negativo": 1,
-      "neutral": 6
+      "neutral": 7
     },
     "sentiment_by_day": {
+      "2024-03-28": {
+        "total": 2,
+        "score_sum": 0
+      },
       "2026-12-03": {
         "total": 1,
         "score_sum": 2
-      },
-      "2024-03-28": {
-        "total": 1,
-        "score_sum": 0
       },
       "2026-11-04": {
         "total": 1,
@@ -15677,7 +15633,16 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "eliana",
+        "count": 2
+      },
+      {
+        "term": "chuchuy",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Nos espera mucho trabajo, porque la ciudad nos necesita",
@@ -15700,6 +15665,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Eliana Chuchuy prometió que no se va a cargar a los vecinos con más impuestos - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVhxWEpET2FMWGFudk1ZdlFIQVB2U2hRUFVPTGRocHNHSGwyaldlamttcjlfY2lScldWQW0zVWhQcDUtMjVoM0kyTzRUb1N2aFphWGFpQUdaUTZOa05FOFRVNU9wX0IwU05hNEhQem0xVk9sSml2TGtDak1tZGc1UWJwZmdYTG9DSkxTakVtVVU2Z2ZleTBXOXROdGtlZDdPY3diZ0NETl8xcnltSnpqb053?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Thu, 28 Mar 2024 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "La concejal Eliana Chuchuy planteó sus reparos sobre los cambios en la nocturnidad",
         "link": "https://informatesalta.com.ar/sociedad/la-concejal-eliana-chuchuy-planteo-sus-reparos-sobre-los-cambios-en-la-nocturnidad_a6b1167a359d8ba7b5a43cb0e",
@@ -19038,11 +19010,11 @@
     "top_topics": [
       {
         "term": "pablo",
-        "count": 3
+        "count": 2
       },
       {
         "term": "lópez",
-        "count": 3
+        "count": 2
       }
     ],
     "quotes": [
@@ -21592,13 +21564,17 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 159,
+    "total_mentions": 160,
     "sentiment_breakdown": {
       "positivo": 21,
-      "negativo": 20,
+      "negativo": 21,
       "neutral": 118
     },
     "sentiment_by_day": {
+      "2023-02-14": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2026-12-07": {
         "total": 2,
         "score_sum": 0
@@ -22055,11 +22031,11 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 9
+        "count": 8
       },
       {
         "term": "royón",
-        "count": 9
+        "count": 8
       },
       {
         "term": "respaldó",
@@ -22205,6 +22181,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "La feroz crítica contra Flavia Royón: «cuesta creer tanta ignorancia» - Salta 4400",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDZ6cDJ6RHRBSFBwbjhMdTZPNnFvbFZGd19HdW8yTC1GdlJ2QzJQV2FfQk1sTm41aTZEQ3B1NjY0NXpZa2s0Q2N4SHNWUFAwdTJhbk5MRjRyb0p5bi1EWEZOZnBUN2JLLWV3OEVyZEZhSzhmX20zcTRGZ3ZvNDRJWGpVdTFKa01FVGxDbVZuQzRHcVJSNFJ5RUU3cGZsVDJpaEItdkpKM3dfcXB5TVHSAbMBQVVfeXFMUEs1UlFUVElFUEtTaU5hSWZuR2E5WXcwejN4SzRJX3lrRmNSczBqM3FKVmU0TzRFaDJKUDdsSXJNSGhnbkdwRFJaMENPcU9PX3U3MUtwWk8zVEk2eFJMdUtYZ1dnUlMxdUFmMk1iSmRob1Q3ZGZlQU03OU5Ubmc1dnFwUGU5UzZsOTNZcno0Smt0Ymc5ekFtTElTYm5yUHEwRWFMWU5YM29lbFNoTlRJMFRrWVU?oc=5",
+        "source": "Salta 4400",
+        "date": "Tue, 14 Feb 2023 08:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Senadores de Salta cobrarán más de trece millones y duplicarán a diputados",
         "link": "https://elintra.com.ar/2026/12/07/senado-senadores-salta-cobraran-mas-trece-millones-duplicaran-diputados/",
@@ -22407,13 +22390,6 @@
         "source": "Elintra.com.ar",
         "date": "Mon, 29 Jun 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "La polémica ley de tierras y el reclamo de la salteña Flavia Royón por una agenda diferente - El Intransigente",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMl9zcVAwd09hbGNZaU9zb25LQnFOQWtSWFd0R1laRFQzMFgtTk9MazBJVXJiRzd0WGptVU11eTlYN1FqMk9mOHJTaXNtemJLcWN5MU13Q0YzeVp6bzJadTV5d1JQTndfOW05aWliZzRGcld1dTJ2MFJSOG9Qbm0ybmx3?oc=5",
-        "source": "El Intransigente",
-        "date": "Sat, 08 Aug 2026 07:00:00 GMT",
-        "sentiment_label": "negativo"
       }
     ]
   },
@@ -22936,10 +22912,6 @@
       },
       {
         "term": "elintra",
-        "count": 2
-      },
-      {
-        "term": "interna",
         "count": 2
       }
     ],
@@ -27532,11 +27504,11 @@
     "top_topics": [
       {
         "term": "galíndez",
-        "count": 4
+        "count": 3
       },
       {
         "term": "gastón",
-        "count": 3
+        "count": 2
       }
     ],
     "quotes": [
@@ -31782,13 +31754,17 @@
     "id": "eje-roberto-dib-ashur",
     "name": "Roberto Antonio Dib Ashur",
     "role": "Ministro de Economía y Servicios Públicos",
-    "total_mentions": 111,
+    "total_mentions": 112,
     "sentiment_breakdown": {
       "positivo": 22,
       "negativo": 10,
-      "neutral": 79
+      "neutral": 80
     },
     "sentiment_by_day": {
+      "2026-03-30": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-03": {
         "total": 11,
         "score_sum": -2
@@ -32109,19 +32085,15 @@
     "top_topics": [
       {
         "term": "ashur",
-        "count": 13
+        "count": 10
       },
       {
         "term": "presupuesto",
-        "count": 12
+        "count": 10
       },
       {
         "term": "nación",
         "count": 6
-      },
-      {
-        "term": "roberto",
-        "count": 5
       },
       {
         "term": "recursos",
@@ -32132,11 +32104,15 @@
         "count": 5
       },
       {
+        "term": "roberto",
+        "count": 4
+      },
+      {
         "term": "legislatura",
         "count": 4
       },
       {
-        "term": "cuestionó",
+        "term": "queda",
         "count": 3
       }
     ],
@@ -32241,6 +32217,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Dib Ashur confirmó que dejará en meses su cargo como ministro de Economía - Nuevo Diario de Salta",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmoydDc0QXJpNFdwLTB0VjVSX2JFVTlvdDYxNGJQV0ZxYzF0Tm5NOUJRYzRUNlVnZE12dWdzN2luVjd1ZkZsLUZLZEJycHV1QkdPN3Q3bHFSNkd5LWk0UUdFemcxU1dWTkx6STFHTEpWZEs0YTlIREVKNkQza3NDS3l0Zl9Jd3J3aFhWS3M1azNhaC1MdDN1Mm9GSndRQnhVcXBrMGRuZF93bFFo?oc=5",
+        "source": "Nuevo Diario de Salta",
+        "date": "Mon, 30 Mar 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Roberto Dib Ashur cuestionó a Nación: \"Se queda con el 70% de nuestros recursos\" - Voces Criticas - Salta",
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS0h0ZVB5U21uY0VPLXcyTm9GdGc3Ym9IekVFSHFkYWJFVXpoOWgxbE9ZWWpUeFpxNWNpMmxjbS1TSFRBbU5ETjJ0NDh6NnVXX2dyaG94dVVXdTg5LXlYa2FHUFpKaGRFWDZLZVNEa0VSNWhUaFdaXzFuYmRhYVN5S2tiZl9mZHpzc3Y1amVFd0NOWXhrbnpXeC1hSHpFUkVQcllwSEM0aTdtQW1IZ3V4YkRqWEhVQVplSE0tV1J2XzdfM1U0TWhrbE5xUzhNTnp4OGZ3ay1KNW56ZUHSAeABQVVfeXFMTlhlRENobXJrd1RoR3hlbFVBRDM5Z09TX280RVRHb183YXFvMEY3a0VxcTFINjE1U0oyMDM5bmxjYlBGNWI4Q1ViWkU5R05kQ000Q0o3dnB5RXJuXzNEaG0tSUNkbEFIZUpoMXNsUDdjRUtibTVrOWxJUGpqLWEtYnI5c3o4SEtkZ3cyQWdfQ1JuRXI4eEl0Z2Q0S0ltX2hKeUlEaEJpUzRiWk5PR3ExT2ZOR3ZocjF2UUVLNzVSZTlwZHozUlRoeVNEWk1RWDdHNVRsdUpfbFdUamNKZVZVVGs?oc=5",
@@ -32443,13 +32426,6 @@
         "source": "Que Pasa Salta",
         "date": "Wed, 04 May 2016 07:00:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Salta confirmó el cronograma de pagos para empleados públicos: las tres fechas clave de noviembre y diciembre",
-        "link": "https://informatesalta.com.ar/economia/salta-confirmo-el-cronograma-de-pagos-para-empleados-publicos--las-tres-fechas-clave-de-noviembre-y-diciembre_a6b023a9ccd25aee2886d84d9",
-        "source": "Informate Salta",
-        "date": "Sun, 22 Nov 2026 11:30:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -33654,13 +33630,17 @@
     "id": "eje-cristina-fiore",
     "name": "María Cristina Fiore Viñuales",
     "role": "Ministra de Educación y Cultura",
-    "total_mentions": 77,
+    "total_mentions": 78,
     "sentiment_breakdown": {
       "positivo": 10,
       "negativo": 15,
-      "neutral": 52
+      "neutral": 53
     },
     "sentiment_by_day": {
+      "2024-06-06": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2024-08-27": {
         "total": 1,
         "score_sum": 0
@@ -34020,6 +34000,13 @@
     ],
     "recent_articles": [
       {
+        "title": "Tragedia en La Poma: la ministra Cristina Fiore viajó de urgencia hacia el lugar - Expresión del Sur",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1NQRk84dkRpRFVsczFkM2t4QTAxeDBpUEhvZjNPdXh4Q3BCU0RpWWFRdE9jWHFlaktzMUVLUEI5QzdTb094WUFnUWljODY1a3MtOUd3N3R3ZDFscnNqRzREeFE5SFJFdktFamlCcnhQSzVqTDA2YmFiMnliVWVtZHZfdlAyMG55dWNUQ1ZBTlY1REppcnBzVC13b2pxNEJ3aWtua25PdDdIVzhzRXFEUVRTWHFfOFR1eklPXzY3SjRmWUJ0?oc=5",
+        "source": "Expresión del Sur",
+        "date": "Thu, 06 Jun 2024 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
         "title": "Cristina Fiore ordenó clases virtuales para alumnos de la Escuela Sarmiento tras nueva intoxicación - Salta 4400",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNGJzYlB0ZzNqUVVIcUUwUlRUc19DODIxY0tQRC1QSUlzcjJUMG9pZXBiWWpFcVFaRng2NkR1WGtMNmNaS0hxUVg0TzVWM1U3WXRBSWppTGxGak9JX2stZGduci1MVzhpX05UWWVNbkh0OW9HUWFYMDFRS01tc2dCY2VFM2hZcHBFWmNEVWt4VlNzaHJickJOMElYbXFNMnhab2JMeGJVR01jZXo4X01lQWxaNXl1aEZMVV9rZlVmSWN0NTAzRTBBdkROTWZHY3lmMkwzLTF1Nnp1Z9IB3wFBVV95cUxPMGVVSkpsY25YVE93NFlCRVdJX2d3aWJPMTJaOWRIR3pOaDVSMDM3YlNKQy1jUElCeTRkZVIxa19wWVpxV3J4M3ZuM0U3M1hoRWJXMlR5SlEzVFJqYkN0WTIxNDdPNjRMQUtrbWxjYmJqdkdBYzVBUzUzbVRWRzY2UE9FajB1Y0tPREFWOWV0b2M1TnVZS2c2OGdFNFVRM2drOExRczRUX3V6SnFpcUJqRFhyNE9GTnNOQlRiNnRJNy1UdFU5SU9zMndyX0pJZXBFRnBza0NhclMxc0NyN3hj?oc=5",
         "source": "Salta 4400",
@@ -34220,13 +34207,6 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sUU9TSGVhR1RiRTdHeHNWZDJkTXdvdXM0YnZRQl9QLUREU3BFU2ttY0N2TTI0bnQ0SHJwQnFlR1BlSXZraVRqNUE5bXE5TDZCc0NXazFrMGUyZVIweW5yQ1BWcl9FUTdMUW1WR294ZFFTLUN6a05qSDRZZkk?oc=5",
         "source": "Elintra.com.ar",
         "date": "Thu, 24 Sep 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "¿Se va Cristina Fiore? Ya suena el nombre de su reemplazo en el Ministerio de Educación",
-        "link": "https://elintra.com.ar/2026/10/27/gustavo-saenz-cristina-fiore-reemplazo-ministerio-educacion-matias-canepa/",
-        "source": "El Intra",
-        "date": "Tue, 27 Oct 2026 18:02:00 +0000",
         "sentiment_label": "neutral"
       }
     ]
@@ -34655,14 +34635,6 @@
       }
     },
     "top_topics": [
-      {
-        "term": "plan",
-        "count": 2
-      },
-      {
-        "term": "güemes",
-        "count": 2
-      },
       {
         "term": "policía",
         "count": 2
