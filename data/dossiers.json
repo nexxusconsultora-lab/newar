@@ -3,20 +3,24 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 563,
+    "total_mentions": 574,
     "sentiment_breakdown": {
-      "positivo": 176,
+      "positivo": 180,
       "negativo": 101,
-      "neutral": 286
+      "neutral": 293
     },
     "sentiment_by_day": {
+      "2026-12-09": {
+        "total": 9,
+        "score_sum": 9
+      },
+      "2026-12-10": {
+        "total": 3,
+        "score_sum": 1
+      },
       "2024-09-13": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-12-09": {
-        "total": 1,
-        "score_sum": 2
       },
       "2026-12-08": {
         "total": 3,
@@ -618,38 +622,44 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 38
+        "count": 41
       },
       {
         "term": "gustavo",
-        "count": 18
+        "count": 19
+      },
+      {
+        "term": "pensiones",
+        "count": 11
       },
       {
         "term": "tribuno",
         "count": 10
       },
       {
-        "term": "pensiones",
-        "count": 7
-      },
-      {
-        "term": "reelección",
+        "term": "invalidez",
         "count": 6
       },
       {
-        "term": "pidió",
+        "term": "nación",
+        "count": 5
+      },
+      {
+        "term": "discapacidad",
         "count": 5
       },
       {
         "term": "prórroga",
         "count": 5
-      },
-      {
-        "term": "respaldó",
-        "count": 4
       }
     ],
     "quotes": [
+      {
+        "quote": "Quien venía a combatir la casta hoy es el rey de la casta",
+        "source": "El Tribuno - Salta",
+        "link": "https://www.eltribuno.com/salta/2026-12-9-13-45-0-marcela-pagano-quien-venia-a-combatir-la-casta-hoy-es-el-rey-de-la-casta",
+        "date": "Wed, 09 Dec 2026 16:45:00 GMT"
+      },
       {
         "quote": "estilo Rosario",
         "source": "Aries On Line",
@@ -733,12 +743,6 @@
         "source": "Informate Salta",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjBGclFkNGI1eExQTTJBQUMtT281UTgxTXo3bm1kVU1GZW5YR004eFJjbWFGbGFYZHZBa200bEtlZ3FDWHE3cV82LUhVeWNIZnBqQUFlUVlTQ3BOOEhUcWtuem5YZ0twMHBpZFQ5NnVsdjZQMHRYcEgyYkIyWVVVNlY3dDBWQVhhUGRTSlBpcEJXeWRmMHo3akM0bWFkQ0xRd1d0NzYzaFdzb2I2emZPbkdHQW8zTEVSc3BRV1FHMUpMcHFCamQ1ZDBCbEh2Ym5NRnBKTNIB4wFBVV95cUxQQ1JtTzN3TlpObGNzRjZGV1k3X281emdzTm1CNDNOSUV4SUdzbWtBMWs0YUpIcEVaNzNwVTNkUFFYWW9NQTJtZEZuM2F2QWVpNUtEVXlQQTB0ZVA3VDNRMFhOTE9JQVdIbUJjakJMOGMzdmh6OGh4TWMyZnBESFlJYWhocWN6Z0w5LVUwNVdfQzd2V2NWVEJoMVZDVmZiMGtoLThEdzV4WFpuVzdVeWdocG5NcG56TW5uQzhoLThZT28wUG5EbHZLWlMxYktZaWh4ejVnRTIxVTFNdUFnUTFmaXU2QQ?oc=5",
         "date": "Mon, 16 Nov 2026 11:45:00 GMT"
-      },
-      {
-        "quote": "Sin intromisiones nacionales",
-        "source": "Informate Salta",
-        "link": "https://informatesalta.com.ar/lup-94-7-salta/-sin-intromisiones-nacionales---jarsun-defendio-el-desdoblamiento-y-respaldo-otro-mandato-de-saenz_a6afc6d6142fa9d9e6e374044",
-        "date": "Tue, 17 Nov 2026 15:57:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -750,6 +754,83 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "El gobernador Sáenz entregó herramientas a dos vecinos de Metán para fortalecer sus emprendimientos - El Vocero - El Vocero",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOUtRdV9wb3NtTDk5bEgyN3pVZGN3cHNUNzlKbnExYjlnMW90VjFqYVVXR0JxLTRzaXcxTXlQTVVKd1lURW9wVlc5Z3JSdXZBWkkzTWpOakI5MEJGN1ZlVEFCTnNQbGxCcTRzdDhEZDZ4M1NjU3Jpcm9hUmt0MXRtczE3S2x3Z3hCdXlYVlN6UHhhTEl5TlAtMHI2d3laRnlrNXEzR09nc3RnSkhIYmtkNm5FWEdpWVRoeUY2eA?oc=5",
+        "source": "El Vocero - El Vocero",
+        "date": "Wed, 09 Dec 2026 22:42:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Sáenz, entre los cuatro gobernadores con mejor imagen del país - Informate Salta",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGtIYkVFQjY5dDJtQ2VBekc4X0FKTzJwd09LMlhXNHFyYnFFN0R5b2l3WlBkQVpJZmMyS3hpY1lwd0ZOeFFYS1ZmSTg4RDF5aU1NNHQ2VjVJRzVnMEZQeEJVcWVISTdfYlNRdzN1aEQxak91RVVpN1JjY2RGU1pBSWFzRDNZbElqRHVfLVA4UUpKdFdfSGZLdmlHVUJJUnRHazU0RWVDZGg2QURhQXpMN3RKYUNaTzZYYWhDV21IV0lFY1JERi1XYjkwUU85cGtVOTRQVNIB1AFBVV95cUxQcGtIYkVFQjY5dDJtQ2VBekc4X0FKTzJwd09LMlhXNHFyYnFFN0R5b2l3WlBkQVpJZmMyS3hpY1lwd0ZOeFFYS1ZmSTg4RDF5aU1NNHQ2VjVJRzVnMEZQeEJVcWVISTdfYlNRdzN1aEQxak91RVVpN1JjY2RGU1pBSWFzRDNZbElqRHVfLVA4UUpKdFdfSGZLdmlHVUJJUnRHazU0RWVDZGg2QURhQXpMN3RKYUNaTzZYYWhDV21IV0lFY1JERi1XYjkwUU85cGtVOTRQVA?oc=5",
+        "source": "Informate Salta",
+        "date": "Wed, 09 Dec 2026 16:09:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Salta: Nación flexibilizó plazos y confirmó la continuidad de las pensiones por invalidez",
+        "link": "https://fmalba.com.ar/salta-nacion-flexibilizo-plazos-y-confirmo-la-continuidad-de-las-pensiones-por-invalidez/",
+        "source": "FM Alba",
+        "date": "Wed, 09 Dec 2026 23:39:14 +0000",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Sáenz anunció la continuidad de las pensiones no contributivas por invalidez laboral en Salta",
+        "link": "https://www.lahoradesalta.com.ar/saenz-anuncio-la-continuidad-de-las-pensiones-no-contributivas-por-invalidez-laboral-en-salta/",
+        "source": "La Hora de Salta",
+        "date": "Thu, 10 Dec 2026 02:45:34 +0000",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Gustavo Sáenz mejoró su imagen positiva en diciembre y alcanzó el 54,1% de valoración",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/09/229878-gustavo-saenz-mejoro-su-imagen-positiva-en-diciembre-y-alcanzo-el-54_1por_ciento-de-valoracion",
+        "source": "Voces Críticas",
+        "date": "Wed, 09 Dec 2026 17:06:54 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Gustavo Sáenz entregó herramientas a 27 emprendedores salteños y destacó el acompañamiento del Estado",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/09/229899-gustavo-saenz-entrego-herramientas-a-27-emprendedores-saltenos-y-destaco-el-acompanamiento-del-estado",
+        "source": "Voces Críticas",
+        "date": "Wed, 09 Dec 2026 20:18:19 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Gustavo Sáenz confirmó que no habrá bajas de pensiones por discapacidad sin agotar las instancias administrativas",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/09/229932-gustavo-saenz-confirmo-que-no-habra-bajas-de-pensiones-por-discapacidad-sin-agotar-las-instancias-administrativas",
+        "source": "Voces Críticas",
+        "date": "Thu, 10 Dec 2026 00:02:32 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Tras las gestiones, Sáenz confirmó que no habrá bajas de pensiones por discapacidad sin agotar las instancias administrativas",
+        "link": "https://informatesalta.com.ar/gobierno/tras-las-gestiones--saenz-confirmo-que-no-habra-bajas-de-pensiones-por-discapacidad-sin-agotar-las-instancias-administrativas_a6b19df8ce87555fbe9abed73",
+        "source": "Informate Salta",
+        "date": "Wed, 09 Dec 2026 23:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "¿Pensando en el 2027? Jarsún y Emiliano se mostraron juntos en redes sociales",
+        "link": "https://informatesalta.com.ar/politica/-pensando-en-el-2027--jarsun-y-emiliano-se-mostraron-juntos-en-redes-sociales-_a6b19e36ee87555fbe9ac413a",
+        "source": "Informate Salta",
+        "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Gustavo Sáenz entregó herramientas a 27 emprendedores y destacó una inversión provincial de $370 millones",
+        "link": "https://elintra.com.ar/2026/12/09/gustavo-saenz-entrego-herramientas-a-27-emprendedores-y-destaco-una-inversion-provincial-de-370-millones/",
+        "source": "El Intra",
+        "date": "Wed, 09 Dec 2026 21:28:36 +0000",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Marcela Pagano sobre Milei: “Quien venía a combatir la casta hoy es el rey de la casta”",
+        "link": "https://www.eltribuno.com/salta/2026-12-9-13-45-0-marcela-pagano-quien-venia-a-combatir-la-casta-hoy-es-el-rey-de-la-casta",
+        "source": "El Tribuno - Salta",
+        "date": "Wed, 09 Dec 2026 16:45:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Es inminente el operativo en Orán al “estilo Rosario”, lo adelantó Sáenz - Aries On Line",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFR4MDF5aHNaT0FueDVvaEdKQ3FaQ2xrM1Qwdnl6MWlELTF0czJlTm00NWZ3UUQyN1N3b0d6RzkxTExyTWtEM2ZGd2QxM21JNU13RHNjTmtRTWEzbHlmUzc2ampLSEQ5Uy1NbkNVZjRfUXhmbFlUT0hmOHlFbnZVU1VCazJIdmZQUUtLcDVSZDRkNHpheUtQVGRzRzNFcXd5ejhZZTNWTmFrUzBuWXlRWk5wd9IBqwFBVV95cUxQQ05LaWl6Z2Q3Y3lCRUN1elc0SUx5QTlHU3hkeGhsaUQwWUc5NFUzMEdpY193alVURmgtT2l1U0Y1NDZTRmJaMlFwNXhhRndNYlg2cFRNWFE5am9QdjFFV2ZCQUVzNXJBRGVVaHhpaGc1T3NhSW54WnNNYTJXaTd3bGtNNnBKVmRTdXlid2VuazBEUmZseEJrU1cydEo4RnhfSUVhV3dYQ3J4QXc?oc=5",
@@ -882,83 +963,6 @@
         "source": "Informate Salta",
         "date": "Sat, 05 Dec 2026 15:30:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Yolanda Vega respalda la suspensión de las PASO y pide otro mandato de Sáenz en Salta",
-        "link": "https://elintra.com.ar/2026/12/05/yolanda-vega-respalda-suspension-paso-pide-otro-mandato-saenz-salta/",
-        "source": "El Intra",
-        "date": "Sat, 05 Dec 2026 13:17:00 +0000",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz pidió a Nación una prórroga para evitar la suspensión de pensiones por discapacidad",
-        "link": "https://elintra.com.ar/2026/12/05/gustavo-saenz-pidio-a-nacion-una-prorroga-para-evitar-la-suspension-de-pensiones-por-discapacidad/",
-        "source": "El Intra",
-        "date": "Sat, 05 Dec 2026 15:02:59 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Pensiones por invalidez dadas de baja: el reclamo de Gustavo Sáenz y cómo pedir la rehabilitación - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ1hnZEtDZnpzc0dWZU5kbEdocDBPZk5tWE9DTGJWSkg0QmJXSFR6bXM0cFhQaGpjQS1mcWxrekpIanRGQk9aM2Vmc1hZNFQtNDZ3bHByMzRNcnA1blhkM2Z5Z2p3cXRvSFN3bjJnaGc1NXhWTjVKVVFBN2g5cmlVZ0dYemRVUnJvSVRwdFdBT29qUUs5V0JrSUVCQTdUR1pncjVkQW83M1JFWmkyVl83eDE0dFc3M2lwUkZPemg5WjdraTgyWXNubVdjTnFJRVlsYWw4atIB1AFBVV95cUxOQ1hnZEtDZnpzc0dWZU5kbEdocDBPZk5tWE9DTGJWSkg0QmJXSFR6bXM0cFhQaGpjQS1mcWxrekpIanRGQk9aM2Vmc1hZNFQtNDZ3bHByMzRNcnA1blhkM2Z5Z2p3cXRvSFN3bjJnaGc1NXhWTjVKVVFBN2g5cmlVZ0dYemRVUnJvSVRwdFdBT29qUUs5V0JrSUVCQTdUR1pncjVkQW83M1JFWmkyVl83eDE0dFc3M2lwUkZPemg5WjdraTgyWXNubVdjTnFJRVlsYWw4ag?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Sat, 05 Dec 2026 00:11:49 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Sáenz recibió al presidente del Grupo BID para impulsar inversiones y proyectos estratégicos en Salta",
-        "link": "https://www.lahoradesalta.com.ar/saenz-recibio-al-presidente-del-grupo-bid-para-impulsar-inversiones-y-proyectos-estrategicos-en-salta/",
-        "source": "La Hora de Salta",
-        "date": "Sat, 05 Dec 2026 00:14:57 +0000",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz recibió al titular del BID y gestionó fondos millonarios para la Ruta 51",
-        "link": "https://www.vocescriticas.com/noticias/2026/12/04/229235-gustavo-saenz-recibio-al-titular-del-bid-y-gestiono-fondos-millonarios-para-la-ruta-51",
-        "source": "Voces Críticas",
-        "date": "Fri, 04 Dec 2026 21:43:07 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz pidió una prórroga de 60 días para los beneficiarios de pensiones por invalidez",
-        "link": "https://www.vocescriticas.com/noticias/2026/12/04/229271-gustavo-saenz-pidio-una-prorroga-de-60-dias-para-los-beneficiarios-de-pensiones-por-invalidez",
-        "source": "Voces Críticas",
-        "date": "Sat, 05 Dec 2026 01:32:41 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Sáenz se reunió con el presidente del BID: analizaron propuestas de desarrollo para Salta",
-        "link": "https://informatesalta.com.ar/gobierno/saenz-se-reunio-con-el-presidente-del-bid--analizaron-propuestas-de-desarrollo-para-salta_a6b13426521b373160b585b9c",
-        "source": "Informate Salta",
-        "date": "Fri, 04 Dec 2026 22:45:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz busca financiamiento del BID para obras estratégicas y apuesta a la minería y el Corredor Bioceánico",
-        "link": "https://elintra.com.ar/2026/12/04/gustavo-saenz-busca-financiamiento-del-bid-para-obras-estrategicas-y-apuesta-a-la-mineria-y-el-corredor-bioceanico/",
-        "source": "El Intra",
-        "date": "Fri, 04 Dec 2026 20:46:54 +0000",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Salta logró la restitución de 3.060 pensiones por discapacidad y una prórroga de 60 días",
-        "link": "https://www.eltribuno.com/salta/2026-12-4-21-34-0-salta-logro-la-restitucion-de-3-060-pensiones-por-discapacidad-y-una-prorroga-de-60-dias",
-        "source": "El Tribuno - Salta",
-        "date": "Sat, 05 Dec 2026 00:34:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Mesa del Litio: Sáenz, Sadir y Jalil impulsan una agenda estratégica para convertir al recurso en crecimiento - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZTRWSWx1WEZBVERucWhnM20xY2tmSG1GRlFoYjNnaXJNdVpOV3RzVVV1cDNxNDNLQi1hcUF4M0NPNlhfdDJzUUZVOFNERVkyZHBCZ29MdjNCSTNMempOemxzMFFfM29hTjFaa1RsamhVTmdWc2tmWWhVMG15Q1V5cVFybk93Wng3dFNEMm84a09xUzVYXzFDNmExVC0zRFQzem5qOGVGMmNvMlRFUW5TbUlnU3RudWlLQU11ZnFTdmdyUnNEZExiV0ZUamVRRVpLRnRrMUdVNE1NR044U1A1MjVReDhRYVNVUlM1cVQycGM3a3A4X1HSAfsBQVVfeXFMUDJhSDRtcXBvWTFTSmhXUVpDVHAzcHFldkREQ01rY0FBUEhEMGJOUkNKSTVGWFNGMU1CNGNLdXZ3cmtLaVp4aUdZazU2ajZoSW5WNEF5bEV1SEtGSjFuaTEwSjlqdFZfN1hIV2pVVzVUVDV1cm8taXFPaWxqTDBKdVZ1YThodC1JOHRvMDNBYlRDaC1FS0Y5cXVUdEZ5eHdkbmFEOExNN19QVTVZZlNFY0FxWHg4RkY3MHNPdjYzNmx3RmtQeGlVWUJoeXV2ZDhtSDlfWXRUX2N1R20wYW1kODk1VHBDOFlpVFBleXh0STRvekprT2s4ZXJkUkU?oc=5",
-        "source": "El Tribuno",
-        "date": "Tue, 18 Aug 2026 07:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Espert y Sáenz chocan por el federalismo y el equilibrio fiscal - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXhockNhNGJpako1U0wwcTMzeXIzLUd1bXVCMTEyaFAtUnhoNzhkdnpzUjNWcWdJdEh3enNxQk9EYTlQX091Z3JUWnhHMnZTOTduZ1c1a2V0a1hiQUlZelRyM3JpRl9BMHpLdVltN2hsTzQxVWpGYkUxdXNTLURsWnJCRHc2VEhWNktGaXp0TTRvWUhXeWxMZGR1WGwxRm5Gbm93bFRPUEdZaVlWWnZrUWp30gG3AUFVX3lxTE96dmk1a3hHWmFwdVo0N1NaUHdjemFLU2Q3b2djVWtOSndGSnprOW1fVkxyajRHY3JrNm1nVXlHZ0xUbHFtMDJUa2VXcUduTFNSZGlkaXhGM2tSaWlhek5UZkllRDdha0NESTJnYzBJbDVZM2FNdjl0UWxDLWNqZXJkWlU0U1diX1lqVFlrNEpjVXZGMUJRQjRMNTVlWVpCTm9wNEdyd0VsN3FLRnRUM285b1h0UzMwbw?oc=5",
-        "source": "El Tribuno",
-        "date": "Sun, 03 Mar 2024 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -2948,11 +2952,11 @@
     "id": "sen-dani-nolasco",
     "name": "Dani Raúl Nolasco",
     "role": "Senador/a provincial por La Poma",
-    "total_mentions": 11,
+    "total_mentions": 9,
     "sentiment_breakdown": {
       "positivo": 3,
       "negativo": 2,
-      "neutral": 6
+      "neutral": 4
     },
     "sentiment_by_day": {
       "2026-11-12": {
@@ -2984,14 +2988,6 @@
         "score_sum": 0
       },
       "2024-06-06": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-03-27": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-11-25": {
         "total": 1,
         "score_sum": 0
       }
@@ -3081,20 +3077,6 @@
         "source": "El Tribuno",
         "date": "Thu, 06 Jun 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Legisladores que quieren la intendencia y el modelo que se anota - Aries On Line",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVlHUlREYjRnWDVEdndETDRjV1U2RUlMUXlRdDVvZlVMVnhsRElfdk5pNUI2UUUyZ29FWXRTM24yR3JRS0tsYXJ6N05WZEVBdF81dGpneWxUZ0k3LW5ScDR0dExkWG1XUjFLdERVMVRISzd2bFFZaXYyZVowQnpMcjY0WnVHWnh6cEluSnVvV3lzSUdySmJJRXFFNnpIUGtBY2FYTjUxSkFpbFHSAaMBQVVfeXFMTnU3eFR2dnhRSWxCdmMtMlYyVDFNS1pwQ3ZqeFJId3NRU1BBNXZCQzVsTnZCZEluVFNkc3lsVjZsQkxxaVhkbmxFS0h0VDZnQWw1bXFKclA1Q3VHVUNOcDB5bU91U2V1TS1SMzBaeHVzTjh2ZklNS2pubndNSzUteldaZG05UmtYVkRqVl9uWEdYbG13aV9PWUY5YmluWTNXMHhrTQ?oc=5",
-        "source": "Aries On Line",
-        "date": "Mon, 27 Mar 2023 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Así quedaron conformadas las Cámaras de Senadores y Diputados en Salta - Gente de Salta",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHV0bzV3NE90RTJMM2VHd2FrNnRZZWpaNmFjYUIyMEJJVWhKajBQUHczSGp1Q3RTdlBGMER0Sjc4Y0dFb2JjdjE3Ym9xeXE3VUhKN1pIWFFWbjBPMWoxZ2szckZjbVRlZmFXOVU2V3E1RHRNcTlRLWlJbVB3eEM0TEdMS0ZYVklfSWJhZHJQNjM0aHlBSTFQUDIwN1FXZEhCSFlkSNIBqgFBVV95cUxPbHhYdmZVcE1aUUt2UVRfRlZPSnMyUm1fOVI4dGpHU0pNdDVFVG1fRFpxQ2N6eUxCbllDRjZVa1RuLTZoSXI0RHJwdElJNDM4YzkxMi13U2VscEloNm5hYTcxazJqbmJJLWRzSUI2X3pBSkNhS0VFVkZvd3Y5VTBJSDVQYU1IWElYajMtaTdPNGtoLXA3ZGczTHlHVHFsZzM2TUM1S1VLR2p4QQ?oc=5",
-        "source": "Gente de Salta",
-        "date": "Tue, 25 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -3102,11 +3084,11 @@
     "id": "sen-manuel-pailler",
     "name": "Manuel Oscar Pailler",
     "role": "Senador/a provincial por General José de San Martín",
-    "total_mentions": 57,
+    "total_mentions": 41,
     "sentiment_breakdown": {
-      "positivo": 9,
+      "positivo": 8,
       "negativo": 2,
-      "neutral": 46
+      "neutral": 31
     },
     "sentiment_by_day": {
       "2026-12-08": {
@@ -3264,70 +3246,6 @@
       "2024-10-03": {
         "total": 1,
         "score_sum": 0
-      },
-      "2020-02-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-10-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-05-05": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-12-09": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2018-05-25": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2021-04-09": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-11-29": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-03-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-11-21": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-07-30": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2026-04-25": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-07-02": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-08-21": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-01-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-07-10": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-02-28": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -3355,24 +3273,6 @@
         "source": "fmalba.com.ar",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2JZaWtHRnZ5VGxhYWZMQUFRaG1jN05SeV9aY3JsOVpaWkE5ZjM1N0ZQZndQTFNDQ0VZOWRoY1FRaVczQkpxajhoV0R4eUNvYl96cEhzdGhSVzVqaGQxVHZadFl2SG9ORF8tWUwtNkFKNXliSEJDQ2hrV0swVnMyNlBIOEtHYUdaTl9PQWhBQjBkSXhFOXladVV3?oc=5",
         "date": "Fri, 17 Apr 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "Soy un ciudadano común y no merezco la distinción que me dio la ciudad de Tartagal",
-        "source": "El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVzBmSEl2elBvdzF6bmJpajZ2ajZ1cUZfdU16TzctVlJTQllVeWNVRC1kczJWckpKSVV5d3cyOFc5ZEstT2kySmdnSHY3Zlc1RnNfaXNsSEFzbTU4UENSNFVJLXo1WmYyWi1LVDdDOHNVVDczenBueGctMC1LeEQ1TVZwM3BWZXZndzFxVnl2YzBaYkJCSWFfaVlsWFdBanpRZXMwQTNlbUc0MUtTbElSajExajlVMWhUbmtwaEVvYkxzb2FPUkdELW1odDPSAdIBQVVfeXFMTU1TLUQ3cmxkeDNHQ1FNQUsxX3Z4R2MxUlBRaVpoS2RwbHVRaXUzZWhIdXlXOUxHQ0dNUXdvZWpWZWNQajFCRFQ0ZjlGbm1sODF1YjdGbG5MRGd1RTZ1MGFHc3pBV0pjMkt3NkFlYzVwN1NFaGFwbGhOeEdFZl9hN2NFV2tPQUR3U0RMWXpLY0UtMWZ3d2Q2RmNiMmFtM19EOHMxb1JyTTJ1dWZ2YXo0dm1PQzM4d3cyOFJhaUhLUkMzNGNob1I3NHhUOXpEZGQ5Y1Rn?oc=5",
-        "date": "Fri, 25 May 2018 07:00:00 GMT"
-      },
-      {
-        "quote": "Cada vez más médicos dejan de atender con el IPS",
-        "source": "El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM2JRY05uOVVXSERLV2ZJajNDb0k2cGtEaXRwSjhNM1pzRVNnVjdic2FaOFc5dHdnNDc0TzhyalpUdGVpMXM1akJiRnp0UElLZjM0YnU4azdqeTdGSHBTblhwNzJGS2I2SGlUNlJ6Q2xmX29XNDJGeEtJMC1tM2REeEZkVWNObTd5akZNT2lpWXQ2R21wLWk2WjhDQdIBoAFBVV95cUxNV2NHT3kwN1BiSmZ6SlNZWGRIbHc4d09BU0s0SGk1NjZkb3BpRm5paVpOOEVZemJXQ2dNRjhIaWN2RmFWOWRlTzM1QWdNbURoMndfa0s1c3EwbkRlVUlFOGRBT19iWGFsZXRCaFBzTUtoc1NCWTYwc3R1X0hjMmNiZ1Q4RVZrc09CSnQ0RExJS3lMMVpjNFRrbmljcjRNM1JU?oc=5",
-        "date": "Thu, 02 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "Sabemos que va a ser un año difícil",
-        "source": "informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbzVHZDFIMjRUZjZlNnJ1NnVBM1hMMFJtYTZBNnJ6RVZpcUR3bXRTLVlzaldlVjNpa2hYazNmcmRhelF2ZnBUT3k1b09FQ3YzX2ZLTjZRV3kyVlRMNTUyaWp2Q3ZxQU9xcklLT0FSbEdQbGRSN1U5TU1MN3NubUh0bzI1VlptN1V3Nkx4VXJnUVZvLUdqVEZ3dmtkLWxHRU9Xd0tyYWxaekF6ZHVjV3ZDNTRQQzNfUlhQc1VhaUo5bzFzaU45SVA0RzRmY016RVpXZG9tMFEzeFJRZVdSTFd30gHuAUFVX3lxTE1YZzNWWnp0RmJJQldNREFBRlBEbUJSWVJqTGdkbGJyNDBxbnctWGs0RGZqNVRMMWNfRWdHY3dheThpTzgydElfV3hsanVIYmRET2hjMlRMWGJyakdVR2R2Zjk3c2pQd1g2clZkRGR0NUE5UVBDTTljZmlFc085SzNxVnNfQjlGS2tWcUphMDNfY2JHLVp3a2h2N3ZfZkZuc0M4bmtnaC1OZ21xMFhkU2pUT3FTZDY5T2FoS0JRblhzblV6a0UxZVc5N1JjSGd2ck5ZNGF2N2NMZ0FNZmdEUzN5MWhTV1BVV2p1ckhlbXc?oc=5",
-        "date": "Sat, 28 Feb 2026 08:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -15688,13 +15588,17 @@
     "id": "concejal-gustavo-farquharson",
     "name": "Gustavo Farquharson",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 70,
+    "total_mentions": 71,
     "sentiment_breakdown": {
       "positivo": 5,
       "negativo": 16,
-      "neutral": 49
+      "neutral": 50
     },
     "sentiment_by_day": {
+      "2023-03-31": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2022-11-08": {
         "total": 1,
         "score_sum": -2
@@ -15948,7 +15852,16 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "gustavo",
+        "count": 2
+      },
+      {
+        "term": "farquharson",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Las personas con discapacidad enfrentan muchos problemas",
@@ -16068,6 +15981,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Gustavo Farquharson desgranó los problemas que disparan la discriminación en Salta - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSlpEbXV4M2NUd1ExWmhINlF1WjlzUUprdUFNT2cxYVo0RzNFUElPWERIS3NqbzVwNkxLdGJYM0RtWm5xN0JVX0RleHp3Y0V5ZlR1UDEtdUVPSC1GeC1QLW91UGU5YzRwZVZHU3Q3N0ZkdlZZQW9HYzJKeUJoS25mLXUyakhibEt4QWFBZkpxTnRJLXU3YUkxajF2M2lwZ2JjOFBpejAxX2lMbE5kdG1zV2dmdW51Umpz?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Fri, 31 Mar 2023 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "«Falta mucho»: Gustavo Farquharson denunció falta de perspectiva indígena en el INADI de Salta - Salta 4400",
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVpiRHdSdS1wbjRwRHdoZDJxblNNYm5vaEhwV3FhN2ZPZmwwTlA0RjhNeXBfOTRkWXhVY05LLV9BZzlXcThjVEVKODNRYXZoLUZYSDk4S1AtY3k0MUI1cHMwOEQtekdRZUxkY1Z1cTZ1RFY4aEQwc0ZIaHB1dVRocmI3Z2U2QjNFQmpQZmhRU2tzSXQtc25VcVRUd2dOY212TDVwSDNRdXRWUW9DT2NJWFp2cXRnNFB0cENEWWxKRU9hN2lRcThDQnVjdlhZT1huRUIzVHFpUmlJbktpaW5uadIB1AFBVV95cUxPOExGdWRrbEFfblpETjlxUGFjWVZybThua1hPT3pucmRrVFpkX0dwak00RDdhU0gzTDI2aGtjcU1ya1EzTk9SSWNtSmNITnlEY2dKQWQxRGdNWnR5TEhWODFEX1YxNW5fQWJiZ2tqTmo4aW5SWGpERW5MN0R6Q1lJa0Q1THpFdElVYURMSkJWc3pkbEg0eGExSEVJemtTazFUdTF5M2daNU0tVjhDbExheFB6WW1YVFZMakFuTmlBMmJNY2hQb0xiT3FPMEg2MUoyN1NNOQ?oc=5",
@@ -16269,13 +16189,6 @@
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlhsb0M4NzFxeW9rWjhUQloySktlSUh2SHZxb2RQYV9zOFRTMW9PdlNkYkp0eXo0WE05ODFuOURCd09JbFVKQWtJSHkyVVZyUjAxTVJaWW5BWFhtRWxKU2lvZ1Y5RjlFR01JUnJPMlZRUHlqcTkwMU9lRTl5bl9KQ29ua1drTmdxeHJXRGVZbW9UYVNoSHVBdGstTk5iY0NKM2dGR1JpUDFGZHRVMUgwaUFoeXNXeFhCNEF3?oc=5",
         "source": "Que Pasa Salta",
         "date": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Plan Vial Zona Norte: así será la obra que transformará avenida Bolivia - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uS3A1TVo1eWxvYnhzNmEwMnVxcUJSN2tWSWRJSkY2SXVyVzBtcGdtbGZLOEt3MGRXM0F6WEtyb1JFelVRYnRUVUVCSFN5MUkwSUFJMjEyQTJ2alNFaldidDNDSS1pcnhJUExHZnJnVjB4TFZwU09QeWhJa9IBe0FVX3lxTE1uS3A1TVo1eWxvYnhzNmEwMnVxcUJSN2tWSWRJSkY2SXVyVzBtcGdtbGZLOEt3MGRXM0F6WEtyb1JFelVRYnRUVUVCSFN5MUkwSUFJMjEyQTJ2alNFaldidDNDSS1pcnhJUExHZnJnVjB4TFZwU09QeWhJaw?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Thu, 27 Aug 2026 14:12:01 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -17559,12 +17472,7 @@
         "score_sum": 0
       }
     },
-    "top_topics": [
-      {
-        "term": "concejo",
-        "count": 2
-      }
-    ],
+    "top_topics": [],
     "quotes": [
       {
         "quote": "Hubo un voto de cambio en el Concejo Deliberante",
@@ -21497,13 +21405,21 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 160,
+    "total_mentions": 162,
     "sentiment_breakdown": {
       "positivo": 21,
       "negativo": 21,
-      "neutral": 118
+      "neutral": 120
     },
     "sentiment_by_day": {
+      "2026-07-18": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "2024-02-10": {
+        "total": 4,
+        "score_sum": 0
+      },
       "2023-02-14": {
         "total": 1,
         "score_sum": -2
@@ -21679,10 +21595,6 @@
       "2026-08-04": {
         "total": 1,
         "score_sum": -2
-      },
-      "2024-02-10": {
-        "total": 3,
-        "score_sum": 0
       },
       "2026-09-05": {
         "total": 1,
@@ -21964,35 +21876,35 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 8
+        "count": 7
       },
       {
         "term": "royón",
-        "count": 8
+        "count": 7
       },
       {
-        "term": "respaldó",
-        "count": 3
+        "term": "elintra",
+        "count": 2
       },
       {
-        "term": "reelección",
-        "count": 3
+        "term": "senadores",
+        "count": 2
       },
       {
-        "term": "sáenz",
-        "count": 3
+        "term": "cobrarán",
+        "count": 2
       },
       {
-        "term": "gobernador",
-        "count": 3
+        "term": "millones",
+        "count": 2
       },
       {
-        "term": "pelea",
-        "count": 3
+        "term": "diputados",
+        "count": 2
       },
       {
-        "term": "desarrollo",
-        "count": 3
+        "term": "litio",
+        "count": 2
       }
     ],
     "quotes": [
@@ -22114,6 +22026,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "En medio de los incendios en Salta, Flavia Royón encabezó un acto en honor a la Selección Máster de Hockey - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbjI0WU93YjUtaVhITVNnS2pLbU9CeFIwNDdYcVZ2VE5wS3pHZWgzZ1BjMTlOckxkN2J5NHJzOGlXLWNVVUdWY2JST1pBckhSSVBEcVU1cWVvTEIxOFl5dHhyd3hvNlNjZ1R0LThBUkUxcWdUSEFQWEtaVlV5XzN3SjZkQnFaYnMtTlJEWG5EbkVWR0JLbDhaaDRkdXhWVVR1YkRpb1lWMjRLREtCeW5kS05seVlBZUk3elFIVWJXb3R5UWhYUXdtZkhkMDZmZS1LUlNERUtJQQ?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "La salida de Flavia Royón generó una pésima repercusión en las provincias mineras - Salta 4400",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXktV280bDFDMXF0WXpzMjhRbVdrQ2VFSDh2azJvMjctQWtLcUF6THVXcXJGNUZad3RLcTRYVEtoVlZUZ1RSel9VUTFLaTBXZ3BNR0h6UVRtaEVid3NOdGlCc3ZxNTNFZUJUZkY2RDRxaVdKak45VllOWUx5WXBhZ0NRbUhVM2FYUHN2dW83b1REV0hUR3VlQmhLLTNNRjdqN1p4VnlUcTBSZ1JSMHN2N2t0YXVqZjdFdGV6OGZoMFdFd9IBxwFBVV95cUxOMXJfRjFXek9JbFRiUF8xRjhaNmE2OGd3Y2FtMTdFMHdUNjBZSGxiZ1ZpYXVWVjkzeUl2UXN4cVg1WENBVFkwRDNFWnJkNXJFV1N3ZVQtdG53OS1UTWU0VnBvU3U2ZF9BNmZhRHdCTFpQaGJDZTFCWUJvdUNXSlg3WTdYLWJpak8yckNUcERxbll4MnUxRUI5eV8wYWQyZlVQT1FmRy1VcGl2VDlXLWtNWll0NWVwbDdPbE94M0FjV0V2QnlrbHBJ?oc=5",
+        "source": "Salta 4400",
+        "date": "Sat, 10 Feb 2024 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "La feroz crítica contra Flavia Royón: «cuesta creer tanta ignorancia» - Salta 4400",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDZ6cDJ6RHRBSFBwbjhMdTZPNnFvbFZGd19HdW8yTC1GdlJ2QzJQV2FfQk1sTm41aTZEQ3B1NjY0NXpZa2s0Q2N4SHNWUFAwdTJhbk5MRjRyb0p5bi1EWEZOZnBUN2JLLWV3OEVyZEZhSzhmX20zcTRGZ3ZvNDRJWGpVdTFKa01FVGxDbVZuQzRHcVJSNFJ5RUU3cGZsVDJpaEItdkpKM3dfcXB5TVHSAbMBQVVfeXFMUEs1UlFUVElFUEtTaU5hSWZuR2E5WXcwejN4SzRJX3lrRmNSczBqM3FKVmU0TzRFaDJKUDdsSXJNSGhnbkdwRFJaMENPcU9PX3U3MUtwWk8zVEk2eFJMdUtYZ1dnUlMxdUFmMk1iSmRob1Q3ZGZlQU03OU5Ubmc1dnFwUGU5UzZsOTNZcno0Smt0Ymc5ekFtTElTYm5yUHEwRWFMWU5YM29lbFNoTlRJMFRrWVU?oc=5",
@@ -22309,20 +22235,6 @@
         "source": "El Tribuno - Salta",
         "date": "Fri, 20 Nov 2026 04:49:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Flavia Royón fue la única senadora salteña que votó a favor de tratar la ley de ludopatía - Voces Criticas - Salta",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZjBxQ200Z0FzRlV4NFoxU0QtbFNvR2FBaThrd0FXRTlkTHktY05aaEtSRmlNNXczZHVmZjhFeHE2VVNNZGpqNmNub1NaX0ZwaWk4Q0pOOTJrWjdrZF9QQ2xBYmZyNm05Z254aE1aSUNsbVdTX01mM3BVZGFieXhOR2NUaDhfeG85Q2VqdHhwSmY4WG01U3hadThfdThkUTRhckIxR1NkUjE4b3loVjFCY1dSRHQ2aTZfYjZ1dW9ObzJEWGV5cEt2ei1fSjNaeHptRTQzRVZPTWtRTV9SeEd4d25SUXXSAeQBQVVfeXFMUGYwcUNtNGdBc0ZVeDRaMVNELWxTb0dhQWk4a3dBV0U5ZEx5LWNOWmhLUkZpTTV3M2R1ZmY4RXhxNlVTTWRqajZjbm9TWl9GcGlpOENKTjkya1o3a2RfUENsQWJmcjZtOWdueGhNWklDbG1XU19NZjNwVWRhYnl4TkdjVGg4X3hvOUNlanR4cEpmOFhtNVN4WnU4X3U4ZFE0YXJCMUdTZFIxOG95aFYxQmNXUkR0Nmk2X2I2dXVvTm8yRFhleXBLdnotX0ozWnh6bUU0M0VWT01rUU1fUnhHeHduUlF1?oc=5",
-        "source": "Voces Criticas - Salta",
-        "date": "Thu, 19 Nov 2026 21:07:53 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Flavia Royón pidió que se debata una nueva Ley de Jubilaciones - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkdRN3E5aFNtYjVYX09BaWlQUk5CeE9QTlJKS0JldW1FVWZPakRUejJ1dllzMlk1Uk1keXJ4Wnl6djhSVjBCTFJtRXlKeWthR1NpdjJQejVzMkJYMHkyRHFaV0lkWFdHaUZIT0xVTDFIdXRZMWVTX3Y1TG1RaFlaTkJSM3FHWDlRZVRXM2VpeFlfOXo4X0RjNmtNNDNvQQ?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Mon, 29 Jun 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -22330,13 +22242,17 @@
     "id": "snac-emilia-orozco",
     "name": "Emilia Orozco",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 146,
+    "total_mentions": 147,
     "sentiment_breakdown": {
       "positivo": 10,
-      "negativo": 31,
+      "negativo": 32,
       "neutral": 105
     },
     "sentiment_by_day": {
+      "2026-07-18": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2025-10-14": {
         "total": 1,
         "score_sum": -2
@@ -22837,18 +22753,24 @@
     "top_topics": [
       {
         "term": "orozco",
-        "count": 4
+        "count": 5
       },
       {
         "term": "emilia",
-        "count": 3
+        "count": 4
       },
       {
         "term": "elintra",
-        "count": 2
+        "count": 3
       }
     ],
     "quotes": [
+      {
+        "quote": "Lo de Villarruel es deplorable",
+        "source": "Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc2lYVjNtNzVlTktTNmN5VHJib1E0bFcyaFpLNi1QOUp6VmVBQVNtV2h0dm9Da1hfZFVxV0lhRzFRaE5GUWUyS3dqb1d4RFJ3RmxmaGtiUTkySktsLVZrSEpSbTd4cnZ4SVduSXdwQXo0TnZraVpXZ0RiNFFQRTFZMW5EQURKZFVPTmtSbEtrYzRFcHUyTlc1S1JDZl9fanQ4UVkxUDhvTFgzd2tGeS1QdXlJak12b3VQelRVUzRPQ0tKZUptbjNqZTlVNk1XT05qQWZnQXppNXpNQQ?oc=5",
+        "date": "Sat, 18 Jul 2026 07:00:00 GMT"
+      },
       {
         "quote": "no trabajar más de un año",
         "source": "elvocerohoy.com",
@@ -22932,12 +22854,6 @@
         "source": "Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUm84ZmJSTFRCWDU4TW1rcEp0a0lTWXZmb0VOOFdJSEphSk1Ndnl1Z1pOQ0ZTaVU5ZEljYlc0SWpxZmpIT1lCTGVfaVZPa2F4RE9IbUNxWnpfeDhWaUVGaE4wYXRuZHk0SVliaXdPZEd3NDRlbzVkZzZ6Mm5XVTQ5RjJaMzRKaWptM29hQVA0Q0h4QXk5OHhNWE1YOS15dVRXcGV1R2tnem55RkNTZ0hTUmZsX0lRaGxsV29YX050bnNBZzZKTDgxOFNlaElrNEhucjVIX1lEYw?oc=5",
         "date": "Fri, 06 Jun 2025 07:00:00 GMT"
-      },
-      {
-        "quote": "País generoso",
-        "source": "Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNk5rQnJ4X1Q3R2xQaUMzTlVELTA4VU1GaE1nLUM2ZnNxOEZZUzllci1sTlBHT09sWkY2R0RudjNUUWNNeVhWcjlWdU5fVWM3YVVxS09tYUZ4RHF2VERjUC1RQXRQTE5WQ0JTMkFQUjJsRmUxMWcyZHdxSG9KWUdRNy1fNEVoMklZSjNwWDlsT3VVdzVFVXc3d3h1enVrTDQyU2JobThfcUF5MDZMU3FUOXBxcENTaURpMEd6LVQ2ZEs0WkU?oc=5",
-        "date": "Fri, 02 Feb 2024 08:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -22985,6 +22901,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "\"Lo de Villarruel es deplorable\": Emilia Orozco criticó a la vicepresidenta y se involucró en el tema Malvinas - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc2lYVjNtNzVlTktTNmN5VHJib1E0bFcyaFpLNi1QOUp6VmVBQVNtV2h0dm9Da1hfZFVxV0lhRzFRaE5GUWUyS3dqb1d4RFJ3RmxmaGtiUTkySktsLVZrSEpSbTd4cnZ4SVduSXdwQXo0TnZraVpXZ0RiNFFQRTFZMW5EQURKZFVPTmtSbEtrYzRFcHUyTlc1S1JDZl9fanQ4UVkxUDhvTFgzd2tGeS1QdXlJak12b3VQelRVUzRPQ0tKZUptbjNqZTlVNk1XT05qQWZnQXppNXpNQQ?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Sat, 18 Jul 2026 07:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Conflicto en La Libertad Avanza: Emilia Orozco acusada de no pagar un trabajo en Cafayate - Voces Criticas - Salta",
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTy1LZ2RBeHNULWVtM0M1eGpUX2RuYjZUZzYxbVRnN2xiT01VTEt0UnRqWTZoY3dtOFI3WnFmTnkxNHp4R1c1TnllcGh3anNQUVNOcTdwNEVndjd6T1Z1elkxV3NQT1RCVzY3M1JpZVhvaURiLVhWVnh3NjNiSXRjYU1WVzl6M3RJUDRPMEI3WnJiLTdjajB0M21vMnl1X1JmODdJYnF4TDNRR3JBZmt5UDV5cXZxU2JJdzFROHhjWGFqVVA1NkNqSUhNbnZBcTNrMW5tZ2ludV9tQnpNekHSAeMBQVVfeXFMTU1peEZEWThQaFpHNGJGU2ZzSndISm1nR0ItUEFNSVl2M3lBLWZFR2FJM0hqQko1VXota3ItWU12VzAtOXIyYlU5NGNZY0dkdmtLWHpxcFByNTdkekZFNlFhWDdWZ3Q1X2FsWE5XMEFveXRDNEJILV9tTkw1UGp0d01MWTRsc0FtMTl0UmdLdUZPazRxUjYwdFRyV3QtaE9GbXdfWEVCeXFOSExEWk1pLURoeGl4MjhRY3lWbkFtaGVlVUlCdGJ0ZHVWSEdUaUstWTk1VUgyaHRDX2JhS29tdnI5OUk?oc=5",
@@ -23186,13 +23109,6 @@
         "link": "https://elintra.com.ar/2026/11/13/gabriela-flores-confirmo-su-distancia-con-emilia-orozco-tengo-muy-poco-dialogo/",
         "source": "El Intra",
         "date": "Fri, 13 Nov 2026 17:40:54 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Alfredo Olmedo, Emilia Orozco y la elección que nadie vio - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYRWdPVWZxOWk0N3BoaDgzTl91dG1hcGs3aXUwbXVDbzh0Q0lRaHRoNVRvSUJqSGdvcEd4ZVJUZl9YR3NHTFZ3d3NZZWEtTGQwcVpvZEhGNlNPSjdiNVR5WW9ZdjdicjE4cW85anlfQjBoQQ?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Wed, 09 Sep 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -24521,13 +24437,17 @@
     "id": "dnac-carlos-raul-zapata",
     "name": "Carlos Raúl Zapata",
     "role": "Diputado/a nacional por Salta",
-    "total_mentions": 57,
+    "total_mentions": 58,
     "sentiment_breakdown": {
       "positivo": 5,
       "negativo": 8,
-      "neutral": 44
+      "neutral": 45
     },
     "sentiment_by_day": {
+      "2025-08-06": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2022-12-03": {
         "total": 1,
         "score_sum": 0
@@ -24866,6 +24786,13 @@
     ],
     "recent_articles": [
       {
+        "title": "Carlos Zapata defendió el veto presidencial y señaló ataques desde la oposición a Javier Milei - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSTRkVm1FNXVaMmEyNDFFYk5RbDBJc3d6X0haMUpLXzJBWDJFbVkwTmFHbTVNTVQ4X1lvSThLRlJQQ1l3Tkx2aVFvUjdvN2tDdmpxWDhIWnF4R2xkU2hRYzRGcFgtVGdfYm5HWXVQVVdnUDBra0pWQlM0Sl9qSlR1OWdNT1JiYVpHOEJldG9GaVVQT1lLYWdJUzRXTzFaS19UbzlRc2ctdFVQREtDREhVNEFNckQzdkN5UzNfWEZNUDJOWW9BdVJTMQ?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Wed, 06 Aug 2025 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
         "title": "Para Carlos Zapata “nunca hay que cortar el dialogo en la política” - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNek5uNnRtQmlieGdLcDZZbHZiOGVyY2IxZkY4ZUZ5WHJiMGtjV01jeGtHTG5HbjJlOWU2dnBwZTEzZ0xMcTY5RmlsX0FudVBaRG5TcmhKSkFTdnZsWUg1dEphTE1jbWFBYmVEWGlQLUlocG5aNGZoVlRkSjNTV3FLcDlFc1BFUjdEeXdacTBESkxqUDhocndieThKY3JpTTJCRUE?oc=5",
         "source": "Elintra.com.ar",
@@ -25066,13 +24993,6 @@
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbVVlZ1cxOHlzWkttMDZZV3lkQmFWMnVOVDZNWkdJZVN6cWdMMktjVEJOOXEtNEZTTm9ObUxBNllmbEplMTF1V0NJdjlOeEQ3ZW01Z0lPbEllQ3k0ZGVhUnpLeGZKOUk3b0plWnRYLTZmZUhlOE9xNmxoeC1CQXdFUHZ3VnpHcVNrSG5xWjBEVXpEVEJ2R0ozQzhNRE5fWUhnRUZhc3Q5RGpNeU1id01fMUQ4b3czYmo5SEFUZGxiQkVxcGZFU3FEb0pQeWpRZ3RlZXdXNg?oc=5",
         "source": "Elintra.com.ar",
         "date": "Sun, 19 May 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Carlos Zapata - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ueEV3dXY4ZjFNczFVZl9zWWkyU281U1pjeElsMWdTNXg3cU5xTmJRMkdwcXlLMmE4UXlkcWExd0ZETkV3OFpnMGZoVDdnaTVwMlZvYjlGUElFTUJYVERDWk11aWJGLUFmbHdXSnZrT2FkNkZhcEZqeg?oc=5",
-        "source": "Informate Salta",
-        "date": "Wed, 04 Mar 2026 12:51:44 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -26157,27 +26077,11 @@
     "top_topics": [
       {
         "term": "yolanda",
-        "count": 4
+        "count": 3
       },
       {
         "term": "vega",
-        "count": 4
-      },
-      {
-        "term": "suspensión",
-        "count": 2
-      },
-      {
-        "term": "paso",
-        "count": 2
-      },
-      {
-        "term": "mandato",
-        "count": 2
-      },
-      {
-        "term": "sáenz",
-        "count": 2
+        "count": 3
       }
     ],
     "quotes": [
@@ -27742,13 +27646,17 @@
     "id": "dip-griselda-edith-galleguillos",
     "name": "Griselda Edith Galleguillos",
     "role": "Diputado/a provincial por Rosario de Lerma",
-    "total_mentions": 32,
+    "total_mentions": 33,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 5,
-      "neutral": 26
+      "neutral": 27
     },
     "sentiment_by_day": {
+      "2024-12-11": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2024-12-18": {
         "total": 1,
         "score_sum": 0
@@ -27874,7 +27782,24 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "griselda",
+        "count": 2
+      },
+      {
+        "term": "galleguillos",
+        "count": 2
+      },
+      {
+        "term": "socorro",
+        "count": 2
+      },
+      {
+        "term": "villamayor",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Hoy me estoy casando con mi gente",
@@ -27946,6 +27871,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Griselda Galleguillos recordó el pasado corrupto del padre de Socorro Villamayor y estalló de furia - Salta 4400",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUVYwWGpwVmdjV1JGam1VMG9DRzd3TjlNaG1WQnV2dU14Y3EtRi03SVFEVE5JaFJNR0FPYTJHcEdKVVJGLXBNdXBucEhuQzk4VUFMbUxXblZodGVYRWczM19lQm41TUs1NTA0MHNkYnB3dlRQMWtNejgyeUpqQThOb3FOTDFuR3lyM2k4ZmY1SHBsX3JYd3JDVVdtNUVxbGhscjdRQWhiMFZWT01Qdjgxa2JKOGxqSlh0Y2Z0ODR4TmRyenp2Sm9rSllCWk9rN0RvalMxSFNHWVIyZ9IB3wFBVV95cUxPTlY4RzZLTXdkY0NRaWk4ay15ck9aZHZxbjIzbDZSaUNMUU42cjVBZ0pGdWdVNjB1dzdOSERLbk1DRGJBTHRZeHlTZU82aGhBQzJUeGNIRHdETWotb0M0cjZoWVN3ckItOUhzakU0bmtZbEVyak1uLWpZWTNXb3UwcmFpcmV1cTNWWW1lZFQ3Y3VicGFDXzU5VUYtRUwzQ2tLX0lmTkRjZjhzV2haYUNtN3J0bnhxbkpaVmxMTFRmcjFHNzBEQVhMeTZzOGg5eUNnR3p1U3R0SldWNXNtUXVj?oc=5",
+        "source": "Salta 4400",
+        "date": "Wed, 11 Dec 2024 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Tabula Rasa: Socorro Villamayor pidió disculpas por su pelea con Griselda Galleguillos - Salta 4400",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzBaSEp1TS03Y0pjUmRuUG00WHhqNlh4cnFNQTh1RkN5alMwemk1Wnl0b2xVak9VRVE2MG53Qm5wTEZCR1RCZkhPXzVSOTdObmxFcmJkdzRoWG5lMWhpYmpKYWY1Ykd5allNXzVoNzl2R0dkQWtjMWotNElvSTdacV9mZElVdGx6ZDl4d0xERlZoLWt6MWpiOGNzR2dwWEZoYnlvTHIxZElFMXRkUHoyQ2VTX294ZFVBM1A3YUtFbW04dnFBUE130gHMAUFVX3lxTE5FUFFnVEhUN1I1aDNmeGU0enVQQzBRTnFBRmU5Y3U4U2hmNnlOaC11WVhoVVdWbVdGVnJzQmNraG5FdUZtVFN1Zzh5OWxwQzNucnZiY3dPa1BHNngtYW5yN2taSEVQdkpDdkIyWTkxS3djQVJOcFV4NzhBQWduVnhNU2lWQ3didTlmRGJXWVk1TXVObDRDY29XM1VLUXBaVUVQNjJsMGEtdldLSHlkLTVsVTcwU0hCY1VWUzFGWEFpUU85VkU2UGF3eFRGaw?oc=5",
@@ -28147,13 +28079,6 @@
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUxKRzJPM0prYXhfUzBpdU52NUF0ZWcwWGpxa2RhSTE3UnBKVGlpUVZiM2Z6WHZDX2k2QTJqdThFV3E5c3MzYWg2M3k1X0FnMVdBNENlRENQWk0tc0FDZ2lRdlMtTjVBMUNIZVJrbDZJVEtxM3ZtWTBCcjJVMlBiQXNHSjhseklkeHM4bDVPX29zZjRPLUs1ZllabjhxYXJOa28zb3otaUtxM3pPWFd1bkZGaVF4RFZHWmNzMVRNUmVPNTJhWHd4ZUVtZ3VwUzY5TkxUQmJuMTc0d3dQMkhoWUIwMU5mSkExRTdTSUJqcTVRd9IBgAJBVV95cUxPZ1ZYbmZGZGRRQnpfLTBfWnhQdTMzeE15REh2VUgtZ0s5VEYzMkpXbWxTbWtfRVJfWk5nUks5alY4ZlF0M0M4WjRMYmF0X3dNRjIwVVVWb2MxQVZXazlOZG90dmhxZThtdWg3WWxkU3FWOUU1dU5PaWlIY0FmejBOWWw1TlloRWZ4WXZxVElvZ1IySWtSM0VTMk1VQTA3dGx4TUt4YmhJVmhMMWVpSkFMOC1QeDRmNnktME43OFdLd2VRbExJR3c3aVh4WFdKOHdhdVE4dXF2aE5kVUxJekRtUVd0LWxsbEVTZlFRd0l5SWhFTkpsWm9VS1hSWU12Znpt?oc=5",
         "source": "Informate Salta",
         "date": "Tue, 14 Oct 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "La diputada provincial Griselda Galleguillos sorteará su dieta entre los jubilados - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2pPWGRwVjV2dFlzX294ekFMbXUxOG5SdG9RUHpSNVM3Vmgya2lHbGNuZFBoVDdFUk80bXg5ZUtxLVMyWmRaMlA1b2RncmQzcTJMLVdabER5X29SZ1g4bmpJblJTRExZd3U3Vy1NRmk4SHo5bU1LN3ljaTlacUpfTVUxNTczM2s4QnVxTVA1Z0pIUGx2WXpXNWVYdzVmWFBCdEdjc1dObDNmeEltVm03YkFiRnZrS0ZHdF9OY3pxYlBUcjhaa1VRNUlGQdIB0AFBVV95cUxOckJ0bk1VVUZaYWhtT3lYWWVmWXB5XzZVc1d0VmZwT2x6UlJBSzVxemhRaXFhTmxQV29uVDh2S3F0M2g5ZXhrcnctbDcycnk5M2FDRnhRZXZZTjZDSW5xMFFyVzZNcTNyN0dwVmh5N2pLZUpUOHJxREZOUmgzV2VUYVVFYjBUblhBUTNyRnlFZ05xNWhDa2hRQ2NLc2c1LXVJVExiYTFFNWpMNE1ubWQ1REkza1JWbEpOMmFEaU93OGtnYkZSZnZkQmFuX25SMFJa?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Apr 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -31195,13 +31120,17 @@
     "id": "eje-ignacio-jarsun",
     "name": "Ignacio Jarsún",
     "role": "Ministro de Gobierno y Justicia",
-    "total_mentions": 57,
+    "total_mentions": 58,
     "sentiment_breakdown": {
-      "positivo": 12,
+      "positivo": 13,
       "negativo": 7,
       "neutral": 38
     },
     "sentiment_by_day": {
+      "2026-12-10": {
+        "total": 1,
+        "score_sum": 1
+      },
       "2026-12-08": {
         "total": 1,
         "score_sum": 2
@@ -31399,7 +31328,12 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "jarsún",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Sin intromisiones nacionales",
@@ -31483,6 +31417,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "¿Pensando en el 2027? Jarsún y Emiliano se mostraron juntos en redes sociales",
+        "link": "https://informatesalta.com.ar/politica/-pensando-en-el-2027--jarsun-y-emiliano-se-mostraron-juntos-en-redes-sociales-_a6b19e36ee87555fbe9ac413a",
+        "source": "Informate Salta",
+        "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Más de 12 mil personas visitaron la segunda edición de Futuros Egresados en el Parque Sur",
         "link": "https://informatesalta.com.ar/gobierno/mas-de-12-mil-personas-visitaron-la-segunda-edicion-de-futuros-egresados-en-el-parque-sur_a6b18023f21b373160b92524f",
@@ -31685,13 +31626,6 @@
         "source": "El Vocero - El Vocero",
         "date": "Wed, 27 Aug 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Ignacio Jarsún vuelve a anunciar una ruta 40 que ya tenía un 75% de avance",
-        "link": "https://elintra.com.ar/2026/10/19/ignacio-jarsun-vuelve-a-anunciar-una-ruta-40-que-ya-tenia-un-75-de-avance/",
-        "source": "El Intra",
-        "date": "Mon, 19 Oct 2026 14:29:16 +0000",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -32573,18 +32507,14 @@
     "top_topics": [
       {
         "term": "mario",
-        "count": 3
-      },
-      {
-        "term": "mimessi",
-        "count": 3
-      },
-      {
-        "term": "elintra",
         "count": 2
       },
       {
-        "term": "tartagal",
+        "term": "mimessi",
+        "count": 2
+      },
+      {
+        "term": "elintra",
         "count": 2
       }
     ],
