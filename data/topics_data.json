@@ -1,24 +1,32 @@
 {
-  "generated_at": "2026-12-10T21:50:32.512093+00:00",
+  "generated_at": "2026-12-11T11:15:08.700428+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 792,
+      "total_mentions": 801,
       "sentiment_breakdown": {
-        "positivo": 56,
-        "negativo": 70,
-        "neutral": 666
+        "positivo": 57,
+        "negativo": 72,
+        "neutral": 672
       },
       "sentiment_by_day": {
+        "2026-12-10": {
+          "total": 14,
+          "score_sum": 4
+        },
         "2026-12-09": {
-          "total": 11,
+          "total": 12,
+          "score_sum": -4
+        },
+        "2026-12-08": {
+          "total": 3,
           "score_sum": 0
         },
-        "2026-12-10": {
-          "total": 9,
-          "score_sum": 2
+        "2026-12-11": {
+          "total": 2,
+          "score_sum": 0
         },
         "2026-12-06": {
           "total": 11,
@@ -31,10 +39,6 @@
         "2026-12-03": {
           "total": 22,
           "score_sum": -4
-        },
-        "2026-12-08": {
-          "total": 2,
-          "score_sum": 0
         },
         "2026-12-07": {
           "total": 6,
@@ -432,7 +436,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 121
+          "count": 129
         },
         {
           "term": "presupuesto",
@@ -440,7 +444,7 @@
         },
         {
           "term": "intransigente",
-          "count": 59
+          "count": 57
         },
         {
           "term": "informate",
@@ -448,7 +452,7 @@
         },
         {
           "term": "pasa",
-          "count": 24
+          "count": 23
         },
         {
           "term": "diputados",
@@ -456,7 +460,7 @@
         },
         {
           "term": "milei",
-          "count": 21
+          "count": 19
         },
         {
           "term": "senado",
@@ -478,6 +482,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "demandas no resueltas",
+          "source": "El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEhMT1JvdTV6R042d1pjb0lRQ2IxaXN0dEJjWG5TeG05V2tQOGZOcmtRc0xPdWVNRThnTkNRb0NRc2RkSlFhQUZxUG9lbHVtdDloMEdGVms2YkxLdzc4TXJ0WE1aT1Rzb0RoOGFicnlvYU1vLVA3QW5MN1FpeTFWem9QcmJMOGVDSVhRa2F6WWV6WXZPbXZZUU00aE1JMG5qLWEwVzhFeVNtdFN6VjRDWVdLa193NE5Kd2pMdkx3?oc=5",
+          "date": "Thu, 10 Dec 2026 22:33:22 GMT"
+        },
         {
           "quote": "Carta Orgánica kirchnerista, ¡afuera!",
           "source": "El Tribuno",
@@ -561,15 +571,72 @@
           "source": "Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRC1sWVA1Ti0wYjQzREFJMmIzb1ZSOFZ5aDF6alc3Tkc3T2hnWVU4ZTBhTU1KVGlBaXMxTzBxTVJRT1A0NW5tbXhIdGwwTkRpYkxnN3lRRXBhT2tWc0tGUHFhV194ZkhtS1dRbjgwY1ZoVTNKTjJXaFo2TGF1eC1scERqbnQ3UVRXbkJoV0p5Z3hIejZ6a3d0Ym1LaUhVUm8tZXhRNUtwem1FR0VSVTNEaDY5YjJndDJ5Y3VTQ3BRcUg4M0R1TjRXY3VXSWtjOHBUa3JPRlRTVjNhT0dlVU4yaXZaSnM3a2poNjgtMtIB-wFBVV95cUxPbi1PeTJyZHNmdXh5MVcxY1JWM3dMaFc1TzY3NUN6c0gwSnV3QzJsX2dGckx2OHdHNUZxdDZEVnMwN1VyeUlrRmZJMDByNzUyRXR0U2NuLXZYSXhXblBUYk5HaWpTUWpuM1BJXzBvM2RlOGViRUt5UEh0bi1sQmpuSjFmYUQ1U3N2UHd4cTBIUTViQ2RZNnlYN1RweVRacXA4Q1dOR3VXSkRiSFlvcTIyMFJBLTRMcXFjbjlMR2N5QV9Cb0pib3BpQUx5c1VyQmM2Uk5ndG1LZmJKQ1Q2TkZaNVpBZDZPcU55VlZ5YWNtVENXUVpWR1lBZDRnQQ?oc=5",
           "date": "Wed, 02 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "quote": "Se queda con el 70% de nuestros recursos",
-          "source": "Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVGcyQU5mVVlRUjVURl9Pdi1hRXpZZV9MYzE2Tk1tTWpqYVhXNjlEQXlRT3RNTTJGZldVSE02ZTZRQ3JMYmNCdTEyV0FnVER3a1NDSmhDbW9HN0h6b1ROaUwzMmNUQWZJcDNpYUMzVVJRaldiaTg2WEhNYkVoSnVTZjdtMmFxOFNqZVk5SlpvS00yU3lhNGh1TkpTUU5MbkJiRzU4NzJGVm1ldmRrTFRublRNVEg3T3dY0gG4AUFVX3lxTFBUZzJBTmZVWVFSNVRGX092LWFFelllX0xjMTZOTW1NamphWFc2OURBeVFPdE1NMkZmV1VITTZlNlFDckxiY0J1MTJXQWdURHdrU0NKaENtb0c3SHpvVE5pTDMyY1RBZklwM2lhQzNVUlFqV2JpODZYSE1iRWhKdVNmN20yYXE4U2plWTlKWm9LTTJTeWE0aHVOSlNRTkxuQmJHNTg3MkZWbWV2ZGtMVG5uVE1USDdPd1g?oc=5",
-          "date": "Thu, 03 Dec 2026 14:21:04 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "La democracia resistió las crisis y hoy necesita poner en valor el diálogo - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNEhFb3pOWHlZYzRsU29uWlRLcmdRdExYWklUcEFOTDNodTNfendUZHlJS3lDZU9PSzVWVWxSb09zcEYzemxZbXFWeHNZdjhRWk84RGdHbHJqZnM2OXh5M0dNOFZnTTd1ZTk5bG1PaVVsMG9EaUxUd2dXUGlvVzN0V0ZqRDF2aGRZR1pzcTdnZFFpcElfODVzVktpMk1rT2pqUmZETDlVaU9zS29SS3pFT1Q2NHpXYTM3akdkdm04Q1BZT21ybWRz?oc=5",
+          "source": "El Tribuno",
+          "date": "Thu, 10 Dec 2026 04:32:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Clima en Salta: dejó de regir la alerta meteorológica, pero siguen las probabilidades de lluvia - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMTdtVVM5Vzl2MlJYX1FSei13SEJfakxfM2Y4bXk1bml1cFRONEdVVlRnVUplTjVsaXdzRTBIMjFRN0g3ZlNrYjIzdUVKZHMzazY5ZFBfTWZhczBhOThqZEtnMmk4YWpISzJLcVgwQWpxbmprR2ZVT2hvR0phaWFlM05RZ2EzNzQ2SWxKZFVWWlgzRnpkczlwMEpqaC1NQk8wWWpHcl94YUJLakxSRWV6WkhMSXQxal9BejY0R2ZfTHl6T29QN3hwQndodjEzY05Zc0JCZUd2dG5OX0XSAeABQVVfeXFMUEF4ODcyYUhwVWg3Y0ZXTm0zSGRtNlNOeUlvUmdJWl9ZX3VuUmhwLTNIam9BS0dZcnpKRGI3ZHUwRWVic0hfbzIwTUp6bW1MdTRXQ0ZxVUtjYW54dk1JVEhjVzZZZlg5Ti1jb1Jyd1EtSUpaVVhCWU5LSEJSVXM3YXRFYmNxM1JkQnJtV0tFUHA2RlEzNkFSMUNOMHFnR0tuWXFrU0lTOFF4Q2Z3aEVTZFBSOFJBeGxNNUVoNmczcVl6S05nM18xb3V2NVhEbXdfc1lkd2xCUW9RSWtDZmVJa3E?oc=5",
+          "source": "El Tribuno",
+          "date": "Thu, 10 Dec 2026 00:22:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "VIDEO. Claudio Villalobos, el bailarín de La Merced que lleva el malambo por Estados Unidos - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQckpZU05NajBWd3dJMG1iYjNzdWU0eFRFTWp0TUVrTG5HOXBlU0ZJWmlZbVdSWU1feHZlQUw0TVgycWxBVzZUZWZKVVlfbWpzNHlqMnV4ZnZOZHAwNUZOZHRjdnI2Vmtab3RRd2o2ejJPU2dTQkZ2V2Q2cUdFTWJ5Y05qaU1EMWtNTkwzSmJObkp2UXRwcmtyYWY0RGRhYklfQ18tV3JOS2lOV19fXy1pRWFwekNZODFRUXZBRFg5SW5BYjV6TjRjOW9RMWFFYUJjb1ptWWcwXzhOQlY4R1VTeNIB5gFBVV95cUxNLWVJbTJoel9rR3dWVTlieDQwdUduV05FX0ZMUzJMeS1DQ2NsNnhSYWJZdk02cXZHNVpESlRmaXdMOUVPMTZZa2JEZVdmcmt6emZlTktUbHJGYm1BeHpTamFhQjJwVmU4NkR3THBfd3kxVnJZSEZ1Sk5ocE9mQ0VLbm9wdHkxRkJ5NmNiVDZFQTdPc1VmbTBQUjhVQWJuSEw5eVR0UXBycTduRFFzbm5PR3I0cVlBRDNOSFIxa3Z0UFVJZm9UanpPU0M2RXg0dHFtUVN0OVJGTWpFVk5Lc2VyN1FJcW1tZw?oc=5",
+          "source": "El Tribuno",
+          "date": "Thu, 10 Dec 2026 14:22:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Caso Gauffín: la Cámara Federal rechazó la recusación y Bavio seguirá al frente de la investigación - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQekt1ajdfYllIZnA4LXA3bTNzX01NSXFqZENHUGNxV05wSk91eEV1RU45ZVBnQkNOQWo3MUllelpjWVFPcjY4YVhZYnZnTHBILVBvQzQ1c1pHazFtRFA4aWd1T1h5Zzd1SzdMb0dGYnpucnBnVm5kekEycF9kZXNHeC1yRFZHTFIxQV9HZnd3RnRPYlBiaFg4VGVwUUh4RlVuUjlBbDBuUi1rblFtbzdsY2Y2R24wNDFmc1VMZnBWcVp2anlMd3owbThPRkpoZkRwbk04UXJsQXdYVkRGbWt6MzJIRWlVdDDSAewBQVVfeXFMTWVmVm5ycW1rRnlyMGhnVGpVRU43MTZOTHhScHdYcHdMQ01xbXdlZFpDVEwzV0plbTRLclpvVVNiUEdWaGVIa3dhN0NwZHZibDY4UXJVY3QzYzAxQ1lKSkYwVTNvNjZ2enlUMkh1Wk9QanphYVBON3lBQ0h5OXVuYjJJNFV5UHZqb3ZadWVDc09xNDczcWp2eF9ncnlORWNmU0tGczNUMElTTXZoQndZOVVTeHV1YTVBMlpBZFYzektuc21xMlY3cjF4SjFvZG5LTFRBQ0NjX2tUdExZMTZpcUEyMDh4elJkVUt3Y3E?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 09 Dec 2026 18:03:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Rescataron a cuatro peones salteños que estaban encerrados sin agua ni comida en fincas de Buenos Aires - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPakV0NVFiNVJ1THR6cHkyV2RHNkNZN21iSjlXN01SemJPNWlWclNmV1JTOFlJbUp2bTl1bXczbE15eHV6RndfTjlMMDR6MEFkcG5GN2dIZXc5T2FkMU9tb3BuYWl3c0lpXzVuMjBhT1dHNUtxdDNVX3FLUWlSWUY5ajdOb2pqdHZPNlBqWU56UDc0SG9TejllZ2lDeUxTamlWSjY5RVplTFFCOEg3UzhXMmVrZ2tBRDdZbUx4QzZ2cmk3LWxLLXBNaVJuRF9VMHUwRnZ3R0d0ZjIyZld5ZEpKTkNrVGRBWDdiSVh2TjFDNA?oc=5",
+          "source": "El Tribuno",
+          "date": "Tue, 08 Dec 2026 18:21:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "VIDEO. Sáenz apuntó contra exgobernadores, dirigentes y la Nación - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWFuV1Z0Tm44SXdaNExOYUZpWDhyWVFfVWpHVmR0SGdRRlJaVW5IZVJtYzhIeEEyb1FQdHNSV2FRQXRvYVQ0TV80RTV5eUsyR2xiUmEza2hqNmhpZ3Y4V3RtX0xUaklpWURGclpKcFVsZG4taVZBUUdOUzFFaGREb0FpUkkyVnl6XzdGM3NxRDY5ZXdGOEtoTUtBWWVEc3p6REJvaFlpWURxNkVMa2lBWVlDVdIBuAFBVV95cUxQRFc0dlU2QWIza3NlaU1aS0gtMTRmS0JRN1E2ZEdLNkoyTVdVZXVQcF80MXlJQjdPS0hSWi1VbS0xYTdMOUJWbmlhYjdsZUhRamZGemcwUDlVVXJid2pSWVJwYkszY0szNTRHUXZ0LW5TMUxjWVI1bVI0MEJ1NWVoNW1EcGNkR2NVcEg5N0tjVkRZU3B1blQ5dENfQkxjSzhQNFpEaGhwVGpvb2gycGswRVcwS01pQXFI?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 11 Dec 2026 00:03:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Provincias aportarán 0,6 billones más al financiamiento de ARCA - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVBHMFpybUg5S2lmZWlKM1ZsSXVRMFRwWFVpdnkycnRxUThVTUduQ2tIdFBUZ0NndnYwMXBSWGxGM2c2NmhqREtmaWcxOWozbFVnek9LN3VtVklHMHZhQWYxNUhtY1dMWm1RRzhLNDk0bjVIT043VGc2Ry02VXFjRkl1UVptM1A0YUFXSmtkekRPU0JsNTFzRngtYnVCRnZRbW8tY29EUzIzTHhqeHNVQmNyMEstWk54cVHSAb8BQVVfeXFMT1o0RU1BR1lZUXhNWVVxVWpFSmVyRFcxYlkzbWVEYVJhSXo0d3JiTktYQk9LVkw1Rm1BQVBlVE8yZUt0UnBKM2Q1dXk3emY4dHVodEs3Q2trMUVzbllnSW1FZVJaanNuYVRhWVp6UGtzNkZERTZSSkFwWkVqU0FseHM4bjRaZGZzaVh4dkVYVTI0SG8wTkVlRm1qTEJXV1VVaFBVdEl1dWZ6Z05jc2tCRXJNdGRNR1lDOUdzMXJOQnM?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 11 Dec 2026 03:38:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Universidades acordaron con el Gobierno el financiamiento para 2027 - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUFqaVFBeGhrcUpzc1liTGNGejZuQl9EaVJOcjM0OHEwZ2JFcXRRY3ZZY2lxOUYzRjltal9QUE96akx1Q0hlSHJZU0R1ckN4OGdDYXl5aHRDQ19Kc19RWGMwRkZ6cGRWLTR3d2lBTWtpZFdwNDUwbDFIR05NNkxHSU5URWwxSVh4Ukw0d01OY0Z3Z1NBMGlMNTVxcjgxZEdHTGR2d2FuVE5INnBMeEtVaXg1czFqSGhSLXVHVUpubE7SAcYBQVVfeXFMT0dPeXc2aUF1YlVYcDByLV9tUHhacUtYeWpFTl9qMjRaal9ESlIxeUltaVc1NGdWeDdGQmdZYk1UdWZDc0hLV0Vfd3VjV1ZPcnBUalA0TGZmZElvNUFNV0l4UWY3QS1tVlNiSGthc0I5YjJ2Qy1DbTVJYS1QX0VwY3JTU0RLWkFaSDZzZzNIU18zajF5YmZzYTVlcVZGY09zNkxmVlllTFdrUHV5WjU5aG5wQ19JR1Mya193NUhxa2NkMnp3b01B?oc=5",
+          "source": "El Tribuno",
+          "date": "Thu, 10 Dec 2026 23:23:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027: El CIN destacó el acuerdo logrado pero reconoció \"demandas no resueltas\" - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEhMT1JvdTV6R042d1pjb0lRQ2IxaXN0dEJjWG5TeG05V2tQOGZOcmtRc0xPdWVNRThnTkNRb0NRc2RkSlFhQUZxUG9lbHVtdDloMEdGVms2YkxLdzc4TXJ0WE1aT1Rzb0RoOGFicnlvYU1vLVA3QW5MN1FpeTFWem9QcmJMOGVDSVhRa2F6WWV6WXZPbXZZUU00aE1JMG5qLWEwVzhFeVNtdFN6VjRDWVdLa193NE5Kd2pMdkx3?oc=5",
+          "source": "El Intransigente",
+          "date": "Thu, 10 Dec 2026 22:33:22 GMT",
+          "sentiment_label": "positivo"
+        },
         {
           "title": "VIDEOS. Temporal en Paraguay: al menos 11 muertos y cinco regiones en emergencia - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVUNySUdXektpZGZEMDJIZVB5QUx6N2ptOXQzT2Zybjd3UFI5am44YjVjNkNHX0ttczQzTFo0R3ZYU1R1QVNseTFlQm1lRmlFdHZHbzUzQ1NFVWloYTNCOFBKa1VuT2NTQTMtVXhVN3I4U2RVR21ZUE96YWFFWjg2MDVkUTF3UDVpMmxQWk05WlJGcDJPZHdlT3pITDdLdFpCdUI3b3NYY3ozOXZXYVVFcFZZLTh3bmplejE3Z2paX2VxaHI1S2w3Z1owRHBFc3lJdW5zaDZjR2I2bkhQ0gHiAUFVX3lxTE9BTW4xZDFQdG1kMU5iVXNlVjFNRjlQMlduU29VNlNrNkhoX1IwSDl3MFBHUENQZC05OFlYUnppNjlJbzZfUUpMR2JYWTdkSGFOMmhpRGVEQnVYdFh6M1RMblVHdl8tMWRVdHk3QTRXXzRMZ3RxT2Z4R1dmdGc3RnM1VklXeFRrM1c5QzhwMTFXdFppd09IemY5T0R3bVZSdEZQVXNjMXJ2dEltNElRUjVDN2FxNlFOYVhxcWZleWF4TlZ0bVNndFR5TEdxNGxOaVByR2txVHRMNkR3ODZQU2tCX0E?oc=5",
@@ -715,69 +782,6 @@
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMHNSVWlFXzcwVHlJZ0ZIX3pVMUduLXY3aUJuYmd0SEpMb3haTVNhaGtYMF9WVTZDMVB1TnVmMklrRm9CckJZN05WNlV1bjN2WERORTRGTndZZ0toZTdlUW5GUzNROFQ5VU0xR0k3bXMzd0d3NTNaSGJVa1pSY0t2NHgxWWx0aEczZDVLNEdDMk9JLVRpbDhlSmJzMWV6R2lLWUZwc2lyRUhfZjBN0gGyAUFVX3lxTE82TkxrbjZqLVFQUk9PN2xhY0JtdzVLYzhRZzFwaVJtZ3U0U2ZOYlpuM0FvbG1Ya3hKNlk2TWdhdFBFekFKbnpCcFR6eFB5RFhHVFRiYlVMVWg5NUR3SXgxY19Kb2F1UGFPQnBLdFo3UzN2SmYtSFBCV21NajQyaEsyQzd6Z2dldG9XaUdCa0NsZ3E2UURtUzBVTU9wLWtRMjl3ckN3aGpHWjNtWnYxQllZQ1E?oc=5",
           "source": "El Tribuno",
           "date": "Sun, 06 Dec 2026 05:09:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Un supermercado británico abrió en las Islas Malvinas y exhibió un retrato de Margaret Thatcher - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMlRQMVNKbnpCNUd0c2NxQmZWaEp3UUZNTU80azl4OUp0UUV2UUJKWWpmNmhyZ0x1MldfdzlHVXpuT1YwZDRoTlVNSFkySXRXR2h3SUhNQk1OendaejZJUGdWcDluQTlSb1oxSzR2RmcyRlJiZGxrU1N4RXFiRkNYYW5mZzJ6VG84b29kWGtWaGlQZ2FqalQ4REpIN21ZSXhjNnB3bFFEQk8tVkRBb3RpeDJNTEgtNkZqdXBHNjlIcGNYbWR2S05EeUc1QWpxMng0S2dfS0xXZ3UyX2Q2eHgyRHhpRDh4MWxZUXfSAe8BQVVfeXFMTkpMM295bHJNQXRENmRndk16Mm9hR0hveFJ4ZVhMNTh3bTI2S01rcS03aUZYNzVQRC0yTWtUa3VxYzdYaVhGQmJ3Ri1ibzBQeXRrcTIyVnJQOUJBWjhub0tzeUlaM1ZXNklfQzg0bzlBYTlIWmI1YWpuR3V4UmNCZmxtSGwtNDRGbDEwQUc4Vi1OSjh5Szl0NGdJWDVoOVdpZmNVSVNmWm1wczhfOFE4eUU0NlhzRFFwVlNTeTd4S3ZpUy1Oa1pkUG5XcXctOHdJRGE2d0FKMEltQllieDAxdXc3U3F5anBpUy1sb3hIVEk?oc=5",
-          "source": "El Tribuno",
-          "date": "Sun, 06 Dec 2026 01:07:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diputados debatirá 15 y 16 diciembre la reforma electoral, la ley de Biocombustibles y la defensa de la sobera - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZm9LWER3MXkteUZyMjhqTUtKa2VFQXRmNkh1eUh4YUhJempuUURFOWd1Zy1aOHhKcEh2NEdJVTh6QW4xcTBXUTZKYXo5UnAwcHp0SGJfY1VMMEstc3JFNklnc0hKSzhfRVpkU0xJLW1aUXdNRkhpc2NTT18ydW5VUTJqZTVseDg1QWFuZHNkVWprZ1FuUHJ2MHk1NHNJS0xwWEVtU0pnMmg2M3VETV82THRRSW9ORFBXRTdmNV9JRVBBNV9FSm0xZ09GLTB4aDk5UzMxN0lCRlppMW85TzdqeEh2Rl9CVW80ZDJwUF9jU3hzbEdFR0dwMXdR0gH_AUFVX3lxTE9mVjc4UWNYMjRzTUdiZDZYY2RSZU1ZbGFCQXJUTVoxLWJTUFctS3NJZFFJVV9pLTVOS250bHVmX094aUdVYV9XQzVQdU9DWHpON2k5LTF3RWVuajdDWUxkMEZQTHVJeTFZQ1JtcDYyMTZIVjVtV1ZpWm4xSU5ydTJfRnd2TVgyRGl3UU8zRHJfbGRGS1RaU19DWWEzQ0JqVENsZWJoVl9yTGxYOExiODZEdmVXTHhLUmN3NXN1UVVHRHJDQkhMSDNwWmZRR0VkeGt0ZzNEeENlY2ZzS21DZ2RlZnA3RDJRbXpBQWZiOG1ldTB3MHhDQWRNV0NoX3ZRQQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 02 Dec 2026 01:08:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Los desvíos de la ruta nacional 51 complican el tránsito en San Luis - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWdSeE9QNkhTd2RQYTZlYkZJUXgxVGYzNWs5ckg2a3J1YzZ3NmlTUm1NRU54NFVkV0RWTzl4eFlZY2NueFJrRWU0a29Td1I2ZmZoMWZGcF9rYlJtV2M0QXBBTGJPalBsTElKdVQyS2dRSk16NW95TnNmeF8wNy1tUUNZMHJ5WFppVWRXUkYzRmhiVXZ1RV90RkxkNHN4cFpydG11MEl4c3FCMUg4MnUzUTlBQ0JRNEnSAbwBQVVfeXFMUFB4cmZxdEJQcENvbEVURFBaOWUzQm82UDR5R2UwbkJNTXd1MjVQZGtSR2gzdGNFRVdGMm44dGFmaFAzaUZQT29faE13TjZLMUNXeXFtNGp0bDZTMC1qZXBxWG50dGZxOTc0ZEkwWDRMVEJtUTdyaUNQWjdSU2hzLXRDUEYzQ3pNMjlNeEtQREhmM08wRmJDSTdPcmtQU0tBS25aMnpzZmZUcGVEWGZYRkVuRVI5RG1RZnYtV0c?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 03 Dec 2026 03:25:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Tartagalense murió tras un siniestro vial en Neuquén - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdG50RkplZS16VUh0ZnZ5VkF0b2ZaMDloSElVN0UzaTUtb2JmSDFiWjNFNzlrRGpURDUtOVZFRlhrb2ZEY201ZEJaM3RENmYwcEFlRzhqR29UZzhPRUZ6LXpPVG0zbUsyei15NmkzSndTR2I1Z2xRVFAxNlAxNmRkRE1ZUVRFNEs3VzZWbkZHLVZ2TkVTLVRsdFJrZ0RHTVZUdW11a0N2ckjSAa4BQVVfeXFMTmJNZlpsS3paRHE2bXoyOGt2UnM3TjE0aU0ySnc0Rk1oZGVOQnBoX3Y5SDRCQXNzdkJ5NU4xVkt1TE4wLVRjdWdqYU53dmNPdEN2QndjcGlHRmJGWTkwSjZiUTlILUdENkFaek9uTFBlNDB0cHEwTnNOa000VEdfZFhyUHFRV3k3akhXWWtfSmVyUG9nRUVxRnFqX3JvU01pRlctRHl6QmhjZ25LRFlB?oc=5",
-          "source": "El Tribuno",
-          "date": "Sun, 06 Dec 2026 05:09:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El oro y la plata lideraron las ventas y el litio batió un récord - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVVZzYTh1OV9zS25GQTlldEpYUjFwaDlFQzFfeXQtcjNwTVQ1cFFQMHVKSGZSR1BSVDBMYWg1WXQ2RFJWZjdXQ3VJcVVGZ1ltWWtDUEQwM2Rab3hSVXJXN0I0U1FoMUZpeldoWloyM3RPLXpqS0I5b0tmN2s3UUpZNURrY0dDUEhkejhZaElURGNJeFoycE1QdndwYUNQUm9WTDRzNlRSSS1RbU1yQ0VoMERialFjWHfSAbwBQVVfeXFMUE1Ib1lxRzFDT2d1RnNrYjVzR0JMN1pMdDNPRmtjaXUyOUpyeWJ4OUJCMlNyMVlZaGhNM2JrZ0doN21WQkJDSDF3ZVJ0N0J1RjhWZ181OW9JLXRFeEtoMGtXcnlwemNzYXNhcTVsR2pHaHlBbldHWVJnYVFhbDdKNnJzNXNlV2U0NjQtNGoyMjQ4Sm51QmxPM3h4Q0ZORFpyQ0pRUExaR0xSemE5WVItR1lxWURKenpSZjB1ek8?oc=5",
-          "source": "El Tribuno",
-          "date": "Sun, 06 Dec 2026 05:09:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "“Si Milei dice que va a vetar, yo le creo”: la advertencia de ADIUNSa por el Financiamiento Universitario - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWUhIYW9tMFI0VlBTVm8wYVY5M3didnRPcVRJU2szVHVoX2xsVU9RMm1DZjZBNVZaS3JxRjNFa3dZWDNRbnJkT2lrYjJaS1VDR2NYYUdZMG5pMHRFLUN1WHAtMmxmRTVJbHpucXA1MWY1VTNqNXdDSUJHNHZENlYySFI3YVBwWUxiSlA5cU80OG15VnR5NkZyZUlVTzRjMkV5LXhRa1hBU3I0SFFKZVlLU3Y5NFMwQlNEUndwTmc3VVBsSGRZQVdOVWNONU1SeDY0dDdWSTRtcVNRQkFBMVBfM3ZvUVlQa29XcjRueDBwejNlVE13aEJjNGdjSFBCQTVj0gGPAkFVX3lxTE90c0VDNXpaNThoSXNNWTdBZkdPZmtOZ2pCWmtBUUtjYlUyWG8yMFhVYlRvMVV6MkZyRFo4bFktekxoanBOTXNXZHlzeXBhbWRveFltZ3hHcXdiOFR0U1g0Ri14UUpvM3B1MzFtdDVfRmE5REdMQVA3TVhiVGpLTlh2NW5NNjJ0Z0VmTTcyWGVDVU1Wd3JKenN6cDJQelZiWVEyUFNlY1dvNm9POVpaSl9DSllJaS0taVdXanIyYjlEbzRjRmpoSEhyT2t3X2tLMmZSaGRRZC02c1ludEk3WUo1N1NWQlBqVEQ2RFdYYW52N2swRFVpdWZEaGxmemF0THZIdkFzN1ozU1Q5ZFdpTVU?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 08 Dec 2026 00:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "ARCA: provincias perderían $600 mil millones - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDdrUmhuZU1HY19OUkdtMVFJUzJYTHdlRHM1bGxhcTZUcjRPN3B5eklIMjdtUWRMS0pJR053ZzdQRzZGMnBsMzVyeVpaZGoyT29XME4wQUVMNTRHYWQ5WEFSTE1LZFFZZk03V1JGdF9nODFWbVE0N215QVpFWTBBandKU3dIZE9KNFYzcnJQaXMwbkc0UV8yLWpRWdIBoAFBVV95cUxQbHRBaVZrQ2wyX3k5bDlrRDlraXh0Zl9OaGlVNGllMG1SSEdwVmhvSHdJRDEyaksyekVXSk9WQUxzQk9DZFRnUDltWk1NT2hlYWNCdGYxalM3OHJObC1LQS1VZTRUNkFqcllrVUl0LVNfSlNiR3hHUk9QTks4c0c3M29aRmR0QndnUmN2T0sxWm9TVHNhbEFBWUFtNnJGdklW?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 08 Dec 2026 05:29:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "VIDEO. Alerta en Corralito: el puente está taponado y los vecinos temen quedar aislados - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTjM3eEZKTnlteGQ1RmRPakdPTnN3bko5cENDeEtScjFaalJBZlRoTHBIbGlhaXJORjFoS0tYRVJfckUyNU9fOXVPcUw4NE9sMWE2ei1IZ0N2YmN6RnVMSnRKclF2a1ROUG1wUkRzWmdWRlJoSW5ORjlKRlprTERQRi1pa1NfTVRUOGVYSjhOR21fM3BIVUpkTHR4UWtaZEFBb1V0NS1yV19FNm5Ja3J0U2FudWZuRFB5Sngwc2lPMWlCU2JISWMwRzlyQlBZcHE2QXlGQWJn0gHbAUFVX3lxTE41QXljanNoN256SGxJdzRHTG9UaDdkdUpwM0xVcjFaUm5iYXB5eG1lOExSX0w1d2JsMkFmSDBNM2RMYkdwT2Rhd29vYnFQcFM1YVZjb1ZiR1BuZzFaWVJKRU9GcDZseXpTS1pjOTZfLU5UX3E0YmRtbzBmS1o3Qk8xS0FEQzVaX1d6aWNCMm1aTDN2VFpXQ1lRZkJOTXdNUEk3UWxXVFdUQ1hKSEJNQXhQem56a2xYN01fbVFVTl9OQmxWWUlQYTFFcFhRWGd0MlJub2dqS05mQ090Zw?oc=5",
-          "source": "El Tribuno",
-          "date": "Sun, 06 Dec 2026 09:50:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto universitario 2027: negocian $9,3 billones antes del debate en el Senado - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlqREs4NldRNFcwWjVTYURCZVdDcUdHQWF1YlpWTWVXaEZ5TkJ0S2dNNzBpRFhidUJaZEc3NjBTbUxILXNtMkJWZVVzNHdiaU1nRl9nd3pjTmszWTNQUlEwcWVfTTl1Y0luOUZhMXZCbTBkeFM2MzhXR0RBTXdWZVUySVBOX2d5WnExRWxwUzc3Y1NvbW5hYVZPaGNnUW800gGgAUFVX3lxTE54aWpESzg2V1E0VzBaNVNhREJlV0NxR0dBYXViWlZNZVdoRnlOQnRLZ003MGlEWGJ1QlpkRzc2MFNtTEgtc20yQlZlVXM0d2JpTWdGX2d3emNOazNZM1BSUTBxZV9NOXVjSW45RmExdkJtMGR4UzYzOFdHREFNd1ZlVTJJUE5fZ3lacTFFbHBTNzdjU29tbmFhVk9oY2dRbzQ?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Mon, 07 Dec 2026 20:48:06 GMT",
           "sentiment_label": "neutral"
         }
       ]

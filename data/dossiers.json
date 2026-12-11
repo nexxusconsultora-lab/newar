@@ -3,16 +3,28 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 583,
+    "total_mentions": 588,
     "sentiment_breakdown": {
       "positivo": 182,
-      "negativo": 102,
-      "neutral": 299
+      "negativo": 105,
+      "neutral": 301
     },
     "sentiment_by_day": {
+      "2026-08-30": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "2026-06-01": {
+        "total": 4,
+        "score_sum": 4
+      },
       "2026-12-10": {
-        "total": 10,
-        "score_sum": 1
+        "total": 12,
+        "score_sum": -3
+      },
+      "2026-12-11": {
+        "total": 1,
+        "score_sum": -2
       },
       "2026-06-08": {
         "total": 1,
@@ -113,10 +125,6 @@
       "2026-11-26": {
         "total": 6,
         "score_sum": 5
-      },
-      "2026-06-01": {
-        "total": 3,
-        "score_sum": 4
       },
       "2026-06-17": {
         "total": 2,
@@ -626,30 +634,30 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 47
+        "count": 48
       },
       {
         "term": "gustavo",
-        "count": 22
+        "count": 23
       },
       {
         "term": "pensiones",
         "count": 12
       },
       {
-        "term": "tribuno",
-        "count": 10
+        "term": "nación",
+        "count": 9
       },
       {
-        "term": "nación",
-        "count": 7
+        "term": "tribuno",
+        "count": 8
       },
       {
         "term": "invalidez",
         "count": 7
       },
       {
-        "term": "confirmó",
+        "term": "gobernador",
         "count": 5
       },
       {
@@ -658,6 +666,12 @@
       }
     ],
     "quotes": [
+      {
+        "quote": "Se perdieron 1.023 millones de dólares por operaciones financieras con el oro",
+        "source": "Voces Críticas",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/10/230097-voces-crticas-tv-pamela-calletti-se-perdieron-1023-millones-de-dolares-por-operaciones-financieras-con-el-oro",
+        "date": "Thu, 10 Dec 2026 23:44:55 GMT"
+      },
       {
         "quote": "No podemos mirar para otro lado",
         "source": "Que Pasa Salta",
@@ -741,12 +755,6 @@
         "source": "Informate Salta",
         "link": "https://informatesalta.com.ar/sociedad/lucas-vidal-podesta---en-salta-esta-la-reserva-moral-de-la-argentina--papa-_a6aff7499cd25aee288434341",
         "date": "Thu, 19 Nov 2026 21:34:00 GMT"
-      },
-      {
-        "quote": "Yo voy a ser candidato",
-        "source": "Informate Salta",
-        "link": "https://informatesalta.com.ar/lup-94-7-salta/-yo-voy-a-ser-candidato---madile-se-lanzo-para-2027-y-respaldo-a-saenz-y-durand_a6aff2567cd25aee2883c500e",
-        "date": "Thu, 19 Nov 2026 16:40:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -758,6 +766,41 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "El gobernador Sáenz se encamina a controlar los PJ de Salta y Jujuy, tras las intervenciones cristinistas y judiciales - La Nación",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX2dTdWhESkJRaE85MkdFTWhJNTVyNnNoVENuT2RIMUFzMmdVRWxHakZvSjRnQVFidjEyeXFNR2tiVF9WcEdvUTBqcUlPMTVGWGpiN1J5NllzVTJPZi16TEtGR29wMEh2b3B0M2w1OFdnMUw2R2pzd2M1QTdVTmpSSzFjbDlmVnJmc1czcS1DUmZMeE1pNDI1aVZXUDdOSjNHaWY1OXByOF9sdVZvSXRFRV9kLWN4bXh4VFFQYk1lSlUzc3ZXeHU4VktxVl85OWE2ek5lemx2S28yY0lVUmRlLTRVVGo?oc=5",
+        "source": "La Nación",
+        "date": "Sun, 30 Aug 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "El gobernador Sáenz entregará hoy 48 nuevos departamentos en Rosario de la Frontera - Salta Sur",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd3cybXl0Rjd3RjI5amhEMUs1bmcwWGlhaG1NUWtVSnhEcjYxMzJCS0FXVmdXLUFFbExKdUtkMzA3Q09CYVRMQV85STBScjZKTjVuR2RzNlg0dTRmWGlTUlV1cDFPZWpoTnpTX0FpeHlDS3RZZ2sydk1LWW5Sem5yRVNYNWtTRVk2dGpVUzRUaHpKaVlmLXVRanJ1b2k5ejBnZldKU0x2LUNINDdL0gGyAUFVX3lxTE1taDhNWl9QdVdHVVpuOEZVRVh4b0RlN1haVlRBcW11Z0NSNkJldWNKM2FrRGVJSHNfaF9oNjNGai1rNVkxUDFYdUZNM3BrOEc0UjhBb2FPcURkWmFrUDZpbXR2eXZUazlUNkNPdm9TcThGTmF5NnB3M2w4bDh3VEd4X1EzYVB3SS1qSlZyOUFHM19jUHA3T1QyY1hMbmE2RTBHTmxTQjVoSFEyWEdOa0dnaGc?oc=5",
+        "source": "Salta Sur",
+        "date": "Mon, 01 Jun 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "|VOCES CRÍTICAS TV| Pamela Calletti: \"Se perdieron 1.023 millones de dólares por operaciones financieras con el oro\"",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/10/230097-voces-crticas-tv-pamela-calletti-se-perdieron-1023-millones-de-dolares-por-operaciones-financieras-con-el-oro",
+        "source": "Voces Críticas",
+        "date": "Thu, 10 Dec 2026 23:44:55 GMT",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "Causa Gauffín y la sombra sobre el entorno de Gustavo Sáenz",
+        "link": "https://elintra.com.ar/2026/12/10/causa-gauffin-sombra-sobre-entorno-gustavo-saenz/",
+        "source": "El Intra",
+        "date": "Thu, 10 Dec 2026 23:04:01 +0000",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "VIDEO. Sáenz apuntó contra exgobernadores, dirigentes y la Nación",
+        "link": "https://www.eltribuno.com/salta/2026-12-10-21-3-0-video-saenz-apunto-contra-exgobernadores-dirigentes-y-la-nacion",
+        "source": "El Tribuno - Salta",
+        "date": "Fri, 11 Dec 2026 00:03:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Salta: la Cámara Federal rechazó apartar al juez Bavio de la causa por lavado que involucra a un exfuncionario del gobernador Gustavo Sáenz - La Nación",
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXkyaDY1Vm5Ud21LOW5HMkhQZkM0ay1CUXdyTFhKbWFGX19jMjVEUGlrY01UNUloTnRNU0VsYlJVRUJGZmduQWgxYVFSRTR0RmtKRnQ1bnZsRzk0WjRTVmFiRTVMRWpGcDBDSzdlZHlQS3VSbjYzc0NDWlNCYW4yd08wMUhZTGswQmVnQ3FSb3lvLUpDemc0bHdXZzhCQm03SDdzd1ZiTHlNYUx2WmQta09pTXNNakF6enJEWDM0NWhJZm1PR1U0WHNYX09UVGUySl81VTlrN0ktRG1EbVE?oc=5",
@@ -932,41 +975,6 @@
         "source": "Voces Críticas",
         "date": "Tue, 08 Dec 2026 01:41:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "La reelección de Gustavo Sáenz suma el respaldo de la Juventud Universitaria Peronista",
-        "link": "https://elintra.com.ar/2026/12/07/la-reeleccion-de-gustavo-saenz-suma-el-respaldo-de-la-juventud-universitaria-peronista/",
-        "source": "El Intra",
-        "date": "Mon, 07 Dec 2026 17:08:00 +0000",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz acompañó a jóvenes estudiantes en una feria que reunió a más de 12 mil personas",
-        "link": "https://www.vocescriticas.com/noticias/2026/12/07/229454-gustavo-saenz-acompano-a-jovenes-estudiantes-en-una-feria-que-reunio-a-mas-de-12-mil-personas",
-        "source": "Voces Críticas",
-        "date": "Mon, 07 Dec 2026 10:22:33 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz suma el respaldo de la Juventud Universitaria Peronista de Salta para una eventual reelección",
-        "link": "https://www.vocescriticas.com/noticias/2026/12/07/229538-gustavo-saenz-suma-el-respaldo-de-la-juventud-universitaria-peronista-de-salta-para-una-eventual-reeleccion",
-        "source": "Voces Críticas",
-        "date": "Mon, 07 Dec 2026 16:18:17 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz supervisó el avance de la Autopista del Valle de Lerma",
-        "link": "https://elintra.com.ar/2026/12/07/gustavo-saenz-superviso-el-avance-de-la-autopista-del-valle-de-lerma-2/",
-        "source": "El Intra",
-        "date": "Mon, 07 Dec 2026 14:04:54 +0000",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Santiago Pedroza se bajó y apoyará a Gustavo Sáenz - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDBOTXlHUERNVkZhdGxJTXhhODJzZVFXaWxqaEdVZ2ZDa3dySVBUOUdPb2U3YjNyRnV2a3BDcHpzVWhBSHo1dXRPWWxqV01Jb2ZlWS1tdFc3VjdFazJyQmZUbkh6SzN2N0FfMC1kRlJtcXNpdGltUXI5VzlhMXVQLVFkdDZQUnVPaWl1eFdEZ3Vvd2FiNFFEd2R3REl3anVIYXRlQzZBMVRoUzBFZGxOOGY0TGY?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 19 Feb 2015 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -3082,10 +3090,18 @@
     "total_mentions": 20,
     "sentiment_breakdown": {
       "positivo": 6,
-      "negativo": 1,
-      "neutral": 13
+      "negativo": 2,
+      "neutral": 12
     },
     "sentiment_by_day": {
+      "2023-05-15": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "2026-04-17": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2026-12-08": {
         "total": 1,
         "score_sum": 1
@@ -3153,18 +3169,33 @@
       "2026-08-27": {
         "total": 1,
         "score_sum": 0
-      },
-      "2024-06-10": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-04-17": {
-        "total": 1,
-        "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "manuel",
+        "count": 2
+      },
+      {
+        "term": "pailler",
+        "count": 2
+      },
+      {
+        "term": "senador",
+        "count": 2
+      },
+      {
+        "term": "fmalba",
+        "count": 2
+      }
+    ],
     "quotes": [
+      {
+        "quote": "Yo siempre le dije Fondo de Corrupción Histórica",
+        "source": "fmalba.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2JZaWtHRnZ5VGxhYWZMQUFRaG1jN05SeV9aY3JsOVpaWkE5ZjM1N0ZQZndQTFNDQ0VZOWRoY1FRaVczQkpxajhoV0R4eUNvYl96cEhzdGhSVzVqaGQxVHZadFl2SG9ORF8tWUwtNkFKNXliSEJDQ2hrV0swVnMyNlBIOEtHYUdaTl9PQWhBQjBkSXhFOXladVV3?oc=5",
+        "date": "Fri, 17 Apr 2026 07:00:00 GMT"
+      },
       {
         "quote": "Ciudadano Distinguido",
         "source": "fmalba.com.ar",
@@ -3174,6 +3205,12 @@
     ],
     "legal_mentions": [
       {
+        "title": "Senador Manuel Pailler: “Yo siempre le dije Fondo de Corrupción Histórica” - fmalba.com.ar",
+        "source": "fmalba.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2JZaWtHRnZ5VGxhYWZMQUFRaG1jN05SeV9aY3JsOVpaWkE5ZjM1N0ZQZndQTFNDQ0VZOWRoY1FRaVczQkpxajhoV0R4eUNvYl96cEhzdGhSVzVqaGQxVHZadFl2SG9ORF8tWUwtNkFKNXliSEJDQ2hrV0swVnMyNlBIOEtHYUdaTl9PQWhBQjBkSXhFOXladVV3?oc=5",
+        "date": "Fri, 17 Apr 2026 07:00:00 GMT"
+      },
+      {
         "title": "Manuel Pailler admitió que respaldó a Cancinos sin conocer las denuncias previas",
         "source": "El Intra",
         "link": "https://elintra.com.ar/2026/11/12/manuel-pailler-admitio-que-respaldo-a-cancinos-sin-conocer-las-denuncias-previas/",
@@ -3181,6 +3218,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Elecciones Salta 2023: Manuel Pailler continuará en el Senador Provincial - fmalba.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3ZTZXdaN2phR204a01qTEVhVWM0bXo4NDFCNHEwVG5qVjJhUFNscU1fYzNzb1VVQ2JXVXQtcktzUG1sSFFCNzRVOGEyQUM2NkpHZktpa1JZcThEcmdPSGRDanJoQUwwVkVHVFhlcWVjSEhpRkotNXdSWExMWXhLa0cyUVpmQk44b3p1VHg3RnNydkJ1VGtGRXZuVQ?oc=5",
+        "source": "fmalba.com.ar",
+        "date": "Mon, 15 May 2023 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Senador Manuel Pailler: “Yo siempre le dije Fondo de Corrupción Histórica” - fmalba.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2JZaWtHRnZ5VGxhYWZMQUFRaG1jN05SeV9aY3JsOVpaWkE5ZjM1N0ZQZndQTFNDQ0VZOWRoY1FRaVczQkpxajhoV0R4eUNvYl96cEhzdGhSVzVqaGQxVHZadFl2SG9ORF8tWUwtNkFKNXliSEJDQ2hrV0swVnMyNlBIOEtHYUdaTl9PQWhBQjBkSXhFOXladVV3?oc=5",
+        "source": "fmalba.com.ar",
+        "date": "Fri, 17 Apr 2026 07:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Hospital Perón: por resolución del Ministerio de Salud, oficializan la cesantía de personal infiel",
         "link": "https://fmalba.com.ar/hospital-peron-por-resolucion-del-ministerio-de-salud-oficializan-la-cesantia-de-personal-infiel/",
@@ -3306,20 +3357,6 @@
         "source": "Voces Criticas - Salta",
         "date": "Thu, 27 Aug 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Diputados y senadores salteños estarán en el interior: dónde será la próxima sesión - Voces Criticas - Salta",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSHBwTFFpaDdleVpOOXU5eGNSNjlnVl9YZ3JubC11c29taE5WeU5OWkFlWjB0VHdoREVIWnVzTGV4Y0k1RUdwQXNQcm9Zdm5LdExjT0U1cmZLeXd5LWE3SnI0NU0yd1FfM1I5VWR4dXpOU01UczlUaHFmOGRYX1lRVkZtQ3AyR2VsWFVjeDJCWnV6elZHdTB6MTZDQlRjLVVBaTFJQUVlTm96N0wzYUVJMmlUc0JqU1FQd2N0TjZjSnRHcDhQLVlfWVlYVHBBMERENWZFV1NR0gHbAUFVX3lxTE81TnBPOVNubE1fa0daUzVqN2IxZ05BOTQxbXRpX19URlZfZE1tWEVuelRPLUtIZ1ZUU3RoelUwLWgxZ0Ziek5zS1BUb2xONHJhRDV5c2tWY1IzS2xxdzFtSnpsWW16ZDFWdFJ5ckktN1QwVWVRZmp3WVF6REh1ZC13VU9UYU05UWp0MFJMLVdocUpuWXNpeERaWWc1ZTVBek0tdVliclA3RXoyNmtRWmZRSlhISENCeTYwbVdvZ2NRR25FeTM1RVRnLW1OMzVfZVJURDBwT0ZLU01OMA?oc=5",
-        "source": "Voces Criticas - Salta",
-        "date": "Mon, 10 Jun 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Auditorías de la Andis: el senador Pailler confirmó que provincia será responsable de efectuarlas - fmalba.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbks1aksxYW84V3JaRTRqTzcwb2JOeENzV2VXdzM0UVpjX1c4RlNGaTR3TndfZUlPWFJQLXktSkxjRXFISkNrOUZrSl9HTlhmQmE5WEFHVzROUHRiT1JLa2JPamVUSjJPY0d3bWdYNU5vOGwyNUJpQnYzYXRBOUR3WFhNYXVxZXE3dVRjTGtzMkVnQ3FvYVN1OEMybzFNQ20zeWdHZHN4cDZKLWVIUEJfbWMyanNfdWtjVGl3?oc=5",
-        "source": "fmalba.com.ar",
-        "date": "Thu, 17 Apr 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -3327,11 +3364,11 @@
     "id": "sen-sergio-saldano",
     "name": "Sergio Rodrigo Saldaño",
     "role": "Senador/a provincial por Cafayate",
-    "total_mentions": 35,
+    "total_mentions": 28,
     "sentiment_breakdown": {
-      "positivo": 3,
+      "positivo": 2,
       "negativo": 3,
-      "neutral": 29
+      "neutral": 23
     },
     "sentiment_by_day": {
       "2026-12-04": {
@@ -3435,34 +3472,6 @@
         "score_sum": 0
       },
       "2024-10-03": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2021-08-15": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-01-31": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-03-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-07-28": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2026-04-25": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-01-14": {
         "total": 1,
         "score_sum": 0
       }
@@ -3703,20 +3712,6 @@
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSll1MkxTVDQ1MXBYWHpfeW5fMV8wblJhR2lrSzdZMFJBeGxvXzBfRUl5SkVkX0FUYzFjNjg4ZUF1Z0U2OW1WTlVuWHg5bWYzdnlkd3VDaGVXazhIdlhiQnBTaVctQjB5QWZ1enlWdUhGSHdpMWN3Zkg0OVJ5TEJQblV5TjJQMTFOcHljQl9UaUJLNmRQYk1nQ0RQTkZRU0FtN0JFLTRFa3BXRkZac2NsczA5bnYwVFXSAbwBQVVfeXFMTVgzUEZ2UmM0V0k3U1lVWWE5d2ZmWV9Cb2JMbVNKWWJBMzEtMVRoSXAtdTV1aUp1Z180aU9UbEhqQXRBdW9MVXJQTl81b0t5cF9EbG5IZlItRU9hTmZCdlNOdkg3M0dpTlZPMVBkQi1IdXhnb1Zib2swbHRsM3pXZkF2XzhsREJuR1pFWVRFaTBfbWdiTWlUanZMdTJJcURZNUItcjQ4bURsclFsQjZjV1VSRzFIeHhOakowM2g?oc=5",
         "source": "El Tribuno",
         "date": "Thu, 03 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Deportes expuso su gestión 2024 ante los senadores provinciales - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmhWWGJFWGVka2VlR0dnXzd2YTVnSzM5VnNqZUd0MGlrOWRHaHBPMmdvT2xLbTdvUFYwUWVINm1OMkhCT0ZISzVJOGRkdjF0T241a0YxYVVtOG84ZFlqMm5zel9tMU1ZQ0xNaWZFVXIxRnprLUtpTHNtMnMxUkhuSkU2LWthUlVsQlhXSHBiWWUyeF9ZUC1RdnFWUUpSc3dubzFYM3dfNC1XaWt6U3JPaDFkdElyazVZ?oc=5",
-        "source": "El Tribuno",
-        "date": "Mon, 14 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Estos serán los 12 senadores provinciales que integrarán la Cámara Alta - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRnNaRVZsSkFYMzFqRE04VmtjQW1mcGlsQUdUYkVJNDBSeDE3NDVJSmFDZGhRWFRiR3U1Z1BHYkZsbjlpRmNiMjBSOUM0MjN6cWxwTEN4RTV4R0ZqdmtESEx1aExfd1FjNlUtZ1QwZXhNTkRKSGlacUFnOVpvUkVTbEJ4RlZRNHBfemxEMVc5OHdRWE53YThyako1TElUQTJHWmNPUVByTWgyRDlKeWozVmVmaGZFWEp3RDlhT3A1VnNhdXVTUWYyVVlGZzJadGFid1HSAeABQVVfeXFMUEE5Y2R1MFZEZnlucEh2NGhGRTd5TFNfdFpJb3hzTGVfb2o0U2FkZXlDVmNoOUFxZGtWdkhFOWUxT0JOLTRJTjRVU3hwZFpIeU05cFljWm1qLXBFTGpsYmtIMGlUaElJX3J1aEdCejhBaWdRYTNic3owS0xBc0pacFNtQXJxdDNpblpuMXJZeXA4RlppTUdtMEQ2VGJpWTB5VDZNVkdjTFJiSFhRUGZUQWtVWTZ5MFFCOWJmbk5GdjRQbVBsVmZwVVRRd1ExMnluS1ZKVTJJRTVHOTduMEY1eHg?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Sun, 15 Aug 2021 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -6985,24 +6980,7 @@
         "score_sum": 0
       }
     },
-    "top_topics": [
-      {
-        "term": "laura",
-        "count": 3
-      },
-      {
-        "term": "cartuccia",
-        "count": 3
-      },
-      {
-        "term": "voces",
-        "count": 2
-      },
-      {
-        "term": "críticas",
-        "count": 2
-      }
-    ],
+    "top_topics": [],
     "quotes": [
       {
         "quote": "Estamos en recesión, hay pérdida del poder adquisitivo y del consumo",
@@ -8288,15 +8266,11 @@
     "top_topics": [
       {
         "term": "mónica",
-        "count": 4
+        "count": 3
       },
       {
         "term": "juárez",
-        "count": 4
-      },
-      {
-        "term": "diputada",
-        "count": 2
+        "count": 3
       }
     ],
     "quotes": [
@@ -16009,13 +15983,17 @@
     "id": "concejal-jose-garcia-alcazar",
     "name": "José García Alcázar",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 51,
+    "total_mentions": 52,
     "sentiment_breakdown": {
       "positivo": 2,
-      "negativo": 14,
+      "negativo": 15,
       "neutral": 35
     },
     "sentiment_by_day": {
+      "2026-12-11": {
+        "total": 1,
+        "score_sum": -3
+      },
       "2026-12-10": {
         "total": 2,
         "score_sum": -1
@@ -16196,11 +16174,15 @@
     "top_topics": [
       {
         "term": "josé",
-        "count": 3
+        "count": 4
       },
       {
         "term": "garcía",
-        "count": 3
+        "count": 4
+      },
+      {
+        "term": "usurpador",
+        "count": 2
       },
       {
         "term": "acusaciones",
@@ -16224,6 +16206,12 @@
       }
     ],
     "quotes": [
+      {
+        "quote": "A todo aquel que me diga usurpador lo voy a denunciar",
+        "source": "Voces Críticas",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/10/230112-jose-garcia-rompio-el-silencio-por-el-conflicto-en-la-silleta-a-todo-aquel-que-me-diga-usurpador-lo-voy-a-denunciar",
+        "date": "Fri, 11 Dec 2026 01:40:17 GMT"
+      },
       {
         "quote": "No soy ningún usurpador, ese terreno está a nombre de mi mamá",
         "source": "Informate Salta",
@@ -16307,15 +16295,15 @@
         "source": "Informate Salta",
         "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT3hneW91dTJXaGxHTVNlYlpPVUhVZVZHSUtQOTNJTExBMmFNSnFqeEhYNE9Zckw0UW94TUYzeWtnQmc0MDdOYUk2dHl4MlBOQXZ6TGFVODdMQWxMSk5ud3BTN3N2aUcwcGw3aVYwclhiOE9JVEFibmt5Y0l2SFlaVW9vLURjOHVyaGNnS19BcDNEWlNlbWE3YlNSUWV5Q0lKejdtYW9kTEg4blBJYmpFVFBlZHEwRUpwWEt1NGhJazE5cXE3Y2xGUi1qWGtxdmtocG9BbFhvSnY3cXlYbHh0bDIxWVZLSHFRSy1fSkJobi1kZzhjNGlyb19R?oc=5",
         "date": "Sat, 26 Sep 2026 13:53:04 GMT"
-      },
-      {
-        "quote": "José García amenazó con bajarme los dientes y me dijo gil",
-        "source": "El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTEh0b3c3UVZUUHE0TlprRWtCd0FvTXRCWUd1X1ZSOS10a3FPTDllaGZ2QmRkMDZBVk8xSXlkS1k0T1hrdFNjbEtQMTlfZWtGMk9fWldBUGxDNlFZYW9MQm1Ed0JRWi1DSldIdHVEUWdIQng3anhCV0VWYmd3RDZiYW5NeGpRRExMQ3ZYMDRSU0EwekZVcTZMNVo1V2ktdFJLRFR3SkdJcW9BNXJ0c0xqQzd4cGpuVXRZZlVLb01wUGQ5MWpDbFBXUk1ObF85Zm5adGxsZTVJcDhEdnR0cUxnNGxFUm9rUURFZWZxUGhwUFZXa1pPcHdxWnZhZGJsRXM0dmfSAYcCQVVfeXFMUHI4ejhmTXR6V2t0T3F0cGpsS1NjS1FWWTBOdGUxcjVtSVZ6M2taVTR6VXFhdzNWTlpoMjlVWkYzRFJpbi1YaEluMUdqc3drbmdSTG11TWs0ZjVZMXhjTElCYXNrVl9hSGZ2c1Nmb1FwNi1jeno5b2dlWi1NSjUzUzl5R25JbWVxekZDU1c5djU0aGlRemYzZHNLZkRlcG11OWVrMTZQUzdobG9ZZ1BFSDRpQmtOV0txeUZQeEVPN2Vac1pIWkQ5c0pSYnBaQlFLTGNCUTdIbGgtMWFJQVpMTWctRXM1N01vVDg3U2p5Si14QUVHVTNwVzVIbGJwTy01b2tSNE9WLUU?oc=5",
-        "date": "Wed, 18 Dec 2024 08:00:00 GMT"
       }
     ],
     "legal_mentions": [
+      {
+        "title": "José García rompió el silencio por el conflicto en La Silleta: \"A todo aquel que me diga usurpador lo voy a denunciar\"",
+        "source": "Voces Críticas",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/10/230112-jose-garcia-rompio-el-silencio-por-el-conflicto-en-la-silleta-a-todo-aquel-que-me-diga-usurpador-lo-voy-a-denunciar",
+        "date": "Fri, 11 Dec 2026 01:40:17 GMT"
+      },
       {
         "title": "José García quedó exento del juicio político en el Concejo Deliberante - Elintra.com.ar",
         "source": "Elintra.com.ar",
@@ -16354,6 +16342,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "José García rompió el silencio por el conflicto en La Silleta: \"A todo aquel que me diga usurpador lo voy a denunciar\"",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/10/230112-jose-garcia-rompio-el-silencio-por-el-conflicto-en-la-silleta-a-todo-aquel-que-me-diga-usurpador-lo-voy-a-denunciar",
+        "source": "Voces Críticas",
+        "date": "Fri, 11 Dec 2026 01:40:17 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "José García respondió a las acusaciones: “No soy ningún usurpador, ese terreno está a nombre de mi mamá” - Informate Salta",
         "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNzhnNmRMX2NnTzBEcDVWOHZwdERGTFFSRnZjX0JhQ1VMcXkzT0lablBsaVc1dlFMeHdRaVNCTWRybVd3WDV6M0poUVBaaFJKX3JLcklGZ0xwc2Q5ZWprMnl6ZEw1M2FOdnVZS20wd3FsU3Vpd092TmNwd0hyei1OcFpsU3U5T2hIOVhxX2M2NjRLM3R5YzkzcDR0Zl82aWM5RWtQeHRvZlFMeDZFSnZIUU1MRzBENTNNNjRjazE0eER1ZTRqRlpvelRYMnh1aXRWbWlVYUdFaDB0Um12bjlqM2d5bmc5MmhVRG82eUk5MDhzTkNOelM3OFRZQXBVZ9IBjAJBVV95cUxPZXZ0Nmhnc2JTME1PUzZsREF6VWJsNVBrbno2dmxNVlc0eGxodDJGRWIzU1Z6QjhJV2lVMk1VbzhlMjJMeWJYWFFHNG02SGw3R0NGelVwblluYnQ3cjd1SW85cjJxdVh0UjJNWUpJai1Kc2tmS0pIOFpVeERWdnF2M1RJTl9IX1U4b0d3M0hvOXVMVlNtS0szVkF0OEtTNWpFeUNIMDNZVUV0d2c1MXBycTAyMmFYLTN4dC1PLWJIcURLR3FCVmV4ZGYzRU1ScnJ2V2lpa3ZLdHpST0ZaeW1vLUxDeW5tYkY4MWJKX3JqNVlrZ05EdG1ic2d3ZlBuUnBReGlqQzZKeVV3Y2VJ?oc=5",
@@ -16555,13 +16550,6 @@
         "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVF9zMWVFTGVTR2dqLWxvbmp2M19mLUZaSFBmQW11YlcwT082U3M0ZmY3WExmWUxuQ1pJemdDaTZiTGlWSlg4UDJTd1g2NjJ0ZFVIcnRzOEkyQjljMGZieGNSZGZRbG95bUdxS0V1a1pmVEphRGdDenBzTUl2QTJqbDFZT1ZpbHJwdVNacVp5M2xsd0xlVk9rbFlpUHgzQ3lmU2E3UHFnNnBDbVBvdWhwSndscjhLSFROVUVaemZiSmJCSUpFSlRxeEVIc2pzUGNDZXhldmM4UGpSczlaRFZicERwb1I4aUYwcDdjb2tBVnjSAf8BQVVfeXFMTmZicjJid1ItdnAwSW5yRDBySVpiR3k1ak8yS3lIdGt6RGxXeFhNQzd2OG9PVC1sVG5iXzBYMFc5YkxLLWN1UTBQVEZxUExWdlVjbFRQdklDVzh5aWUzWnVBWEdzNEM2YUo0QTZESmdwTzIycXJ2bWhiUjRBSjE3SnQ5U3pNUjAzWnVLN3ZkV1hKSlBZdHV1VzJic3FoSU5DUy1FdG5IMmhRWkZfUDFueWNvS0E2c1JtZ2tIZlU4UFhfaHp3a2UybExMODdoYlhmaWRaMS00bUxfMlllSmRST1lTelg1UE9FN1A2SU9id0FmMWdIQ09udnhlQ2FockZz?oc=5",
         "source": "Informate Salta",
         "date": "Fri, 07 Aug 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "José García rompe el oficialismo en Salta: «Me enteré por los medios que era intendente» - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXFjQ2dZZlJiTWw4MHRMNFU1YWN6dkE1MFlzNXpGeGlBMlZXUk9FSk1WazNtaFNxZ1lvQXlzVEd4TTJvTC1HSFFJdVFOYTRDc1JlR2ZjMmF1OEdDZHRyNUdQQlhYMVRTd3QtTzhFc0hzNFZzNEg1SXJkWk9vdUpCcWo5UkloNXlTQjZN?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Fri, 31 Jul 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -25466,26 +25454,14 @@
     "top_topics": [
       {
         "term": "pablo",
-        "count": 4
+        "count": 2
       },
       {
         "term": "outes",
-        "count": 4
-      },
-      {
-        "term": "milei",
         "count": 2
       },
       {
         "term": "elintra",
-        "count": 2
-      },
-      {
-        "term": "voces",
-        "count": 2
-      },
-      {
-        "term": "críticas",
         "count": 2
       }
     ],
@@ -27178,11 +27154,11 @@
     },
     "top_topics": [
       {
-        "term": "galíndez",
-        "count": 3
+        "term": "gastón",
+        "count": 2
       },
       {
-        "term": "gastón",
+        "term": "galíndez",
         "count": 2
       }
     ],
@@ -31809,14 +31785,14 @@
     "top_topics": [
       {
         "term": "ashur",
-        "count": 6
-      },
-      {
-        "term": "presupuesto",
-        "count": 4
+        "count": 5
       },
       {
         "term": "nación",
+        "count": 3
+      },
+      {
+        "term": "presupuesto",
         "count": 3
       },
       {
@@ -31833,10 +31809,6 @@
       },
       {
         "term": "presidente",
-        "count": 2
-      },
-      {
-        "term": "ante",
         "count": 2
       }
     ],
@@ -32349,20 +32321,7 @@
         "score_sum": 0
       }
     },
-    "top_topics": [
-      {
-        "term": "mario",
-        "count": 2
-      },
-      {
-        "term": "mimessi",
-        "count": 2
-      },
-      {
-        "term": "elintra",
-        "count": 2
-      }
-    ],
+    "top_topics": [],
     "quotes": [
       {
         "quote": "A mi Tartagal querido",
@@ -32815,13 +32774,17 @@
     "id": "eje-federico-mangione",
     "name": "Federico Alejandro Javier Mangione",
     "role": "Ministro de Salud Pública",
-    "total_mentions": 64,
+    "total_mentions": 65,
     "sentiment_breakdown": {
       "positivo": 10,
       "negativo": 14,
-      "neutral": 40
+      "neutral": 41
     },
     "sentiment_by_day": {
+      "2026-12-10": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-03": {
         "total": 1,
         "score_sum": 0
@@ -33015,25 +32978,14 @@
         "score_sum": 0
       }
     },
-    "top_topics": [
-      {
-        "term": "voces",
-        "count": 2
-      },
-      {
-        "term": "críticas",
-        "count": 2
-      },
-      {
-        "term": "federico",
-        "count": 2
-      },
-      {
-        "term": "mangione",
-        "count": 2
-      }
-    ],
+    "top_topics": [],
     "quotes": [
+      {
+        "quote": "Hospital Digital",
+        "source": "FM Alba",
+        "link": "https://fmalba.com.ar/tartagal-ya-tiene-el-hospital-digital-y-se-amplia-el-acceso-a-especialistas/",
+        "date": "Thu, 10 Dec 2026 22:15:38 +0000"
+      },
       {
         "quote": "Tenemos el mismo personal y el mismo número de camas, pero una mayor cantidad de pacientes",
         "source": "Voces Críticas",
@@ -33117,12 +33069,6 @@
         "source": "Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTk92MWxKaGNnbnlNSkZDUk9nX05QWGV0SURNaVlYSWxhZnZnYnpTck9mWjNLbnZ5ZHZpd2xON01hRkhJa1N6V2FRSWpQWFNfdXFZSll6NnMwZVJtTEx1V0lTZ3lOZk0xaHM5bHJwUHVSQ1RFcE9VSnR5T29VNG9zMnUwYnFXeWR6VDFOUnJqSml2UVVhZ0FrVHlOYTdybHFfNzZ0cUtzTXlGa2hIaDJmUlVyZVdYX2JG?oc=5",
         "date": "Sat, 12 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "No utilicen a la salud políticamente",
-        "source": "Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMmxNbndRbWNmYlpjZFJGRExGU2pfQjNLTk5KWEE4NjJReExhM2ZPMnEzaWlOTFB4Um94dng0eUlyU2tpdzJSV0pFOGRoZmZGUElIWU0wbGxFb1JscFQ4Q0pHRjBPTlYyN0l4YVkwajZVZDBfd3Y1bmx2QVB4WnNtamdsYTFqcXM3RnlIT2ozN3h1SVQzMTh3ZE5zejhyN0k1Mm5qejY4LWQtMmw3ZVZZR3hpTUNrWl96YWFKUlJpMnZGSGhWemdlMV9HZldDaEMtMlZv?oc=5",
-        "date": "Mon, 28 Sep 2026 20:34:54 GMT"
       }
     ],
     "legal_mentions": [
@@ -33134,6 +33080,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Tartagal ya tiene el “Hospital Digital” y se amplía el acceso a especialistas",
+        "link": "https://fmalba.com.ar/tartagal-ya-tiene-el-hospital-digital-y-se-amplia-el-acceso-a-especialistas/",
+        "source": "FM Alba",
+        "date": "Thu, 10 Dec 2026 22:15:38 +0000",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "|VOCES CRÍTICAS TV| Federico Mangione: \"Tenemos el mismo personal y el mismo número de camas, pero una mayor cantidad de pacientes\"",
         "link": "https://www.vocescriticas.com/noticias/2026/12/03/229067-voces-crticas-tv-federico-mangione-tenemos-el-mismo-personal-y-el-mismo-numero-de-camas-pero-una-mayor-cantidad-de-pacientes",
@@ -33336,13 +33289,6 @@
         "source": "Informate Salta",
         "date": "Fri, 23 Oct 2026 00:00:00 GMT",
         "sentiment_label": "negativo"
-      },
-      {
-        "title": "Federico Mangione aseguró no estar “de acuerdo” con la eliminación de la Ley del aborto - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSy1fTFRyU0EtQVhNS2VwdjhhR3lteXQzZVBaQXRsNVhVREN1S2NYUVNEVFJ3VE95eWZydVFReGZtb0NVY0FodDZjMzk0VE12RWlIdmVfVE5tWXpiY216NWZfWjVkMGdCNG5wUUhwVTQ3MzZGSFlhbmlKRkFlR3VSNGNISllkWmxhWFd2OFN0WFVnQkpWMENNNjBWbDJwek85RFFCaFVtbktEblJKeGRUNEc3S3NIdGlmaXpfWXBn?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Mon, 25 Sep 2023 07:00:00 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -34361,10 +34307,6 @@
     "top_topics": [
       {
         "term": "policía",
-        "count": 2
-      },
-      {
-        "term": "lanzó",
         "count": 2
       }
     ],
