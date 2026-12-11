@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T00:58:45+00:00",
+ "actualizado": "2026-12-11T03:33:21+00:00",
  "nota": "Indicadores provinciales del INDEC. 'ultimo' es el último período publicado; no es de hoy.",
  "indicadores": [
   {
@@ -229,8 +229,6 @@
  ],
  "no_actualizados": [
   "pobreza_personas",
-  "pobreza_hogares",
-  "desempleo",
-  "empleo"
+  "desempleo"
  ]
 }
