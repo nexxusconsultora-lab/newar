@@ -1,8 +1,5 @@
 {
  "avisos": {
-  "2026-11-10-noche": {
-   "telegram": "2026-11-11T00:15:10+00:00"
-  },
   "2026-11-10-tarde": {
    "telegram": "2026-11-10T18:50:47+00:00"
   },
@@ -239,11 +236,55 @@
   },
   "2026-12-10": {
    "telegram": "2026-12-11T04:46:50+00:00"
+  },
+  "2026-12-11": {
+   "telegram": "2026-12-12T04:31:15+00:00"
   }
  },
  "enviados": {
-  "2026-12-09": [],
   "2026-12-10": [],
-  "2026-12-11": []
+  "2026-12-11": [],
+  "2026-12-12": [
+   [
+    "2026",
+    "clima",
+    "diciembre",
+    "pronostico",
+    "salta",
+    "tiempo"
+   ],
+   [
+    "caba",
+    "consultoras",
+    "dato",
+    "inflacion",
+    "noviembre",
+    "proyectaron"
+   ],
+   [
+    "2026",
+    "clima",
+    "diciembre",
+    "juan",
+    "pronostico",
+    "tiempo"
+   ],
+   [
+    "2026",
+    "clima",
+    "diciembre",
+    "plata",
+    "pronostico",
+    "tiempo"
+   ],
+   [
+    "2026",
+    "clima",
+    "diciembre",
+    "pronostico",
+    "rosario",
+    "tiempo"
+   ]
+  ]
  }
 }
