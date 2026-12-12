@@ -2,15 +2,15 @@
  "dias": [
   {
    "fecha": "2026-12-12",
-   "recolectadas": 46,
-   "politicas": 4,
-   "seguridad": 3,
-   "descartadas": 40,
-   "historias": 4,
-   "historias_seguridad": 3,
-   "medios": 11,
-   "temas_todos": 12,
-   "cobertura_baja": true
+   "recolectadas": 496,
+   "politicas": 72,
+   "seguridad": 39,
+   "descartadas": 387,
+   "historias": 57,
+   "historias_seguridad": 37,
+   "medios": 38,
+   "temas_todos": 19,
+   "cobertura_baja": false
   },
   {
    "fecha": "2026-12-11",

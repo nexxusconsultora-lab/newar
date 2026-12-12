@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-12T04:20:56.718537+00:00",
+  "generated_at": "2026-12-12T19:59:58.158973+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 806,
+      "total_mentions": 810,
       "sentiment_breakdown": {
         "positivo": 57,
-        "negativo": 72,
-        "neutral": 677
+        "negativo": 73,
+        "neutral": 680
       },
       "sentiment_by_day": {
+        "2026-12-12": {
+          "total": 4,
+          "score_sum": 0
+        },
+        "2026-12-11": {
+          "total": 5,
+          "score_sum": -2
+        },
         "2026-12-10": {
           "total": 15,
           "score_sum": 4
         },
-        "2026-12-11": {
-          "total": 4,
-          "score_sum": 0
-        },
         "2026-12-09": {
           "total": 13,
           "score_sum": -4
-        },
-        "2026-12-12": {
-          "total": 1,
-          "score_sum": 0
         },
         "2026-12-08": {
           "total": 3,
@@ -440,11 +440,11 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 132
+          "count": 135
         },
         {
           "term": "presupuesto",
-          "count": 101
+          "count": 99
         },
         {
           "term": "informate",
@@ -452,7 +452,7 @@
         },
         {
           "term": "intransigente",
-          "count": 56
+          "count": 55
         },
         {
           "term": "diputados",
@@ -460,11 +460,11 @@
         },
         {
           "term": "pasa",
-          "count": 22
+          "count": 19
         },
         {
           "term": "milei",
-          "count": 18
+          "count": 16
         },
         {
           "term": "senado",
@@ -578,6 +578,34 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Los ejes de la gestión para frenar al crimen organizado en Santa Fe - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdXNFTXJPLVBtX1BRNkNTRHZhbzk2aG1SVnRoamhqVE0zSTdSWkpSLW1aTHZYMFhTVUtVcmVQME83R3d6T3JGcG84eXdhbnFRY2hIdmtpaW91Z0xyTkFxTHdQdmVtS0R1X3NqV3U1LVE1R1RRUFh0RDNFNmlIczZvZENlN2VwZkFwUGxRNERna2YxcDdFMjlMQnFrbGpNVXJTMUQtLWpodE44bFp1dk9nRHpsNEZCZnZHUkRLRNIBwgFBVV95cUxQX0ZFWUIyOHhCYzNSRnJVdllZdkhFeWFRc2o3bXdBbXpXSkFMcGp1Y0oxa014YVE3ZGNYUlVrMl9jTlFFa1RZRXNWdU9TdUFOdnRvUXNoejJfZ0Z6N09wOU8xeklFdDZDZndXT0tBX1lrX0E0c25wRVV6UUZFN1Q1QWRKVFVjNlBpTk5QRmViZk1nNnQzUlNTc21BdU93MWxTeHpwWV8xdGhtZTlpWThBT1FwZTRleDJLMERfVFNDSXlCZw?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 12 Dec 2026 04:56:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Polémica en Animaná: María Rodríguez continuaría como intendenta, mientras lo define la Corte de Justicia - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdHJCNWV0UEFDcGNYX3FnVkx2NHZ6eGxZTTlwcGsyaEswdFFzNG1FNWhoTUppZGxmdVI3YTR4QVppVGp2dkdvbE1fanpqb1hsV01hMFhKSzY2aFRySk5xcGpJMGp1N1RDRVNOejQzTHJRRFRUVmR4MW5FTGgzS1lZNEFHbzR1R1B0Mi0tdWQzejg2Yjl2c2dlMkk1bGZyNXJtbXc4U2wxOEtkOGNWV05tcjBIaXE5REJaUk1QRDhtYlJUMzdwZXdGX0RFNUhRbGpEajZ5bEROajlld2NvcG16NGFfbWhqLTdYaEY5QWFQS0_SAfYBQVVfeXFMTld2Vk9ydVU2WUNFRDFUQTY3NjZZdzQwV25sQXZTdVhvaVpuckFpSHl0bnVfY2pmUFVlVEV3T0lfTXlLeDFuelo4azJzSjI2SUhsX1ExeDQwblBzUE5qbzhtLTM1SnQtMlFQMWo1SmZPYk5VemxXNDRPUWxTYnJJYm96bmw2UnpvbENaQnNxc0xjUjRMal93NlpXaGtnOGVVMFRGUTZmd2duczB2cWkxX2JMelFXUWhXb2dkanhVeXllLXdqdGFrR1ZjLVI5X1U5dmdnZHZIQUx1dzRHTDluUzJaMGNneFF1cXdIbTNWeUNMcEhVa3RR?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 11 Dec 2026 21:36:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Luciérnagas: las pequeñas luces que amenazan con apagarse para siempre - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa2VQTFB1ZzdPVHpKLWxmLXVzUklpT3pPSkNVNkxsNFpQVWtzN0tFUTc0RVU0YlFlOXZHMV9yQ1pWcU5Sa1NJMnBUbUptM2xkV1JuWjVBZlpBVkp1OXVkQUFWNUNyVTRzZURubEdYcktpcVNDUDltN29sU1R3SGZ5WWpkZkI5MWdtNWtTa3Vod1V6cDV4MEZ5OEVKdFRHNk9EQW9ON3lZVlNGVFc3VVRrbXNaX2RkRUxnUVkzWWg3aXhuX3hRcU9yeDV30gHPAUFVX3lxTE5QcmlDTFZDYmVjUGZlUkdEZFV4ek1lQmQtdGhPbktzeDEwZ0pOdU51cFZfeUFOU2VDSmdxYWZISm83aFVpT3JZeUtIaGFocG1jM0FFeHBrTHd0OWJzeWYwTEt0aG1uZ1lmUUpNbTl5V0xTWEZFTUJGa1JULTJCaG1hYmd4R2xKeURQWjRCTmNFLVpuYzd5dnh1MHhiZzhUaHc3aHN5LTdKU2w1emNYaXZGX0dzVWp3NHZnYmU0ak9yZk91YWxBaXJBZzR6Z1RvOA?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 12 Dec 2026 11:20:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "INFORME. Con más fondos, Salta invierte hoy tres veces menos en obras públicas que hace dos décadas - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3ZvVVNfMjVKZGJDdkw3S0hTbEZLQzRTQXFxVUJybXlYVkxNMk1HTWc1V2VMU3M0OHJCVHZQS2NjN1BYNmQ5N3FnalpCcnVUQm5oVWhaUURFZV85RmJDbGRzdDlVcG5mbG81NjNERnJRQ3A1V05EVUk5OUNCT2FFZFdObkh4QmwySXJOY1hKVWczMGpmak00dThjZnhSS2NXa2h3aTV2Wkd4UkZhNk0yZGFYaHBMZ1RX0gG-AUFVX3lxTFB0anE4N192M2tvRmw3bGdmcTZvb1F6VmoxWTBpM2lzeURrdi1BS0pyOUZ2Um9PeFBzWHBWNGw3cVJqRWU3UjlEWEY1THptMFJhVW9odDllNl9adnZoMGhPNm5hMEg2WEkyM2RvaXZucVI2V2Z5TkVsUmpMdUFHUjJvVGpBT1JfWUpHY09GaXo0ZzdpNjg3ZzlRaHJ0NVR5bHNGb1FWY3R3cGtmOHAtVHNtU3NQUjdVbHhtd3hrdFE?oc=5",
+          "source": "El Tribuno",
+          "date": "Sat, 12 Dec 2026 04:56:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Un país que también emigró - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT01sYUR3ZnU1anVIQjlkdDN0bDlDbDdvcE85eHdiOXJUNEQ4SkozVmxrN0dYc01SeFBLN2xlMVZyTW50dmcwNENEN0ZzbVdJNlRTbWFsbXVlV3Q2alBsQllwYWFwUXpkdHhlZVBybzEyRk5tczMxWkVpTWt0VGk0N0J5S3VSd9IBiwFBVV95cUxPRDA1TDFKSzF0OG8xZ3pmTk42dVJlMDZHQXh6aERJY0pxYkhVaEJiTlI0dVh1eU1JUEozd2R0akdBdHRjcGxfMUh2YXU2VDFYZU1XbDRua0hhMUhoWXY2MWY1UzZTLW04cFNsS0pCY0NlTXU5M2xrYjRoUXVaWlpKc255UkNuRm5MZnhn?oc=5",
@@ -758,34 +786,6 @@
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS1FnSWU4YzZ1VHZlbTZYeXZYb0pkVUpvdzhILWl5c2ljSklya0ZubDhqa21ZajVHeGM4ZXhTVGNvOERHZUdLT2x3MjJYQkN3VnU3Y1Y0NEZFUnk4aksweFRKYVA2dDNRbGRHaFE1aHpiV2FENk9OZ25iR0N0cWhwZElVSG9VcU5KQ3ZhN015N0R4bDNtX19tcjJKMURHekc0RklybjA2VkgtTlVETHNKTThxTUtScjlhaGpJOGVSMk9aY2dTZDgwZEh1T2RmUzIzM1ctcnlET055bWhMVnp3Vm5VbDcxcnZhWUM3MUxEMNIB_gFBVV95cUxPT1FrT01JRUZrNXJfSlJPNWY2Y1NOcHktSmtxNGc3cXNiZVIteVdyWUs4U0h5N044aWJNNmFWelNqVVdwQkNIUHpWMURYWk82eGhPSUhsT3BTRlc1SnEzUkdnd1M2YUVhdkc4MU5BOFR1M0wyN2Rpek5LUWd0bC12eEhXd2Q4NXYxZi1pQUY5aGJqT05EQkw5QzlHWXl2RVJmV3pidy1UM1RrLWJma2lJemF6Z1cxWDZTclBzcTN6SmZWbXlEYmpfNDB3VEM5NEpFY3BzY2EtTHdsVFBEX2NfNm81aUdHclZyVnpBZUMyRC1JdzdoaGNkMW9NMkZmdw?oc=5",
           "source": "Informate Salta",
           "date": "Wed, 09 Dec 2026 21:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Tras las gestiones, Sáenz confirmó que no habrá bajas de pensiones por discapacidad sin agotar las instancias administrativas - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOY1JCX1lCVTVFUG1CMWpISmM4WHRiY3VzaEJ5QmJMbGdqX080VjRKaVFxN1Y4dk90Vl8tZWdVQURIRGJYcmEyMHFIck5CWjFjYlMwN19sbUFzcEtJUEw0dHd1Y3k1emswejJsRnNCU1dfOGU5b29VaERrTzc2LTNlRFlDVldrMjIwUi1yRlkyWE9HZ3BxNkJKVVFsSEtRcjNOa3dsaGxxX3ZBR0dJM1FfOFlCY2dhMmFhYXZ0Wm12bEZoSGlRWFRkUVEweTM1cUROV0t4N1FuV3d6cG5BcGxqbVVPQS0tWm56cUJtenRSWHNXTjVnOE5kV2QtZ2hDR3JVWWZyV0NibjhnSFlOU0Eyenowa05pLVdGb0HSAagCQVVfeXFMT1NWRmEwYlhScGkyWVZIVFZHNUw5OU9sYTlSb0dsQjFXRTJlb3FPVVo1NHhoUW9YRjdKTk95UjV0VER1S1U0US1YcDZJVjI4V2c2MEFRUXlFcUdZczRrRm14b0FxSzdMaGJjaXBHclNVMkRmOHVGYXh2RVZIYVlhQ3FCZGJXUXhrY1lMT3EtWnpFaldoelVFdWFzclZYTDVWUUl3RVdzVnZ0OGFGbm1fSnE3cGFZSUJOWXdUOTdiT2NSTk9iOTFnMUVkV0JTMEt1UEluMGRIejJoazJRdGplY2FsZ1djYnRnMmJ2eHlIMG5iTlFrUEoxZGxKWll2Q1lCRS1UQ0dLZ1lVcDloNW1kejhrSUFHSUY0Q0o2X1NQUGpEYUFqeDc0UkU?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 09 Dec 2026 23:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto en Salta Capital: “De cada $10, tres son destinados a obra pública\" - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS1RtWFZNNWl3QzNQVU82Z2IyTjN2dndoc1lDXy1WeTU0SlY3aTI5X3EwTjlXcU1MWlFwdzA0TzZrczdLQnJETlk2NGhsbWFsOWRycHoxTWNEQldid3RxMThXUkwzOXJLWGtRSUtmZnNVZkZ3TzNyTWMzQzQ0Qlc3U1pTS3RhMk94eW1PV3dGQ2Vab0xkTFpWTUZmRFpHaWQwQjVWMnptNVdOWUtGdEhaenFUOWRnMnJJNXdJX0tYSjVYT3UtdDFVY29hWjI3T3pVVDU2dnVoSUlnVjBPcGNVSmVvekjSAfMBQVVfeXFMTWZOZGZCR3MzWnQzel8yOUFIdUxJMUtFaTVYaXc0dGJjQjhkRU5oNlQ5eVc3VlZxZWtpR0ZmOUpLZzV6bFRtS05TT2dGdGZ5d01Cd2QxRVFIQUEwNmV3Vk5iZmtZUG1TSEJJOXJ1WTJwb21HU0Mtcm5XVjByc1JkNFQyVXpFaC0xdHpqMXREVnZRdVg5OFAzalRQT2p6djVkek90b3NDTjduWU94X2tzVjJPRktOaE5qQ2trV3JORlBKbnhXcmRjTmI5ZnBkcGtTeW9KV1dOQldPMTZ4VXVWV0JtT21QVy13clpvVWRTdzVYQjJV?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 09 Dec 2026 16:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: El municipio proyecta $605.000 por vecino en obras y servicios en Salta - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZTlSc25aVGlDSDhOcnFkcVFFLWxrT194X1B2T3VQUG1wcUYyYUZ3cWhoUnBCQjl6cUlrLVNoV01ORTAtOWp4S3ZsUzloaC1vUGZkUVpEdDlSMl9WVGN3MkZBTmNFaE5hcG1yWkNMOElaUmRaWmd2NjdZd1NJTlh2Yzh3MEpua1pYRTU1cGcybDBWZ0M5bzAxUmcwMG5zcmpxQmExWkIyTjdHX2FBZXpCMFRMNW1VODUzNWQ3dDFoWjl1UFZLX0ExUmFlWDQwbDA5aG9YVDZMbjZzQmRlcUZ1MXpNdEFfY0czNlHSAfgBQVVfeXFMT1BNeDFoMDF3QUE1eVlBLURTUlJnZEk4SzAwaXZyaFlwWWtKSEZFV1hIeHIwX0dDTThucFhaUC1wT2RKMkNMMWJsZkZHSnNUclJ2cGdZREZDYmNnLW1ZZmktMnRnbE9HWjFqOWVFUWxJTVRQbDdXMkxTdmZZTzJxekR6WTMtbjZxbzdJeUdPVldUOE5JelB1cFg0V1k1WHM0WjlaYTVCeTJKQ2dQZFdmNERmaDJ3eXBRVDJwT0xHRVRGMGJyX2V0VW5zU1luM1lFVzYwOFd6UEZKSHRWeU9NVGg0TjlUQ2w5b0NfWUhUMTZIaER3RnhYTFg?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 09 Dec 2026 15:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: senadores peronistas se reunieron con gremios universitarios para discutir el financiamiento - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFRlYnNHUnpkZHUwMjBvZFJrTU90cXR3bFQzRkM0bUdEVDR5anBZSW8ydHRzd0dqaGtyTHB5aEZ3X2VMN3BrRmFqYjlPUEI3NlpfaDF0bWZnMVpJRkltZm1RUkpqeXotc0pZZjZ6a1pDbW1HZHBJREQ4amxaMXQxOWdCd1lkUTY4clhpMEttM0VmQjhSeDM4RFA0TnZ1Rkw5UTVVMGFENE9Za3E1cXA4WjRFTFBDUjNSYl9yRFRHSzRGNGxmWkJQdFpkcUs3TEk?oc=5",
-          "source": "El Intransigente",
-          "date": "Thu, 10 Dec 2026 00:31:03 GMT",
           "sentiment_label": "neutral"
         }
       ]
