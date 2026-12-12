@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-11T04:33:57+00:00",
+  "generated_at": "2026-12-12T04:23:59+00:00",
   "items": [
+    {
+      "id": "bba33a9661f4",
+      "camara": "diputados-salta",
+      "camara_nombre": "Cámara de Diputados de Salta",
+      "ambito": "Salta",
+      "titulo": "30º Sesión Ordinaria: Acta de Labor Parlamentaria",
+      "url": "https://www.diputadosalta.gob.ar/web/noticia?id=769",
+      "first_seen": "2026-12-12T04:23:53+00:00",
+      "avisado": true,
+      "texto_leido": true,
+      "temas": [
+        "salta",
+        "presupuesto"
+      ],
+      "personas": [],
+      "paginas": 1,
+      "extracto": "Cámara de Diputados de la Provincia de Salta 30º Sesión Ordinaria: Acta de Labor Parlamentaria 11/12/2026 La Cámara de Diputados definió el Acta de Labor Parlamentaria correspondiente a la trigésima Sesión Ordinaria del Cuerpo, que establece los proyectos incluidos en el temario previsto para la sesión. La sesión convocada para el próximo martes 15 a las 10 hs. se realizará en el Recinto de Sesiones de la Legislatura Provincial y abordará los distintos proyectos contemplados en el temario. Como cada sesión del Cuerpo, la transmisión en vivo podrá seguirse a través de las redes sociales institucionales de la Cámara de Diputados y de su canal oficial en la plataforma de YouTube. Acta de Labor Parlamentaria 1. Exptes. Nº 91-52.617/25 y Nº 91-54.318/26. Cuentas Generales – Ejercicio 2024 y Ejercicio 2025. Con dictamen de la Comisión Bicameral Examinadora de las Cuentas de Inversión. 2. Expte. Nº 91-55.190/26. Mensaje y Proyecto de Ley del PEP: PRESUPUESTO GENERAL DE LA PROVINCIA – EJERCICIO 2027. Comisiones de Hacienda y Presupuesto; de Obras Públicas; de Salud; de Educación; de Asuntos Municipales y Transporte; de Justicia; y de Legislación General.",
+      "agenda": [
+        "Exptes. Nº 91-52.617/25 y Nº 91-54.318/26. Cuentas Generales – Ejercicio 2024 y Ejercicio 2025.",
+        "Expte. Nº 91-55.190/26. Mensaje y Proyecto de Ley del PEP: PRESUPUESTO GENERAL DE LA PROVINCIA – EJERCICIO 2027."
+      ],
+      "destacados": [
+        {
+          "t": "Expte. Nº 91-55.190/26. Mensaje y Proyecto de Ley del PEP: PRESUPUESTO GENERAL DE LA PROVINCIA – EJERCICIO 2027.",
+          "tipo": "Ley",
+          "temas": [
+            "presupuesto"
+          ]
+        },
+        {
+          "t": "Exptes. Nº 91-52.617/25 y Nº 91-54.318/26. Cuentas Generales – Ejercicio 2024 y Ejercicio 2025.",
+          "tipo": "Otro",
+          "temas": []
+        }
+      ],
+      "agenda_v": 1,
+      "avisado_at": "2026-12-12T04:23:59+00:00"
+    },
     {
       "id": "4909b1a635b6",
       "camara": "senado-salta",
