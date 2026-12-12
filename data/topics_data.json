@@ -1,31 +1,35 @@
 {
-  "generated_at": "2026-12-11T11:15:08.700428+00:00",
+  "generated_at": "2026-12-12T04:20:56.718537+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 801,
+      "total_mentions": 806,
       "sentiment_breakdown": {
         "positivo": 57,
         "negativo": 72,
-        "neutral": 672
+        "neutral": 677
       },
       "sentiment_by_day": {
         "2026-12-10": {
-          "total": 14,
+          "total": 15,
           "score_sum": 4
         },
+        "2026-12-11": {
+          "total": 4,
+          "score_sum": 0
+        },
         "2026-12-09": {
-          "total": 12,
+          "total": 13,
           "score_sum": -4
+        },
+        "2026-12-12": {
+          "total": 1,
+          "score_sum": 0
         },
         "2026-12-08": {
           "total": 3,
-          "score_sum": 0
-        },
-        "2026-12-11": {
-          "total": 2,
           "score_sum": 0
         },
         "2026-12-06": {
@@ -436,31 +440,31 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 129
+          "count": 132
         },
         {
           "term": "presupuesto",
           "count": 101
         },
         {
-          "term": "intransigente",
+          "term": "informate",
           "count": 57
         },
         {
-          "term": "informate",
+          "term": "intransigente",
           "count": 56
         },
         {
-          "term": "pasa",
+          "term": "diputados",
           "count": 23
         },
         {
-          "term": "diputados",
+          "term": "pasa",
           "count": 22
         },
         {
           "term": "milei",
-          "count": 19
+          "count": 18
         },
         {
           "term": "senado",
@@ -482,6 +486,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "Es necesario",
+          "source": "El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWl1bG5iTk1fSzNTSzc4U2Z3S2cwNDNOMDVhU1lObGI4dFo0dkdfeGl3cTBXc01nU3NJZGNqa1hYTUhGUmNsaEJfNEZ4T1ZyNlMwMkdiN213Um9ObmVjeFBZbkRGbkdReDdGWnJFdkF2eEJKYlp1ejJ4ZjJTdTlLMHdWSWVXRGNwdkdXNklpdjhLUnZDOGxVVFotU1VPSmhraFZGMTNZaG5keDdDVmxOVVVnWDFDR29Z?oc=5",
+          "date": "Sat, 12 Dec 2026 02:03:50 GMT"
+        },
         {
           "quote": "demandas no resueltas",
           "source": "El Intransigente",
@@ -565,15 +575,44 @@
           "source": "Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQdIB8gFBVV95cUxPNDc3TXZlaFl2TVQyZ0lVTUJZZktCcFd3UlE0anN5bjljNWEwV1BJTWZLLXJGMk1TeE8zTUprYzRwcGZWSTc2Ty1iUWtibXFwdVVBNFZfMDFGeEplMEVuampTV3dwekdkcnJsbnFIamtXdnd5MGpTX1BkbDZ0VGNJTF91Y2lSQkhOOXptTk1yU08zM2hsajRxVzZiZDAwNFB2aHUxa0tlZldyMC1NVVpJd2VwQ0lBaVl3cWp0ektkZEVzUVdodGxyQ2lMY1JuUXNQZ0NodlVmcl80N2U4WUhveTRROF9ZbUxPYmtMbUJSREtvQQ?oc=5",
           "date": "Thu, 03 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "quote": "El Gobierno nacional es la primera minoría",
-          "source": "Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRC1sWVA1Ti0wYjQzREFJMmIzb1ZSOFZ5aDF6alc3Tkc3T2hnWVU4ZTBhTU1KVGlBaXMxTzBxTVJRT1A0NW5tbXhIdGwwTkRpYkxnN3lRRXBhT2tWc0tGUHFhV194ZkhtS1dRbjgwY1ZoVTNKTjJXaFo2TGF1eC1scERqbnQ3UVRXbkJoV0p5Z3hIejZ6a3d0Ym1LaUhVUm8tZXhRNUtwem1FR0VSVTNEaDY5YjJndDJ5Y3VTQ3BRcUg4M0R1TjRXY3VXSWtjOHBUa3JPRlRTVjNhT0dlVU4yaXZaSnM3a2poNjgtMtIB-wFBVV95cUxPbi1PeTJyZHNmdXh5MVcxY1JWM3dMaFc1TzY3NUN6c0gwSnV3QzJsX2dGckx2OHdHNUZxdDZEVnMwN1VyeUlrRmZJMDByNzUyRXR0U2NuLXZYSXhXblBUYk5HaWpTUWpuM1BJXzBvM2RlOGViRUt5UEh0bi1sQmpuSjFmYUQ1U3N2UHd4cTBIUTViQ2RZNnlYN1RweVRacXA4Q1dOR3VXSkRiSFlvcTIyMFJBLTRMcXFjbjlMR2N5QV9Cb0pib3BpQUx5c1VyQmM2Uk5ndG1LZmJKQ1Q2TkZaNVpBZDZPcU55VlZ5YWNtVENXUVpWR1lBZDRnQQ?oc=5",
-          "date": "Wed, 02 Dec 2026 23:00:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "Un país que también emigró - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT01sYUR3ZnU1anVIQjlkdDN0bDlDbDdvcE85eHdiOXJUNEQ4SkozVmxrN0dYc01SeFBLN2xlMVZyTW50dmcwNENEN0ZzbVdJNlRTbWFsbXVlV3Q2alBsQllwYWFwUXpkdHhlZVBybzEyRk5tczMxWkVpTWt0VGk0N0J5S3VSd9IBiwFBVV95cUxPRDA1TDFKSzF0OG8xZ3pmTk42dVJlMDZHQXh6aERJY0pxYkhVaEJiTlI0dVh1eU1JUEozd2R0akdBdHRjcGxfMUh2YXU2VDFYZU1XbDRua0hhMUhoWXY2MWY1UzZTLW04cFNsS0pCY0NlTXU5M2xrYjRoUXVaWlpKc255UkNuRm5MZnhn?oc=5",
+          "source": "El Tribuno",
+          "date": "Thu, 10 Dec 2026 04:32:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "La UNSa desarrolló un modelo matemático que permite estimar el tiempo de muerte con un 95% de precisión - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQT2IxeW5fdlE0cVZHeXpsNm9JUlo1QzFaN0p3a0Y4b3RCREl2d3hrWEZ3a2RLNWI2MVB2eXhJclZySHVmeGR0c08ydE9neUM5ZlVFMGJXaTF6ZlRoaWJEeG1sQTNpUE5JOUlVVGNKSUtBT0lWdGViRTZRTHRCQk9tZUx1ZDB4NkxicmR5MUJOQVdmdjdLUjJScXM4SVRlUHJCbWI2RXZOd3JJZVZsVEs0OFEwdkFQS1NONGhjSGwza1VVUlp1V0RSczFEX1dmekt5NDYzb0FHTkp5RVMzY1pZMHM4TzN1X1pq?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 11 Dec 2026 23:49:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Grupo Amanus convoca profesionales para los equipos de la nueva Clínica Polivalente en la Patagonia - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUEdfU0dQZ1FYMVp6OHUxa1NDc2Q5ZmNhQ3R2anpmamR2QXlEWWxCMEtlb3lheUhXOHZZYldKbzlHU0lyNEhnbHZxcFN4Rnl0ZGlnMDhNZDVISF96bkdaelI3LUdlYld3MXd4Z3EtUnFCNkpCUkkyeWRCN0xMYWdUT0o0aGdISUYxN0lYbmZQNHZ2a0toVmdsM1FfTVJ6TUhPNmlsX2h5YnFPbXRhRkpUWnYtNTEyaGo5THFYVVJEX3BDM2RZUzBkTTh6X1hWY3gyRGQxQnRtNnp0NVJMMjBQXzA5MVJra0dzN1E?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 09 Dec 2026 15:10:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Emiliano Yacobitti explicó el cambio en el Presupuesto 2027 para las universidades: \"Es necesario\" - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWl1bG5iTk1fSzNTSzc4U2Z3S2cwNDNOMDVhU1lObGI4dFo0dkdfeGl3cTBXc01nU3NJZGNqa1hYTUhGUmNsaEJfNEZ4T1ZyNlMwMkdiN213Um9ObmVjeFBZbkRGbkdReDdGWnJFdkF2eEJKYlp1ejJ4ZjJTdTlLMHdWSWVXRGNwdkdXNklpdjhLUnZDOGxVVFotU1VPSmhraFZGMTNZaG5keDdDVmxOVVVnWDFDR29Z?oc=5",
+          "source": "El Intransigente",
+          "date": "Sat, 12 Dec 2026 02:03:50 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Diputados cambia el horario de sesión para debatir el Presupuesto Provincial 2027 - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnJqNkR0Rnd3dGwxbW9xNTdoTTZpNFhhdTlJWlY3Sy1CdHo5SUZCaDNFdExLUlNNM2RSME50c2NfX0hMU2N0M2pqRHRQU3lsNnlRYzR4NkpNUVJYbGxUVG1XWF9EdmtFV0QyNG04VEx5TmxfaUJJWGZ5T0t0dXJHXy1xZ0VCZm8zXzhXcnpjZWdYV1B5Ny1TZFlPU01YQ2VGR2RKcTBaVkVvSk9ZWF9fbU8tdy02SUgzMjFlMmM2b2oxT05tbzJjR2VBbDdYblQzSmlueVZxNmdiSkcxYktVT2pDYTHSAfMBQVVfeXFMUGNrVnZVRnE3aG9xblBVNXJsSUVDVzlveFk1V3l3Qk9TcW1RYTZMT3hDT3JtSFpjTjUzdFdpNU00eEZLY0tVZ3d2NXAzZHpYOTU3dmlidkxwZ3phUlN5QWhidVVTZ2ZCb0FIQWMzMFpEaUhSWkRBd0RWbVZSdENtemZhZ3hBanZuTi1kbW5OSGVMZnhRNGN0a2tlUW9XYmJINXlTTWNLZ3EzdVp2TjczNjc0YkZ6VDVTU2pCenJfSU9hRHhBcmlRUnFlblp2d2szWVhmU0lubHpGVFB5U1ZSMUswSVplSWZ6MzBMaVNyU09KaEVV?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 11 Dec 2026 23:45:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "La democracia resistió las crisis y hoy necesita poner en valor el diálogo - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNEhFb3pOWHlZYzRsU29uWlRLcmdRdExYWklUcEFOTDNodTNfendUZHlJS3lDZU9PSzVWVWxSb09zcEYzemxZbXFWeHNZdjhRWk84RGdHbHJqZnM2OXh5M0dNOFZnTTd1ZTk5bG1PaVVsMG9EaUxUd2dXUGlvVzN0V0ZqRDF2aGRZR1pzcTdnZFFpcElfODVzVktpMk1rT2pqUmZETDlVaU9zS29SS3pFT1Q2NHpXYTM3akdkdm04Q1BZT21ybWRz?oc=5",
@@ -747,41 +786,6 @@
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFRlYnNHUnpkZHUwMjBvZFJrTU90cXR3bFQzRkM0bUdEVDR5anBZSW8ydHRzd0dqaGtyTHB5aEZ3X2VMN3BrRmFqYjlPUEI3NlpfaDF0bWZnMVpJRkltZm1RUkpqeXotc0pZZjZ6a1pDbW1HZHBJREQ4amxaMXQxOWdCd1lkUTY4clhpMEttM0VmQjhSeDM4RFA0TnZ1Rkw5UTVVMGFENE9Za3E1cXA4WjRFTFBDUjNSYl9yRFRHSzRGNGxmWkJQdFpkcUs3TEk?oc=5",
           "source": "El Intransigente",
           "date": "Thu, 10 Dec 2026 00:31:03 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: destacan la recaudación propia y la eliminación de más de 40 tributos - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOXzBUY1JQRlZyV3dNV2pyVXh4TEdGUEI4R0RORXo1T1BLNFBISXc3X1hERDRQUGNmVUgxS3FDR0VqcVNzUEJKRzVUaFhJeXBiQk1DZUFxR25oY081TVJvUndXcnJZUUZWdUpxa1JreF8tM3VLRUtoNlFHQUhqRk9XcmtIdHF6d3p3MDJHRXNLWEljT2lsMVJnc3VocGJCcVFuOTdncC03M1duUG81Sm5LbFhKX05DRjNQUkxkbUt3YzRWQjlMdnZGTU1JQV9NNWhqdldJUDV5d2I4eFJyZDU2VkpzMVpsdTjSAfYBQVVfeXFMUGVOTm90Tm80U205c195b3Y1bHVHcjhqbXFFREpPZDRDQmQxMXE3Rl9PZDh3TWFFRWdBcmZtZ191SEU3RXZLZEtmRWZmOGQ4bjFXMS12QzY3LVdUT0Njc3BNaWlnN2J3TF9yZXRVQzVhZW9SQ3Mzb09tOFpHZnhfVkhxMmI5SVVLY2dWakpLaUxjUVVnMU1tY000U2NxWTV0Q2RFcmRxdklCVHFwN2ZDMXkzQ3I4bjNXUnVJcnQ1RlQ4LXNQNHBLdGxkMWxvX0N0bWIxTjVGekRGTndNbVJCWk9wendvb3F3ZzlNelBzRGdqQlpmWVd3?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Universidades rechazaron la oferta del Gobierno y sigue abierto el conflicto por el Presupuesto 2027 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ09GMjUxZXNGeFpkN0ttZzFfNE92WmltNzFaS3JrU1M3WUZGUlBoRy00cXdWZ3lzZ0hCcklyZmZEOFJwUDhzdzk0YXhZeDJTa2VnVTBwajNRekFnUS1adTc2a3ZmRG9Ucm51VWpmMkNRallBcmJPckVnSndyLXY4bWdKbWx3WVNJcDNaYXQ0dW1IcGlkQnkyVzdGdzRZXzFsLUJzanU5UWlrelhyazh2VGpzeGJYeGZJSkZ0X2ZlaHIxUWxHaldyeVhOWjFzVk9icW5nNno0RUo5SFhHaGpiUEVVZzR4OGJXbGfSAe8BQVVfeXFMUEJaUGlNWl9XcjlxRTdJZGRhV19oWGVnUFVxZzFJMUlkSVJaNktTTE5pbkxzQzJRSUstelN2ZW5tV2xpSjRuOEhIUzBrT1lVcDNoUlhfbVVUS0Vmc3JaZ1Y2bm9CczJWSmpyRW1XVlpHR09VQWVtMVBnRzJzLVpzN1J4SDh4MGdIZEJWVW1IbFI5VDZQY0g2bS02LVNVX0xzUWh3MVJ2X2pOeVFCRXdCMEprLWVSTTFTV2UtbVktOGdBMlBBVjZfREdMSHZTSk0tZzZrQ3htUE1yc2FGemlOWjJOYURTbjFCd0E1MGdXanc?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 10 Dec 2026 01:08:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Obras para 2027: por vecino, el municipio invertirá en la Capital $190.000 y la Provincia $80.000 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXzNVaWFsbWVFRHRReThsU0RvVGozM2RBVzNMb0s2S1F3c3RhMmdncER4aEJYN3R0N0Noc3RLOTVSbzRfUkpJbXJVRmJjYnFiaE5UcktlQkxNMi1ZQVVJLVF0cjBMXzhNM1FRR3hGeTVLdGJzWmV3d0prSE5XSHR6b3QyNG40R1VqTzZZUmdCaEJCSHcwZlJKaFZCbnFZbXFPN0tDMXBLblZiUXBINGI1S2lScFNuWUI4ZEtfMWZwYUxSbFp4WlVJQlkwb1hyNnNrN1lqd0tkOHY?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 04:36:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: Convicción política o el peso de los números - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2xKOUZHbjl6YlJqY3hhcm5uWEVtaXVubnhSTG9RWmNJU1FEbk45WlV6eldhVW5sbU52RG9TUHU2Z1lsT1ZSajNGZnV5aXJseE1yWFpmd0I2dk1raUVuT0lqVU5pMlV1MG1zdTlJVFAwLWF1VHByVTBjLUZJZURJV1FRS0VGcjhhN2VaamNVblhDenFaYVoydmtCSlRuMUVsZ1liUnBoY1p6V0tPZ2fSAbMBQVVfeXFMT3QxdWJFOURvckREX2lsRkV4dXhmWWxPdjEtMWFwSDVCV2JwelZpNkVPaWRuZjhhRGVyX3k1ejllU2J2M2JWcWF6cUFKcnR5LXF1N1pRQkRNZzM1Sk9WUXRYWWl6Z3VBelpBVXFxQ2xsbWJ5Nnl3dmFvenBJVkUwaHo1a1pySzlpaXppQzNmd01heUxnb0RSdC11MTJRX01HbHZCbkxMaXNUb0FXX3Q3bDR5bDA?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 04:36:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El cobre podría multiplicar por 15 sus cargas exportables - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMHNSVWlFXzcwVHlJZ0ZIX3pVMUduLXY3aUJuYmd0SEpMb3haTVNhaGtYMF9WVTZDMVB1TnVmMklrRm9CckJZN05WNlV1bjN2WERORTRGTndZZ0toZTdlUW5GUzNROFQ5VU0xR0k3bXMzd0d3NTNaSGJVa1pSY0t2NHgxWWx0aEczZDVLNEdDMk9JLVRpbDhlSmJzMWV6R2lLWUZwc2lyRUhfZjBN0gGyAUFVX3lxTE82TkxrbjZqLVFQUk9PN2xhY0JtdzVLYzhRZzFwaVJtZ3U0U2ZOYlpuM0FvbG1Ya3hKNlk2TWdhdFBFekFKbnpCcFR6eFB5RFhHVFRiYlVMVWg5NUR3SXgxY19Kb2F1UGFPQnBLdFo3UzN2SmYtSFBCV21NajQyaEsyQzd6Z2dldG9XaUdCa0NsZ3E2UURtUzBVTU9wLWtRMjl3ckN3aGpHWjNtWnYxQllZQ1E?oc=5",
-          "source": "El Tribuno",
-          "date": "Sun, 06 Dec 2026 05:09:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
