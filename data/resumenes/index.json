@@ -1,6 +1,78 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-13",
+   "recolectadas": 299,
+   "politicas": 56,
+   "seguridad": 15,
+   "descartadas": 228,
+   "historias": 52,
+   "historias_seguridad": 14,
+   "medios": 32,
+   "temas_todos": 19,
+   "cobertura_baja": false
+  },
+  {
+   "fecha": "2026-12-12",
+   "recolectadas": 792,
+   "politicas": 114,
+   "seguridad": 57,
+   "descartadas": 621,
+   "historias": 96,
+   "historias_seguridad": 55,
+   "medios": 41,
+   "temas_todos": 19,
+   "cobertura_baja": false
+  },
+  {
+   "fecha": "2026-12-11",
+   "recolectadas": 917,
+   "politicas": 194,
+   "seguridad": 84,
+   "descartadas": 656,
+   "historias": 157,
+   "historias_seguridad": 55,
+   "medios": 43,
+   "temas_todos": 19,
+   "cobertura_baja": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "recolectadas": 797,
+   "politicas": 207,
+   "seguridad": 52,
+   "descartadas": 542,
+   "historias": 161,
+   "historias_seguridad": 47,
+   "medios": 44,
+   "temas_todos": 19,
+   "cobertura_baja": false
+  },
+  {
+   "fecha": "2026-12-09",
+   "recolectadas": 1015,
+   "politicas": 234,
+   "seguridad": 64,
+   "descartadas": 728,
+   "historias": 168,
+   "historias_seguridad": 54,
+   "medios": 45,
+   "temas_todos": 19,
+   "cobertura_baja": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "recolectadas": 1005,
+   "politicas": 177,
+   "seguridad": 53,
+   "descartadas": 775,
+   "historias": 130,
+   "historias_seguridad": 51,
+   "medios": 44,
+   "temas_todos": 19,
+   "cobertura_baja": false
+  },
+  {
    "fecha": "2026-12-07",
    "recolectadas": 454,
    "politicas": 73,
