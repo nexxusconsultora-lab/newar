@@ -4,10 +4,15 @@ NEWAR · Macro del mundo: baja de la API pública del FMI (DataMapper, World Eco
 Argentina y de decenas de países, con datos observados y proyecciones, y los guarda en data/macro_mundo.json.
 No toca nada más. Si la API no responde, el archivo anterior se conserva y se anota el error.
 """
-import os, json, time, urllib.request
+import os, sys, json, time, urllib.request
 from datetime import datetime, timezone
 
-DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import integracion_fuentes as intf  # noqa: E402
+
+DATA = os.path.join(HERE, "..", "data")
 OUT = os.path.join(DATA, "macro_mundo.json")
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 WB = "https://api.worldbank.org/v2/country/{p}/indicator/{i}?format=json&per_page=20000&date=2012:2030"
@@ -67,13 +72,14 @@ def limpiar(serie, u):
 
 
 def get_json(url, t=30):
-    if not url.startswith("https://"):
+    if not intf.validar_url_segura(url) or not url.startswith("https://"):
         raise ValueError("URL no permitida")
-    rq = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9", "Referer": "https://www.imf.org/external/datamapper/"})
-    with urllib.request.urlopen(rq, timeout=t) as r:
-        datos = r.read(MAX_BYTES + 1)
-    if len(datos) > MAX_BYTES:
-        raise ValueError("respuesta demasiado grande")
+    _, _, datos = intf.descargar_bytes_seguros(
+        url,
+        headers={"User-Agent": UA, "Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9", "Referer": "https://www.imf.org/external/datamapper/"},
+        timeout=t,
+        max_bytes=MAX_BYTES,
+    )
     return json.loads(datos.decode("utf-8"))
 
 
@@ -137,13 +143,26 @@ def main():
         if v:
             valores[ind] = v
             fuentes[ind] = fuente
-            estado[ind] = {"ok": True, "paises": len(v), "fuente": fuente}
+            meta_f = intf.resolver_fuente(alias=fuente)
+            st_ind = {"ok": True, "paises": len(v), "fuente": fuente, "fecha_observacion": ahora.isoformat()}
+            if meta_f and meta_f.get("fuente_id"):
+                st_ind["fuente_id"] = meta_f["fuente_id"]
+                if meta_f.get("confiabilidad_documental"):
+                    st_ind["confiabilidad_documental"] = meta_f["confiabilidad_documental"]
+            estado[ind] = st_ind
         else:
-            estado[ind] = {"ok": False, "message": err}
+            estado[ind] = {"ok": False, "message": err, "fecha_observacion": ahora.isoformat()}
         time.sleep(0.5)
     ok = sum(1 for e in estado.values() if e["ok"])
-    out = {"generado": ahora.isoformat(), "anio_actual": ahora.year,
+    meta_fmi = intf.resolver_fuente(alias="fmi")
+    meta_bm = intf.resolver_fuente(alias="bm")
+    fuentes_maestras = [
+        {"fuente_id": (meta_fmi or {}).get("fuente_id") or "INT-ORG-FMI", "nombre": "FMI", "confiabilidad_documental": (meta_fmi or {}).get("confiabilidad_documental") or "B"},
+        {"fuente_id": (meta_bm or {}).get("fuente_id") or "INT-ORG-BM", "nombre": "Banco Mundial", "confiabilidad_documental": (meta_bm or {}).get("confiabilidad_documental") or "B"},
+    ]
+    out = {"generado": ahora.isoformat(), "fecha_observacion": ahora.isoformat(), "anio_actual": ahora.year,
            "fuente": "FMI · World Economic Outlook (DataMapper)",
+           "fuentes_maestras": fuentes_maestras,
            "nota": "Datos del FMI (observados y proyecciones) y, si la API del FMI no responde, del Banco Mundial (solo observados, sin proyecciones). Los años desde el actual en adelante son proyecciones. El FMI actualiza el WEO en abril y octubre (con actualizaciones en enero y julio).",
            "indicadores": {k: {"t": (WBTIT.get(k, t) if fuentes.get(k) == "Banco Mundial" else t), "u": u} for k, (t, u) in INDICADORES.items()},
            "paises": {k: {"n": n, "r": r} for k, (n, r) in PAISES.items()},
@@ -152,10 +171,7 @@ def main():
         previo["estado"] = estado
         previo["error_ultima_corrida"] = ahora.isoformat()
         out = previo
-    tmp = OUT + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
-    os.replace(tmp, OUT)  # escritura atómica: si se corta a la mitad, queda el archivo anterior
+    intf.escribir_json_atomico(OUT, out, compact=True, trailing_newline=False)  # escritura atómica
     print(f"Indicadores actualizados: {ok} de {len(INDICADORES)}")
 
 

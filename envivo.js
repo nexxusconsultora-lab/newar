@@ -284,9 +284,9 @@
   }
   function aplicarAudio() {
     if (!host) return;
-    [].forEach.call(host.querySelectorAll("iframe[data-cid]"), function (f) { mandar(f, f.getAttribute("data-cid") === audioId ? "unMute" : "mute"); });
     [].forEach.call(host.querySelectorAll(".cm .aud"), function (e) { e.textContent = textoAudio(); });
-    [].forEach.call(host.querySelectorAll("button[data-audio]"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-audio") === audioId ? "true" : "false"); b.textContent = b.getAttribute("data-audio") === audioId ? "🔊 Escuchando" : "🔇 Escuchar"; });
+    [].forEach.call(host.querySelectorAll("button[data-audio]"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-audio") === audioId ? "true" : "false"); b.textContent = b.getAttribute("data-audio") === audioId ? "🔊 Seleccionado" : "🔇 Audio en YouTube"; });
+    if (audioId) { decir("La reproducción embebida está deshabilitada por política CSP estricta (frame-src 'none'). Abrí el canal en YouTube para escuchar su audio.", false); }
   }
 
   function mismaSel(a, b) { return a.length === b.length && a.every(function (x, i) { return x === b[i]; }); }
@@ -362,20 +362,24 @@
     cab.appendChild(ba); cab.appendChild(bf); s.appendChild(cab);
     var m = crear("div", "marco");
     if (parado) {
-      m.appendChild(crear("div", "vacio", "En pausa. Tocá «Reanudar» para volver a verlo."));
+      m.appendChild(crear("div", "vacio", "En pausa. Tocá «Reanudar» para volver a activarlo."));
     } else {
-      var f = document.createElement("iframe");
-      f.src = srcEmbed(c.v); f.setAttribute("data-cid", c.id);
-      f.title = "Transmisión en vivo: " + c.n;
-      f.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");
-      f.setAttribute("allowfullscreen", "");
-      f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
-      f.addEventListener("load", function () { if (audioId) setTimeout(aplicarAudio, 1500); });
-      m.appendChild(f);
+      var box = crear("div", "vacio");
+      box.style.flexDirection = "column";
+      box.style.gap = "8px";
+      box.appendChild(crear("strong", "", c.n + (c.tipo ? " · " + c.tipo : "")));
+      box.appendChild(crear("span", "", "Reproducción embebida deshabilitada por CSP estricta (frame-src 'none')."));
+      var btnYt = crear("a", "", "▶ Abrir transmisión en YouTube ↗");
+      btnYt.href = linkYT(c.v);
+      btnYt.target = "_blank";
+      btnYt.rel = "noopener noreferrer";
+      btnYt.style.cssText = "display:inline-block;padding:7px 14px;border-radius:999px;background:#2D72D2;color:#fff;text-decoration:none;font-weight:600";
+      box.appendChild(btnYt);
+      m.appendChild(box);
     }
     s.appendChild(m);
     var pie = crear("p", "pie");
-    var a = crear("a", "", "¿No carga? Abrir en YouTube");
+    var a = crear("a", "", "Enlace directo en YouTube ↗");
     a.href = linkYT(c.v); a.target = "_blank"; a.rel = "noopener noreferrer";
     pie.appendChild(a); s.appendChild(pie);
     return s;
@@ -521,7 +525,7 @@
   function crearPared() {
     var pared = crear("div", "pared");
     var cm = crear("div", "cm");
-    var vv = crear("span", "vivo"); vv.appendChild(document.createElement("i")); vv.appendChild(document.createTextNode("EN VIVO"));
+    var vv = crear("span", "vivo"); vv.appendChild(document.createElement("i")); vv.appendChild(document.createTextNode("MONITOR TV"));
     cm.appendChild(vv);
     cm.appendChild(crear("span", "nc", ""));
     cm.appendChild(crear("span", "aud", ""));
@@ -582,8 +586,8 @@
     }
     [].slice.call(raiz.childNodes).forEach(function (n) { if (n !== slotEl) raiz.removeChild(n); });   /* todo menos la pared */
     function ant(n) { raiz.insertBefore(n, slotEl); }
-    ant(crear("h2", "sec", "En vivo"));
-    ant(crear("p", "lede", "Armá tu pared de TV: elegí de 1 a " + MAX + " canales y se reparten en partes iguales. Arrancan sin sonido (lo exige el navegador): tocá «Escuchar» en el que quieras oír, o usá ⛶ para pantalla completa."));
+    ant(crear("h2", "sec", "Monitor de señales TV"));
+    ant(crear("p", "lede", "Pared de TV de acceso directo: elegí de 1 a " + MAX + " canales para organizar tu tablero y abrir cada transmisión en YouTube (sin marcos externos bajo política CSP frame-src 'none')."));
 
     var lista = todos(), sel = seleccion();
     if (!catalogoListo) {

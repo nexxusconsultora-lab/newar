@@ -398,7 +398,7 @@
     function filtros() {
       var f = S.F;
       function opt(v, t, cur) { return '<option value="' + esc(v) + '"' + (cur === v ? ' selected' : '') + '>' + t + '</option>'; }
-      return '<form class="filt" aria-label="Filtros" onsubmit="return false">' +
+      return '<form class="filt" aria-label="Filtros">' +
         '<div><label for="' + id0 + 'ft">Territorio del vínculo</label><select id="' + id0 + 'ft" data-f="terr">' + opt('', 'Todos', f.terr) + opt('Salta', 'Sólo notas de medios de Salta', f.terr) + opt('Nación', 'Sólo notas de medios nacionales', f.terr) + opt('Cruce', 'Cruce Nación↔Salta (ambos tipos de medios)', f.terr) + '</select></div>' +
         '<div><label for="' + id0 + 'fd">Período (última coaparición)</label><select id="' + id0 + 'fd" data-f="dias">' + opt('0', 'Todo el relevado (' + (D.ventana || '?') + ' días)', String(f.dias)) + opt('7', 'Últimos 7 días', String(f.dias)) + opt('14', 'Últimos 14 días', String(f.dias)) + opt('30', 'Últimos 30 días', String(f.dias)) + '</select></div>' +
         '<div><label for="' + id0 + 'fe">Estado</label><select id="' + id0 + 'fe" data-f="estado">' + opt('', 'Todos', f.estado) + opt('vigente', 'Sólo vigentes', f.estado) + opt('vencida', 'Sólo vencidos (sin notas hace más de ' + VENCE_DIAS + ' días)', f.estado) + opt('incompleta', 'Sólo con evidencia incompleta', f.estado) + '</select></div>' +
@@ -604,7 +604,7 @@
       function opt(v, t, cur) { return '<option value="' + esc(v) + '"' + (String(cur) === String(v) ? ' selected' : '') + '>' + t + '</option>'; }
       var dens = sub.ids.length > 1 ? 2 * sub.edges.length / (sub.ids.length * (sub.ids.length - 1)) : 0, cru = sub.edges.filter(function (e) { return e.terr === 'Cruce' && e.par === 'pp'; }).length, alta = sub.edges.filter(function (e) { return e.conf === 'alta'; }).length;
       h += '<div class="kpis"><div><b>' + sub.ids.length + '</b><span>actores</span></div><div><b>' + sub.edges.length + '</b><span>vínculos</span></div><div><b>' + alta + '</b><span>confianza alta</span></div><div><b>' + cru + '</b><span>persona↔persona con cruce Nación–Salta</span></div><div><b>' + (dens * 100).toFixed(1) + '%</b><span>densidad</span></div><div><b>' + dr.lay.com.grupos.length + '</b><span>grupos</span></div></div>';
-      h += '<form class="filt" onsubmit="return false"><fieldset><legend>Qué mostrar</legend>' + Object.keys(RED_TIPOS).map(function (k) { return '<label class="i"><input type="checkbox" data-rt="' + k + '"' + (R0.tipos[k] ? ' checked' : '') + '> ' + RED_TIPOS[k] + '</label>'; }).join('') + '</fieldset>' +
+      h += '<form class="filt"><fieldset><legend>Qué mostrar</legend>' + Object.keys(RED_TIPOS).map(function (k) { return '<label class="i"><input type="checkbox" data-rt="' + k + '"' + (R0.tipos[k] ? ' checked' : '') + '> ' + RED_TIPOS[k] + '</label>'; }).join('') + '</fieldset>' +
         '<div><label for="' + id0 + 'rm">Máximo de actores</label><select id="' + id0 + 'rm" data-rm="1">' + opt(30, '30', R0.max) + opt(60, '60', R0.max) + opt(100, '100', R0.max) + '</select></div>' +
         '<div><label for="' + id0 + 'rr">Alcance desde el actor centrado</label><select id="' + id0 + 'rr" data-rr="1">' + opt(1, 'Vecinos directos', R0.radio) + opt(2, 'Vecinos y sus vecinos', R0.radio) + '</select></div>' +
         '<div><label for="' + id0 + 'rc">Colorear por</label><select id="' + id0 + 'rc" data-rc="1">' + opt('terr', 'Territorio (Salta / Nación / mixto)', R0.color) + opt('grupo', 'Grupo detectado', R0.color) + '</select></div></form>';
@@ -719,6 +719,7 @@
       else if (t.hasAttribute('data-rr')) { S.red.radio = +t.value; pintar('#' + t.id); }
       else if (t.hasAttribute('data-rc')) { S.red.color = t.value; pintar('#' + t.id); }
     });
+    root.addEventListener('submit', function (ev) { ev.preventDefault(); });
     root.addEventListener('click', function (ev) {
       var g = ev.target.closest && ev.target.closest('[data-edge]'); if (g && !ev.target.closest('[data-act]')) { S.sel = g.getAttribute('data-edge'); pintar('#' + id0 + 'det'); return; }
       var b = ev.target.closest && ev.target.closest('[data-act]'); if (!b) return;

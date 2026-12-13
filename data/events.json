@@ -1,726 +1,321 @@
 {
-  "generated_at": "2026-12-13T08:27:22.822226+00:00",
+  "generated_at": "2026-12-07T16:24:28.584933+00:00",
   "events": [
     {
-      "id": "d17a9b746f17f1d8",
-      "title": "¡RIVER CAMPEÓN! Le ganó una final infartante a Rosario Central por penales con un Beltrán enorme, se coronó en el Clausura y vuelve a la Libertadores",
-      "items_count": 125,
+      "id": "c425df96f0e80cd6",
+      "title": "Milei profundizó sus ataques contra Lula y el periodismo: Acusaciones, insultos y una retórica violenta que parece no cambiará",
+      "items_count": 186,
       "politicians": [
-        "Eduardo José Virgili",
-        "Emilia Orozco",
-        "Flavia Gabriela Royón",
-        "Griselda Edith Galleguillos",
+        "Enrique Antonio Cornejo Saravia",
+        "Gonzalo Guzmán Coraita",
+        "Gustavo Orlando Orozco",
         "Gustavo Sáenz",
-        "Laura Jorge Saravia",
-        "María Cristina Fiore Viñuales",
-        "Érica Yanina Castro Nieva"
+        "Ignacio Jarsún",
+        "Javier Mónico Graciano",
+        "Mario René Mimessi",
+        "Nicolás Avellaneda",
+        "Roberto Antonio Dib Ashur",
+        "Yolanda Vega"
       ],
       "topics": [
         "Presupuesto 2027"
       ],
       "sources": [
-        "A24.com",
         "Agencia Noticias Argentinas",
-        "C5N",
+        "Ambito",
+        "Aries On Line",
+        "Bloomberg Línea",
+        "Cadena 3 Argentina",
         "Clarin.com",
         "El Destape",
         "El Intra",
         "El Intransigente",
         "El Tribuno",
-        "El Tribuno - Política",
         "El Tribuno - Salta",
-        "El Vocero - El Vocero",
         "Elintra.com.ar",
+        "FM Alba",
         "Gente de Salta",
+        "Infobae",
         "Infocampo",
         "Infocielo",
         "Informate Salta",
         "La Gaceta",
+        "La Hora de Salta",
         "La Nación",
-        "La Política Online",
         "La Voz del Interior",
         "Letra P",
-        "Olé",
-        "Perfil",
+        "Que Pasa Salta",
         "Salta 4400",
-        "Salta Sur",
-        "Tiempo Argentino",
-        "TyC Sports",
+        "Voces Criticas - Salta",
         "Voces Críticas",
-        "elDiarioAR.com"
+        "econojournal.com.ar",
+        "iProfesional"
       ],
-      "first_seen": "2026-12-10T21:48:16.992763+00:00",
-      "last_seen": "2026-12-13T08:27:21.860190+00:00",
+      "first_seen": "2026-12-04T19:29:47.846183+00:00",
+      "last_seen": "2026-12-07T16:24:27.961121+00:00",
       "items": [
         {
-          "title": "¡RIVER CAMPEÓN! Le ganó una final infartante a Rosario Central por penales con un Beltrán enorme, se coronó en el Clausura y vuelve a la Libertadores",
-          "link": "https://www.gentedesalta.com/deportes/river-campeon-le-gano-una-final-infartante-rosario-central-penales-beltran-enorme-corono-clausura-vuelve-libertadores-n14933",
+          "title": "Milei profundizó sus ataques contra Lula y el periodismo: Acusaciones, insultos y una retórica violenta que parece no cambiará",
+          "link": "https://www.gentedesalta.com/politica/milei-profundizo-sus-ataques-lula-periodismo-acusaciones-insultos-una-retorica-violenta-parece-cambiara-n14730",
           "source": "Gente de Salta",
-          "date": "Sat, 12 Dec 2026 23:24:00 -0300"
+          "date": "Mon, 07 Dec 2026 01:39:00 -0300"
         },
         {
-          "title": "Milei aseguró que buscará la reelección y dejó en manos de la mesa política la definición de su compañero de fórmula",
-          "link": "https://www.gentedesalta.com/politica/milei-aseguro-buscara-reeleccion-dejo-manos-mesa-politica-definicion-su-companero-formula-n14952",
+          "title": "Valentín Gabriel Sánchez y Mari Angela Maciel se quedaron con los principales triunfos del Triatlón de la Cumbre",
+          "link": "https://www.gentedesalta.com/deportes/valentin-gabriel-sanchez-mari-angela-maciel-quedaron-principales-triunfos-triatlon-cumbre-n14741",
           "source": "Gente de Salta",
-          "date": "Sat, 12 Dec 2026 18:06:00 -0300"
+          "date": "Mon, 07 Dec 2026 10:10:00 -0300"
         },
         {
-          "title": "Gustavo Sáenz celebró la carne de Pichanal y calló sobre el pozo petrolero de la zona",
-          "link": "https://salta4400.com/argentina/2026/11/18/gustavo-saenz-celebro-la-carne-de-pichanal-y-callo-sobre-el-pozo-petrolero-de-la-zona/",
-          "source": "Salta 4400",
-          "date": "Wed, 18 Nov 2026 16:20:37 +0000"
-        },
-        {
-          "title": "Desarrollo Social queda en manos de Hacienda mientras se licitan los bolsones",
-          "link": "https://salta4400.com/argentina/2026/11/27/desarrollo-social-queda-en-manos-de-hacienda-mientras-se-licitan-los-bolsones/",
-          "source": "Salta 4400",
-          "date": "Fri, 27 Nov 2026 18:00:54 +0000"
-        },
-        {
-          "title": "Caso Cordeyro: la familia cuestionó la decisión de la Fiscalía y denunció pericias pendientes",
-          "link": "https://salta4400.com/salta/2026/11/30/caso-cordeyro-la-familia-cuestiono-la-decision-de-la-fiscalia-y-denuncio-pericias-pendientes/",
-          "source": "Salta 4400",
-          "date": "Mon, 30 Nov 2026 13:32:00 +0000"
-        },
-        {
-          "title": "Alerta por una nueva estafa en WhatsApp: conocé cómo funcionan los stickers con sonido que pueden robar tus datos",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/11/230259-alerta-por-una-nueva-estafa-en-whatsapp-conoce-como-funcionan-los-stickers-con-sonido-que-pueden-robar-tus-datos",
+          "title": "Clima en Salta: así estará el tiempo este lunes 7 de diciembre",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229442-clima-en-salta-asi-estara-el-tiempo-este-lunes-7-de-diciembre",
           "source": "Voces Críticas",
-          "date": "Fri, 11 Dec 2026 22:32:57 GMT"
+          "date": "Mon, 07 Dec 2026 10:01:57 GMT"
         },
         {
-          "title": "Mirtha Legrand vuelve a la televisión con un programa especial para despedir el año: cuándo será y qué prepara",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/11/230277-mirtha-legrand-vuelve-a-la-television-con-un-programa-especial-para-despedir-el-ano-cuando-sera-y-que-prepara",
+          "title": "Fin de semana largo: la diferencia entre el lunes y el martes que podría cambiar cuánto cobrás",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229451-fin-de-semana-largo-la-diferencia-entre-el-lunes-y-el-martes-que-podria-cambiar-cuanto-cobras",
           "source": "Voces Críticas",
-          "date": "Sat, 12 Dec 2026 00:56:27 GMT"
+          "date": "Mon, 07 Dec 2026 10:14:28 GMT"
         },
         {
-          "title": "Escala la tensión por las Islas Malvinas: Reino Unido amenaza con incautar activos argentinos",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/12/230356-escala-la-tension-por-las-islas-malvinas-reino-unido-amenaza-con-incautar-activos-argentinos",
+          "title": "Lionel Messi sorprende con una inversión millonaria que busca conquistar Argentina: de qué se trata su nuevo negocio",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229466-lionel-messi-sorprende-con-una-inversion-millonaria-que-busca-conquistar-argentina-de-que-se-trata-su-nuevo-negocio",
           "source": "Voces Críticas",
-          "date": "Sat, 12 Dec 2026 21:15:53 GMT"
+          "date": "Mon, 07 Dec 2026 11:50:48 GMT"
         },
         {
-          "title": "Javier Milei confirmó que buscará la reelección en 2027 y habló de su posible compañero de fórmula",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/12/230359-javier-milei-confirmo-que-buscara-la-reeleccion-en-2027-y-hablo-de-su-posible-companero-de-formula",
+          "title": "Horóscopo de hoy, lunes 7 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229469-horoscopo-de-hoy-lunes-7-de-diciembre-de-2026-las-predicciones-para-la-salud-el-amor-y-el-dinero",
           "source": "Voces Críticas",
-          "date": "Sat, 12 Dec 2026 21:54:53 GMT"
+          "date": "Mon, 07 Dec 2026 11:56:21 GMT"
         },
         {
-          "title": "River Plate se consagró campeón del Clausura 2026: Beltrán fue el héroe de una final infartante",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/12/230374-river-plate-se-consagro-campeon-del-clausura-2026-beltran-fue-el-heroe-de-una-final-infartante",
+          "title": "Feriado en Salta: cómo funcionarán los colectivos de SAETA este lunes y martes",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229484-feriado-en-salta-como-funcionaran-los-colectivos-de-saeta-este-lunes-y-martes",
           "source": "Voces Críticas",
-          "date": "Sun, 13 Dec 2026 01:15:44 GMT"
+          "date": "Mon, 07 Dec 2026 12:18:43 GMT"
         },
         {
-          "title": "River se consagró campeón del Clausura 2026 y clasificó a la Copa Libertadores",
-          "link": "https://elintransigente.com/2026/12/12/river-consagro-campeon-clausura-2026-clasifico-copa-libertadores/",
-          "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 01:10:45 +0000"
+          "title": "Fiesta Nacional del Deporte en Salta: qué calles tendrán operativos de tránsito este lunes y martes",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229487-fiesta-nacional-del-deporte-en-salta-que-calles-tendran-operativos-de-transito-este-lunes-y-martes",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 12:20:48 GMT"
         },
         {
-          "title": "River sumó su título oficial número 73 al ganar el Clausura ante Rosario Central",
-          "link": "https://elintransigente.com/2026/12/12/river-sumo-titulo-oficial-numero-73-ganar-clausura-rosario-central/",
-          "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 01:17:36 +0000"
+          "title": "Georgina Rodríguez mostró cómo prepara su casa para Navidad y hay un detalle de su hogar que sorprende",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229514-georgina-rodriguez-mostro-como-prepara-su-casa-para-navidad-y-hay-un-detalle-de-su-hogar-que-sorprende",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 14:45:36 GMT"
         },
         {
-          "title": "River enfrentará a Belgrano por el Trofeo de Campeones el 19 de diciembre en Córdoba",
-          "link": "https://elintransigente.com/2026/12/12/river-enfrentara-belgrano-trofeo-campeones-19-diciembre-cordoba/",
-          "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 01:18:03 +0000"
+          "title": "El Carril se prepara para una noche especial con una sorpresa que renovará la Navidad",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229517-el-carril-se-prepara-para-una-noche-especial-con-una-sorpresa-que-renovara-la-navidad",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 15:03:46 GMT"
         },
         {
-          "title": "River: Beltrán pasó de fallar un penal ante Santa Fe a ser héroe en la final",
-          "link": "https://elintransigente.com/2026/12/12/river-beltran-paso-fallar-penal-santa-fe-ser-heroe-final/",
-          "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 01:22:15 +0000"
+          "title": "Dólar hoy: a cuánto cotiza el oficial y los distintos tipos de cambio este lunes 7 de diciembre",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229520-dolar-hoy-a-cuanto-cotiza-el-oficial-y-los-distintos-tipos-de-cambio-este-lunes-7-de-diciembre",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 15:09:06 GMT"
         },
         {
-          "title": "River puede disputar dos supercopas ante Boca si vence a Belgrano el 19 de diciembre",
-          "link": "https://elintransigente.com/2026/12/12/river-puede-disputar-dos-supercopas-boca-si-vence-belgrano-19-diciembre/",
+          "title": "Cuenta regresiva para Cami Mayan: a días de uno de sus desafíos más fuertes de 2026 lejos del stream",
+          "link": "https://elintransigente.com/2026/12/07/cami-mayan-parense-de-manos-stream-2026-pelea/",
           "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 01:23:36 +0000"
+          "date": "Mon, 07 Dec 2026 11:56:04 +0000"
+        },
+        {
+          "title": "Recorridas partidarias y otro viaje a Estados Unidos: la agenda semanal de Javier Milei",
+          "link": "https://elintransigente.com/2026/12/07/recorridas-partidarias-otro-viaje-estados-unidos-agenda-semanal-javier-milei/",
+          "source": "El Intransigente",
+          "date": "Mon, 07 Dec 2026 12:05:30 +0000"
+        },
+        {
+          "title": "Javier Milei volvió a apuntar contra Lula da Silva: qué está en juego en el Mercosur",
+          "link": "https://elintransigente.com/2026/12/07/javier-milei-volvio-apuntar-contra-lula-da-silva-esta-juego-mercosur/",
+          "source": "El Intransigente",
+          "date": "Mon, 07 Dec 2026 14:10:44 +0000"
+        },
+        {
+          "title": "Manu Jove cruzó a Javier Milei y redobló la apuesta tras el video contra periodistas",
+          "link": "https://elintransigente.com/2026/12/07/manu-jove-cruzo-javier-milei-redoblo-apuesta-video-contra-periodistas/",
+          "source": "El Intransigente",
+          "date": "Mon, 07 Dec 2026 15:35:51 +0000"
         }
       ]
     },
     {
-      "id": "d455e7f0d4e2ce7c",
-      "title": "Rosario de Lerma encendió su Arbolito de Navidad",
-      "items_count": 9,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "El Tribuno - Municipios",
-        "La Voz del Interior"
-      ],
-      "first_seen": "2026-12-13T08:27:18.748100+00:00",
-      "last_seen": "2026-12-13T08:27:21.853563+00:00",
-      "items": [
-        {
-          "title": "Rosario de Lerma encendió su Arbolito de Navidad",
-          "link": "https://www.eltribuno.com/municipios/2026-12-8-23-34-0-rosario-de-lerma-encendio-su-arbolito-de-navidad",
-          "source": "El Tribuno - Municipios",
-          "date": "Wed, 09 Dec 2026 02:34:00 GMT"
-        },
-        {
-          "title": "Ante una multitudinaria convocatoria, Orán encendió su arbolito de Navidad",
-          "link": "https://www.eltribuno.com/municipios/2026-12-10-12-40-0-ante-una-multitudinaria-convocatoria-oran-encendio-su-arbolito-de-navidad",
-          "source": "El Tribuno - Municipios",
-          "date": "Thu, 10 Dec 2026 15:40:00 GMT"
-        },
-        {
-          "title": "140 mil plantas, senderos y una terraza verde: el nuevo paseo que inaugura Córdoba en el Parque Sarmiento - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc0ZYY1lqVGdlX1hjQXV0VXd2U3kxUmpzYUJZXzNEU21nbjRRbHVJekFrdTg2eExoZ2xXcjlqZk9OU1VySzFPTVdQVkVQUXplTWVRU0lsVzFzS0ZQRm44RTczS3Y5SEJKZlIzV2tOMWc2UGQ5bFJuLXV6bmJkOE15akNoMmdhYW1Za1RPY1ZBOHdTZEx2aGlndzdnT1hsZHplV0NlY1pLcFdrRnhvTGxTNGNDNGJnR2d2Zy1PS0NxTTctYXgwWC1acVFSUF9DcnVHYUw4?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Mon, 07 Dec 2026 12:47:06 GMT"
-        },
-        {
-          "title": "Ciudad de Córdoba. El arbolito gigante del Faro del Bicentenario ya ilumina la próxima Navidad - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNS1oSXZrbVlCM2JNWFVBMHdWdU5qZ0xlX19SUG1TeGZjcWFrRTAtRTk2d3JiamdONkw5c090Sm5ZWTJFQW1lZ011dHNhcUVBSnM2V3FvSThpeWptYlRRRnFwV3FBcWpIUGJBTk5pX1YxNVJRZzhIVEVJTktnWGZ1UW5xZEhLaWhaTkt0NVcwc0I1RmdPR0dtNG8zT0tRa3JvUGcwN1RXOElhVGM3WFh3OGhB?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Wed, 09 Dec 2026 01:26:18 GMT"
-        },
-        {
-          "title": "Nodo del Arte, la Ciencia y el Ambiente: cuáles son los días y horarios para visitar el nuevo espacio verde - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXR3NFU0Ykc1SElYTEVmczIxSUpWbmlKTVRxYkFMUl9jdlhGNDhkYVFPMWtqcEg3N0U2eEZPUFJCaEtqQmZqZWtHd2tvcl9Jc2RVQXZxYi1SMTRDSUcwUDlOcGgtZlF6YkFIS1M5blpaa1dDX1l3QTRKX3lldHFJRk1UNkxQNGwxMUtKTzI5LU84TGE3NnM2T3Ftd2NoWjd3Qm81LW9zQXZWM2NIc0pwLVA1TVh3bUZCR3Y4b1pzSQ?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Wed, 09 Dec 2026 22:29:30 GMT"
-        },
-        {
-          "title": "Córdoba busca cubrir 19 vacantes vinculadas a la ciencia en Ceprocor: cómo y cuándo inscribirse - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYlZ4ZmlKc0NYWGpXV0NqWlNLX3NKcGVYMklKTDJaUzVoOFp5SHNxNHlEYkRCX3NsTlFIWGdYbEkwSERJNnN1SVFkT1VFclJYckJnNGZ5X29rNTdpUkhlaU5LRlNLc2RzMEdOWWtpaFIyZXRqTzB1VjV0X0JackcwMjdya1VVd3loVWxlLWZUQlc5Nzg1OUFEQ2JsengxeHN1ZzVQR2lHdlY2UEhIQnBneXp5SFBYVHJsQjdieXNMSGZTQQ?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Sun, 06 Dec 2026 20:19:03 GMT"
-        },
-        {
-          "title": "Informe. Javokhir Sindarov, el nuevo rey del ajedrez que llegó desde Uzbekistán - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXloamtNUkdVdFc1eGhNRGJ4MnBPWk1hN2FjUDR0RVZpWGpqWmdacGFNMEFWSnh3UlRXVHItSjJkeVZ1VlZFYzFBQUs0MWZJaURNanZzUFBja1hsbFd3WlhlTk9LRzdTSnBlNUJqVVFES1Q0YW93SnlpRjJMendoTzU2ZElNQWp1ZF9mWHpIc2NFSFZYeDJhQlZxR19YRG1aX2l3Um9GNA?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Thu, 10 Dec 2026 20:16:02 GMT"
-        },
-        {
-          "title": "Su novia alquiló una sala de cine privada para que estrenara el GTA VI en pantalla gigante y se volvió viral - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0tXLWtfZldHM3JGbTFLSC1zX2l6YkhhWEpOcXVwc1kzc2tsajUzQjRsZE5BMmpDY0VWMFRIQTAzLUxDT2hBVnI2dnh6Qm1RQjRya0xsX3hja2tDNmRIUk80dGlqa291WjRyRE1BbTVZY2pmZTNiLWt1eVd1MDYzRVdWcE9KYWhsWHA4aUl6Yk1sNDN0WjNTUmxUVzBla1IwcF9UVWx1b05VaDdhbWNzcnlFVW00SFN5dHk5UUc4ODQzbHRkOXc?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Tue, 08 Dec 2026 14:44:51 GMT"
-        },
-        {
-          "title": "Tecnología. La startup cordobesa que busca potenciar la IA de voz en las empresas - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1I5cUxDVjZoZGhvSXc1bUxmYmhhaG4tekdvZjRpOTBSS3lKUDRlc1BiRmhNdjVJMFNBTTRNTjVERnRFWDQ0SHFhclRtb3JrZWFpVTIweXhHNXZhMlduRTI2QVFZaFZqVzQwSE05MWlRRjVJU2RVSGRDcmxOakNsNElMUWVmdjdMaVZTU1Q4eDdldFU1aGctMVFLSnJMN1UzWTRxQ0lIZkxOTzRT?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Tue, 04 Nov 2025 08:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "5a9da414bc473f8b",
-      "title": "Suzuki pone en aprietos a Tesla de Elon Musk: anuncia producción masiva de autos voladores - Bloomberg Línea",
+      "id": "ddf6843be52bd739",
+      "title": "River aplastó a Independiente con cuatro goles de Correa y enfrentará a Rosario Central en la final",
       "items_count": 8,
       "politicians": [],
       "topics": [],
       "sources": [
-        "Bloomberg Línea"
-      ],
-      "first_seen": "2026-12-13T08:27:19.282712+00:00",
-      "last_seen": "2026-12-13T08:27:19.283623+00:00",
-      "items": [
-        {
-          "title": "Suzuki pone en aprietos a Tesla de Elon Musk: anuncia producción masiva de autos voladores - Bloomberg Línea",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckdnME91a0Y0SG9HVk42RkVtR2NEX2dHZUxmbTgxaXNUX2F4M2s5N3RIUFRmRG9DUVExNHkxYVA5NnVnUXlHUjFPVFVGVTBXc0xvbFRQOG1OR0FoZWM4RVBhTjZjOUpMUzVneHUzRVRncnEyXzlOMl9Ua25YOGFOYk1TVWwyaFRKXzMtZC10YVE0QUNzblN6NVV6djVTSWFPSXVmdjhTWllWdkJMVVRWbUctQnRMcjM5OS1weGxmanBVOFpQbVZaT1JB0gHeAUFVX3lxTFBkLWJDa1huckRSXzVOUGZIRWp0bEMtVVEzQWxUazdMNGhtRkdOUWVPRlk1bkdwU1hxT1BQcWI3Qzlsc2dLLVRtMHRnY3M0N2hyU2RYbVRUelRkU3F5bmdIWXRSbHNENGxvOGRUUmVMZFpTTVBVc3N5R2VHZmhhRl9JQnpVQXc2d0ZPeTVDaXJQR2ItS0F5SEFKY04ydGhMS280S3RjMHVpODNyZFlzQjVUemlTaGFlNmdpUDVVMjBxZTVCc3JxN3l2MFVnQWEyRFNwZTM5YlM3a0NoVE02Zw?oc=5",
-          "source": "Bloomberg Línea",
-          "date": "Thu, 10 Dec 2026 18:25:41 GMT"
-        },
-        {
-          "title": "DeepSeek busca salir a bolsa en China con una valoración casi tres veces mayor, de US$250.000 millones: Reuters - Bloomberg Línea",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOFl5SFhVdllYQkpzSjZuclByZTJXd0NzXzlyN0FoYUQ1bEx6QjgyZ3l3UVJXTjJlSmJKa2tGczE4ZVhyQUlnaXJtUVp6d2tfNHlLNWdTM3ZmemstM1ZaZ2ZYUkVJcDFmVVBSUWQ3LWlrNzZESldrWHNtTUw1ekxTTHNSTEJpTEpqb09xSmN0WDFWREo2cHp0UmpPbHhIcE9nNXV6MDBITXlHeWItbVdocjE1SW5vOEFNVmpiWHBOV25PRklLUlFydkEwb2s4UQ?oc=5",
-          "source": "Bloomberg Línea",
-          "date": "Thu, 10 Dec 2026 13:50:28 GMT"
-        },
-        {
-          "title": "Goldman ve un nuevo riesgo para 2027 e identifica las monedas de América Latina más expuestas - Bloomberg Línea",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZDRkZFR1Ujc1S2N1NHRBYm5BMFA4bk95RlBreDJmbE9XRGVQU1RLeXEzWTYzMXl1WDcxYWkyVU9xbTk3ZnhIanU5ZzlCdE5VdExobE9lM05pRVRsSnVzR3lqbmdYbzY3ekFvSGdEbEtpamZLdVZwMGU5bi1tM2dKbmc4b2JaRUlYblp6MVpLV0lGT2QyeWthNld2ZlNvZEFOaUNrV2VYMDNiWkFwOXJjVFEyUFV0Q3RheE14SHJJVS1fUVFJbml5S3lqMkVkMUXSAeMBQVVfeXFMUHBJb3llcGZQa1hNSjVOX0lJWWszVHpHVDl2VVJ0bEY3ak95QjNKM0g2aXA5V2hNNGpDczY4dmROdWQ2UEJ2dWRNTkpUa2p3cWprV0ZPb21XaGlxVUZ6a1dnYlhpVWVVU0stV0NCSTNkZFVMN052OEEtZVBDUF9SbTFWSm5QWDE4UnN4UXZUa0hhSWwyWnA2S2JNZ0g0NUdfWmdScHBMUkNUWU1QMGFYNHlVdlQ4Zi1aWFlKMHpqTXZMME9yVjdFQnh0QnRmYXNfU1FiVXcwYmgtXzZVdGs5dXp3eUk?oc=5",
-          "source": "Bloomberg Línea",
-          "date": "Fri, 11 Dec 2026 17:20:16 GMT"
-        },
-        {
-          "title": "Wall Street sufre una ola de ventas generalizada y el dólar toca máximos de 20 meses - Bloomberg Línea",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDJ6NkdGSGdLSGlUb2pOR3FHYlVtOVNUQ043dWk4Mnc3cFVhVWlqaHJ3Qjl6bldLSWJCOUZhaFRVOXlja0xQQWdyTHZWVjBHUkxJdkg4QnZZOGZEc3pCbmVqMERka1ktNlZNSTRHVVUyNXY1SnZxSFBZYlAyYWNQeE9IVk01bmRrcmVsa3M1aS1EM2JpV0xrQVZCWF81aXFDeklLS2FxbHNsc1VOT29vU1JVd2owVVRjRU1kTEp4dFNMcFpCUV9CSm5ra3llZ9IB4gFBVV95cUxPY3d0dTZHWjFiNnNtaXJjU2puNGdKQ0szMFRNZVpXS1NWeWEtaV9xdzE2c1VTSW1hSTQ2WkpMZFRoLThRVmFhRzNIOGlQTnZPQk9WUGZhM09XMDNpSlNZUkQtVmFYa3poSmhSSDlwQjJKelJYYURZRk00MVNINDBRMUhsSXJNeDIwTUwwLUNGM1BRYk9ILTZJdnJVUHVBb0RwRXFaSklab3lkYVIyaHZSOVR2NDRLeXJySTdvZXZZMmtLcnNGcl9tOGFRLWU5Vl81amxPcUhOZ2M4Z0JiMmtQLWp3?oc=5",
-          "source": "Bloomberg Línea",
-          "date": "Thu, 10 Dec 2026 21:07:41 GMT"
-        },
-        {
-          "title": "Crisis de Nvidia está lejos de terminar: JPMorgan anticipa meses de presión y matiza paralelo con Enron - Bloomberg Línea",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNenM3NWRmUUs5eGFjeHgyek1zbjJqSkFnNlBxY0hsbjhrZ1J4c3J5a0xWYUtBOWNoN085WFd0NC1iUUxsNklQLU5QZDRwOXkyUUtnTHFpTVE4NlNsSUhocktmREcyX21rRlgzYVhuTWVFVU5zbFhWR0lxVTN1YVlwSzE1WUNURlR3aG9Ka2traDhDaXlLTXlSNnA3OFFkYzhzNEwybXU4TmE3VE1RMnlKMW94RnRWNHZEQ3l2MlFOdERDNnRSSXJuVEF6U2lhT1ZTSXdDSDBtLXI0MU3SAe8BQVVfeXFMTWx3cWQ5OS1ILThxaG84dnE2SDM4dHVmeldQVGlxQ0tfck9Edm40Y0tMTFpOTVNGWVE4V1AzMVRXZENwX1djS1AtT3dQRGZfM3NnRzI0Qmt6Ym50LVR6TXZkU05yM29BRlczNmx3elVBdmZ3RHpudmpMb2t3RG5EdU5UajJ2REVQM213NXp6RnFCTml5WlhJX2FRZnV3RGd4TGh6S1dvd2dSdDkway1JaEVmUzA0NlBCTnRlSWZudWtWLWg3QTdUXzJRUkZJX2hKSWRzQUh4RnZ0Tzl1bVViQnFCRndzMko0MGxISFNTbFk?oc=5",
-          "source": "Bloomberg Línea",
-          "date": "Wed, 09 Dec 2026 13:49:59 GMT"
-        },
-        {
-          "title": "Precio del oro en 2027: los escenarios para un alza del 20% o una nueva caída del 15% - Bloomberg Línea",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV3hlV21ZMVJHeHdramVpdlRQcmRTRHVTbm5WQXVfVEVyc0JhaXBMdjRWaUNYYlQxb3pJYmlxM0tkeFlmazRNdlRkb2dMUjUxV01KTlpzZlR4S0JNcWpWRW8ydWVpb0NRS1dwQ2NsZmMyc3Z0Qldhb2N3VU9vVDlIOXBjd0dJLTBsbTNJRFdKTzk5SmZHMXpKZE5EMmpTZnJRWDc1MmFPV3JpOXI5cWdnUFBGYm1yT1Y2VGJvM2puM2jSAdQBQVVfeXFMTW9zM1NrNU51elFqWklTT2VMU3dzMENhMGJEcmVmRERGUm4xQzQyblBDLWluaHJCaHJld19JdHRzTjZvOUFNVlFNUnlGV1F4Z243S2dvNnZndEhwNEZKa1ByY1dwZnhuQUc4b25lVEM2MllvOUtXdjgwTDRJMWtNRlh4X2s4aFJZVFlmQ05JMjFoWm5BNTlZQXF5NFFiYnB3d0J5MzV3Tnl5NGcwMi0waV9UVm51WHBHdmdoeW1HaVZGYVNOMGpiVzdYMGFtN3pKOVZZbkQ?oc=5",
-          "source": "Bloomberg Línea",
-          "date": "Thu, 10 Dec 2026 13:44:55 GMT"
-        },
-        {
-          "title": "Broadcom proyecta ventas de US$38.700 millones tras superar las expectativas de Wall Street - Bloomberg Línea",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN192cDdSZGIwdEdhRzM0TTVReTFiU3lIZ05ReFBtTFNPdEhaZ3U4MzZ6SVY4NHJ3SXRnaUYzNEhtaWtSaTgyU0tlRXVSTFFjZlpNeTNiNkFXVm5zWW5aWWlIWXJ5djgzTHdlTlc4TERkeHRGZ2VMcGtrbEZLOU1QbnJGeTV3M0kzeUNtUFBySUFmbzNKTjc5OXhveEdGQmpDZ211YlJGaW5Lak14SEs3dEMzRTdfcU1hM1A3a0VBRDByVGs1Sm03TElB0gHeAUFVX3lxTE9CZWROUVRMN0wwSk1TVFhaMHRMc0NtRlNrYmxkZjNPNkMySmpORmtVUEFOQ3JtWEZMbnpkWDZteGJIV3ZlLUtycG1iaUVBTEpJWlhKZHJwZ3hOUWM1UlhIMXVscHZrLWd1bFZ0dFFfV3NkUDJaeXV1ZkFGWU5DUndfUDFiTENLQkx2QVhZZXd6NWQxZlU4OXM2b0l5dURKM0FQMlBOaGJKRnBfMHI1Z2lwM2U0Q3hKNTNMUE9ZN1NTUlRUVXlqOWo2cGlISnFUNEZrd0NnRWlua0dFQ19qQQ?oc=5",
-          "source": "Bloomberg Línea",
-          "date": "Wed, 09 Dec 2026 22:38:47 GMT"
-        },
-        {
-          "title": "Las seis tendencias que marcarán las oportunidades de inversión en 2027, según Janus Henderson - Bloomberg Línea",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUZQWWkyU2s5eU82ek1HR29lc3ZHS3oxSUVTMWh3TFY5NGF0MnQ5XzNvalZxQmg3bHA0bl91bmpyanRFVWFLd2tKRGdsYlJuRC1pbFNDQjgtQVFpTUYyVzM3MGZXVTV1R3JTMDV5QTNOZWFiX2dLWXRscm1wV1pqWnhGN3kxSjdiTDludTJ2NmxtdC0xeUw5ckpLZEpLSDF4QU1mUTVublZfSk5TU0NpRE5NMlNzcFByZ2FLaU1vRkF1UGVidy1vZWhVWXd1ZmfSAeMBQVVfeXFMTnhNN1phZDIyQk9sMUhyX2RoQ1FrYjg2cWpPR3FuaEhOQzBZalV0Ul9LU1ZnRkhJTXBQbC15T0x4Y0ZHWEVkNXhkS2ZESEtqODZvRVdUemFfamNGQ2V1QlZnUDQ5WUpXX1E4a3BkNEU0US1HbWE5cDdUZ3BYWXVCSVJCeTVaaWVxaElRNHhQeTVyVVFBZ0dDVUtfb1hqR1ZERXd6VkU1QkRoNERZWlJ5NWJaVk1RdWxWTVVlRTMzbVFicTJhTFkyWGZ2VnZXNGVvRF8xM1hVVTlhZWdpbWlUa1AwR0k?oc=5",
-          "source": "Bloomberg Línea",
-          "date": "Sat, 12 Dec 2026 11:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "ccdf9d8b5ef52fdb",
-      "title": "¿Vuelve Casi Ángeles? Lali Espósito rompió el silencio y dejó en claro cuál es su contundente postura",
-      "items_count": 6,
-      "politicians": [
-        "José García Alcázar"
-      ],
-      "topics": [],
-      "sources": [
-        "El Intra",
-        "El Tribuno - Salta",
+        "El Intransigente",
         "Informate Salta",
+        "Olé",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-10T21:48:19.578467+00:00",
-      "last_seen": "2026-12-13T08:27:21.858126+00:00",
+      "first_seen": "2026-12-07T16:24:22.134824+00:00",
+      "last_seen": "2026-12-07T16:24:27.960108+00:00",
       "items": [
         {
-          "title": "¿Vuelve Casi Ángeles? Lali Espósito rompió el silencio y dejó en claro cuál es su contundente postura",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/11/230268-vuelve-casi-ngeles-lali-esposito-rompio-el-silencio-y-dejo-en-claro-cual-es-su-contundente-postura",
+          "title": "River aplastó a Independiente con cuatro goles de Correa y enfrentará a Rosario Central en la final",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229445-river-aplasto-a-independiente-con-cuatro-goles-de-correa-y-enfrentara-a-rosario-central-en-la-final",
           "source": "Voces Críticas",
-          "date": "Fri, 11 Dec 2026 23:57:46 GMT"
+          "date": "Mon, 07 Dec 2026 10:06:35 GMT"
         },
         {
-          "title": "Acusan a José García por usurpación de terrenos en La Silleta",
-          "link": "https://elintra.com.ar/2026/12/12/acusan-a-jose-garcia-por-usurpacion-de-terrenos-en-la-silleta/",
-          "source": "El Intra",
-          "date": "Sat, 12 Dec 2026 16:39:00 +0000"
-        },
-        {
-          "title": "VIDEO. El concejal José García a los gritos en una comisaría por una disputa de terrenos",
-          "link": "https://www.eltribuno.com/salta/2026-12-11-18-15-0-video-el-concejal-jose-garcia-a-los-gritos-en-una-comisaria-por-una-disputa-de-terrenos",
-          "source": "El Tribuno - Salta",
-          "date": "Fri, 11 Dec 2026 21:15:00 GMT"
-        },
-        {
-          "title": "José García rompió el silencio por el conflicto en La Silleta: \"A todo aquel que me diga usurpador lo voy a denunciar\"",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/10/230112-jose-garcia-rompio-el-silencio-por-el-conflicto-en-la-silleta-a-todo-aquel-que-me-diga-usurpador-lo-voy-a-denunciar",
+          "title": "Boca quedó eliminado: Rosario Central lo venció y jugará la final ante River",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229448-boca-quedo-eliminado-rosario-central-lo-vencio-y-jugara-la-final-ante-river",
           "source": "Voces Críticas",
-          "date": "Fri, 11 Dec 2026 01:40:17 GMT"
+          "date": "Mon, 07 Dec 2026 10:10:15 GMT"
         },
         {
-          "title": "José García respondió a las acusaciones: “No soy ningún usurpador, ese terreno está a nombre de mi mamá” - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNzhnNmRMX2NnTzBEcDVWOHZwdERGTFFSRnZjX0JhQ1VMcXkzT0lablBsaVc1dlFMeHdRaVNCTWRybVd3WDV6M0poUVBaaFJKX3JLcklGZ0xwc2Q5ZWprMnl6ZEw1M2FOdnVZS20wd3FsU3Vpd092TmNwd0hyei1OcFpsU3U5T2hIOVhxX2M2NjRLM3R5YzkzcDR0Zl82aWM5RWtQeHRvZlFMeDZFSnZIUU1MRzBENTNNNjRjazE0eER1ZTRqRlpvelRYMnh1aXRWbWlVYUdFaDB0Um12bjlqM2d5bmc5MmhVRG82eUk5MDhzTkNOelM3OFRZQXBVZ9IBjAJBVV95cUxPZXZ0Nmhnc2JTME1PUzZsREF6VWJsNVBrbno2dmxNVlc0eGxodDJGRWIzU1Z6QjhJV2lVMk1VbzhlMjJMeWJYWFFHNG02SGw3R0NGelVwblluYnQ3cjd1SW85cjJxdVh0UjJNWUpJai1Kc2tmS0pIOFpVeERWdnF2M1RJTl9IX1U4b0d3M0hvOXVMVlNtS0szVkF0OEtTNWpFeUNIMDNZVUV0d2c1MXBycTAyMmFYLTN4dC1PLWJIcURLR3FCVmV4ZGYzRU1ScnJ2V2lpa3ZLdHpST0ZaeW1vLUxDeW5tYkY4MWJKX3JqNVlrZ05EdG1ic2d3ZlBuUnBReGlqQzZKeVV3Y2VJ?oc=5",
+          "title": "Rosario Central sufre dos lesiones importantes para la final vs. River",
+          "link": "https://elintransigente.com/2026/12/07/rosario-central-sufre-dos-lesiones-importantes-final-vs-river/",
+          "source": "El Intransigente",
+          "date": "Mon, 07 Dec 2026 13:58:14 +0000"
+        },
+        {
+          "title": "El palo de Di María a River antes de la final: «Siempre hacen lo mismo»",
+          "link": "https://elintransigente.com/2026/12/07/palo-di-maria-river-antes-final-siempre-hacen-mismo/",
+          "source": "El Intransigente",
+          "date": "Mon, 07 Dec 2026 14:15:40 +0000"
+        },
+        {
+          "title": "Di María calentó la final y elogió a Correa antes de disputar el partido por el título: «Se lo dije»",
+          "link": "https://elintransigente.com/2026/12/07/di-maria-calento-final-elogio-correa-antes-disputar-partido-titulo-dije/",
+          "source": "El Intransigente",
+          "date": "Mon, 07 Dec 2026 16:17:23 +0000"
+        },
+        {
+          "title": "River y Rosario Central definirán el Torneo Clausura 2026: Cuándo y dónde se juega la final",
+          "link": "https://informatesalta.com.ar/deportes/river-y-rosario-central-definiran-el-torneo-clausura-2026--cuando-y-donde-se-juega-la-final_a6b16a5bd21b373160b81d56a",
           "source": "Informate Salta",
-          "date": "Thu, 10 Dec 2026 15:15:00 GMT"
+          "date": "Mon, 07 Dec 2026 12:25:00 GMT"
         },
         {
-          "title": "José García rechazó las acusaciones de usurpación: “Ese terreno está a nombre de mi mamá”",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/10/230034-jose-garcia-rechazo-las-acusaciones-de-usurpacion-ese-terreno-esta-a-nombre-de-mi-mama",
-          "source": "Voces Críticas",
-          "date": "Thu, 10 Dec 2026 15:40:42 GMT"
+          "title": "River, a todo o nada ante Independiente: los antecedentes en semis que preocupan y entusiasman - Olé",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeURpZUx4NDdneld2YmtqZDZRQ29XejNlMzRsWmZWX1ItaUlUcVlfRUlBZUZhX3BlZEJlZXlRWGxUV0JYbk5pQXdaTzVxYWYxZm9SbjBudjNmRjlScFlWeWZCNlVxWUxRSjF5TW5OaXdSTEpsUHVvMDRKVmN4ZE50SDA4TGRaTDZGc2ZXN3lGVGx0UUdVTm4xUE04d9IBoAFBVV95cUxOSXNOeVh5M01aU1FFZEVhaE55TUxXNDZpWVF6cVpGbVYySnpEalZjUno2SEc5SGwxQVljVUZEVlg2cDJwakhadlUyakM1bWg3QkRsUGtNWmdhaUprUk55VGRMSk52M19fbmd2LS13bDZ0YVdaUE9VZ2gzSFQwNmZlVlQ3RUZublc3Z21lSk9jWUJSa2g2WldLS25HT3lfcHU0?oc=5",
+          "source": "Olé",
+          "date": "Sat, 05 Dec 2026 16:43:58 GMT"
+        },
+        {
+          "title": "El secreto de Boca para jugar sin parar y llegar a semis con el 50% más de partidos que River, Central e Independiente - Olé",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcTlmMy1vYkNEeHRxdkZQOFZGeUpDa2dDRmcxcUtUZU1kMjdWanZoVk9RaHR6ZWN4SXFUNHFIaDZaT0hJU0RIb3l1OXdVbUY5TlhBRG9WRVZSREhReFVKdU1EVHFxZzhCM21Uem10TXgxSU5aTklPMW5hWW1HaTZ0U3BnYTByOC14UUFqUGVwV2JNVUx4Njh0OVN5UHFJU1Z5NTktQ3hib0ozSTktMFR3THg5ZzFfXzJZdkpwWjJhSksybTVzc25DRWZmQdIB0AFBVV95cUxPRHcxSThjVGJrUmhkYTVHSldocVAyRGVhdXlkS25kZWEzZURNdVpSN1JMMFJ3T3pFM1lfZl9iV2JLMW1Ub2FENlpqd1hCVXhVOS1qSDk5VmgzNkFVV3p3OHg1bVBaTUpTNFJHUTJNdkg5aUlUTVNsQ0lmQWhSbkZlYWJCVnFwbHRyVWx2OWFsbThkWFhrM19ZRDU2QVV3OFNCZ1dNcDdFXzA2Z0NHUmVhUUFmcVZKYlp5M2RCMzA5SUFMSGNjZWdRdXhKRnJpcUd1?oc=5",
+          "source": "Olé",
+          "date": "Mon, 30 Nov 2026 19:38:43 GMT"
         }
       ]
     },
     {
-      "id": "f049cfbc2460f3f5",
-      "title": "Uber en Salta: el concejal Gonzalo Nieva avanza con la propuesta para legalizar las aplicaciones de viaje - Voces Criticas - Salta",
-      "items_count": 5,
+      "id": "e9e3e33244fb05ed",
+      "title": "Alliana se reunió con Lula y pidió más recursos para el Focem - La Política Online",
+      "items_count": 7,
       "politicians": [
-        "Federico Alejandro Javier Mangione",
-        "Gonzalo Nieva",
-        "Juan Cruz Curá",
-        "Mario René Mimessi"
-      ],
-      "topics": [],
-      "sources": [
-        "Elintra.com.ar",
-        "Voces Criticas - Salta"
-      ],
-      "first_seen": "2026-12-10T21:48:36.101804+00:00",
-      "last_seen": "2026-12-13T08:25:41.411998+00:00",
-      "items": [
-        {
-          "title": "Uber en Salta: el concejal Gonzalo Nieva avanza con la propuesta para legalizar las aplicaciones de viaje - Voces Criticas - Salta",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdzYyZ3JtRUJNQzJtem5hWVU5a0RBS2dUdGZvTTdzbXR5eFYydVpRMERGOGp1N1RaeVR5MXN6X1hjVmNDeko2TXhQWlAtSk5VelF3bHduVXlxS3dFaHYzZjJrS0pCRDlhTDJkMWxVb21wTm9uWEJLTVJHSXhUS2wxc0VpQXljcFBkNUVHM0xDdGNQd1NsdjJ2cldVZ0JnNzU2VGxyTmJ6aEJ4VjF4U1hfMjRIakFJa1RFdnc3dWVuSGxycm5HSnYxSm1RVF9kWmV2R0ZXUnlqbWpscEEtLWFhNFZJV0tlYlZnYzlOd183QVJuUFXSAfgBQVVfeXFMTmxfdDFjM2poU0tkQS1RXzVHQ0c3dXZPcW1zMmhyTzRiQlhGZzMyN0RHSndRN2VvSzdQZms5eVFDU2lsMU9QWU93M1JTVy11LUJkWnloS3Z0VzVuLW5ibERJREdGM1JwN3k4MjBVZFZWUmJpdEJuZkh0eWs5YkRpaUwxQjZudjFYNGxoVjFWRWZjbXhGMzBjbENldlF6MjZPYU9PRlQ0Z2oyaG5CV3RFQTdaUEg0RHNOaWt5WG50V0cxQklYYXROQnBhY1V0U1FNS0l5aTRSUGF2aWsxQWswanEwY2JRQ19hTl9CV19LYVBqSnZBeGlDYmM?oc=5",
-          "source": "Voces Criticas - Salta",
-          "date": "Wed, 06 Nov 2024 08:00:00 GMT"
-        },
-        {
-          "title": "Federico Mangione, el ministro de Salud salteño, fue operado del corazón - Voces Criticas - Salta",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPekhNZDFKOHp4NW42RkY2R1BsQ1I2bnZDZEppampBNVpWYm11bkVyVEdvc2k3dTg5cFRKcjBoMkpSSEE0dDFVWVFMb1ZxcmtaUlZjUEhFTTlFQXBNczY2bEY1MlVIVThjWnFVT0lJdjhrcThIOUNDQ3ZCMmNPLXZIcVI3c1owanBsTzRaYnZqVVBrNWZKM1Fydk5XbFdnSXFpcnBBdTM4aVIwa3RRLWhNTEI3RGZ5SURQUVVYWjNzNkZVRHI5TlHSAcsBQVVfeXFMTkFJdUk4c0M2Y1Q4MDIyUHh0WFdBVU9QV1htTjMxMmJVYks2VE9wQWY4ZlZJVDhkb1hpc0YwN2VEeHFWMXNZcmc1WFBCeXpCMUprVEVueVhSTHpqYWs2a3FYWDc0X2ttX2l3cTk4Q1o3WlAtZk5aTDd6SjBuWktiVlB5OXNSRDZpRGVIUmdjUDJpUWdlSU54VER6SlRfRzJ1OWlaaFdpeU1xX3JDNy1haExQTUs1YUFxUUJTQTl0N3RhajM2R0RFdEI5Q2M?oc=5",
-          "source": "Voces Criticas - Salta",
-          "date": "Thu, 12 Sep 2024 07:00:00 GMT"
-        },
-        {
-          "title": "Condenaron al sobrino del intendente Mario Mimessi - Voces Criticas - Salta",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU0FQUDRzTjFDb1pLRWtsbnVIQ2pRbVljUms2OE9WcGJkeHFyMlBBSGR2NG13MW5fNFBSWVJZOExydU9mZU91OHNZTTV5ZnhoYkJYSWg4emE0V0FmWEE2SnVTRTFpdVlhalJTQUVBZm9EX0QtNU85YUY4bTN4c3JkS1dBRWNBVXdSM05INjRzT3VSVzJNV21GdVg2R0Jpd3Rwb21YdU9pYUJQM2vSAbABQVVfeXFMUDlBTkhDODFxVjdseXowNzlLZHpDbkR2dGxGbUgyRDlrU1NNM1pISDBPaWxCUXZZUU16TlU4dE9kZ0F2amxiYWdacHFRWTF3UWs0UlVpaUkwTU5FWl81bzJZM3pManR3cm41SjRLZXc0V0QxZUxjQXJkNGRMUEZLQzh1em5DYlVGUHZFdXNPS0hQTmRkLW1URUZ1UEl1QXNsUm9BNWhiOGt5T1Rlakk3SkY?oc=5",
-          "source": "Voces Criticas - Salta",
-          "date": "Thu, 03 Aug 2023 07:00:00 GMT"
-        },
-        {
-          "title": "Controversia: Gonzalo Nieva propuso replantear la “existencia de la AMT” - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0tzMXFuQ1U2dkx6cTRBdXVpVVZHV2FRNC1vcGdfUlRKT253S2ZaWWR4SEpmeGNXZTZObzFzY21sbzg1OWhNTk42MVF6SXNNUUhmQTUtdWVpT2xQRTI5Y3JxeFhpb0REY1M4emJoZFdoZGtNQlA2NjEwUjhNaW52UEZLSmQ2QXZSRTR0M0xGd3g2Q1lIdXEwVnhweFR0ejN2Q3ZvSjNURQ?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Thu, 23 Jan 2025 08:00:00 GMT"
-        },
-        {
-          "title": "Juan Cruz Curá impulsó una capacitación gratuita en panadería para vecinos del barrio Juan Taranto de Orán - Voces Criticas - Salta",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUkJDajhZTHJvWkExdkplZDdtZFFIMFpJWUZBSlhHWFdnNGhCbGpHYXJzLU01N25ra0JzeW0xdjVYa0lBOXZ5cUw0MExaSjk4R2RJY1dyQjVFTkIxU3E2YlRDaEN3VHZLWHBEbFJfYXRtYlREMXhqRDZXWEdoNXFVUGNvdEJvcmVKQXVhXzFacnJZRHI1aEpDSHlEOUZGUkpBcVVNR08xcVhLb3doalY1QmFzNVdsTW1CRmZHQ19ZMkpUUXBnbjJHcDFkcVNmc3hPdGVaLU1aNWhXOE50MXlibTJLNDBXQTN6VFVtb01uR29LMVowb0HSAfsBQVVfeXFMTWp1SEsyRnY0QnNoOW9tTnloUWU5X0NoR09aSVBQMlJYOTJtbTYzQ04tdDlhWmQ1clFEampaUkVhTVlkOVFCNldpXzJmX2pOamlsQUFaV1dhN2pBRTdST25UTTJkU3NVME9QSTg4eFlSVFlmM2xFVVBQU1hSQnY0aVBsOVp4ekxSNG1oWlF5TDZ6MnEtOTc3X3VHaFQzWThXbjBxRjdPZkJzbnlFTWdzYzlPVXBOSDQzWWNqdzlIQWw2ZGFnLThHdjN5OXZsRUVBdmdfdFFEOXBqNkhEZnkyc1pPZkNORUV6MVJzNlFjd2FCQXlHR0R6OFdKR2s?oc=5",
-          "source": "Voces Criticas - Salta",
-          "date": "Wed, 09 Dec 2026 14:26:27 GMT"
-        }
-      ]
-    },
-    {
-      "id": "7bc818b99dc5096e",
-      "title": "PreSalta: la Provincia presentó en Buenos Aires los beneficios para vacacionar en Salta",
-      "items_count": 5,
-      "politicians": [],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "El Tribuno",
-        "El Tribuno - Salta",
-        "La Hora de Salta",
-        "Salta 4400"
-      ],
-      "first_seen": "2026-12-11T11:15:08.349401+00:00",
-      "last_seen": "2026-12-13T08:27:21.859368+00:00",
-      "items": [
-        {
-          "title": "PreSalta: la Provincia presentó en Buenos Aires los beneficios para vacacionar en Salta",
-          "link": "https://salta4400.com/sociedad/2026/11/26/presalta-la-provincia-presento-en-buenos-aires-los-beneficios-para-vacacionar-en-salta/",
-          "source": "Salta 4400",
-          "date": "Thu, 26 Nov 2026 16:11:20 +0000"
-        },
-        {
-          "title": "JetSMART inició sus operaciones en Santiago del Estero con cinco vuelos semanales a Buenos Aires",
-          "link": "https://www.lahoradesalta.com.ar/jetsmart-inicio-sus-operaciones-en-santiago-del-estero-con-cinco-vuelos-semanales-a-buenos-aires/",
-          "source": "La Hora de Salta",
-          "date": "Fri, 11 Dec 2026 01:02:26 +0000"
-        },
-        {
-          "title": "El nuevo Código Procesal Penal Federal comenzará a regir en Tucumán, Santiago del Estero y Catamarca en abril de 2027",
-          "link": "https://www.lahoradesalta.com.ar/el-nuevo-codigo-procesal-penal-federal-comenzara-a-regir-en-tucuman-santiago-del-estero-y-catamarca-en-abril-de-2027/",
-          "source": "La Hora de Salta",
-          "date": "Fri, 11 Dec 2026 17:56:20 +0000"
-        },
-        {
-          "title": "Escuelas técnicas de Salta fueron reconocidas tras competir con sus autos eléctricos en Buenos Aires",
-          "link": "https://www.eltribuno.com/salta/2026-12-11-21-53-0-escuelas-tecnicas-de-salta-fueron-reconocidas-tras-competir-con-sus-autos-electricos-en-buenos-aires",
-          "source": "El Tribuno - Salta",
-          "date": "Sat, 12 Dec 2026 00:53:00 GMT"
-        },
-        {
-          "title": "Rescataron a cuatro peones salteños que estaban encerrados sin agua ni comida en fincas de Buenos Aires - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPakV0NVFiNVJ1THR6cHkyV2RHNkNZN21iSjlXN01SemJPNWlWclNmV1JTOFlJbUp2bTl1bXczbE15eHV6RndfTjlMMDR6MEFkcG5GN2dIZXc5T2FkMU9tb3BuYWl3c0lpXzVuMjBhT1dHNUtxdDNVX3FLUWlSWUY5ajdOb2pqdHZPNlBqWU56UDc0SG9TejllZ2lDeUxTamlWSjY5RVplTFFCOEg3UzhXMmVrZ2tBRDdZbUx4QzZ2cmk3LWxLLXBNaVJuRF9VMHUwRnZ3R0d0ZjIyZld5ZEpKTkNrVGRBWDdiSVh2TjFDNA?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 08 Dec 2026 18:21:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "3c3077ecdafb065c",
-      "title": "Universidades: el Gobierno recibió una multa diaria por incumplir el financiamiento",
-      "items_count": 5,
-      "politicians": [],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "El Tribuno",
-        "El Tribuno - Política"
-      ],
-      "first_seen": "2026-12-11T11:15:08.272396+00:00",
-      "last_seen": "2026-12-13T08:27:21.852484+00:00",
-      "items": [
-        {
-          "title": "Universidades: el Gobierno recibió una multa diaria por incumplir el financiamiento",
-          "link": "https://www.eltribuno.com/nacionales/2026-10-15-7-39-0-aplican-una-multa-diaria-al-ejecutivo-por-incumplir-fallo-que-exige-financiamiento-a-universidades",
-          "source": "El Tribuno - Política",
-          "date": "Thu, 15 Oct 2026 10:39:00 GMT"
-        },
-        {
-          "title": "RECLA 2026: universidades de LATAM y Europa debatieron en Salta el futuro de la educación y el trabajo - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdlpGU2MySF9wQ0FyLVMyeXV1Vk9HYkR5N2RkRWVRcGxsR3JsWld0a0dKNUpZZm4tVUItNUlsVmhSWFJ1RndISE1Xc24xaktiSkVCQVlIVXcwSllGY1EtQTQwbTVKbmx2cFBQU19udFVyQmx1eGFFUDlhaHVGQ0pJekNnTUR1Um5YUjdqc3d6WGY5RmxUYUlJTjdJMlJFMDIwcDB6UjJNd0YySElmVUNDa1MzMjJOWEZXQlB3WGVfOTBtaWVMSDVDWHRQUWo5cktDVUNnVlJMcmw3dTNNNzlldWRTd2JPUdIB6wFBVV95cUxQZGlUZXlJZ3dkYnkwcFh0dGVtSi0tUW5WUzYyeHhtZ0pSOWZlRTNXQ0M5TTRJdl9wTzhKOWZ2VlNwOHBYNFBiSlBLY3o0VnZjXzY1LWFzVVNGeHBJOWdVdDMzbkJZRXhYMWRsMHRIMkNNU3oyQ0JuZ2dURTVYMUIwSGJ6N2lkUEZuVjNXS2o5VlRmSjNpUUlPaUFZeWtqN08tUUJHcFNOWW1IdmZNTXZpdnVhVzAxTGNXZUtVWm5aQVhadUt1NnY2SGNseGtNdXZPYWY4RWlmbGxxVGx2YzlTeVRCa25iSXh4b3pv?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 29 May 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Encuentro Provincial de Innovación y Educación Digital: 5.000 docentes ya se inscribieron - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbXlfTFlwQ2lNcVFNSnBKam5rclpvbEFTTkdtZEo3NHNBVkpfMDJOTHNFWGNnemlFM0RSMXR5czJVU0VDU094dTNreldUQndJT0p5MU16enNXOGQzUEhwRWxfUVVyalY1WjZlbURlY3pGR3pSRGtDcmJCTnA5ODFOQmVoQVV0elpEcW1NVmV1SmttQUZzOGFFZC13RGMyMjczdlRJNHduYTNuOUpyZ0lBUng1LW9yTnpvUzdDOVNtR255bUk0RnpuMFNNOVdxRW1sWk0tQdIB2gFBVV95cUxOOFpXaVVoS2QwNnlhNWwtNHdTUlVpbjZRUzdXcDJzcTRIbThIeVg3akstWHQxVEplOExVbXVoRHVXN2lNT1QzOWxhcHV2SXFOeHgybjVYT0VUQzlCZHZ1bkdhVWtYbUNXMGJZSjdET0FSeWZWUW9TU3lVMERyaG4tM3dSTGUzX2V3eHROZ2hmbUpKZ3RUbGpiYXFORkNMSGpBVEtnblIyNDN1cUo3VEQwZUYzVl9nODBjVGo0QTJhNjVWcnM3X2J1OWloMjJ6REREUW9BZVRiWnRVQQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 25 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Provincias aportarán 0,6 billones más al financiamiento de ARCA - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVBHMFpybUg5S2lmZWlKM1ZsSXVRMFRwWFVpdnkycnRxUThVTUduQ2tIdFBUZ0NndnYwMXBSWGxGM2c2NmhqREtmaWcxOWozbFVnek9LN3VtVklHMHZhQWYxNUhtY1dMWm1RRzhLNDk0bjVIT043VGc2Ry02VXFjRkl1UVptM1A0YUFXSmtkekRPU0JsNTFzRngtYnVCRnZRbW8tY29EUzIzTHhqeHNVQmNyMEstWk54cVHSAb8BQVVfeXFMT1o0RU1BR1lZUXhNWVVxVWpFSmVyRFcxYlkzbWVEYVJhSXo0d3JiTktYQk9LVkw1Rm1BQVBlVE8yZUt0UnBKM2Q1dXk3emY4dHVodEs3Q2trMUVzbllnSW1FZVJaanNuYVRhWVp6UGtzNkZERTZSSkFwWkVqU0FseHM4bjRaZGZzaVh4dkVYVTI0SG8wTkVlRm1qTEJXV1VVaFBVdEl1dWZ6Z05jc2tCRXJNdGRNR1lDOUdzMXJOQnM?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 11 Dec 2026 03:38:00 GMT"
-        },
-        {
-          "title": "Universidades acordaron con el Gobierno el financiamiento para 2027 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUFqaVFBeGhrcUpzc1liTGNGejZuQl9EaVJOcjM0OHEwZ2JFcXRRY3ZZY2lxOUYzRjltal9QUE96akx1Q0hlSHJZU0R1ckN4OGdDYXl5aHRDQ19Kc19RWGMwRkZ6cGRWLTR3d2lBTWtpZFdwNDUwbDFIR05NNkxHSU5URWwxSVh4Ukw0d01OY0Z3Z1NBMGlMNTVxcjgxZEdHTGR2d2FuVE5INnBMeEtVaXg1czFqSGhSLXVHVUpubE7SAcYBQVVfeXFMT0dPeXc2aUF1YlVYcDByLV9tUHhacUtYeWpFTl9qMjRaal9ESlIxeUltaVc1NGdWeDdGQmdZYk1UdWZDc0hLV0Vfd3VjV1ZPcnBUalA0TGZmZElvNUFNV0l4UWY3QS1tVlNiSGthc0I5YjJ2Qy1DbTVJYS1QX0VwY3JTU0RLWkFaSDZzZzNIU18zajF5YmZzYTVlcVZGY09zNkxmVlllTFdrUHV5WjU5aG5wQ19JR1Mya193NUhxa2NkMnp3b01B?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 10 Dec 2026 23:23:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "a578e58f82d3d93d",
-      "title": "“Nunca me saqué esas fotos”: el dramático relato de una joven que descubrió que aparecía en un grupo de imágenes íntimas - La Voz del Interior",
-      "items_count": 5,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "Cadena 3 Argentina",
-        "La Voz del Interior"
-      ],
-      "first_seen": "2026-12-13T08:27:17.737544+00:00",
-      "last_seen": "2026-12-13T08:27:18.750090+00:00",
-      "items": [
-        {
-          "title": "“Nunca me saqué esas fotos”: el dramático relato de una joven que descubrió que aparecía en un grupo de imágenes íntimas - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUE4djUxenNraV9OLUZJanM5R2p5UEpFV3ZRMjBON2d6cVdSdENLWkVoc244ZE4tbFl3UnNWNHQ5UVNJQzh1czNnMGJPczFoNWR6dE9STFhzRlNSLTRWM0l3TDhPMl9qRVpJUHg4RGZ5T0xxRVczeXAtS2hwUlVHbTAtRUlrZmlxQ1otb3ZFd1hCb0Z4RUZFaFdLTFpsUDFtMU1WMVVFY1k3R096WnpTcUYtMG03UnlkOUdjWU83NHEzU2w0SWc?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Mon, 07 Dec 2026 11:32:59 GMT"
-        },
-        {
-          "title": "Una joven de 16 años podría perder la visión por un fuego artificial en una fiesta de egresados - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWtsN1Z0UGhzUkFrUDBISTRIdGRuc0JqUzF1c0VRdWFlRHliUm1QMHJLQnB6dmN2Q0FvRGN4OG5lWUE2ckl6Q3Y4ajRIWlVkdkJzRXNvTk13MmEtMjVocFFLVVhHc0xqU09PbXpWX0hSbXgtUFpJOWVsXzh6MTJEX2F0UWZyZjUxbnZiNVhyQm1ETmpXTmZMSXAtQ2VLaS1TcTRMXzZtcFVpUW50eEl2NjJxaV9RT0JWMjZR?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Wed, 09 Dec 2026 17:41:55 GMT"
-        },
-        {
-          "title": "\"Me dijeron que no era delito\": el dramático relato de una víctima del grupo de Telegram en San Juan - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYjVjRmUzU3VITmE1MUctd283c2t4am1TOVdrOXlVZmhESHdoTnZ3cF9SREdqbktZMTE5OTBWZk9nX2F5YmN1U2pNemdReDNIUjFuRVd2RC0tUjJ2OTFYZEp1T2JLU3lVazAtV2FOMkxKUnZUZl9kYWR2em1oU2Q3OHRRS1MxaFkzckpBcWc1VndVNm5Jb0NCOEZvd1hzLTM1QzFUQXFiUmFhTGlaNmRJUzhJUFZISi1DeENHclF5SzNwLUcwR0JWUEhsWmFha09LcUE1Smd4QmMyOWE3WHpDRQ?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Wed, 09 Dec 2026 16:38:00 GMT"
-        },
-        {
-          "title": "Creó una plataforma para encontrar plomeros, gasistas y electricistas y ya tiene 5.000 usuarios - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPXy1XbXNVX1lkcGFWWndNWEF0ZjNJUGkyV09SUkoxMlFZZ3dvM3hRM0tLR0dhZnUtam1taVIxS2lvTXhPWWh6TUFySUJ1cjFPZ2JtYVFxMHR5OC1xMm1TSkt6WG05T050MlBQR3NVbVlxSGJPTFhRWE1YNlpfR0J5b1lKZ21NckUyekJzZ20xVlQwbU9jSjNMRkhRN0JBa0VnQ2V4Xy16am9jREg3dzBvWWxBanRyVHcwNnp6enFGaHdIS1dtY3habVVmNzlZT29fdGtWWnlzbTl5MGxDY1g4YTJha0RkbHBuaEHSAe8BQVVfeXFMT0FHMkV6LUludy1yeFdzQVdRalNVSEoyODFyeGlIZDRnYmhYVWltU25hb0ZBa0NDUTAzdnFZdmNOSEMxQnFDM0swZkN3SHQwN3AycHl3MGw0cmxtWjFNSUN6RXgyQjJIQWdVRUIzeXRtY3oxM09nOVpLLTN5QlFac0JVc1dTSGtYR2t4a3hDd1FDYWFJLUJRNUpxLWdSdUJBdEtoQmJKSllHNHZ6aHJzalFqaTA2U0JzeGNwX3NnYlEzdXl4cl9VMmxBY0x6YjE0T2J6eDNnckxnUEN5cGR5LUZhSnAtelozOGd2dFFydzQ?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Sat, 12 Dec 2026 12:58:14 GMT"
-        },
-        {
-          "title": "Elecciones 2027: cuatro de cada diez argentinos podrían consultar a la IA para votar - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR0ZqN0NCZ3hXNEIzVlUybjFMZGI0N0dIM21RLXkwZWpiMEFfeWc1c0NCWVRvUGNvclBRWkZQVlBuaGgwemFpMl9Ub0lVT3Z6WG4tV1YxbXZ2d285THlKNWtvSmlFQ0FNVHNOOWY3NVFsVHo2a0ZQcHY5NndoOEJIRHhkWkhXRXp3amVuanQtRjE1NmJWV3NZeTR3WnhwOGxwdXhGc1FBQjVFQ25vWnptelRkQlo3bDJVZDFqVzJvdXVHVGlhMWpzbThyZkJlS0M3cUpWbjk5REszRGF00gHiAUFVX3lxTE1MYmk0emh6bkZ3X200MmxZYmJFWkxYSVd0c3ktYll0TGk3MGVER1pkVXV2YWRsSThwYXJQcmstUlk1RENxTEJ2amx3WG1fN2pvaFQyMGphdHM3ZE4zMVR4SzEtM01EUENzV1BLWTR4UmEwdkRMaHM2T21pVTBsWnUzNlJ3M05qSkdScU50QWxOZWMxNEp4WFNmWGlYQ2JFWkNUUlFCeS1vQzYzUDR1b3ZEajFPei1MakRJMGNsOVd1bko1UnJUbVRmTWlCMnhzdjh5SVVyS2FYRXBranFDVzZZUUE?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Sat, 12 Dec 2026 12:09:33 GMT"
-        }
-      ]
-    },
-    {
-      "id": "ff863bb33522144f",
-      "title": "Crédito hipotecario: cuánto hay que ganar para comprar un departamento - iProfesional",
-      "items_count": 5,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "iProfesional"
-      ],
-      "first_seen": "2026-12-13T08:27:17.738050+00:00",
-      "last_seen": "2026-12-13T08:27:17.739496+00:00",
-      "items": [
-        {
-          "title": "Crédito hipotecario: cuánto hay que ganar para comprar un departamento - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdmlkS1VqZFJOSVQwTU84YTBRYW9OSjYySDhkTklBVG9XWmRJN3BscGw1ZnN5aWVZNlRzb2NWdS1VLXp3dHMydlhpemN5cXd4SU43RjNNVkN2NmFIQzI4UmVycjl6cEJqU3pRZUsxekdFcVdHNm44bjJuVEV0NmV6WjMwQk5pYTcwek5kalhKTWozRkJKc3FIMmFQS0FDekZINWRrWGszR3RIYVg2dTQwMXgxeDdMV1HSAbwBQVVfeXFMTVpQSUduXzNHSU80UUJJZU8zcVRJb0xpci1QM1A4TFdVdmtWRmpJRWdrQlNkX1hOblNORTlIbGh0N2cxMEhaLUQzeHEwWjR6MldFTXZhNlQ5LW5yVnFOZ1BFWVd0eVotNlBzX1VVZE5BTllFRms3dUl6ekR0OHVYQ2d0SW9lV2lmLXdWcnhUQ20xeWF0MExiamVBS0Y5S1loN3R1X1ZXVy1kaGYyTkE3ZkpqQmo1OTU2WTc0SGk?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 12:47:00 GMT"
-        },
-        {
-          "title": "Qué inversiones tienen mejores perspectivas según el gigante JP Morgan - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDJXTlpicVh3TlYwWjVKRlZRclhkZV9tdzh1MERjWXJfb1ZneEloX1RyenRGb28yNXR2R2N4a1VBYWhWdUs5TlpMYXg4b1VNdlZONkQwVk96S0pSbThmUzBucFRJREtlZkVaME1OTGZWZnpCSkVSUmNBQjdWRUxpb3JBR2NOb2JNVDFwLUI0XzZ1ZnhWX2lTZFgwclp5c0xJRkNDYmQ2UXNpbFB4RUxpbjZvRkhIQdIBuwFBVV95cUxPcEh3QmdVdUR1QzVpZWdhYm9ORTJyMUhUX0lWRGhwX0lxVG81SC1EMF83QlZFSXJXUFgyWF9rS20yQ3NyYzRNTWR3dmI1U25SaUdEQ0FfVEN6ZkRMZjNYbWRQd3hIVjNUU2ZvVUlKaEMzUTg4WVBGMjdHbkhNU2RFZHZLLTZmdG9kbWJYeVp5RzVESjNqOHhRVS1icnRrdUhBYXdtUlJ5ZFh1bFpBWGtCV2NKRzVSNEphalAw?oc=5",
-          "source": "iProfesional",
-          "date": "Wed, 09 Dec 2026 18:46:00 GMT"
-        },
-        {
-          "title": "Qué celular comprar con $300.000, $500.000 y $1 millón - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbEVialRvM0JyZXloVDhqc0RuUVFvTm9oaVhQbmJCeVFpSkJKczFZUnNPVTJuaG1VRnRzc2tXaW9BRWlIMVlsSDBZamlsaE5MV2xHcDlEOXgzaEtybVpHaDhwT2drempVRWNyOU5XSm80ZGQyWU9KSkNJR0M0Z3FRMVJsOUV3ZHhzbFpVeERFaURoUzU5UTFkRVlTdkZiaWFXbjYtSGxQNNIBrAFBVV95cUxORGJXTEh5SmdhMVItbFVpQ1RoRjd4TjNySGM2RVVmeXRRS0gtTkd0clNySnBSYVY3M2hLRVRqMWI3MmxGMEszd0ROS1hHOUdMUEVtUEpGaW0xY3pYX21XN3hBeVZ1bnpfdWxIRHJGNnI0Y19TeHdIUy1DS0RjMFlWcFg4NVNRRVdBdXg0U0R4eVNTNHpIVGRDOEhLUHZVUDJtZ3QxcHJYRHBrQlNT?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 12:53:00 GMT"
-        },
-        {
-          "title": "Ni Nvidia ni Google: dónde ve JP Morgan oportunidades para ganar en 2027 - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcHh3NVp0UjZjbFE4c3dHaFc4MVh2c0dQcEZ6WWtiU0diZ0Q5UnBEcFF4cGxsMHlvdmVJOUlYR1NmMmN6a1Q3WENLSWlUTTc4aDFNM3l3U2hQYlctYkJoMVBoT1J6T1F1SVhIWERqRVFOOS1INDBmOTBVY2pZXzN6VTVSV3NsT0otam8wX3ZEZkpnUGZ2T2V1dWR1UmlKcjVUM2puclg3a094LW9pSG5CamhRZ1hOaXPSAbwBQVVfeXFMTlRTMGUtV0xlMm1IOUVIVVVXY0lENzRWRW1jZ0pGbThaYWVhUFZZMTU0SzYwRzMtR2dQWVRpMWZacDBKcVA3NWFnNXVlU2xmOXpZVGV0V0liUWkybHpUQm9fcTNBQm50SnctTmhUeWpWLU5HWEg0Ykl2TUpQN3p1SlhRdTJiOHBpdEZ4NHJ3MGZLS19NcG1DWHhHRjRlMkNOU1lnZWw3TGZZdVFQRjlIMGo2b19YMjV1VmlsZnE?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 21:40:00 GMT"
-        },
-        {
-          "title": "La oportunidad para invertir y ganar ante posible recompra de bonos - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZldWaFZmUlRLdThLaVk3Wk9wazgtMEtqRW01VHpOZXpYZzhIX0NOajU4M2F6LTlpemZaQmpvcDNEcXVEckdsQ1liZVlxb1lXUDJTa2RqT3QxN1l6bENrSl9hTFJweWlwYXRsZGVtVWtIYnlKX0J5d2M3T25wMWFlQnRkY0xmTDF5M0J1TXJ0V05FQW5rYlZQWml3dGJwNjA1UXctUlhEckNraC1mS0sxalRn0gG3AUFVX3lxTFBDTXN6M085X0hWLWZtLUE3YWkyaE5KWDV5ZWFRMXgwYmR2NGwtUEtWekNzUW1uRjFxcEY1SklQYTAyeGMxejY2RXJuSHFoYk0ybjZUcXRBWGVORF9rMW9rem43cVFPTkNkbTd1OFNCTUtSbjlBV1ZIekdWTW9lZXUzMFkyREwxcm5ucTlWcGV6WFZUYUozRFBVWjNwWXItVHd3MmlZMGFZVEh2ZmJyWm5HZG1CYklwUQ?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 11:29:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "370c95ed01ffe28f",
-      "title": "Rematan por $312 millones una estación de servicio abandonada sobre el Corredor Bioceánico",
-      "items_count": 4,
-      "politicians": [
-        "Sergio Darío Camacho"
+        "Emilia Orozco"
       ],
       "topics": [],
       "sources": [
         "El Intra",
-        "FM Alba",
-        "Informate Salta",
-        "Salta 4400"
+        "La Política Online"
       ],
-      "first_seen": "2026-12-10T21:48:17.607309+00:00",
-      "last_seen": "2026-12-13T08:27:21.859225+00:00",
+      "first_seen": "2026-12-05T18:58:05.290679+00:00",
+      "last_seen": "2026-12-07T16:24:19.904770+00:00",
       "items": [
         {
-          "title": "Rematan por $312 millones una estación de servicio abandonada sobre el Corredor Bioceánico",
-          "link": "https://salta4400.com/salta/2026/11/27/rematan-por-312-millones-una-estacion-de-servicio-abandonada-sobre-el-corredor-bioceanico/",
-          "source": "Salta 4400",
-          "date": "Fri, 27 Nov 2026 17:52:43 +0000"
+          "title": "Alliana se reunió con Lula y pidió más recursos para el Focem - La Política Online",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlpFMXp6Q0lXd2NscHVYazlpSkZpZ1hMOVZrclFIamQydGlYdUF0dUhrcTdaWDlUZTNzWXJna2o2SWRRWTFEZ0JSR2JnQkhXb3pDVC1NR3dGbE00cUd1OGVIMUpHamxRb21uX3NxV0RrTjZPWUE5X3dHVnJUbVBjdW9TR3hUVC0ycEgtS1dlazFxVDFscVNhcHktZEl1aTlkemNpZXlKQlRxa1hYTUFIc0Uwb00zWGxuYzkweC1SOU5Takd4akZwTGNn?oc=5",
+          "source": "La Política Online",
+          "date": "Fri, 04 Dec 2026 16:23:05 GMT"
         },
         {
-          "title": "Corredor Bioceánico en Salta: anuncios y promesas que no se traducen en obras para el norte",
-          "link": "https://elintra.com.ar/2026/12/11/corredor-bioceanico-salta-anuncios-promesas-no-traducen-obras-norte/",
+          "title": "Martínez de Giorgi analiza citar a indagatoria a Arribas y al juez Villena - La Política Online",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUHpjeWZBR080VjdWajlyWlczU0NwZ3ZXXy00cnIxaWhYOVZ4ei1lTVlpLUxEaTU0OTFJcGxLMW1INjdMcHpvemJyWDY3TUJXZFRsZk5qWUJ3S05PT2YtcldZZGU4RWxOUW1XUTVrdEdsWHc4bm95NFJrS3JLa25tdjN6N2laRE5tcnI0c21PcWY4SV9tdnFGQy1LZ1BFR3J4YmNuSGZ6YVU0UnYwSjhWTFVYMVlvS3l30gG7AUFVX3lxTE1aZmFXOWJfby1VTkJRT3pFMTQ4TVl5dDdVaTJYN2J4dnBZRHpOb016UThEWlhJZFltUzNQdmRrSzZHUzE1aVRPTC1PLTJHZGdocFBSaVVIWkNUTW94Ui1LWExaNGpnU3k4eVdybzFVd2Rudm0xdzlZMTJRT2RVS2RpbkRsYUZCejc0VUxpajRvcDBQRzlPdWhUWDZLcUJ5Rk1WQV9NWThDRnQ5bWp3ODZfSkZSQjQtYTViWHc?oc=5",
+          "source": "La Política Online",
+          "date": "Sat, 05 Dec 2026 21:22:16 GMT"
+        },
+        {
+          "title": "Escala la interna libertaria en Río Negro por la pelea entre Fullone y Tortoriello - La Política Online",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0FRSkFYbGd6RGREX2pkaDVwR0pCekZfOGZiNkQ4VXpkSUlfZzQ2OXo5Sm1QazhrWXFoMEJIQWdvYWxMVkI3WVpVUFQ3NjBzVVIwckQzd0tfSWJ1cTVsMXpiSGxaZFl0NHRQZHh2TEJROXo5WXhQalYtTXNBcDVncVZpNjlDT3RJXzZ5aDM4emdZZDEyVjRNS1BnUWlQU0E3Y205dFA2UVpacHRqMEQ1UGxnLW10aTFwcm01ZGNJbmoyX2_SAcYBQVVfeXFMUGdhaHRZWjFhQmQ5bWY4YVEtMzJKbjA4T21uTjlQNHBXZzhHTXAtejd2V0YwVjh2bEpGeXJrY0h0MnNjLUdPM0kwUmlTSWktX1BLVXZpR1EyNk81NzhXT2RSNnh0WEREOE1LemsxSk05cmJsdWItNEdKeWZRd1VtclBnS25JX3ktNDFTTTltUUZud2Q3b0lHektnd3VjNlRuamw2Z1FWYTZWbHhNSG1NLVNaSXVCYjhGRGVlWEFzRXdNSGlXRTJn?oc=5",
+          "source": "La Política Online",
+          "date": "Sat, 05 Dec 2026 16:01:08 GMT"
+        },
+        {
+          "title": "Resultados de etiqueta - La Política Online",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd2xnLTB4MUJnWnJUWWJXUG1kdXR0M0kwVjNIX00xdE9TSXJBWHNQdGdGZWw4Z1JWZTBqZFpyOHFJa0xDMU5BOHNxcEI5eDdvM2xpUUpXRzhvN0Zu?oc=5",
+          "source": "La Política Online",
+          "date": "Mon, 07 Dec 2026 05:15:06 GMT"
+        },
+        {
+          "title": "Valle de Bravo - La Política Online",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02dE5QTWtXOFh5bm0ybXMwWUpxbUZ1T0pPYm1xN1JaOEJ5RXNTQ2dNdHlGQXkxWlVOZ3pPYkg4Ym1HT3c4MVhnTlpIYWs2VGFON3NPWjJGSFlOU1NH?oc=5",
+          "source": "La Política Online",
+          "date": "Mon, 07 Dec 2026 05:15:06 GMT"
+        },
+        {
+          "title": "Resultados de etiqueta - La Política Online",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ZkpiM0xqRmNyMzlkc1c0SGpENjVlSk9EeHNUTVNLcXZGM1FtM0FHMEJWbWJ1b2t1dXd5RVM3eWwzMTIxRk96RUNDUVZqVlJhdFlUaDNWWV9TbHVv?oc=5",
+          "source": "La Política Online",
+          "date": "Mon, 07 Dec 2026 05:17:06 GMT"
+        },
+        {
+          "title": "Interna libertaria en Salta: Alfredo Olmedo minimiza la pelea Orozco-Flores",
+          "link": "https://elintra.com.ar/2026/12/05/interna-libertaria-salta-olmedo-minimiza-pelea-orozco-flores/",
           "source": "El Intra",
-          "date": "Fri, 11 Dec 2026 18:51:00 +0000"
-        },
-        {
-          "title": "Corredor Bioceánico Capricornio: Sergio Camacho recibió a la Mesa Integradora Regional",
-          "link": "https://fmalba.com.ar/corredor-bioceanico-capricornio-sergio-camacho-recibio-a-la-mesa-integradora-regional/",
-          "source": "FM Alba",
-          "date": "Thu, 10 Dec 2026 20:07:40 +0000"
-        },
-        {
-          "title": "Corredor Bioceánico: la Cámara de Comercio e Industria de Salta trabaja para su desarrollo",
-          "link": "https://informatesalta.com.ar/sociedad/corredor-bioceanico--la-camara-de-comercio-e-industria-de-salta-trabaja-para-su-desarrollo_a6b1b01f7e87555fbe9bf3816",
-          "source": "Informate Salta",
-          "date": "Thu, 10 Dec 2026 20:00:00 GMT"
+          "date": "Sat, 05 Dec 2026 14:02:30 +0000"
         }
       ]
     },
     {
-      "id": "23b019723a90bee6",
-      "title": "Navidad 2026: cómo pagan los argentinos los regalos - iProfesional",
+      "id": "657d032a16c22257",
+      "title": "Entre el litio y la soberanía: el polémico alineamiento de Flavia Royón que desvela al Congreso - Elintra.com.ar",
       "items_count": 4,
-      "politicians": [],
+      "politicians": [
+        "Flavia Gabriela Royón"
+      ],
       "topics": [],
       "sources": [
-        "iProfesional"
+        "Aries On Line",
+        "Elintra.com.ar",
+        "Salta 4400"
       ],
-      "first_seen": "2026-12-13T08:27:17.738471+00:00",
-      "last_seen": "2026-12-13T08:27:17.739856+00:00",
+      "first_seen": "2026-12-05T10:36:17.695053+00:00",
+      "last_seen": "2026-12-07T16:22:42.432702+00:00",
       "items": [
         {
-          "title": "Navidad 2026: cómo pagan los argentinos los regalos - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjRvRHhIUVE5S1FNRUQ5bmR0d1F3d1NlbjhRRVZNVElXYzRlbFFoS050SVA3Y2V2RFlXUnFuWHNuMGgyWmFyai1JdVhjTkF1cGRHT3pHbnZNV2lraTRhYlA5akFIOHNXWDYtWXo3ckg2cWtTc1kwWEdqc0ltT0VHVFJvOFF6ejlaMnR0RHNFUzVEdkpoRGfSAZsBQVVfeXFMTW1BN01iWWtUQVpYcjBIelV1UXRDMEM0SkU4dlVqNmpYbVh1VnM0VFFPUVptdjlULUR3M0steDhTSFRlMzFhMHFXb2wzbm83MU9PR0xua1l6Tll6ZGNLRVlvSmZoNTlONGd5Yi1NMWUwbXpmbVNLZFVWRG9MSEpKTzdDYXhyenU1SkNUZzBudEduOFdTV3NkNVRZNEU?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 12:58:00 GMT"
+          "title": "Entre el litio y la soberanía: el polémico alineamiento de Flavia Royón que desvela al Congreso - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWlYWWVFcHZ4YmR6S29TYWVmenVVM1dfWUZ1ZncxVFJCajQ4N1ZXNEZfblktN092cTZvUlZ1bkNiank2N29iSFVjVDBPaVlzbHNNbmJYYzRDX3BfcTM1TFg4VUNHbDlKUEUya2Nmb2tuS1FJR1FZZzJnaWpuajRTRUtWNW9KcGZFUVJhamlzMVJlNVRuMi1XWmxFMXk5T0FUS29TMWdEdzZseTc5Y1NMdno3T2ZaMlZOS2lUeC1XTmJLaVY5T1UwQQ?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Thu, 16 Jul 2026 07:00:00 GMT"
         },
         {
-          "title": "Navidad 2026: qué pasará con las ventas de juguetes - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDJNMVFQMVhFSjZtamJNM1pWQVNXM01Qd0pkckE4ZFRPSXBPcjJ6VzlyYkFzcGIzMHRQajV0MW9QeVR2ckQwb0ljSmxlWGRTOVUzVGNvb2JMZzVMWExkSTFJWjgzTnd5clNaZ2NyY2ZlVGZZM2pSWGNkVnBjaUdYa2x3Q0xiNXhMWnlkV3VNV3lrRmo0SWfSAZsBQVVfeXFMTUwzdjhwZmhwUUYySGJUWURabl9aZjRPMEJNZlhqOFgwNkRkT3hjWTl2RVN5VFlDY2szS01zdTROYnFTZWlYZk9UY3oyNGEtbENobDM4OWtWUWdMekFrUVhTdE95c1BLbWp0Rmd0Y3BiempmWXFvREQ1WXY3UW1oZlU3X3NpT3YxVkgxeXhrZ1pwU2cybUYydVFVMWM?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 12:55:00 GMT"
+          "title": "Flavia Royón fue designada como nueva Secretaria de Energía y deja el Gobierno Provincial - Salta 4400",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa3BXT0Z0T2xzbm1ST2hKak5GalFNVmQ1RGZIR2JHdldlbEptNDR5ZG1VTnpFd2dsUlVaWFlFWUxkbHNyS0RfeU5YRlYyWkhYaTdPemV4LUlXeV9rRmc4U0NJdldMWVdNN0c2T3g3d2lrSVlvSW5YSFdMcHBVdldaLUtiVHgxV1JmN3hCWkR4TVl1YWxjVEJPUTVhcW1veXFQN3ZOZDJRSG5vQ2JKR01nTHI1dWdSaHZPc012OEdXczltV1R6eDR0U1JNME3SAdIBQVVfeXFMTURKNzhFS21KdkQ1dXJuSFpnTlpDYVladDg2MnpsM0EtYlhUS0NRNzRKVm9uZTVFOFlpR0NKWjZUams3Q1lyZlJyaWR6SFNhWUFtRFZMTGRMRm9Dc09JVEl2UXpNNmN2clRQbE5SS2ZzTzd4d1FEMVpJNkVfNlBvb2MzUVNwamswMncwX3BQcFRSV2p4T01HRER3a1dQeTI2VW8xQklfNi1ERm5xa3dQd3BfeWxVXy1HZ3hfTm5MYTAzalMwdnJnNk1aQUZYUnJxb1Nn?oc=5",
+          "source": "Salta 4400",
+          "date": "Mon, 08 Aug 2022 07:00:00 GMT"
         },
         {
-          "title": "Qué pasará con los videos de YouTube tras el cierre de la mítica plataforma Vevo - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzh5bExYcWEtSEd3X3ZWZFltVE1CUUF4VTN3ZDFNdlNJbks2TEdRS2FlNjlnSGhkWjc0dUJIQjdoM3EycE8wNDYzUzc0UnlPUmExemYwX1kwaFoxbFY5UXJneHhUUkRxMnJLdFpVVk9TQ002MHVxWjh2YU4wTzVUVk5NOWdSLTlnVndlZlBlaFktSHMySWROLU1aTEVZbnZzd2hkYW4tY9IBrAFBVV95cUxPb3cwUzJYZGVQb3ViQTh6X01WWng4dmtkQWhpU2hFazdzVlZ2UkZMU3h1WEN6cWZfc3NZS3lHVXo2ZnRZM2dMS205dDNfUVRRVmZBNVVGZVZfMlhBcGlQeE5UamM4TmVzcFUtdUFNVkRPU0pmWkg0Vms1VTFlZU1lakdLUURRVTExN3NhVEhhZmJQV2tDdWVwaEVxWWZubXdhc3BibjVDdjdHSkZ5?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 15:20:00 GMT"
+          "title": "Tres objetivos centrales para este 2024: Flavia Royón se enfocará en el litio, cobre y proyectos de exploración - Salta 4400",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNczlwS2FXUHYzelFKWDZtMkhJSks0VFNFRnZvYy1ybmpFNE16WTl2TVM4QVZJSVFXd2FvNTR1N2NwcTNBUlpMaVVtcTlBQU5WSFZMM25rNWwzNUtqd3JjTHpKa2otLV9pc1I4dlp2OTBGLVVGY0NQQVBwc1BmLUpzeHRGR3JnSGRMV243ZkRJMHBlVXhyUGJKMVZDV2dPOEswd0swUUFwUzZ5bjNncWZGekh2UFNhTjByNGgwLUw1UkxkemxIVGxrc1lTWmxxNFQ5ZUlKY19wNHp4X1QzRXdxeDNZZWpoMm_SAewBQVVfeXFMUEhKUzV5RG11ampjeU1PRS1GbTl1Mlg4MjFXNGJoanJHM1R3OWk4QnZNQmlPblBJRzVacFcxSVVYSXpfSDB3RUlIZ2pSdzdHZkVWTUduV3hDNEFHYm1wbmZnR0lfZUdRbkJvbkVCZUwyeGVaRkFoZm1acjVSWkJOZG9Hb09OMnhvQy1SLTY4TFpGQnMxVzBQQXg2dVFzdnBFRFZuT1JjSEt3ZnRMM3ZmU091Q0NsT2tRQ3NMb0FXYzVXT1JpYnlCaDNfY1ZCS2U1THFSODZtOUxWeS04Z3RNNXo1akFhMmhQOEFGNEE?oc=5",
+          "source": "Salta 4400",
+          "date": "Mon, 01 Jan 2024 08:00:00 GMT"
         },
         {
-          "title": "¿La IA ayudó a vender más?: qué dicen los expertos en \"ventas con inteligencia humana\" - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTFlR0NjVXptajV0MVJ5T1RSaXltTF9BUTlybGV6Q2lDQjUwclZYaDNnMnhHQ1NmN3ZZU1hHS3VXUmd1MDhhVUVSMC1nc0Y0ZC1xM3pQM2dvQUNPdFVlTlR6VGRsNlVtVHRTQ1hmeHVBQXh1aGt6VVdINmU0VEVPWXY5dXF0cjdJbzc5WjNTT1lMWWNMTUZuSW1sLWd4MnZwT3hqaGl0RjNfdkdjMnZ5NGRJOXJVX0h3TEdla1dkSmV5MDR5TElz0gHMAUFVX3lxTFBQWG1aWDVzbmtJemEwNTd4RmhKcTAzZVkxS0tjb25zLVhVNWZLODZDZnVlQXpaenlRMlNhaGswY2NtSk5pXzlpQ2dXczQzS1lldG9ZaUZua1VfVHFpYWZWSDZ0ZzF3N3pNWU9zRWYxV1hrVExWeHdTdm5OWTh6WUsyUTYybWg0TmVEZ1AwS2xSZy1oUDBFRXRqN1hlU3MtY3Y4aTkyNVJ1OUdxa09oMnR2SzgzQ2s2WUpoSWlnd0ttVm9ja3p6cDlZa196Yg?oc=5",
-          "source": "iProfesional",
-          "date": "Wed, 09 Dec 2026 11:54:00 GMT"
+          "title": "Flavia Royón llamó votar “sin miedo” con la BUP y defendió el rol del Congreso - Aries On Line",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWRLakNGZ29vTjU4VFdhRkozRWduaGNTSUFOUkxOck51RFpZWEhFM0N2b2tHQUtKNnduWEN3Q3JEUGxpOUZ0Tk9VbllhcWl4RFoxNmpnNmRMNERVa3VvR29MTFdMWTdyMENRYlZja2RLTnhrUHFhR0RzWEpwTlhicnl4cGh0ZlRzRG5RdWlwd19KSFZjenpxczJmUXIxWk13MTZ4QnlSUHhtamZDRU9abzkxQ1lFM2VwZzVORtIBtAFBVV95cUxOZkFIc0FkcTdTTjd0bWozWm1VY0RXYzNpWmRRdThxckYxZlk4RlRSUTRVeGtRWTZ0SlNkNUJPSUlKemdINDBKREF5WVRUNWRYcXhZeTY0NVhnWS03eVVmZGRFQW1ObUYzVFRDamR0S2ZCWFlCQmM2S05JaVFPUHNnWUhvMkFFS3IzWmJjNnFOdzhnMlJHWnRkdm9ra1BiYjZnYkRPSmVfbTQ4QnA2NlNqeEQ1dlY?oc=5",
+          "source": "Aries On Line",
+          "date": "Sun, 26 Oct 2025 07:00:00 GMT"
         }
       ]
     },
     {
-      "id": "170245f6b202e07a",
-      "title": "Dib Ashur confirmó la actualización del incentivo docente y anticipó qué pasará con el bono - Informate Salta - Informate Salta",
-      "items_count": 3,
-      "politicians": [
-        "Roberto Antonio Dib Ashur"
-      ],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "Informate Salta"
-      ],
-      "first_seen": "2026-12-10T21:50:32.158161+00:00",
-      "last_seen": "2026-12-12T04:20:21.487121+00:00",
-      "items": [
-        {
-          "title": "Dib Ashur confirmó la actualización del incentivo docente y anticipó qué pasará con el bono - Informate Salta - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNREN4MERqbDdXRkxHYXYzcnZCdE4zeC00NU9nUFlFczZlRkd4aHhTRGI1U0NLbUZvQzRXNXRtVW1lMWtYa2JiVElzM2pQb3pMaGNjVk91eGFRU1lXQXZnR1A5M1pTUmVzT0xDRXdVTGZ3SkVpcTBURTNDQXMya0wzUlVRRFE3dHRXS3dKNmVHbXlUM0kyaHlsWi1UbDN4YlptUHNqSHZOT0wxNEd4LXh3ZFNzckFvRHZud1FpVmZ5dnFyWGRQaXVFVXNBbHZZY3pnRDBKZDdTcUt5eGNybFBqU2tuV1N6LW9oX1ZDOE5aUGN1bHVEbmVYOUhwcnFKUWVjbFhIal8wRWVmZTA?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 11 Dec 2026 14:50:33 GMT"
-        },
-        {
-          "title": "Dib Ashur confirmó la actualización del incentivo docente y anticipó qué pasará con el bono - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRi1xMFhaendQTE1NWUt2Wkt0Y3B4QmVnZ2ZsM0xlSjJ1QUE5WWpxYmpPUFp5M2k4aDZhYndVbGhQcDF5NXpfeFNQYm1FYmZ3SHoyOGxvbjhoOVRJYXhMcEtJdWUxY3JYc0FWTWlwMzZ4Y1hHMEJHb0RxVVdDN2M3NERTTFpXaFhCOEhLNnlReWcwU1pQZXoxZ1J2LWJ5RzlYaUFqaUh4SWtHNXdxTHFVTDUwRmE0Wl9jY0Z6T2RmczlCSEFQU2hwVUtTOUFVVm9Idi1YZVk3UlRKc3NwaTdCTFI5WVhnYXVGNmdFamdPRmRsSWlJ0gGDAkFVX3lxTE9UMG9FM1JKN2JXTF9CY1BlcjdNOHVKVDc5cGtNdVhlZEppbkFhYWhqMy1meEU3cU9QdVozdmZ1cHV4VFJWaWNXNWFVbmV0bDcwWlBtV1dNS2xUTUFVZVFFZ3V5WENzQ2x0Z1pxdXdVZU5Pek1Fczg0bTJ4OXdLZTZtci1RUG1SQjQ1MjJMejVUSzZaMW5JRnByeXAxVTlQcUxFb2ktaHhQRkVIVWx5NXZGQUtBUGQ4NG1ISzViTkRFRzQ5UVlVOEQ4bWY3TUFHMU9sbV9jRl9uNVhEaGJNTHdnUVducEt2aFRmNFNISVZqVHY3YzFGUHcyZzFNN2lTdElfTFE?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 11 Dec 2026 11:45:00 GMT"
-        },
-        {
-          "title": "Paritarias docentes: Fiore anticipó que el incentivo estará en la mesa de negociación - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVGozWnoxU1lRYnVTMjdsZG1ycmhBZjlxdkZPVHhTdXRycUlYR2Y0TGpreU5FX0JzMW5xQmV6eTdBVHhnWEItOGtjd1J3SFdRbm9MZkpKanlrRVQ5SmdtM0t3RlZJNmszV0V6NUZDa0RhMWJJS2RzVWY2Q0FEOE1hY3NvRExQUEJYWkxXZ0VuZHhUdGFxRXROcUJBTUVmTVQ0ZEF1SlI3cWRSNzN1MTVobVlaenAwcmlmbm5ZSVNtNUZzOG9rWmtCNmhrczVzSW8xTHhidE9wX1BEbTQwc3p3Y0ZKYkJrQdIB9AFBVV95cUxQT2xreDFxa180blpLbFFfdjdKdndHUGV1QnplbHZFUzFmbzNMTjlrdlRpcF9JZVNibGtObFBEVWVMM3ZPa3llYlpRWm5iblZfdmZYY2I1MFN2XzJEc3V5S2R1MnJxaHhUSEJLbjZRYUdJemZ1Rms2RGVvYWRjYURoY2pwRzZsdk1XN0h0anc4SzYzMnA4cDFucVhkN0EyRm8waDRhbXZ5aVpLd3pNX09HcnVTZ09Wc0VlbklZWVBBZGU5b1JHdzlBWllUcDJZcVlpdG53NFNRWTRvblZCTldHRnV3T2k2X29RNUx0STMtR0NYTDB1?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 09 Dec 2026 16:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "b29b4f979055d065",
-      "title": "Fundación Barceló: Medicina presenta su nuevo Plan de Estudios - El Tribuno",
-      "items_count": 3,
-      "politicians": [],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "El Tribuno",
-        "iProfesional"
-      ],
-      "first_seen": "2026-12-13T08:26:58.162091+00:00",
-      "last_seen": "2026-12-13T08:27:20.383381+00:00",
-      "items": [
-        {
-          "title": "Fundación Barceló: Medicina presenta su nuevo Plan de Estudios - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1Q4YS1DMncweDVzaGFzUURoZF9QeTEzU0lHTkNZb25pUjEwV2ZIbFNVZWRBRTdWOWNPS2pOY3ZkOFRMLWRNMDZ0ajY2YUlWMlR5Z0xQY2puck5qQ19xTjl6RUV3eWY3LTVxTnI3RmQ1ZTcyOUx6dXQyRnR4T2lPU3ZiS0p4MkE3VUxuQzlOSHhsVm1SMmt2VEQtQVFRcWdrY2dQeTZXVXVPbXdXc2lF0gG0AUFVX3lxTE1QTHBOdHp2Y2FXVl9XVk9MN1prTjdhVjM5NWpkemJlMUFQZExCV1A0Sl9QN2RjUkd0MHp0T2ttaE1faEhjc25OaE9MMktmcjRlLTZzdzhNMUlwdzIyQ3VWeFg3VjcweExhUm14cUkzNkZlTDhxMWtlQTE1eC01MktvTUpPM1BwSDlhVE1MclZ4REZPUWlWWWxaR2dES3VuNHU3SEtCZ09zcnQ3M0U2c3Q5MFNlZA?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 26 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Cómo ahorrar en nafta y gasoil con las promos de las estaciones de servicio - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOVBsRE42UlJaam9XRUdmMDY4dDNXU1JuLV95bncwa2tXZ1NNd1FPUDZhdHZaajJ1YmRjR3NCZHlZMnFSTy0wazhIdUVEWjRHdHMzQUpEMmNRYXlzeUNwM3dJck9KeXZGYW9hbnVocG05b3VmOTN1LUhoRWtCcV9jRlVOdzZfc0lUWjQ3Njg4X2x3Ri1CcGNOWFZMV0c1bjJfMzNBMU9ZcnJxWHhNT29GMVRaLWVjVTdjUHFqczhKVzg1T0hDbm1pedIBzgFBVV95cUxOWnhCVzFLWmFuQkc1OG9lLUhhN0pqWWtSNEE5WGhiNW5EUTFlRXRVQ3c5dHMzbWQwZC1YOWI4WkpiT29SVWV6V3V3VUNBTmhkQ3FjTGs4MUY0UDZ6a3AyZk5naGxVRWhJaTNKVmpNVllHTGNnd1JjQXo5WW8xck5wa3hKcWp2UHlvcXZmMDJadWduY0U2WXM1OW9BM1lwTlR2TmxlMFJrYVNwV1FkWHlmQVF3QmlXejkyVUQ2SnJ5azZ4cGZHVFhXUjRXellBQQ?oc=5",
-          "source": "iProfesional",
-          "date": "Fri, 11 Dec 2026 19:38:14 GMT"
-        },
-        {
-          "title": "Las estaciones de servicio suspenderán la venta de combustibles en Navidad y Año Nuevo: qué días y en qué hora - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ0JRQlZPN2x2b2RhVldqNWJkMFZjdmtsZnhucDl6ZVpEOUNhemdYaU1nNEhia1JSeVdaZ0JzOHdvOEk3VXZTOHZJTmduYU0tVGxsSDNnQ2VNazBiYXpDdDRBc3RQNnJTb2UwWHNCUUpQR3RWZHFBMzhHc083VjhrUzZKcFZOb19zMlNDSVNZT2E3X3NpQmY5ZkowZGdoQnZhSkotNXhydUM3a2x5anR1dTFuVUFBZ0x2OHp2MzBlOHVZUVlJaUVoMFBSNXl4cGo4cVRhTHQyUDJ3dHVVZWY5ZEJmOTdCOW5KM3hqMFNuTDZCT2F5WGZ6OVVDSUbSAYICQVVfeXFMTVEyZlJPRjlhel9BRVctOVRpd01NX3doSW5EbFVYdzJMX2tZOWtRSzU3eGxucURINnYzbDlfNUc4Qkt4eEc1TzRCMTMxTzdfa19YUWU5WldYUjMxVElPSHd3LTlic1ZZa05xTVY0ZGNqazlSX3BxZDg2b3NDLXBoaW1qUURLWm9tbjdySGllOGJzNzBEMEsyMjREd3Blanh0dVJOMWdENjFnZTBGLWdmTjhsdUM1NV9VR1dJakdZOVRSSnEzdTRyVjNHdkFiRUdXcWJxbkptUWRwcDlXa2E3d1VlbWYzVFV1eFpxUjEtenpqMlc0NkU1MXlMdEdPMXQ0REF3?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 21:57:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "9e88bdb70ec87c12",
-      "title": "INFORME. Con más fondos, Salta invierte hoy tres veces menos en obras públicas que hace dos décadas - El Tribuno",
-      "items_count": 3,
+      "id": "67fa634f1f1e1d6b",
+      "title": "La compactación de suelos, una amenaza para la productividad - El Tribuno",
+      "items_count": 4,
       "politicians": [],
       "topics": [
         "Presupuesto 2027"
@@ -728,431 +323,326 @@
       "sources": [
         "El Tribuno"
       ],
-      "first_seen": "2026-12-10T21:50:32.227849+00:00",
-      "last_seen": "2026-12-12T19:59:57.896659+00:00",
+      "first_seen": "2026-12-05T10:37:32.592447+00:00",
+      "last_seen": "2026-12-07T16:24:22.748911+00:00",
       "items": [
         {
-          "title": "INFORME. Con más fondos, Salta invierte hoy tres veces menos en obras públicas que hace dos décadas - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3ZvVVNfMjVKZGJDdkw3S0hTbEZLQzRTQXFxVUJybXlYVkxNMk1HTWc1V2VMU3M0OHJCVHZQS2NjN1BYNmQ5N3FnalpCcnVUQm5oVWhaUURFZV85RmJDbGRzdDlVcG5mbG81NjNERnJRQ3A1V05EVUk5OUNCT2FFZFdObkh4QmwySXJOY1hKVWczMGpmak00dThjZnhSS2NXa2h3aTV2Wkd4UkZhNk0yZGFYaHBMZ1RX0gG-AUFVX3lxTFB0anE4N192M2tvRmw3bGdmcTZvb1F6VmoxWTBpM2lzeURrdi1BS0pyOUZ2Um9PeFBzWHBWNGw3cVJqRWU3UjlEWEY1THptMFJhVW9odDllNl9adnZoMGhPNm5hMEg2WEkyM2RvaXZucVI2V2Z5TkVsUmpMdUFHUjJvVGpBT1JfWUpHY09GaXo0ZzdpNjg3ZzlRaHJ0NVR5bHNGb1FWY3R3cGtmOHAtVHNtU3NQUjdVbHhtd3hrdFE?oc=5",
+          "title": "La compactación de suelos, una amenaza para la productividad - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMmpOSlh0aFNEdXVKMlNsZHU4YzZ5YkNmb29lWXNBLWZFMWhmaXh3YzRwSW1qclJBdDlfVEpwemxKOS1Fd1RWQXExRXpMbm1yWG0tbVJONHdFTG5LOVhDUm9Eck1YQ2NlLXdhTXMzNFhoUzlSNkx1T0dsN3FmcWh1M3FXbWw5QnpfcmRQTXFWUEthT1FnUnhfNWwxbS1wNlQxV2NkaXBSTzBBRkxzLTh0Rm5BeWlBOXVnMFV30gHAAUFVX3lxTE5leEZITC1WbDhTbTNqRVYyeW5yVE1PUG0wc1p0Q0RYbFd5bDA5Z1JkcDdnZm1HNTZoQnYwM3RlMnRZWm92NThocVlKRkluc29mXzBvb1ExR08wTUpVY2IxZG1JRnhWVjFhY2hyVDRvWm1wcDViZHRTN0dlVWc5VnFXYzhVRm8tdzNNNFl6eV8tUV9YY1dZMGJpQVFmS1VNb2VNM2JfWHhRQ3lsMXlKTnlvZ0p5dkw4R0J6MVZDZVhVcQ?oc=5",
           "source": "El Tribuno",
-          "date": "Sat, 12 Dec 2026 04:56:00 GMT"
+          "date": "Sun, 06 Dec 2026 11:33:00 GMT"
         },
         {
-          "title": "VIDEOS. Temporal en Paraguay: al menos 11 muertos y cinco regiones en emergencia - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVUNySUdXektpZGZEMDJIZVB5QUx6N2ptOXQzT2Zybjd3UFI5am44YjVjNkNHX0ttczQzTFo0R3ZYU1R1QVNseTFlQm1lRmlFdHZHbzUzQ1NFVWloYTNCOFBKa1VuT2NTQTMtVXhVN3I4U2RVR21ZUE96YWFFWjg2MDVkUTF3UDVpMmxQWk05WlJGcDJPZHdlT3pITDdLdFpCdUI3b3NYY3ozOXZXYVVFcFZZLTh3bmplejE3Z2paX2VxaHI1S2w3Z1owRHBFc3lJdW5zaDZjR2I2bkhQ0gHiAUFVX3lxTE9BTW4xZDFQdG1kMU5iVXNlVjFNRjlQMlduU29VNlNrNkhoX1IwSDl3MFBHUENQZC05OFlYUnppNjlJbzZfUUpMR2JYWTdkSGFOMmhpRGVEQnVYdFh6M1RMblVHdl8tMWRVdHk3QTRXXzRMZ3RxT2Z4R1dmdGc3RnM1VklXeFRrM1c5QzhwMTFXdFppd09IemY5T0R3bVZSdEZQVXNjMXJ2dEltNElRUjVDN2FxNlFOYVhxcWZleWF4TlZ0bVNndFR5TEdxNGxOaVByR2txVHRMNkR3ODZQU2tCX0E?oc=5",
+          "title": "Mercosur: Brasil amenaza con negociar por su cuenta con Canadá - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3NtZ0MwWVktSEc1amFPbDktaXZ6TFU1dzh4aWt4cmFtN0dMQURJTUVrYmJSTHpLSDU0NHdBT3NfMXdZcy1ObHQ5cGx1blExdC1ET0lIVFJwZ0dBN0trajJHWGdGVHA2MGtKRy0wbGxZcGw1SjVDY0NvY0ZDMmp4QWU2ZkpWaDhCUjFDUEJpVzl1Yjk5cENCUTFUNXVQM2o0YlhuOXB4SGJvOUIwUVNSa3paYWPSAboBQVVfeXFMTlNJLUx5c05RNnhKYnh6czlscE1tUzZnREZTV0ptY3RYQ2lKOEFLOFdUVGlYS0Z2OTVVMVdmUlNyMGh3T2tFXzExNkxkc0NpR0NHVmdVX1k2LVVSbDBlZ1l4Wms5bFBvWXoxZkx2RUl2LUxIUGxrUGJMdk4xMmJ2MHE4N3FPcl9rMXRRc1JXaURld09DTGV3d0JnaExrV3c3T3lkSVFsbjgzRmJ3M242S1N0Y0plV2RvcWJB?oc=5",
           "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 21:40:00 GMT"
+          "date": "Fri, 04 Dec 2026 04:58:00 GMT"
         },
         {
-          "title": "VIDEOS. “Carta Orgánica kirchnerista, ¡afuera!”: Milei presentó la reforma del BCRA - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWjc0YzBHNTRVYVpJdFdLVDZpRU5UOHJrTkJSamtNb2c2T2pkV1lueDcwZ1pvc1VOUTR1ODlzVnFJTzdvSDJzTTNfdnpkbFFJYnh3SS1qSUlPVjU0V0hwcV9CNGJtLW9QbE80YkZ2X1dpQTZJZDhiQ0tYWmJjbmktMFFlaHRkSlNael92Qi1FbENIRVdlNjZqOUNjOGFaNzNVbmZOQW5oRHA0S1NPTUJqLXVwTjBFQVk3ZWtCcEpMeERSdXBRelk1RGlTVGVZZDJYYkVKRWhIZ3JRQnpUWHdiZDZJckLSAeoBQVVfeXFMUEZzN1hjX0cwb0pMWWRPdEpkZHllT242YU81Qk50cDdYcHpZRnNxUzY5VGh4TV9RTzlfRGJiSDNkVE82Y2pDZ2JOZVB2dW1xUlAxM25GUTF2X3JISDBIaG02cDZENWhFQnJ4N3Nnci1JcGhxM1BiUzRpN19ZU19FS09KeE5NVkVTOUFyR3ozNVJua2dsN2M1TVJhbmZmQ2RkMThCS3FMbkVncktKX24zMkhOaUp0OGJVcS1wcjRSaFhaakpSbDE5QmJFWkdveWhIaGNCLUdkbUs3MU43WXJpMkZ0SlNQU0dVazhn?oc=5",
+          "title": "Los presidentes del Mercosur reafirmaron el respaldo a Argentina por Malvinas - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVng0aVYycUNTUTVOdkNYYXdrbHQ2cWI3RzRRWXNCVm1WMTdmQkNrWEZEV0YtWkpJU2p0Zlp2ekhtR1JIdnhJVzlwN1hLUVZLN3kydmxkLW5rNy1XLTRpdURyRXZzc2JmNDJmOXE2clNSS3AwZ0dSODhLckZxZGZkOFVSeGJBV29lUDRUSWl2aEhFRVF4U09RbWxGNi03eE45R3FGNVRVTkR3czlfLVJ6dnB3LXdKTHRwTGdPeDZvRmViREt0QnlZT3pBODJ6ZkQ5QXgyUmIxajVJb0lwWnFUbDBMQQ?oc=5",
           "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 23:03:00 GMT"
+          "date": "Fri, 04 Dec 2026 22:56:00 GMT"
+        },
+        {
+          "title": "Mundial Sub-17: Argentina goleó a Croacia y se clasificó a los cuartos de final - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGpydTNXbnkybHpPWm80UE5TTC1uYWJVQ1I2VVpYdWZpMEFabmctVm1fOHFnS01KbUNkbDNrdDVhbXpkVzNmNjRNY2pFQk4yTW1TMDh1ZTllNWVUUFI4WWZURTQxQW8yTHVNU2lqUlgtQllYMWNpNTZSU05iLTJxeTNBeFkyWm5KcTBqNVZ6WEF4ZDV5S2RsM21oTjhxQk5BbFNLWkI1OWg5VW1tbFlnSHZWZXNray1OeEdwRllBZ0MzcllqODJETXdVONIB0AFBVV95cUxQcllPcUx2T0stTGRlc0dMdV9HUURycEtYcXpoT2ctemZKSGZhYXZibVEwUkJQa01BSmlNS3VaRXVodkVuYmJRTjY0ajdWY2VRV3V6bDJPVWVQR18yZ2xLR1FlX3cyV1ptdjRzWFlYZkF4QVN6eGFyUzBzS29oQW1IU2h3azdGVlY4LVE5UXN4cnFlbDZhazdyUnNRSjN0dFRaVGZIajFNWkZzU2hDY2ZBMzVxbzF1MlFsSi02TmdLR2hfQnIyM3NGU29PZHRjQlh5?oc=5",
+          "source": "El Tribuno",
+          "date": "Thu, 03 Dec 2026 18:56:00 GMT"
         }
       ]
     },
     {
-      "id": "f15906ffa6663f33",
-      "title": "Un ataque armado en un centro musulmán de Estados Unidos dejó un muerto y un herido",
-      "items_count": 3,
-      "politicians": [],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "El Tribuno",
-        "El Tribuno - Política",
-        "Voces Críticas"
-      ],
-      "first_seen": "2026-12-11T11:15:08.412141+00:00",
-      "last_seen": "2026-12-13T08:27:21.858051+00:00",
-      "items": [
-        {
-          "title": "Un ataque armado en un centro musulmán de Estados Unidos dejó un muerto y un herido",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/11/230274-un-ataque-armado-en-un-centro-musulman-de-estados-unidos-dejo-un-muerto-y-un-herido",
-          "source": "Voces Críticas",
-          "date": "Sat, 12 Dec 2026 00:45:34 GMT"
-        },
-        {
-          "title": "\"Las elecciones en Estados Unidos abren una nueva etapa política\"",
-          "link": "https://www.eltribuno.com/el-mundo/2026-11-11-7-22-0-las-elecciones-en-estados-unidos-abren-una-nueva-etapa-politica",
-          "source": "El Tribuno - Política",
-          "date": "Wed, 11 Nov 2026 10:22:00 GMT"
-        },
-        {
-          "title": "VIDEO. Claudio Villalobos, el bailarín de La Merced que lleva el malambo por Estados Unidos - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQckpZU05NajBWd3dJMG1iYjNzdWU0eFRFTWp0TUVrTG5HOXBlU0ZJWmlZbVdSWU1feHZlQUw0TVgycWxBVzZUZWZKVVlfbWpzNHlqMnV4ZnZOZHAwNUZOZHRjdnI2Vmtab3RRd2o2ejJPU2dTQkZ2V2Q2cUdFTWJ5Y05qaU1EMWtNTkwzSmJObkp2UXRwcmtyYWY0RGRhYklfQ18tV3JOS2lOV19fXy1pRWFwekNZODFRUXZBRFg5SW5BYjV6TjRjOW9RMWFFYUJjb1ptWWcwXzhOQlY4R1VTeNIB5gFBVV95cUxNLWVJbTJoel9rR3dWVTlieDQwdUduV05FX0ZMUzJMeS1DQ2NsNnhSYWJZdk02cXZHNVpESlRmaXdMOUVPMTZZa2JEZVdmcmt6emZlTktUbHJGYm1BeHpTamFhQjJwVmU4NkR3THBfd3kxVnJZSEZ1Sk5ocE9mQ0VLbm9wdHkxRkJ5NmNiVDZFQTdPc1VmbTBQUjhVQWJuSEw5eVR0UXBycTduRFFzbm5PR3I0cVlBRDNOSFIxa3Z0UFVJZm9UanpPU0M2RXg0dHFtUVN0OVJGTWpFVk5Lc2VyN1FJcW1tZw?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 10 Dec 2026 14:22:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "ccb61abc42298679",
-      "title": "Detuvieron a un sospechoso por el crimen de un hombre que recibió un disparo en la cabeza en Embarcación",
-      "items_count": 3,
+      "id": "5bff818cee3d47a2",
+      "title": "María Becerra rompió el silencio tras la despedida de Tini Stoessel y publicó algo que nadie esperaba",
+      "items_count": 4,
       "politicians": [],
       "topics": [],
       "sources": [
-        "Gente de Salta",
+        "A24.com",
+        "Voces Críticas"
+      ],
+      "first_seen": "2026-12-07T16:24:23.958094+00:00",
+      "last_seen": "2026-12-07T16:24:27.959450+00:00",
+      "items": [
+        {
+          "title": "María Becerra rompió el silencio tras la despedida de Tini Stoessel y publicó algo que nadie esperaba",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229508-maria-becerra-rompio-el-silencio-tras-la-despedida-de-tini-stoessel-y-publico-algo-que-nadie-esperaba",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 14:09:29 GMT"
+        },
+        {
+          "title": "Emilia Mernes borró una historia y desató todo tipo de teorías: ¿qué tenía que ver con Tini y De Paul?",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229532-emilia-mernes-borro-una-historia-y-desato-todo-tipo-de-teorias-que-tenia-que-ver-con-tini-y-de-paul",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 16:01:35 GMT"
+        },
+        {
+          "title": "Emilia Mernes borró una historia y desató todo tipo de teorías: ¿qué tenía que ver con Tini y De Paul?",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229535-emilia-mernes-borro-una-historia-y-desato-todo-tipo-de-teorias-que-tenia-que-ver-con-tini-y-de-paul",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 16:02:13 GMT"
+        },
+        {
+          "title": "El polémico posteo que Emilia Mernes publicó y después borró en medio de la despedida de soltera de Tini Stoessel - A24.com",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUVhyQ190eWxVNU81RUI4dm5vSXBYbFBva3VrQkYzbFdic21sVjZiUThwMjNpeTdYd0J0RUxsYkY5QzFXRS1SczFscU90NGZvLUNYajFMdTFtdjlUT08wR2U5TnJpdkEzQjUzS2xEYUVNcS1qczJJbEpyU0hObmhGalBlSTBzUzk5cUFUSEwzQzJxem5ZSkdISXQwOW5RYkNoZERGRF90a3VvcExpeHo5VEpuRkNZbUczV19RUW5MeXpzTTVxRVVKNHdiNU9xMGJ1dUhHWlpHeVJmZ9IB3wFBVV95cUxNOUpVdlAzelJxTFJQN0xSRG42QXVzMHdlZGVQTDZGY25kdk9VZXRBVHR4Yks0QjUyWlFJMVVCVEhKc3czRW9MbVliNm9YQ19CZ1p4YmJBRTJGajBSMjBpRjNpSlpwa3F2N3pCTmp5Y1dVQ213NkM4V0R6RmxBdjhVb0NQaGdUMC1sSXdOZ3o0TVowRWdtLXhrY1MtMWxCdUtzVjBHYkR3dEd2RnVyRXZ3a29WanF6YWpWWWxfck9tNFhSaU5NV1Jna01oVmNkSXNHempfWjQzQlhpYnhfUTNv?oc=5",
+          "source": "A24.com",
+          "date": "Sun, 06 Dec 2026 21:51:03 GMT"
+        }
+      ]
+    },
+    {
+      "id": "c7597ad025b029f3",
+      "title": "Mónica Juárez se mostró a favor de la intervención de Salvador Mazza - Salta 4400",
+      "items_count": 3,
+      "politicians": [
+        "Mónica Gabriela Juárez"
+      ],
+      "topics": [],
+      "sources": [
+        "Salta 4400"
+      ],
+      "first_seen": "2026-12-05T18:58:31.740680+00:00",
+      "last_seen": "2026-12-07T04:38:56.149467+00:00",
+      "items": [
+        {
+          "title": "Mónica Juárez se mostró a favor de la intervención de Salvador Mazza - Salta 4400",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjhPQTdpRXFQY0pGUVpjQUVxVXp1d0ZDd01OVFhjSVVfRGJJcHNGZ0FNVThVS3M2SjRJWlJydVFOc2VYd21DVGM5dkdaYnQ0LXBOQ2pPZmd1dE9xR2p3NHlvWU5jX2kwZHZMZWdka3lwNlpvZENNdWFzcjdua2RJS2ZIS1pBRmdmSTRYOU5icjJLSGlBM3R2cEdVRXRRSmJPa3dXbW1vUmFqZEdsTjhLatIBtgFBVV95cUxNcmpVbm1xbnd6dE9TTTQzSnJsc1VCaDYta0w1SGR2b0VNYXotZjRzN3llRTBDajQ0cTAzQ0dhci1pUzlOY3E1ZTFaakY1YUkxN3pPaFV1TVNYV0NZMDZtQVhaQ0l6N19LXzZxbmhkaExLa3N0ZGtrVWNwNGxVdWViUG4wTnIwR2w1WUZDYXRxNVBnVTZadmtHNEJqMlB3MldOQ0NRbTFFYTIwMG1GSEczLTdxYnZJUQ?oc=5",
+          "source": "Salta 4400",
+          "date": "Tue, 19 Oct 2021 07:00:00 GMT"
+        },
+        {
+          "title": "Mónica Juárez quiere potenciar el sector de las PyMES en Salta y mantuvo un encuentro con Economía - Salta 4400",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONWtlZGRFMFVxV0Q2NkR6TXYxYnpwSlVudWJTWHhzYTAwQXhOcjE0cmlCTzhEckljdzBuLXE0UzdyQW1vdmJILW1wUXNfMU5BY24wN3dSb0lCWHlhRHVGMUlhMVdXV1NPU0V0bVVHWS1QZlIwTFFDNUVzdFNDaVpmM0szc2lidFNCckdPNnFOVk5GM2U1ZHp1dmNDcUZxNDJIUnhBY1JYa1NrMUZ4Y1dwSFVka04yWGtSc1pEem5Sa1UySlU1Y3VqWnNreDVZVk54Z1JuOE1XU2rSAd4BQVVfeXFMTjF5ZllSWGpDUDVLbTJfdTdPeWNOZE9jWFJLRkZCRXlqRzhtMjlad0ZjZHh0M1hfTDVuRW5xMnItQ3VWZFVXRWVaS05MZjB4cFVPTjhYMHA0OUQ2ZFE5MU9ZdGlFVjNMN2NUeWZpbVRDZ3NDMjd2Vk5lZ1hLak1KOEZ3dE5VQnR3WWNLNjhYd21lUDBXMmdmREVFUDBabHF0RENvMndSaWMxem13ZXRVTnM1UHBHOXNRbHdKb0RYVTVJZjBENEYycGVyZThELWVBVTVYMTZkaVlUd0JwWjBR?oc=5",
+          "source": "Salta 4400",
+          "date": "Tue, 24 Jan 2023 08:00:00 GMT"
+        },
+        {
+          "title": "«No me voy a callar más»: Mónica Juárez se prepara para su segunda etapa como diputada provincial - Salta 4400",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVG1XSno0bXVsM2NyT2dZRWt4TE5VVW95XzVPbm9Fc0c2dm5pR21Sci1HSTVMd3JmT19uenZUVFVTRG1OQXpJbjl6bkVqeGQ2cmM0QU5QYmRlRUxVOFU1aHBkV1F5aklVZ0RYWDhnTzZ2N2ZETFdPemlEbXJEWU5xTjBtbjRNLXlHQ0hIeG55NlhMaXI2Z1k0V2V3STJPaVNNWS1YNE1jZVhtMFVnMEhhY3hDQmh5QlJTbnI4WS1laTF6bVJfTnNMMHlQTHJNdWtlTGR30gHYAUFVX3lxTFA5cHh1YXVYU1RQN2pTeGo0ajQ3dWZMbHp4SHNFZVJMNkdPWkdVQ3MxaThaX19XZXJGQXl1X01qZXFKNzVnRnRsVHNiMldBalFOWVhqX0ZPS19HT0VXRWpQX09mdUZfQ2FYeTFrNjl1RHhjT0ZxNm91cUZhRlFjdHN3OHlDVGlXd3FKanZtS1RpNHNSaUNWaGlaZFhUam5nZ1U5T2lMa0NmWDVKWWJRT3RzVUx5TXYxQ2M3SXVsRHctTDZKMWFKejJGQkh6V0JsTThhTkJiYndiVA?oc=5",
+          "source": "Salta 4400",
+          "date": "Fri, 24 Nov 2023 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "e83b4ff0fe29510a",
+      "title": "Incendio en Luracatao: Defensa Civil confirmó que se quemaron casi 2.000 hectáreas y dos viviendas resultaron afectadas",
+      "items_count": 3,
+      "politicians": [
+        "Nicolás Avellaneda"
+      ],
+      "topics": [],
+      "sources": [
         "Informate Salta",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-13T08:27:21.855159+00:00",
-      "last_seen": "2026-12-13T08:27:21.860247+00:00",
+      "first_seen": "2026-12-06T17:28:03.394026+00:00",
+      "last_seen": "2026-12-07T16:24:27.959694+00:00",
       "items": [
         {
-          "title": "Detuvieron a un sospechoso por el crimen de un hombre que recibió un disparo en la cabeza en Embarcación",
-          "link": "https://www.gentedesalta.com/policiales/detuvieron-sospechoso-crimen-hombre-recibio-disparo-cabeza-embarcacion-n14945",
-          "source": "Gente de Salta",
-          "date": "Sat, 12 Dec 2026 16:49:00 -0300"
-        },
-        {
-          "title": "Brutal homicidio en Embarcación: le dispararon en la cabeza, hay un detenido",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/12/230365-brutal-homicidio-en-embarcacion-le-dispararon-en-la-cabeza-hay-un-detenido",
+          "title": "Incendio en Luracatao: Defensa Civil confirmó que se quemaron casi 2.000 hectáreas y dos viviendas resultaron afectadas",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229478-incendio-en-luracatao-defensa-civil-confirmo-que-se-quemaron-casi-2000-hectareas-y-dos-viviendas-resultaron-afectadas",
           "source": "Voces Críticas",
-          "date": "Sat, 12 Dec 2026 23:12:06 GMT"
+          "date": "Mon, 07 Dec 2026 12:14:56 GMT"
         },
         {
-          "title": "Recibió un disparo en la cabeza y murió: hay un detenido en Embarcación",
-          "link": "https://informatesalta.com.ar/justicia/recibio-un-disparo-en-la-cabeza-y-murio--hay-un-detenido-en-embarcacion_a6b1dc10f1d4d3b009357eb38",
+          "title": "El fuego arrasó casi 2.000 hectáreas en Luracatao y dejó dos viviendas dañadas",
+          "link": "https://informatesalta.com.ar/interior/el-fuego-arraso-casi-2-000-hectareas-en-luracatao-y-dejo-dos-viviendas-danadas_a6b16ba8721b373160b835f4a",
           "source": "Informate Salta",
-          "date": "Sat, 12 Dec 2026 22:00:00 GMT"
+          "date": "Mon, 07 Dec 2026 15:45:00 GMT"
+        },
+        {
+          "title": "Incendio en las serranías de Luracatao: dos familias evacuadas, dos viviendas dañadas y 40 hectáreas afectadas",
+          "link": "https://informatesalta.com.ar/policiales/incendio-en-las-serranias-de-luracatao--dos-familias-evacuadas--dos-viviendas-danadas-y-40-hectareas-afectadas_a6b157dc121b373160b725f2f",
+          "source": "Informate Salta",
+          "date": "Sun, 06 Dec 2026 15:00:00 GMT"
         }
       ]
     },
     {
-      "id": "18e9fa64556c7b43",
-      "title": "La Navidad se vive en el Alto NOA, música, magia y diversión para compartir en familia",
+      "id": "9565a694e1f2cf48",
+      "title": "Preocupación en Salta: buscan desesperadamente a tres amigos que salieron en bicicleta rumbo a Campo Quijano y no regresaron",
       "items_count": 3,
       "politicians": [],
       "topics": [],
       "sources": [
-        "El Tribuno - Municipios",
-        "La Hora de Salta"
+        "Informate Salta",
+        "Voces Críticas"
       ],
-      "first_seen": "2026-12-13T08:27:21.853598+00:00",
-      "last_seen": "2026-12-13T08:27:21.858443+00:00",
+      "first_seen": "2026-12-07T16:24:27.956672+00:00",
+      "last_seen": "2026-12-07T16:24:27.959597+00:00",
       "items": [
         {
-          "title": "La Navidad se vive en el Alto NOA, música, magia y diversión para compartir en familia",
-          "link": "https://www.lahoradesalta.com.ar/la-navidad-se-vive-en-el-alto-noa-musica-magia-y-diversion-para-compartir-en-familia/",
-          "source": "La Hora de Salta",
-          "date": "Fri, 11 Dec 2026 17:22:52 +0000"
+          "title": "Preocupación en Salta: buscan desesperadamente a tres amigos que salieron en bicicleta rumbo a Campo Quijano y no regresaron",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229490-preocupacion-en-salta-buscan-desesperadamente-a-tres-amigos-que-salieron-en-bicicleta-rumbo-a-campo-quijano-y-no-regresaron",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 12:26:25 GMT"
         },
         {
-          "title": "El camino y la cascada de Campo Quijano, siempre hermosos, ahora sucios",
-          "link": "https://www.eltribuno.com/municipios/2026-12-7-20-39-0-el-camino-y-la-cascada-de-campo-quijano-siempre-hermosos-ahora-sucios",
-          "source": "El Tribuno - Municipios",
-          "date": "Mon, 07 Dec 2026 23:39:00 GMT"
+          "title": "Localizaron a los ciclistas desaparecidos en Quijano en buen estado de salud",
+          "link": "https://informatesalta.com.ar/sociedad/localizaron-a-los-ciclistas-desaparecidos-en-quijano-en-buen-estado-de-salud_a6b16ab5521b373160b825436",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 13:00:00 GMT"
         },
         {
-          "title": "Campo Quijano enciende la Navidad con miles de luces, música y coro en vivo",
-          "link": "https://www.eltribuno.com/municipios/2026-12-8-2-21-0-campo-quijano-enciende-la-navidad-con-miles-de-luces-musica-y-coro-en-vivo",
-          "source": "El Tribuno - Municipios",
-          "date": "Tue, 08 Dec 2026 05:29:32 GMT"
+          "title": "Así fue el operativo para encontrar a los cuatro ciclistas en Campo Quijano: Dónde estaban y qué pasó",
+          "link": "https://informatesalta.com.ar/policiales/asi-fue-el-operativo-para-encontrar-a-los-cuatro-ciclistas-en-campo-quijano--donde-estaban-y-que-paso_a6b16bf5121b373160b83bc2f",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 16:00:00 GMT"
         }
       ]
     },
     {
-      "id": "844252f6fd818cb0",
-      "title": "Condena a ocho años de prisión para un cardiólogo por abuso sexual reiterado de su esposa",
+      "id": "aeef7f1e6931d0b2",
+      "title": "Cómo funcionan las mecánicas que buscan prolongar el tiempo de juego - Infobae",
       "items_count": 3,
       "politicians": [],
       "topics": [],
       "sources": [
-        "El Tribuno - Salta",
-        "La Hora de Salta"
+        "Infobae"
       ],
-      "first_seen": "2026-12-13T08:27:21.853088+00:00",
-      "last_seen": "2026-12-13T08:27:21.858362+00:00",
+      "first_seen": "2026-12-07T16:24:19.236125+00:00",
+      "last_seen": "2026-12-07T16:24:23.344432+00:00",
       "items": [
         {
-          "title": "Condena a ocho años de prisión para un cardiólogo por abuso sexual reiterado de su esposa",
-          "link": "https://www.lahoradesalta.com.ar/condena-a-ocho-anos-de-prision-para-un-cardiologo-por-abuso-sexual-reiterado-de-su-esposa/",
-          "source": "La Hora de Salta",
-          "date": "Fri, 11 Dec 2026 17:54:18 +0000"
+          "title": "Cómo funcionan las mecánicas que buscan prolongar el tiempo de juego - Infobae",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFZkcElRVjUwNzFUTk1kRTdJcVJMdFdkbmhZMzAxbE9xX3lIVG5MYWhQWFN4ZU0yX0gtcFFDQjFJbVZ6SHFsWFhLbEdDTWw4eklKTmxESlVfNU56RVV2TnlzanRaRFlWWjFnY0FicGRtUmM4X19KbF9DZURpM2lEUWdaQWxRbG1lcDZmbkxodnRHQWd2N254aGh0YnNkOU5zYTltaFp6R25GcVpzQzh30gHKAUFVX3lxTE5HdmtlaElmcFZJM3dYN3YzdXF4NHkxNXhLQjNLY01MOXE2WVZRRG5CajdBQlN2dE1QTEpvNFk1ZnowSFMtN2JPbTBzbktnNjhjSmc0ZVdZeHA3VThfeEFDSEQ0T2tvMXRzckQtY0I2bTdyRHdQd2Mzd2dHTlV5MUtJVlE2NXNjREphWnZRVHBzY2dUaEFHZi12alN2cEJmd0ZaYTd4TEVuT28wbnE5SWJVSmFNeXRkMWdzaU90SE45NTBPdUJZelVVOGc?oc=5",
+          "source": "Infobae",
+          "date": "Sun, 06 Dec 2026 19:39:00 GMT"
         },
         {
-          "title": "Condenaron al cardiólogo Ricardo Fernández a la pena de 8 años de prisión efectiva",
-          "link": "https://www.eltribuno.com/policiales/2026-12-11-9-3-0-hoy-se-conocera-la-condena-contra-el-cardiologo-salteno-ricardo-fernandez-por-abuso-sexual",
-          "source": "El Tribuno - Salta",
-          "date": "Fri, 11 Dec 2026 12:03:00 GMT"
+          "title": "Importar en salud: certificaciones, regulaciones y cargas que llegan antes de tiempo - Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORV81MzhYb09vRF9raXpJSWpHQUVYTGVMdEwzblM4RVB3Vnk5SGQ4aHUyelJDdFdBZkpnQXF4QTl5T3BkOFFMYmNxYmtsOGtoRWx5bEpfSWlreVptUWJDeWc5RmZUUzctMDc0cXYzWDFtdjFJT3JRUFdnY2MwMjdFOEQ2QzVYUFBIM1FQZVJDVXVrN1JmQlZWQ2Yzd0p0YmF2QXRhN0ZLb0ZlS1dnc3RmbWpPVXo0OGYwVzFSbzNuUkJkRWvSAd4BQVVfeXFMTVIyZFpDS2xNUlNaeDFXNUFaNkhIQWxVQVBldUlWMVFvWWRhTXd0TWJpOUhEb21SVzdJTkcwSVNxdzBaQnpxNGppNWFFcm14enVDZUxKd2tVTnFTaWtpcXIzS1Mzb2tOakEtbUR5UHlxZlZ4d1RaZEh1VVdOMWVJOU0yQ3VPSFJheGdsdXlURlRxMGY0TkNaal9OcFYtd0Z4R0pmM2dfaEh5Q0k2akx2d294N2dUdFp0R1ZWeHFtZHBqa0pxUG5tS3JXQmhFbEFBLU9YaXlWcXlzMF8xenJB?oc=5",
+          "source": "Infobae",
+          "date": "Mon, 07 Dec 2026 14:46:00 GMT"
         },
         {
-          "title": "VIDEO. Abuso en el matrimonio: Constanza Lee destacó la condena a 8 años de prisión contra su exesposo",
-          "link": "https://www.eltribuno.com/salta/2026-12-11-14-43-0-video-abuso-en-el-matrimonio-constanza-lee-destaco-la-condena-a-8-anos-de-prision-contra-su-exesposo",
-          "source": "El Tribuno - Salta",
-          "date": "Fri, 11 Dec 2026 17:43:00 GMT"
+          "title": "Cómo la salud celular influye en el envejecimiento y la recuperación del organismo - Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS2ZDTVdnNnB4VGtfcnVCNVlsdVJuQ29YU0pUc0Zpek5FWk96TFBseTIxZFB0VnRhZGJuNWk4T2F6OFhEWi12N0czbmdmVWU2SHAxNHlXbE9CX3NQSHBXZXhNd0hCZTNncDM2VVloMDA0QmprY2gxXzRqZDlhcTZPdzV5aTc2b09UUG1ldllsVFZiN2FjM09YU1pEaTNfSFpMeTlZMkw3STlyMmVHVWxSYUdQQUtxUzU2SUJwdlMtZXdkZ9IB3AFBVV95cUxNU2hRZm12ZGZ0elhud2tnNTk0dEloekRSRWNBX3ZrQm1KQ1FrejNvMi14dmRza19hd0FDQUtOTnBHT201S2NzTEI3OWdSRzkxR0swME1OazVxX3MzaTJhR3MzSVZacGFhZWtBQWhmdzNFLWx3VGFrcU9hLWJnSHptNDRCaXMwYVNBbHMxYWFlMGVwRFpfVmppOEV4cnRySjFORFRMQWdRWHRFbGcxMGExeGx4d1U0NkwyZmRIUUdNeEE3WGlNQUdoVURxMEdUdjZiSmEyMnhNeGxWQlZr?oc=5",
+          "source": "Infobae",
+          "date": "Mon, 07 Dec 2026 07:00:00 GMT"
         }
       ]
     },
     {
-      "id": "40c1d5847c2de30c",
-      "title": "Salvador Mazza: Incertidumbre en el paso de frontera",
-      "items_count": 3,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "El Tribuno - Municipios"
-      ],
-      "first_seen": "2026-12-13T08:27:21.853453+00:00",
-      "last_seen": "2026-12-13T08:27:21.853849+00:00",
-      "items": [
-        {
-          "title": "Salvador Mazza: Incertidumbre en el paso de frontera",
-          "link": "https://www.eltribuno.com/municipios/2026-12-7-0-0-0-salvador-mazza-incertidumbre-en-el-paso-de-frontera",
-          "source": "El Tribuno - Municipios",
-          "date": "Mon, 07 Dec 2026 04:12:29 GMT"
-        },
-        {
-          "title": "Más de 100 inscriptos en la I Jornada del Norte sobre Discapacidad en Salvador Mazza",
-          "link": "https://www.eltribuno.com/municipios/2026-12-7-18-34-0-mas-de-100-inscriptos-en-la-i-jornada-del-norte-sobre-discapacidad-en-salvador-mazza",
-          "source": "El Tribuno - Municipios",
-          "date": "Mon, 07 Dec 2026 21:34:00 GMT"
-        },
-        {
-          "title": "La Justicia Federal de Tartagal dio curso al amparo contra las restricciones aduaneras en Aguas Blancas y Salvador Mazza",
-          "link": "https://www.eltribuno.com/municipios/2026-12-10-10-38-0-la-justicia-federal-de-tartagal-dio-curso-al-amparo-contra-las-restricciones-aduaneras-en-aguas-blancas-y-salvador-mazza",
-          "source": "El Tribuno - Municipios",
-          "date": "Thu, 10 Dec 2026 13:38:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "0d585b80dc609f43",
-      "title": "La gestión de Manuela Arancibia brilló en los Premios Bitácora: Salta conquistó seis galardones",
+      "id": "35f3e009ec789943",
+      "title": "Agustina Álvarez apuntó contra el kirchnerismo: “Hablan de los pobres y viven como ricos”",
       "items_count": 2,
       "politicians": [
-        "Manuela Arancibia"
+        "Agustina Álvarez Eichele",
+        "María Florencia León"
+      ],
+      "topics": [],
+      "sources": [
+        "El Intra"
+      ],
+      "first_seen": "2026-12-05T18:58:05.205965+00:00",
+      "last_seen": "2026-12-07T16:21:50.381439+00:00",
+      "items": [
+        {
+          "title": "Agustina Álvarez apuntó contra el kirchnerismo: “Hablan de los pobres y viven como ricos”",
+          "link": "https://elintra.com.ar/2026/12/07/agustina-alvarez-apunto-contra-el-kirchnerismo-hablan-de-los-pobres-y-viven-como-ricos/",
+          "source": "El Intra",
+          "date": "Mon, 07 Dec 2026 14:59:57 +0000"
+        },
+        {
+          "title": "Florencia León apuntó contra Durand por el gasto en pauta oficial: habla de $7.859 millones anuales",
+          "link": "https://elintra.com.ar/2026/12/05/florencia-leon-apunto-contra-durand-por-el-gasto-en-pauta-oficial-habla-de-7-859-millones-anuales/",
+          "source": "El Intra",
+          "date": "Sat, 05 Dec 2026 18:54:02 +0000"
+        }
+      ]
+    },
+    {
+      "id": "c150b99d1aa4e83e",
+      "title": "Gastón Galíndez se mostró optimista de cara a las elecciones y aseguró que Massa viene en pleno crecimiento - Salta 4400",
+      "items_count": 2,
+      "politicians": [
+        "Gastón Guillermo Galíndez"
+      ],
+      "topics": [],
+      "sources": [
+        "Salta 4400"
+      ],
+      "first_seen": "2026-12-05T10:36:38.401436+00:00",
+      "last_seen": "2026-12-07T04:39:44.255201+00:00",
+      "items": [
+        {
+          "title": "Gastón Galíndez se mostró optimista de cara a las elecciones y aseguró que Massa viene en pleno crecimiento - Salta 4400",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUzlVcEEtMHplY3pnZnBGMzV3RExKTGZ0YmVUcDVzam8tTnhMeTFvbGFPQUhCdjBHV19DbHU5Tm9jWXBtdHdUSE10N0hWbldBdmhORjB4akxyUktYSXgxU2RhcUJxY1pHUVJWZERVNnhQMWJCUWt4d2ZKd2JTTTUyUTk4R3c2bG5tTnZEQ0R1NW9OS3JQNV9leDR6SUZXNVE0Q1VueFE0S1NldldEMTZXZ2RqUmJBS0NEOVY2THZoUVdBdUtGUzhEZzVPdVk5NTlQdjlXVS1rMHhucDVTTVhmMlBFd1PSAeoBQVVfeXFMTXVVSDFBSUVXa3pKUzBUNl91aFdTOUtwMkxXc1NnNV82d3ItRmlsNXlpRnRtaHQ3NmIzMGd6aTI4YmZxbGpETklDSDJKa2FXRnRPRWc4NmRLVFhKdm90REtsSTROSWVJelVzU2ozdnlPRHNLdk9vNmZVUjVjR25NWHdubUMzUm9JbHZGT0tOZE5EcnNYVGpfTTFmSDBQOVdPVEVrUW5yZzRGQk1PQ3NHVG5SdjFjYkRwdkFkUjY5QlRkZkxRdWNZQ0kwOXNVejlnbG9nVUlkNllnb0hGWF9Hek42ZWFZOXR4MFNB?oc=5",
+          "source": "Salta 4400",
+          "date": "Sat, 11 Nov 2023 08:00:00 GMT"
+        },
+        {
+          "title": "Gastón Galíndez pidió por la eliminación de las PASO: «La gente no quiere votar dos veces» - Salta 4400",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTBfSWRLZF85NmdpS3F5WTA1MUpSbjNZN0I0VnJFVnBvS3h6OFZzRGFtSU1nMzBldWZLVnFqaXZVOXJacEg5U1Z2cnlydmdMYkZZeGJ5UmVhMWpNY2pOM1d2ZzNsLVBSeUNxdnRiS3lvY0VLalRFMDRGdzJPejQydElQQW9FNG8tc0lBRkRFTnhobWNPRXF0bDBnTmdXVkx5X2N5N1NxekRtVS1nUkxnU0FyR3gzOTRTZWQ3ZXdCOTNVNGlERXVyNC1n0gHPAUFVX3lxTE5TZmxXTjk4N2FHM2V5dHh3WTFzWG4yLTB6MlItVlZCdDU2emFINGdpZnkxa0JvaFdIUUl0d1lDQ05pbENEcXN1UTBJd2J6ZmhyQ2RZSy03R2V5VUUxQndYQ09LZkJ1RXI0ZUZVNE05MmlYUEl6NGpKS2stRm1GSXl1N2g5bXJ4SUNUVFJXdktNSklEVlhqTGs4YmViQW9qSktkMXhZQXA2SFNSbFJHRlYwTkdtT1pBd3pscWphRWt3akhmeUdCY0Q3SWtwNE5Oaw?oc=5",
+          "source": "Salta 4400",
+          "date": "Sat, 02 Jul 2022 07:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2f2780500bb75f13",
+      "title": "Girones de la política salteña: Paula Benavides sería una de las nuevas figuras del Gobierno provincial - Salta 4400",
+      "items_count": 2,
+      "politicians": [
+        "Ana Paula Benavides"
       ],
       "topics": [],
       "sources": [
         "Elintra.com.ar",
         "Salta 4400"
       ],
-      "first_seen": "2026-12-13T08:26:28.987775+00:00",
-      "last_seen": "2026-12-13T08:27:21.859576+00:00",
+      "first_seen": "2026-12-04T19:31:30.911536+00:00",
+      "last_seen": "2026-12-05T18:59:48.672567+00:00",
       "items": [
         {
-          "title": "La gestión de Manuela Arancibia brilló en los Premios Bitácora: Salta conquistó seis galardones",
-          "link": "https://salta4400.com/salta/2026/11/20/la-gestion-de-manuela-arancibia-brillo-en-los-premios-bitacora-salta-conquisto-seis-galardones/",
+          "title": "Girones de la política salteña: Paula Benavides sería una de las nuevas figuras del Gobierno provincial - Salta 4400",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVG5xaGxQWWVJRnlQdEFsQ2o3ZEhYdE9CcGZDQmlWU2NVMVdyV05VOVlYU2lXUC1mbXVBaFh0MlRlZDA2YU5vb1Ewb01KMzJlN01landJUmFaclhxS2d2cVZvVU95elBrSHd0Y1A3MUhXeVNqT0NIaUxJWXhUa2pXRUlXTlJPWkUzcTNpSGQ2QXgxcEQwelB0RklmcG9qN3pmSjhsRmp5RXAxZ3prY1UzbjAta2dScHdNSC1SV2d1bkxuMmFKN3gyaUVjUHRJb1FQRWFyN1pUVXozTFZFLVHSAeMBQVVfeXFMUHBnVVBTVzhIUG5SUFA5OEF4ejlueGNWc1lwcjk4TTMzQk1WSk1OcDhIMzZsR1RobkVva1g2UE9YVDlzRWRMN2RUMUIxckVYMV9XbTAwSW9QaXVWR0tlMEZ3SV9iSmJoZXozVEYwQThWamQyOWJDSUJGR0tuSkRlSUo4YmhabXpuc1VMSFNZVjJrWS1lLU1uZjN2SENIUmFRZUItb256QWprRXVGLXNya1lCcUdMRWhmTFlyQy1Ick1Dek1lN1o3Y01pVFVfTy1RcjVFY0djcGRFdEtCbkJsTi0wcFk?oc=5",
           "source": "Salta 4400",
-          "date": "Fri, 20 Nov 2026 15:08:18 +0000"
+          "date": "Wed, 04 Dec 2024 08:00:00 GMT"
         },
         {
-          "title": "Confirmado: Manuela Arancibia será la nueva ministra de Turismo y Deportes - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVFjcmZyNWJCbzVOcU1CQ0Vpc3YwNS1CSC1PTHN5Sy1IMlpqbFlSSmV5TEpwcWw0V0xhN09kNWFVbDVTTDlaMGpCckFfWVJUellnSWZLM0NyeE8xUVJjSjJRTElmSklxUkJpcGJQSExFMjU2T0FvamppWVI2RWhLaTA5MkE3VzVJQ1dhQzRxS2xpVmY3YUhYeGZyZEdMR25VeU0tQ3pUMHFjd0xa?oc=5",
+          "title": "Paula Benavides y un título que vale mucho: carteles y festejos con Felipe Biella - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdUxmbnhHSVEzUkw0UUk3cXpnVFY0dEtuWlB1Tk9PdkVXd21RNHFRSWdsUHFiSXA4VF9ZWGd2eTBxTmdCeklnNGVNSDZFWFMwbGVFM1NHOEE3M1FRMGtGZWF6SlgyZUZFc1dFUW55SUtXWm1KYTdhUmNOZnN6Rm0zZW80dnRGOXZWT1dqS3MwQ2dCdGx2MmZqaXhMVzJ5VWlSZU00dmVJQXpyVDk2VUNuMnpGTDJsUQ?oc=5",
           "source": "Elintra.com.ar",
-          "date": "Sat, 30 Nov 2024 08:00:00 GMT"
+          "date": "Tue, 15 Nov 2022 08:00:00 GMT"
         }
       ]
     },
     {
-      "id": "d4a7180de1547899",
-      "title": "El nuevo proyecto que podría afrontar Mariano Andújar en otro equipo del fútbol argentino - Infocielo",
+      "id": "67c0e2ce49e5abcf",
+      "title": "Mashur Lapad despidió con dolor a su hermana Mirta: “Fue una gran mujer” - Informate Salta",
       "items_count": 2,
       "politicians": [
-        "Malvina Gareca"
+        "Mashur Lapad"
       ],
       "topics": [],
       "sources": [
-        "Infocielo",
-        "Salta 4400"
-      ],
-      "first_seen": "2026-12-13T08:25:35.031615+00:00",
-      "last_seen": "2026-12-13T08:27:19.283332+00:00",
-      "items": [
-        {
-          "title": "El nuevo proyecto que podría afrontar Mariano Andújar en otro equipo del fútbol argentino - Infocielo",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVFISmJJV3RrSGpBcEhCamFoTDVzVWRHY0tDZmRxdkt5anVNMmplUzZiU2hna0NXcmFiN1JkNkVFNDg2eXVpbVhveFJKTEM0VFY3Qi1saHJXMW56Rjk0WWhLeXRfQU0zMFJZaUxQR2htSC1oLWQ1bFVqUEY0Nzl4ZjU3UDRYOTFQVTI2M05UTTRDbG10S2JwclVVREJjaEl6N21JWEVxbk4xZi1sRjRPU2c4eWNDLXNnWWV2M216ZDM4UQ?oc=5",
-          "source": "Infocielo",
-          "date": "Thu, 10 Dec 2026 23:40:23 GMT"
-        },
-        {
-          "title": "Malvina Gareca criticó un proyecto que podría perjudicar a las personas con discapacidad - Salta 4400",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWlzY2ZLTXJ0X0J1Nk84eHBLNHVNVkJpb1Z4ZVJ2MGJCOUJlX3RrNVlVVzRuRHZnZlg0LVF1OGMyc0tjQWF0VU4xTmhtRmZmc0lNdGYzbDJ0VHNZenRiZURZSmQ5NE1rUmVrSDdlSkwweFBud21pdHlqV0pwMXRGMDMxSjlOX29DdVh0ZzR2NDdDMWNHcXBiSlVsbEZ0c21fUXJTbWxWUFpEeXdBNGVRbHoyZXE4MzJQSFpWSkNEb0RUQlNNd2M4c3VUY9IB0AFBVV95cUxNRWVoTVY5ck1FcWx2NkZhWldPWUJBWlNTZEVudnA5UlRRaG1HMDA2TTZFdjZWbG1VZ2t5ZjZxS3JUVktBMnpsM2gxVWUwSUQycURQMGhsREx6bU5yYk1vdnhtSXhtY3NIeUgzMWtiOWZwX0hvbC1BRGRFcDFiNTd4NHZYQzNUQUhuY3FGT2F3NjkxMHFRUGU3eE1ibkV6WTUtaHdUZXM1WktFUFhTenVVVHFBaTFMc2RqNjFaZ1hxS3pSekdPdndrUzJRc1EtaE1w?oc=5",
-          "source": "Salta 4400",
-          "date": "Sat, 01 Jun 2024 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "eeee2832aa4fe6de",
-      "title": "Revelaron más detalles sobre el acuerdo de casi $500 millones durante la gestión de Bettina Romero",
-      "items_count": 2,
-      "politicians": [
-        "Gustavo Farquharson"
-      ],
-      "topics": [],
-      "sources": [
-        "Salta 4400",
-        "Voces Críticas"
-      ],
-      "first_seen": "2026-12-13T08:25:32.544081+00:00",
-      "last_seen": "2026-12-13T08:27:21.858162+00:00",
-      "items": [
-        {
-          "title": "Revelaron más detalles sobre el acuerdo de casi $500 millones durante la gestión de Bettina Romero",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/11/230265-revelaron-mas-detalles-sobre-el-acuerdo-de-casi-500-millones-durante-la-gestion-de-bettina-romero",
-          "source": "Voces Críticas",
-          "date": "Fri, 11 Dec 2026 23:33:27 GMT"
-        },
-        {
-          "title": "Gustavo Farquharson sobre el ex funcionario de Bettina Romero: «solamente se encontró el 20% de lo que falta» - Salta 4400",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeTl5UXF4aVoxTlNYX0JmSjA0TFpYNEZjYUdKXzRhdDhsZ2NYTUdwZkIzU2FKVjVGbHFtMkUxTGtwaHVhWDdmcW9iczhPaGJRcVYtWEJTdktjVFlLYnk2Z0VORmhFTTRkUDliNC1vMXhHb2xfdi1fNU94NkFwZklPeEhHTVlLYjNFSk9lVzFEMlFRZlF5YTluYUJRRmVlUjVvVmc1Mk1xWFZYcXljMFgwV2J6dkM3Wkp5YVNzbi1JTnJHd0gtSXlhMUFuZi1qM19Gd0VBRGk1ejlYWGwxU3lTajB30gHnAUFVX3lxTE5BbTlkZnA4SFZYT0dVaGZlN3psc0ZQd1Z0cTBtUnpZWjJFQzFiU3NrQmpzTWkzS2hyR2RtMVNJTDdvTHZ2Yl95UzBPU2tqdnlDU1hZNHVLQlBTX2ZGNWRrNU85eGxOTldac1d0UHdJUDBMQkUwdllLSVRVcThpSlB1b0R1N1ZTRnZtRzJxNzd3bTNiTmZOYkZiMGpIcl9ONDBVVVhvc1B3ZHNwaFlSbkEwaVJsbkxDNFdxYWdJNmVKMWZJQWYxZU1UeGhHLW9vbXBUdTFNTW9WMlFPTFhkTl9WV1JvbEotQQ?oc=5",
-          "source": "Salta 4400",
-          "date": "Thu, 27 Jun 2024 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "2c220b11ee1be09b",
-      "title": "Bernardo Biella: “El mejor regalo a nuestras madres es no contagiarlas” - Informate Salta",
-      "items_count": 2,
-      "politicians": [
-        "Bernardo Biella"
-      ],
-      "topics": [],
-      "sources": [
-        "El Tribuno",
+        "Aries On Line",
         "Informate Salta"
       ],
-      "first_seen": "2026-12-10T21:49:17.228105+00:00",
-      "last_seen": "2026-12-12T19:58:47.824820+00:00",
+      "first_seen": "2026-12-05T02:02:33.869453+00:00",
+      "last_seen": "2026-12-05T18:58:18.064002+00:00",
       "items": [
         {
-          "title": "Bernardo Biella: “El mejor regalo a nuestras madres es no contagiarlas” - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR0pqeUcySHVxX0VCQ3hKem90T1lNcEtsSndoYmlIYURFYk1YbmJ4TXM2SHZJN2NTWnd4ZW9zSDJ4YWU0ZnJoZ3BONmh3S3hTWTdXZzRLY0pLanozMTEzOHUtZGZJLUNETUxvTEdoM21WS1pLQ09IRVBmd0ZyU29ELUZqUXBYY1RZTzdlQzJxTGFpR3lpNzVEYm9oS2tZbnB1eGU5dk5MeUstMGg4SVVOVXVsWlFnTUp2YnpLX2RadUJVR05QbjdDX29DanRxdTVkaHZNd2s5eGU2OEtz0gHrAUFVX3lxTE81X3dOOTZfdUVnTWNOeVcwdnRQc0VOcGhYQjJRNHRuQXNSZUdSUTRFM2NTWE9XMzJfTmJLNDZaV3FiOHY0WFhRSU9FaEkxNWFpS3hnUUhrRFp0bDh5TndrY2RBanhaRjl6Sndya2xMSzlSS3QxYkJzcWI0Zi1VcUVJTmFFQmljWV9la2czWi1jTGo1bW85NUJIRG53d3h1ak4zYWZuMkhvbmhqREtpdkRVNmZ1blhIaEtxUHlkVjVjdUwxemNVZUFkNWVVOHZFVjUteHhoUUlLNmJiUllHWTBpM256VmdvNVh5VG8?oc=5",
+          "title": "Mashur Lapad despidió con dolor a su hermana Mirta: “Fue una gran mujer” - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1hBa3RFYmFMN1o1S3lPWWstZmlVeUs0ZVVLeE9wYlo4aXpGZEV4anhSZ3ZCUWwtYmpHRmFVSnZuMDRGaVU2TUVJWGZyckRYWHQ0ZEFMTGJNOGlPa0d0ZVZ0eHZpblBiWHdIa3pBOGRPdjFneUlKeDdhRVR5Z1ZITTRtdXktRXhpbGFYTl9sOEpDb1JPSHZYRVBTczlnUExDUXlGWU9wWnBDS1FpdHR6LXM3TElSUnFEdnVEamJ2TC1UWi1Qc1A0Zk9SVEF0NzhWaklB0gHiAUFVX3lxTE5ZSEgtOHVSdjRIeDhVeDllcFkyM0wxUU9ETjRzMmFEUzd2V2pRR2c2SmxpUDlRMGhYU0VkMkd1c0NCcXZrWUxXekF3dzNfaEQ5emozVkFfU3FzSUZLOUk3YTRiOVVQS3BYTTZfWEFnaU1NeHBlcnNEOGl1VXd0RC0xSUlvWk5uRkFnU3VKVHNid19ZbjZ0NXYwb2dnTThRUmpBdXVCVEVYTHN0cWRvY04zZHNkc3JHNUhueHNDUDFkYjNHUXRLeDAxZDdYbVN3Q2s5ckJfSWl2YmRjQjdrTEg2ZEE?oc=5",
           "source": "Informate Salta",
-          "date": "Fri, 16 Oct 2020 07:00:00 GMT"
+          "date": "Fri, 22 May 2026 07:00:00 GMT"
         },
         {
-          "title": "Bernardo Biella: “No me sorprende que ya esté apareciendo la vacuna” - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcGVBa1BXTXd6bTBZWlVaT0l3djZZakQzeExpYzZ6MF9XdjV3dlJkcmMzVDY2UUxOWFBjNk5BTThhOVFndlBwMzItcTBkSHRCbmcxRUxhOFJtdlUxaW5tX3VLQ0VkMDZXd3R3NVV5dVNtUXozSm5MZC1tLVdhSG82ZEVhR24ySHVPQXZHNVZCeFRKNlFyd1p0WDdZd19KVEFIY2xIWDJSMUQ0Q0loRHJtTkNrWTdEU0Y0Y3fSAboBQVVfeXFMTnBlQWtQV013em0wWVpVWk9Jd3Y2WWpEM3hMaWM2ejBfV3Y1d3ZSZHJjM1Q2NlFMTlhQYzZOQU04YTlRZ3ZQcDMyLXEwZEh0Qm5nMUVMYThSbXZVMWlubV91S0NFZDA2V3d0dzVVeXVTbVF6M0puTGQtbS1XYUhvNmRFYUduMkh1T0F2RzVWQnhUSjZRcndadFg3WXdfSlRBSGNsSFgyUjFENENJaERybU5Da1k3RFNGNGN3?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 20 Jul 2020 07:00:00 GMT"
+          "title": "Crisis Sanitaria en Rivadavia: Mashur Lapad solicitó un hospital de campaña - Aries On Line",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWZKR0NmdWs1czVOWm9jVEE4dzMySjNKTnMweFNXOHV4MG0xV2Q5M21vSC1LTWhseDVIci15bEJDVW1ZM1NwVXVCVjhjbC1UUEliRzZXMWw3VDRuV0RuNlFvTDZ3NU9TN1l2TjhOT3FqSkRWTTNLa2RXT2xweHFwU1lZTldobHRVYXUtbFdfYTZZalVTVzhTb2JVc0RXV3lCY05nNUd0VEd2VEx2cXVqWGhHQdIBqwFBVV95cUxOek9hb2N4WW1kY3ZNUFQ0a2RwdXJ1SUlHblVlZjRRUW5iM1VHWlFfOHJPdmVWc21XYkN6MjdxNlJTNGRfNmJKLXE1eUNmMi02Nnc1TFR4TjFVRi04ZUJHaEx6c2pQUjBaM1Q2ZlAyejFhVEhhczNlRk45UFAwZ1dkcUtNSnZJVk1xWXBvTVpUcFBXWDhpR2c2MURxR0Rab3hRV19kNE5oSGxrOWs?oc=5",
+          "source": "Aries On Line",
+          "date": "Thu, 20 Aug 2020 07:00:00 GMT"
         }
       ]
     },
     {
-      "id": "8b43cb968e4eb5fd",
-      "title": "Elecciones Salta 2023: Manuel Pailler continuará en el Senador Provincial - fmalba.com.ar",
-      "items_count": 2,
-      "politicians": [
-        "Manuel Oscar Pailler"
-      ],
-      "topics": [],
-      "sources": [
-        "fmalba.com.ar"
-      ],
-      "first_seen": "2026-12-11T11:13:14.126668+00:00",
-      "last_seen": "2026-12-11T11:13:14.128586+00:00",
-      "items": [
-        {
-          "title": "Elecciones Salta 2023: Manuel Pailler continuará en el Senador Provincial - fmalba.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3ZTZXdaN2phR204a01qTEVhVWM0bXo4NDFCNHEwVG5qVjJhUFNscU1fYzNzb1VVQ2JXVXQtcktzUG1sSFFCNzRVOGEyQUM2NkpHZktpa1JZcThEcmdPSGRDanJoQUwwVkVHVFhlcWVjSEhpRkotNXdSWExMWXhLa0cyUVpmQk44b3p1VHg3RnNydkJ1VGtGRXZuVQ?oc=5",
-          "source": "fmalba.com.ar",
-          "date": "Mon, 15 May 2023 07:00:00 GMT"
-        },
-        {
-          "title": "Senador Manuel Pailler: “Yo siempre le dije Fondo de Corrupción Histórica” - fmalba.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2JZaWtHRnZ5VGxhYWZMQUFRaG1jN05SeV9aY3JsOVpaWkE5ZjM1N0ZQZndQTFNDQ0VZOWRoY1FRaVczQkpxajhoV0R4eUNvYl96cEhzdGhSVzVqaGQxVHZadFl2SG9ORF8tWUwtNkFKNXliSEJDQ2hrV0swVnMyNlBIOEtHYUdaTl9PQWhBQjBkSXhFOXladVV3?oc=5",
-          "source": "fmalba.com.ar",
-          "date": "Fri, 17 Apr 2026 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "a702697814d3146e",
-      "title": "Sáenz supervisó las obras en la Ruta 9/34: \"No podemos mirar para otro lado\" - Que Pasa Salta",
-      "items_count": 2,
-      "politicians": [
-        "Gustavo Sáenz"
-      ],
-      "topics": [],
-      "sources": [
-        "Informate Salta",
-        "Que Pasa Salta"
-      ],
-      "first_seen": "2026-12-10T21:48:21.772667+00:00",
-      "last_seen": "2026-12-10T21:48:22.480135+00:00",
-      "items": [
-        {
-          "title": "Sáenz supervisó las obras en la Ruta 9/34: \"No podemos mirar para otro lado\" - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUFlQ1liMF9VTWlKSFdUVlBfYjNUTzQ3d3EyTTZxODJ4aWRuVDVyZ0FWdUpsYjBXbGVHdHZXSzAzbzl1TVRFZmU0NTNIN2lEQlV5OGFyMGV0bXA1YkdyaFloZkZZc19hOW90Zjk4c0gxWEVWTDlkSEZteUFGaHJfcjc0SlFTeHRKVXlrQkk0eVdfYl95eTBGaEc1T1UwZHlOdzZDYURiQ3Rra0pJNVJxLXFWdVJHQQ?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Tue, 02 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Sáenz: “Cerramos el año haciendo obras, con mucho sacrificio pero con transparencia\" - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS1Mzem50cktfd2FvNXV0bHd3RHktbDhNWDZzOVRjM3BCOVRxdEthVFpObHppeUptemdjd04yVzJoNjRlelpfSDlodF9mWTlTUUk0VWVrT0VVRU8zV1liUWtzeUtmaWxjYWNzSE1NWUoyblJsMjNBZk5tQm1RNkYtQlpJLTg5cDVKSV9ISzh3WjJvTUxZaVByMzlvdXhCMElmc25JOXJPS3RkNWkydzR0VDNlRnM5M0Mydkh0bm9ZQnFLMVdzY3RjNFNmY3ItVU5tajloaDRfY3ZrX1pYSkg1bHJSVdIB8gFBVV95cUxNSVRKOFl4enVBYWpSTUJBU25DRUFYOEZoQ2wyb0dzektVeE9OcXVzWmZIb0ctVW9pSEFyVWNZNEV1enpQZExseDd0czBMczVhVkJaMlM5OExPMlFpX1JkV2dwYm1rcUNIaGhJZzgtMmxOcVc5aVRrRE5Kbm1uTVM1ZWpSajNZYURHOWxvSUVtSkszZU9rTWRzclBmcEJJS19GeVA3RGhFRXNLQ1JGZ3NseU1kMmtnXzA5ZmR2TTZwVDJnT0lxZGxmb3BzREdPby1hYTB5X19BS2tBQjk4UEJmbndWNF9zVUJ3c1pxMlVaQzUzQQ?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 10 Dec 2026 14:45:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "f77b85475e47dafb",
-      "title": "Wanda Nara denunció penalmente a Mauro Icardi por una presunta maniobra con sus bienes y la China Suárez salió salpicada",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "El Tribuno",
-        "Voces Críticas"
-      ],
-      "first_seen": "2026-12-13T08:26:58.133423+00:00",
-      "last_seen": "2026-12-13T08:27:21.858089+00:00",
-      "items": [
-        {
-          "title": "Wanda Nara denunció penalmente a Mauro Icardi por una presunta maniobra con sus bienes y la China Suárez salió salpicada",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/11/230271-wanda-nara-denuncio-penalmente-a-mauro-icardi-por-una-presunta-maniobra-con-sus-bienes-y-la-china-suarez-salio-salpicada",
-          "source": "Voces Críticas",
-          "date": "Sat, 12 Dec 2026 00:25:30 GMT"
-        },
-        {
-          "title": "Wanda Nara festejará sus 40 en el palacio donde se casó con Mauro Icardi - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNTc5ZktpTUVKY2hLLXRTd2xzTjNvVmlZWVcwbmpJOHNDeExEbzBybnRvXzVCb3JnRjM1SjN6dkZVZzYtTjFIbGJFVDlBNUJ5VHdoejc2S0tmWHFBV0xyWkZGcFJ5RmM0UFpqMGo3NURhQU9hZ2JkZmtsTEsyZEhvNlZJR25SOXMtcFNvcWs0U0h0SmRIY1ItUjJRZDR2VXRKNVFEaHdaUERIM0lLZk9PelU0MVVFZE1tVlJrZ1FadER1SFFxSVd30gHMAUFVX3lxTE5fb1E3NG12ZXhfSmJaeEppd0hnUXNwOGEyR1Z2XzBZdGVZVUI1VXJiUHZiZVB5RUpwYlJ6emxIS0JxaUpnRGJBQjFIanEzR1l5a3NoV003QWdfM1hQbFhvdE1UX1NheFN5aHZGdVBhVHlzUEhqa2VyWmNSVi1xMmVoY2Fkdk1uaGQwWWF5MkpFODdERDRDZUJZbkFiMFk0VWdnWkJWNlpiYUdrMGhxWHN2eldIb1RxYlFsTWtxYUw0YXAxSXRpVTlyZ0ZLaw?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 12:59:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "4f5041f7720adaf8",
-      "title": "Polémica en Animaná: María Rodríguez continuaría como intendenta, mientras lo define la Corte de Justicia",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "El Tribuno",
-        "El Tribuno - Municipios"
-      ],
-      "first_seen": "2026-12-12T19:59:57.933480+00:00",
-      "last_seen": "2026-12-13T08:27:21.853339+00:00",
-      "items": [
-        {
-          "title": "Polémica en Animaná: María Rodríguez continuaría como intendenta, mientras lo define la Corte de Justicia",
-          "link": "https://www.eltribuno.com/municipios/2026-12-11-18-36-0-polemica-en-animana-maria-rodriguez-continuaria-como-intendenta-mientras-lo-define-la-corte-de-justicia",
-          "source": "El Tribuno - Municipios",
-          "date": "Fri, 11 Dec 2026 21:36:00 GMT"
-        },
-        {
-          "title": "Polémica en Animaná: María Rodríguez continuaría como intendenta, mientras lo define la Corte de Justicia - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdHJCNWV0UEFDcGNYX3FnVkx2NHZ6eGxZTTlwcGsyaEswdFFzNG1FNWhoTUppZGxmdVI3YTR4QVppVGp2dkdvbE1fanpqb1hsV01hMFhKSzY2aFRySk5xcGpJMGp1N1RDRVNOejQzTHJRRFRUVmR4MW5FTGgzS1lZNEFHbzR1R1B0Mi0tdWQzejg2Yjl2c2dlMkk1bGZyNXJtbXc4U2wxOEtkOGNWV05tcjBIaXE5REJaUk1QRDhtYlJUMzdwZXdGX0RFNUhRbGpEajZ5bEROajlld2NvcG16NGFfbWhqLTdYaEY5QWFQS0_SAfYBQVVfeXFMTld2Vk9ydVU2WUNFRDFUQTY3NjZZdzQwV25sQXZTdVhvaVpuckFpSHl0bnVfY2pmUFVlVEV3T0lfTXlLeDFuelo4azJzSjI2SUhsX1ExeDQwblBzUE5qbzhtLTM1SnQtMlFQMWo1SmZPYk5VemxXNDRPUWxTYnJJYm96bmw2UnpvbENaQnNxc0xjUjRMal93NlpXaGtnOGVVMFRGUTZmd2duczB2cWkxX2JMelFXUWhXb2dkanhVeXllLXdqdGFrR1ZjLVI5X1U5dmdnZHZIQUx1dzRHTDluUzJaMGNneFF1cXdIbTNWeUNMcEhVa3RR?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 11 Dec 2026 21:36:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "7fb731ff1d216e8d",
-      "title": "Lali reveló el insólito lugar donde le pidieron casamiento",
+      "id": "9dc59df16608af6c",
+      "title": "Un adios soñado: Otra leyenda del fútbol argentino confirmó su presencia en la despedida de Carlos Tevez",
       "items_count": 2,
       "politicians": [],
       "topics": [],
@@ -1160,311 +650,282 @@
         "El Intransigente",
         "Gente de Salta"
       ],
-      "first_seen": "2026-12-13T08:27:21.856681+00:00",
-      "last_seen": "2026-12-13T08:27:21.860008+00:00",
+      "first_seen": "2026-12-07T16:24:27.958791+00:00",
+      "last_seen": "2026-12-07T16:24:27.960745+00:00",
       "items": [
         {
-          "title": "Lali reveló el insólito lugar donde le pidieron casamiento",
-          "link": "https://www.gentedesalta.com/espectaculos/lali-revelo-insolito-lugar-donde-le-pidieron-casamiento-n14899",
+          "title": "Un adios soñado: Otra leyenda del fútbol argentino confirmó su presencia en la despedida de Carlos Tevez",
+          "link": "https://www.gentedesalta.com/deportes/un-adios-sonado-otra-leyenda-futbol-argentino-confirmo-su-presencia-despedida-carlos-tevez-n14739",
           "source": "Gente de Salta",
-          "date": "Fri, 11 Dec 2026 07:55:00 -0300"
+          "date": "Mon, 07 Dec 2026 08:16:00 -0300"
         },
         {
-          "title": "Tini Stoessel y Rodrigo de Paul pidieron una fiesta sin celulares para su casamiento",
-          "link": "https://elintransigente.com/2026/12/12/tini-stoessel-rodrigo-paul-pidieron-fiesta-sin-celulares-casamiento/",
+          "title": "Renzo Pantich destapó la figura del fútbol argentino que está en carpeta de River",
+          "link": "https://elintransigente.com/2026/12/07/franco-ibarra-renzo-pantich-destapo-figura-futbol-argentino-esta-carpeta-river/",
           "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 02:00:12 +0000"
+          "date": "Mon, 07 Dec 2026 15:01:09 +0000"
         }
       ]
     },
     {
-      "id": "fbd8338124235d48",
-      "title": "Aumentan hasta un 100% los trámites de DNI y pasaporte desde este sábado",
+      "id": "0f1a7191196ed397",
+      "title": "Puertas automáticas, pantallas LED y nuevos accesos: así será la renovada Terminal de Ómnibus de Salta",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
         "Informate Salta",
-        "Salta 4400"
+        "Voces Críticas"
       ],
-      "first_seen": "2026-12-13T08:27:21.856290+00:00",
-      "last_seen": "2026-12-13T08:27:21.859621+00:00",
+      "first_seen": "2026-12-07T16:24:26.680742+00:00",
+      "last_seen": "2026-12-07T16:24:27.959573+00:00",
       "items": [
         {
-          "title": "Aumentan hasta un 100% los trámites de DNI y pasaporte desde este sábado",
-          "link": "https://salta4400.com/sociedad/2026/11/20/aumentan-hasta-un-100-los-tramites-de-dni-y-pasaporte-desde-este-sabado/",
-          "source": "Salta 4400",
-          "date": "Fri, 20 Nov 2026 14:04:00 +0000"
+          "title": "Puertas automáticas, pantallas LED y nuevos accesos: así será la renovada Terminal de Ómnibus de Salta",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229493-puertas-automaticas-pantallas-led-y-nuevos-accesos-asi-sera-la-renovada-terminal-de-mnibus-de-salta",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 12:29:41 GMT"
         },
         {
-          "title": "Fumar sale cada vez más caro en Salta: los cigarrillos subieron hasta 11% este sábado y ya acumulan aumentos de hasta el 60% en el año",
-          "link": "https://informatesalta.com.ar/sociedad/fumar-sale-cada-vez-mas-caro-en-salta--los-cigarrillos-subieron-hasta-11--este-sabado-y-ya-acumulan-aumentos-de-hasta-el-60--en-el-ano_a6b1da5dfee1342d1adfc3f93",
+          "title": "Puertas automáticas, pantallas LED y nuevos ingresos: Cómo cambiará la Terminal de Salta - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWnJCVy1vTHZFSVFwVVJCV3g0N3dBLTdoU2k0ZTdPYTZ3TkdDRm1vMGp3aXY3bEN5U2tscklBZnpuNVRBV2JWWmFTcXE2WV9wUUtNZk5aNEtXaTRxeUZZemlFRjF5Q3I1bWtKa2pPdUd0cVBFdHZkTmQ0LWk0aW5kTTNhV3VSNFZqTldOajdGOVBubUt2X2ZRYmZvUVlZbkRYa3paZGhnZ2FwWTNDeWNHNE9UaFlYRC1DVHNlNE1GSkMtRTB6bjEzaFhjcTV3bUNTRW1RdGoybVdLcFBJQVlhaDIxd1BDbG43bmfSAfgBQVVfeXFMUEx3cWstdkRJTWJfcGJrQzdkS29qLXg1NVdSclR5U2FKczQ0aFdCaFBmdU9rcnJxRmdvZ213ZlBfVG1QZkIzeXFSOGpoRDgyVFQ4b2o3YWhFNDRjNzlNWGlFSEZHYWhINmlteEdlMzFTbzBWLUsxUWdWYzc3ZEEzQ1JGV21jN01jTUl5SG94Ym5QdTFDTWR3ekRDai1NR1lpdVNTdFRVM1lNNWF2ZzAtdm9fTjlYVVlfWWFtdzZ6eUFpX2lsUWlzUjh2MGd1REJ0MW5wdHNDRmNpNC0xV2NWTnNzeFB5NmdBVHpRX3lHUF9EZjNzM2pPczQ?oc=5",
           "source": "Informate Salta",
-          "date": "Sat, 12 Dec 2026 20:10:35 GMT"
+          "date": "Mon, 07 Dec 2026 11:03:00 GMT"
         }
       ]
     },
     {
-      "id": "e1bbbcca6e26f035",
-      "title": "Las carreras de Contador Público, Administración y Economía en la UNSa pasan a durar cuatro años",
+      "id": "82a9125847624872",
+      "title": "Leandro Paredes desafió los tiempos de recuperación: el tratamiento utilizó para superar su desgarro",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
-        "El Tribuno - Salta",
-        "La Hora de Salta"
+        "Voces Críticas"
       ],
-      "first_seen": "2026-12-13T08:27:21.853169+00:00",
-      "last_seen": "2026-12-13T08:27:21.858404+00:00",
+      "first_seen": "2026-12-07T16:24:27.959269+00:00",
+      "last_seen": "2026-12-07T16:24:27.959292+00:00",
       "items": [
         {
-          "title": "Las carreras de Contador Público, Administración y Economía en la UNSa pasan a durar cuatro años",
-          "link": "https://www.lahoradesalta.com.ar/las-carreras-de-contador-publico-administracion-y-economia-en-la-unsa-pasan-a-durar-cuatro-anos/",
-          "source": "La Hora de Salta",
-          "date": "Fri, 11 Dec 2026 17:23:12 +0000"
+          "title": "Leandro Paredes desafió los tiempos de recuperación: el tratamiento utilizó para superar su desgarro",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229526-leandro-paredes-desafio-los-tiempos-de-recuperacion-el-tratamiento-utilizo-para-superar-su-desgarro",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 15:19:42 GMT"
         },
         {
-          "title": "La UNSa aprobó planes de cuatro años para Contador, Administración y Economía",
-          "link": "https://www.eltribuno.com/salta/2026-12-11-9-39-0-la-unsa-aprobo-planes-de-cuatro-anos-para-contador-administracion-y-economia",
+          "title": "Leandro Paredes viaja con un lujo inesperado: un avión que parece sacado de una película",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/07/229529-leandro-paredes-viaja-con-un-lujo-inesperado-un-avion-que-parece-sacado-de-una-pelicula",
+          "source": "Voces Críticas",
+          "date": "Mon, 07 Dec 2026 15:41:28 GMT"
+        }
+      ]
+    },
+    {
+      "id": "f2762d065484f28d",
+      "title": "Con radares en distintos barrios, refuerzan los controles de velocidad en Salta",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Informate Salta"
+      ],
+      "first_seen": "2026-12-07T16:24:26.681071+00:00",
+      "last_seen": "2026-12-07T16:24:27.958463+00:00",
+      "items": [
+        {
+          "title": "Con radares en distintos barrios, refuerzan los controles de velocidad en Salta",
+          "link": "https://informatesalta.com.ar/municipal/con-radares-en-distintos-barrios--refuerzan-los-controles-de-velocidad-en-salta_a6b169eaa21b373160b81478e",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 12:15:00 GMT"
+        },
+        {
+          "title": "Con radares en distintos barrios, refuerzan los controles de velocidad en Salta - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGJ2Y2x1dkk5bE1PWFd4d1lUalFkc0JDNFZTWm1PS0pXYkRCdVZaYzRTV2FhU1duR2k1aGRXTE5qYkpVUTR4UDZ0S1pRWkh3VGoteHg5eXdOVnJfTWNYbDZsZU9YSktPTUZybFFpbVBOMzhGZ3ZpR3g0dmR4Y2lpYjVlUjlaVEMxVkY2OE1GLXlsNC0wMEJPTFBFTklxbGFSNmczVjlIUEliVlB2TTFDNmF1bTN3c2dOYVUyMi1uRk9FQlJkeDZoWXhyMnFJNmEzV0VpS2c3VGRoaGVKcVHSAewBQVVfeXFMTks1MENJZ3RPcnBLei1LY0U3RVR1TWVtMjFPd1ExQmM3b1BETDRCUm9lZ292WFc1UjFUNTAzSXRXSXZZYUppSTdLcmNYOWtJU2luSlRUY0VuTXgyRUZVUVp4NkZrYWZveE82REdWbm4yTjdySWtOdkxyNmtjX3FHQU93Qm9OOVJpeUVlWm9FbDJTRXhDNVd4QmthUXF0ZzBCdmg3OTBZaXFtWkhGcGFRa1hwUWN3MzBnWVEtQjVtR1dqOXg3OTdnV2E4cW5rZnV3UkI0d0gxdzJYQnlKMHBxdEpBTmpRb3JEZ2tha3E?oc=5",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 12:15:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "7eb4fff9a722b416",
+      "title": "¿Querés aprender un oficio? Vuelven los cursos de mecánica de autos y motos en Salta",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Informate Salta"
+      ],
+      "first_seen": "2026-12-07T16:24:26.680353+00:00",
+      "last_seen": "2026-12-07T16:24:27.958044+00:00",
+      "items": [
+        {
+          "title": "¿Querés aprender un oficio? Vuelven los cursos de mecánica de autos y motos en Salta",
+          "link": "https://informatesalta.com.ar/sociedad/-queres-aprender-un-oficio--vuelven-los-cursos-de-mecanica-de-autos-y-motos-en-salta_a6b16a4cd21b373160b81bc8b",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 13:00:00 GMT"
+        },
+        {
+          "title": "¿Querés aprender un oficio? Vuelven los cursos de mecánica de autos y motos en Salta - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX3RoRXZBSl9haWlSQzU0N2JlOEJpNWRRU2JCN3k1eUw5OGgxT05zdk0yNGRrWlp3SGtaYTJ1QmpDcThyeVgzQmlBZDdNc3BrRG5HeDlZbFhWZVF6LVdaMW8wN3NVeXBJTVNjMzh6MUpyNHFMRnNMd0ljYkdQcGEyeGpFS0FTbUVwODZCTF9NY3dxcDRyOUZEMTljR3N6cExOR29WczhJRnk5RG5QX3FMbGVKOUxuZ3h1US1VTEhGZ1oza2M4V2ZZd1Y2ZWZ6bS1JekJlaVZ6RmdBaldZMUM2QmdsQdIB8gFBVV95cUxNOEhVdUh5M1ZGdmtMUG9NRmVyMnhjNUpqT0lQSlo0OTlXRTdZRkt6ckE4NmcwOW1DU21RQUdZV3VCdHo3YjVyMmlzMUlid0RmRWlSY3ltUV90Y1dKUjRhZ0pJcWptWFp6OUNRaFFibmp2U19PeEp2UGZtVTQ2Q21fMUJLc0oxU25ZN0NBUUFlMndwdWVLaHBqaFQ1QVA0TTQ2VGNSZWNqMVFaeUtKckc0OTItNDN3ay1OOWllZVVLYXI1RHBGQnhVQXRLM0Z0LTdJSXctX1JxQ3FJY25oYlp1anNWNUc2S3FuMWg3YlNJckNMQQ?oc=5",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 13:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "d6c775687fd7bc64",
+      "title": "Trata laboral en “Cerdo Negro“: La fiscalía reveló los millonarios retiros bancarios del imputado",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Informate Salta"
+      ],
+      "first_seen": "2026-12-07T16:24:22.749798+00:00",
+      "last_seen": "2026-12-07T16:24:27.957308+00:00",
+      "items": [
+        {
+          "title": "Trata laboral en “Cerdo Negro“: La fiscalía reveló los millonarios retiros bancarios del imputado",
+          "link": "https://informatesalta.com.ar/justicia/trata-laboral-en--cerdo-negro---la-fiscalia-revelo-los-millonarios-retiros-bancarios-del-imputado_a6b16accd21b373160b826eb9",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 15:00:00 GMT"
+        },
+        {
+          "title": "Amplían la imputación de un empresario gastronómico investigado por trata laboral - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaHVvMVp6Mk5wRnFJZEJ1eXIyNHhJUVJmZ0hCV09Edjl4VmoxVDgzRmE4bWhjdElvY0xkODEyY1d2M1kyVllPcUY1Z3ZRQzlBU3VkamFaMXJMNFlJMlNaNTFOWXBMdXZsN3pwYlN6ZGVNY0MwQ0ZBZGU3TFZ6ZU1wckV1cUFXUE9JN0pPVnZWOXIxSUFzQ1h0ck5ERHhtaWJkTWo3UmNJRm1VOXhiNzZXcmZ0bENxb1ZRMWdmcFhJWGZzVktQd0M1YWFrZ2ZUd1pkTy0zSHhwZlVSaHdxcUV30gHuAUFVX3lxTE8yekdlWVUwaENCS19EakItQTJyNlBOLW1BSzJfRU1MaDhURktNT2VlblVncWdFR3RXVFZpRThVbXdBcGtvMDdkaWRtNU50azE2WnctUV94VFZoT0xDVUlkM3lBS1p4cFZXOUxXVGp1blBxQUlFTm9MT0lOWTNsYlR0U1ROeklYUTJZdE1iaHZlMUN3eFNxeXI5bWdkQUVUSUVkcDJsamczZ05uZGJBWngwWVJVRXpJVnFCelZKM0pmTVYwUFZQNmc3S3JjendrcWJCUC16dVRfcTN5NTdwM1hBNFlYcHM2bWdJMDR1QVE?oc=5",
+          "source": "Informate Salta",
+          "date": "Sat, 05 Dec 2026 14:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "5992ed502563afa5",
+      "title": "Salta lleva adelante una ablación multiorgánica: El donante tenía 40 años",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Informate Salta"
+      ],
+      "first_seen": "2026-12-07T16:24:22.749699+00:00",
+      "last_seen": "2026-12-07T16:24:27.957045+00:00",
+      "items": [
+        {
+          "title": "Salta lleva adelante una ablación multiorgánica: El donante tenía 40 años",
+          "link": "https://informatesalta.com.ar/sociedad/salta-lleva-adelante-una-ablacion-multiorganica--el-donante-tenia-40-anos_a6b16ca1921b373160b847e1f",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 15:09:00 GMT"
+        },
+        {
+          "title": "Salta lleva adelante una ablación multiorgánica: El donante tenía 40 años - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPREVTU01keHBvNmFIS1k2SzlCNElOTXpzY2FqeFNiVXE5NklUS21EdTdvdkw3am51R01oNW9fdVFDcndXbVh6QVVqMzlESEJDcEhpRGVIU2U2b3dEQXlUb1VOMWJITndVZnBXTXYxOU83VzEzcFNLUktUOG56RlRONENmdjRqVVVsLVlvdjdUcHhvT2FOcTBfODk5S2haZjJaYTJtbzZJT0FkYVRSZF9nWXBXMXNyLUJNdkRQbWFvRWdnUGVyaUxnbG4wa1JZSEZMaVlHZ9IB4wFBVV95cUxQdVFLQWNjMzlkdmkzRjJZazExYURQUXE2ZkFXeW9mWGFYOFJaV1VEUlpROXMwbXdoVWJNTVV6RkpYdW5CaU9UXzZtWjN3bDZvVlNsS1MteWtOYmRPaUoxa2pTemgzb1NBR2V5M1BKMnViV1ZXdmNRcFZRQnFNZjlkUXdqcWRVaUhGbWhOSFhLTzJkNkFCVGpBcjkweHJvTUc0Z29jbmRZQnA1Y1JfVUFYUkRld1liNC11ZHBOR0MzeVNTc2xxeEhuTDR6TlljSklWVkFuUXVVVFVzOUhLZlE2RGNmNA?oc=5",
+          "source": "Informate Salta",
+          "date": "Mon, 07 Dec 2026 15:09:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "53ba703e11e9072b",
+      "title": "Persecución en Cafayate: una conductora ebria huyó en contramano y embistió a un policía",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "El Intra",
+        "El Tribuno - Salta"
+      ],
+      "first_seen": "2026-12-07T16:24:27.956066+00:00",
+      "last_seen": "2026-12-07T16:24:27.956467+00:00",
+      "items": [
+        {
+          "title": "Persecución en Cafayate: una conductora ebria huyó en contramano y embistió a un policía",
+          "link": "https://elintra.com.ar/2026/12/07/persecucion-en-cafayate-una-conductora-ebria-huyo-en-contramano-y-embistio-a-un-policia/",
+          "source": "El Intra",
+          "date": "Mon, 07 Dec 2026 15:29:13 +0000"
+        },
+        {
+          "title": "Persecución en Cafayate: una conductora huyó en contramano de un control y atropelló a un policía",
+          "link": "https://www.eltribuno.com/salta/2026-12-7-12-7-0-persecucion-en-cafayate-una-conductora-huyo-en-contramano-de-un-control-y-atropello-a-un-policia",
           "source": "El Tribuno - Salta",
-          "date": "Fri, 11 Dec 2026 12:39:00 GMT"
+          "date": "Mon, 07 Dec 2026 15:07:00 GMT"
         }
       ]
     },
     {
-      "id": "7bd5585f79408909",
-      "title": "Desbaratan una banda narco y descubren más de 46 kilos de cocaína ocultos en un tubo de GNC",
+      "id": "db3b51ab338d7e3b",
+      "title": "Incidentes y golpes en la sede de ATULP durante la elección de delegados en La Plata - Infocielo",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
-        "La Hora de Salta",
-        "Voces Críticas"
+        "Infocielo"
       ],
-      "first_seen": "2026-12-13T08:27:21.857463+00:00",
-      "last_seen": "2026-12-13T08:27:21.858280+00:00",
+      "first_seen": "2026-12-07T16:24:25.612488+00:00",
+      "last_seen": "2026-12-07T16:24:25.612807+00:00",
       "items": [
         {
-          "title": "Desbaratan una banda narco y descubren más de 46 kilos de cocaína ocultos en un tubo de GNC",
-          "link": "https://www.lahoradesalta.com.ar/desbaratan-una-banda-narco-y-descubren-mas-de-46-kilos-de-cocaina-ocultos-en-un-tubo-de-gnc/",
-          "source": "La Hora de Salta",
-          "date": "Fri, 11 Dec 2026 18:07:33 +0000"
+          "title": "Incidentes y golpes en la sede de ATULP durante la elección de delegados en La Plata - Infocielo",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcTNYVHlFd2owNnQxdk9BWnpGYTBfVWdoZXZPOUl0ZVVUUm5iV3pGaEJsTmp4N3lDVjNIaThUNFNNODBFdHFoS2oyOGlBZzZpRk1GUngxc3o1dDV2ZHNhMDhnR3hSZC0tcXRpeC1xdDkxX3E3ODVnVl9HaUwzbTFkWVctVUhuTjJnVmptemxjdDJVeDBYck5VYnMxc0RXVEFGX21EdlpQTlhxZDJsWXpXNGNFdXlPNjI2cExr?oc=5",
+          "source": "Infocielo",
+          "date": "Fri, 04 Dec 2026 16:05:30 GMT"
         },
         {
-          "title": "Golpe al narcotráfico en Salta: escondían 46 kilos de cocaína en un tubo de GNC",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/12/230371-golpe-al-narcotrafico-en-salta-escondian-46-kilos-de-cocaina-en-un-tubo-de-gnc",
-          "source": "Voces Críticas",
-          "date": "Sun, 13 Dec 2026 00:59:38 GMT"
+          "title": "Más de 500 locales cerrados en La Plata: la crisis comercial ya supera a 2018 y a la pandemia - Infocielo",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMHplX2NMMTFERXhXRVRMY0U2SGFOY29LYXR1U1M5dHpyVGxvZjBmdTBxMWh6SF8xWl93TXhTYVZLMnhORFBwYldmVndzMWZyVElIOTVydUZkNG91SG5jTDItVkgzRHBWdlZvSWNydGZDSzlWM0t1RThjYkhRUEFXaEpPWi0xVHdVZFR3Z3NUaVc4Z3JEajBQUV9OYzhmUlJDWHdtV2hRdnlfcWtjU29SVF9pcUVBWENSWUY0RF9hTjRFSThsdHc?oc=5",
+          "source": "Infocielo",
+          "date": "Sun, 06 Dec 2026 15:11:22 GMT"
         }
       ]
     },
     {
-      "id": "8e81e7fe9420c49a",
-      "title": "Brutal choque en Metán: volcó tras impactar contra un camión y tenía 3,32 gramos de alcohol en sangre",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "Informate Salta",
-        "Voces Críticas"
-      ],
-      "first_seen": "2026-12-13T08:27:21.855083+00:00",
-      "last_seen": "2026-12-13T08:27:21.857707+00:00",
-      "items": [
-        {
-          "title": "Brutal choque en Metán: volcó tras impactar contra un camión y tenía 3,32 gramos de alcohol en sangre",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/12/230353-brutal-choque-en-metan-volco-tras-impactar-contra-un-camion-y-tenia-3_32-gramos-de-alcohol-en-sangre",
-          "source": "Voces Críticas",
-          "date": "Sat, 12 Dec 2026 20:18:24 GMT"
-        },
-        {
-          "title": "Con 18 años y 3,32 gramos de alcohol en sangre, chocó contra un camión y volcó en Metán",
-          "link": "https://informatesalta.com.ar/accidente/con-18-anos-y-3-32-gramos-de-alcohol-en-sangre--choco-contra-un-camion-y-volco-en-metan_a6b1dc7ef1d4d3b00935870d0",
-          "source": "Informate Salta",
-          "date": "Sat, 12 Dec 2026 22:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "6cd39c3cade6877b",
-      "title": "Otamendi lo llamó y Di Carlo busca cerrar a una figura de Europa para el River 2027",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "El Intransigente"
-      ],
-      "first_seen": "2026-12-13T08:27:21.856917+00:00",
-      "last_seen": "2026-12-13T08:27:21.857154+00:00",
-      "items": [
-        {
-          "title": "Otamendi lo llamó y Di Carlo busca cerrar a una figura de Europa para el River 2027",
-          "link": "https://elintransigente.com/2026/12/12/exequiel-palacios-otamendi-llamo-di-carlo-busca-cerrar-figura-europa-river-2027/",
-          "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 01:19:19 +0000"
-        },
-        {
-          "title": "River apretó el acelerador para comprar al sucesor de Otamendi",
-          "link": "https://elintransigente.com/2026/12/12/mauro-coronel-river-apreto-acelerador-comprar-sucesor-otamendi/",
-          "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 01:35:09 +0000"
-        }
-      ]
-    },
-    {
-      "id": "d337b7aaedd5408d",
-      "title": "14 capítulos: la serie de amor basada en una película de Anne Hathaway que conquista en Netflix",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "El Intransigente"
-      ],
-      "first_seen": "2026-12-13T08:27:21.856572+00:00",
-      "last_seen": "2026-12-13T08:27:21.856750+00:00",
-      "items": [
-        {
-          "title": "14 capítulos: la serie de amor basada en una película de Anne Hathaway que conquista en Netflix",
-          "link": "https://elintransigente.com/2026/12/12/14-capitulos-serie-amor-basada-pelicula-anne-hathaway-conquista-netflix/",
-          "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 01:45:04 +0000"
-        },
-        {
-          "title": "7 capítulos para ver: la miniserie australiana que conquista en Netflix",
-          "link": "https://elintransigente.com/2026/12/12/7-capitulos-ver-miniserie-australiana-conquista-netflix/",
-          "source": "El Intransigente",
-          "date": "Sun, 13 Dec 2026 02:20:05 +0000"
-        }
-      ]
-    },
-    {
-      "id": "01b659800fe722bb",
-      "title": "“Vida submarina”, la serie documental sobre la histórica campaña liderada por científicos del CONICET llega a Flow - Informate Salta",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "Informate Salta",
-        "iProfesional"
-      ],
-      "first_seen": "2026-12-13T08:27:17.739031+00:00",
-      "last_seen": "2026-12-13T08:27:20.382409+00:00",
-      "items": [
-        {
-          "title": "“Vida submarina”, la serie documental sobre la histórica campaña liderada por científicos del CONICET llega a Flow - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVGx4b285ZEw5d1VOUXhxcko1TWZCaC1MTTNrWTVuVE1CZ2xUaENZTUNKekFvQVRWWXdicEdLN3ZKU1ZMdEhRdEJ4eXU5bVlaQTZ6bEpueHh3YkJuMExfRXE3VlI5Ym8yMFU3TlFlQkFwVklhZVU5Q2NnMTRsX3djVmI1MEtjaUItb2VnV2VzVHJkNFF3T2Utc3FmSVlicUF6bnJVLU1PMmF2aE94RUpHbVJPdDlGa1RYZS15cnZyUXBpQ1M2ZVNSTUEtczRsM0dQZ3hsTHpYaUhjN0cwdG9rbzA2alZOQklnbG1idkMyMzRWUEI3R0dNcjFSR3RjZmNSeHJMb05WelowVjjSAZoCQVVfeXFMTlNXVmJRMUdfN2dUOVppNXQwYVo1Y2xzeXR2TDR6cGlYSHdkbXdzNXRBT2tUdFRzSXhvWl9kZ3JnRDZMQmcxMG9CbE1DdzNzbDVxZ0NLQ1E0QzFPTm1ZWHo1RDBFSXRWYVo4emFoVV9EZ29YbzFuNU9CVjlUTFRmRk9fMGk0czdjWnc0WWhvTlNlRDZUVEZxTWRyMDJvbTVTZjVJRDJNc191TzBuVDV6UVR3RThYc21Jc0lXenpoc3FaVDlRcXpjeGZTTjhTaEpoeXlHdkFkVUh2MWhGaGs2Sm8zRmZkNVBjbXl1NTBTVGJVMm1ZX2lCWXZFUVFPZWNPbktpLXZJU0JkbEFMQU10Yl9MWEdqanJRb0lR?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 10 Dec 2026 19:45:00 GMT"
-        },
-        {
-          "title": "La expedición submarina del CONICET que fue furor ahora tiene su propia serie - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0VWd2F0MmtUZ2dEaEZwUGstaXozMVQ2eVFDODBaN0hZZ0NaVk1OOVZlTEd4bGl6Ul90UktRb0NTODlDOGVlYy1JeVA3bmdQbjUwejNuVF93dmFEYjM3TTdZakpqQTZsYzVyX0ltel9peEY5X2dYU1hGSlo5ajRzcWpfV19tWlJMekZyNUJ0azdjaDA3Zm9xc1BZYWhnSTI2blU3WTlIU2RUdk1FMlBDMVBOckFBNWFqYXZ2R2130gHDAUFVX3lxTE9JaVRXaEI4b19qRGtadjhHNXdjT3ROTUpfQkQ0ZEV1LVZhc0d0N3J2bUlZOUk5WXRIT1BJaE5EUFM4SUFlYWpRUnd1MnNNTFVtLU5xZ2wxZVVmQUpGT2hZMzdTY3h6UGxzeWQ0bUp0UzBnRl9nbnd4eU95NlhTdUlhcEJiWTVGREhRSlVuMXpfM3VUaUtxNm9qTHpNMUNEOUItZWtmVnNiTnY1MTBOcFpaYzJZTGVxaG5tYW1yY0p3Q1czOA?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 15:12:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "086a60510783bc9d",
-      "title": "Dónde ver todas las películas de Avengers en orden cronológico antes del estreno de Doomsday - La Voz del Interior",
+      "id": "4e3428dad260459b",
+      "title": "Campeones. Los Pumas 7s vencieron a Sudáfrica y se quedaron con el oro en Ciudad del Cabo - La Voz del Interior",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
         "La Voz del Interior"
       ],
-      "first_seen": "2026-12-13T08:27:18.749137+00:00",
-      "last_seen": "2026-12-13T08:27:18.749532+00:00",
+      "first_seen": "2026-12-07T16:24:25.074783+00:00",
+      "last_seen": "2026-12-07T16:24:25.074818+00:00",
       "items": [
         {
-          "title": "Dónde ver todas las películas de Avengers en orden cronológico antes del estreno de Doomsday - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1VwOEtQdUprdXZuZlZHNmVFY2tRSW5QYm9OYW5GQ2oySlU0US1EZ0Jpc3R1U3lhd0M0WUg5WEgwLTZlNjhQUUtwZlVBMUhfOTZhVzItU1BIaHBYdlUzbGx3RzdwQm9YZ3NNd2dwbExpNnlZcUljdktOZnFsbkVVZnF3cVRCeEZnY3ZBVUZseWZmSHVmcjhqVE1KOVVtSW02U2thZ25TbmNfZ2NBeDZJVnkwSDlVYlhYdnRN?oc=5",
+          "title": "Campeones. Los Pumas 7s vencieron a Sudáfrica y se quedaron con el oro en Ciudad del Cabo - La Voz del Interior",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmNJTUd6anQ1dERfQkpGazBSbVVJNlM5dzljY1N6Q3RST1VPZkZUV3dTNnFDbm9ubXZabkFtbVJCd0llZzRTUEdfWDJKVGhoTjdickJDXzduWHVWcm5rblNiMFYtbjVqczRaMHhBVG9XQTk0RjZjcHhEVFpVbG1mY245dHBVWU11VWtUQnpSSWdScHNYeTZ1cUZIaW5VM29Cb2NRa2NyLXU?oc=5",
           "source": "La Voz del Interior",
-          "date": "Tue, 08 Dec 2026 17:42:27 GMT"
+          "date": "Sun, 06 Dec 2026 16:17:30 GMT"
         },
         {
-          "title": "El estreno del año. Todo lo que hay que saber sobre Avengers: Doomsday - El hombre de la máscara de hierro - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdWdHTDIwQ0JIY0RTaC1kNUdwSkczenNoOXlFY2wxSm9Ubm5LNkVhNFZqMzJFTk5MZExTaEc0b1dYbkNBcnlfaUI2RXUwX3R3LUpvSWUtTFFuVDBnVzdGRkFQRHlXUzVGZGp2Sk9MVlN5LThaS29KSXlGTkc0Nk4yTlZuZVRfSVNtS2t1Y2htaHhiU0F2YmJTbU5FSFVrbmwyc1FJ?oc=5",
+          "title": "Recorrido gastronómico. Dónde comer hoy en la zona sur de la ciudad - La Voz del Interior",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1lHbVpNSWR3NjBVamJRTTIzZnAza21wR3k1dUZBNV9JeXpUVk8tT2dFenBDMUtQdHFpckhHeTdPOFJSWGtRNDRyM0V2T2dtcENTRDJMT1FwTkxUbC1FTTVqa2FvbG4wU01ycDFHb1VVYVJuX1dPaXhXaGRyUzdXbFdRZ1c5UlBWMEE?oc=5",
           "source": "La Voz del Interior",
-          "date": "Sat, 12 Dec 2026 13:18:59 GMT"
+          "date": "Sun, 06 Dec 2026 17:14:38 GMT"
         }
       ]
     },
     {
-      "id": "46d795a8c0656dba",
-      "title": "Advierten que la polémica ley \"anti RE/MAX\" puede afectar a 30.000 familias - iProfesional",
+      "id": "67516c2fffc9f281",
+      "title": "A un paso. Giménez marca el camino de Juniors: \"Vamos con mucha mesura\" - La Voz del Interior",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
-        "iProfesional"
+        "La Voz del Interior"
       ],
-      "first_seen": "2026-12-13T08:27:17.739083+00:00",
-      "last_seen": "2026-12-13T08:27:17.739796+00:00",
+      "first_seen": "2026-12-07T16:24:25.073991+00:00",
+      "last_seen": "2026-12-07T16:24:25.074399+00:00",
       "items": [
         {
-          "title": "Advierten que la polémica ley \"anti RE/MAX\" puede afectar a 30.000 familias - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcFpmblRHME9CY0pwZzJlWktfUkV4a3dpZC02T2t1Vmdsc0VDZktKS21MUVhTU2lCMDNYdWNTUVRkb2h3a0l2dC1VR2Q0dTM0QzN4Ty1abzdqUXBfcVFaNzNEQWNyNlZqVkZmYWtNckNNa29pXzNad3RyVTlWRHZWOE1veHFLeC1yTDl1NWZTM29oWFpSX1NOdmpSajhvZFNJWGZsVm82Z0JWaWRtZXRtc1RESUwtRWtoTUHSAb8BQVVfeXFMTlREUHBkcDR4d29oNFZpMmFjdXlGT1FvV1kySXptU3FUVVppemFRdHJia2VkNEtTNTY5YmU3UTUtdFRKcHR0bUxKa01ob2NWTWgwdzFPcFNZUEozcXZRcFIyc3VJSVVfeU5ydjZQTE5JZGZtRnE2cEsxS0ZMVDBaeU5obHZ5WGZVc1N6R2plY0JTbEhsRTFsN1FQd0FYcmpmVTlLMi00alVFTDBmbkx1aGtKd056WlpRMWd1RE41ZFE?oc=5",
-          "source": "iProfesional",
-          "date": "Fri, 11 Dec 2026 19:25:00 GMT"
+          "title": "A un paso. Giménez marca el camino de Juniors: \"Vamos con mucha mesura\" - La Voz del Interior",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHBETkowc3k3cVdVTXoyd3JUVWdfUXNtMExGN1g2aGZsNkw0MDFsbFB0bS1WbTNPaWRpeWRTTHZFV3d2cGc0T3h0MHQzdXRTS2RuRGtqRWdVWHpxUk1iaXdJVlV6Y1VUY3NSVHFVRlpiRVJrazBhZ1BRVEQyYTlCR0xCenFCQV9uVXhjVVdGWWRBR2tiZ3BZVWhGS0lTNkp4?oc=5",
+          "source": "La Voz del Interior",
+          "date": "Mon, 07 Dec 2026 12:29:09 GMT"
         },
         {
-          "title": "Hay algo en tu habitación que puede estar elevando tu azúcar en sangre - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV0ZtMWt4QW42Ylh5M0R4MG9yLUlNTnFVSjBTeWo0NFlXSDVNWHZIY1owdVQ3RlMtTXNjVzhmYUl3MU9Iemdrb2xzMlZGYU1UNmR4Y3dwTzFQbVp3VXVoZjFaXzh1T09tTTNxcjNUc2tCVkVLTlFfaHhmLWU1d2NXLXBuN04yb2RRdUp4VEpQMGFFa3pDNDREaDVuUjJVMDQzd1pMbE5NWmtCb21pQmplOVZn0gG3AUFVX3lxTE94Y0lTVVhXLWFKanhwN1JRa2JMdjR2ZHdOeTdMR21NdUhhRjlxeXE1dkFjZ3loT21yRGRQOTdPbVJxT2E3REU1LWNvUW9rNzZBcHFPREpJTzZYNzgtSG1MSFRxbUM1eFE1a2s3dU4yOWV6TDFRbmtVVzNPa09iaXF1WlNDNXJna001b09XQW9qRm9sOHZPN1Vvem5IVnhWc0FSZFNvQ1RvYVZ3RUJMa3B1WWhTNlUwNA?oc=5",
-          "source": "iProfesional",
-          "date": "Wed, 09 Dec 2026 18:01:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "b86bd015e44cf694",
-      "title": "Pedidos Ya: condenan a pagar más de $10 millones por una relación laboral encubierta - iProfesional",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "iProfesional"
-      ],
-      "first_seen": "2026-12-13T08:27:17.737644+00:00",
-      "last_seen": "2026-12-13T08:27:17.739407+00:00",
-      "items": [
-        {
-          "title": "Pedidos Ya: condenan a pagar más de $10 millones por una relación laboral encubierta - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUhESW5IZUVKZFRROURENXFkU1BaSjQ1MVAzNVlLQ3JsS2hxLWNjQXFuNEwwbnZncFA5NmRWRmRhNVk3RE9MVXRsaFRTOXk2R2kyN19EaGNaX0tBY0FaZzk0V2VCWVZtOGFMSlhPc2Q3UXFkYTQwLWowMHZ2WXlBc0FwZ2F5T01UVGhmcnVZN3FoNTJRSUFVeGY1RHFqVTlFMUkzZkFPTGVUUjRwMml4OTN4aFpReUpYNV9mQ1BRVi0tbE1PLWNv0gHMAUFVX3lxTE92OFl5SkdYUmNuQWdleC1oLV9VaGpwQVFsS3g4U0dCNGY0SUNyTF9fWGdHSEo4TzU5RjRYNHFxSjVuc3ZpRDlhNGhBSnoxUFZBNVROcnZxdWJDekhFQ1FlcDlLUTJYX0w0TmdIRjlNYVhzR1JWaTBVSFlQanMzczBxRkEtX1U0VEVPb1ZIaDBNQ2Fwdk5zZ0wydGlzdG1iT3BERU1Vc29sZXlRSk1kbUZYbExtUjhhclk3XzNJLUV1ejkxdEwzNm9WamJ1eg?oc=5",
-          "source": "iProfesional",
-          "date": "Fri, 11 Dec 2026 18:44:00 GMT"
-        },
-        {
-          "title": "Pampa Energía construirá un data center para IA e invertirá unos u$s10.000 millones - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN2ZHOGEwRTNtRWVqVzVMQU1SZ2JUUXJNMFVhM3RrMWRFdHJtX3FIRGx1M05wRTFGZDIyanY0SkI5UzRQNWVWMnB4RENzMGp0S3hnSXpuZnlxVzI5ejVxZGdvNkNjZ1ZRdVRCNTN0RVRYNkZWdC1fcEk5T2gyLV9SZnVVeXdBLWJROEd5dG8ydzJRUUdLWEZyNTRZZjhUQTJTcC1ET1oyUEQycHhFZk5qUzQ5bFNYRGRzZlEtUERELUZnczRnVXk5enVwZTVNczTSAdQBQVVfeXFMTVExaExWbF8zUkVRQkQxNHBJNWUwbUZ1QjM5YTFXMHJkRG1ZN3JHNkgtVEFWbWVTNFFKNXdxOVVyRFI1YW04akRnUHhCVmRKNklleFV4TWMyeEktSHZ6Qmg4MjRlYjVUbnllaUh6akkxOS1XSm1Fc2Vid3BZRy1EMm5Cb0tfSE5RZGRJQzRBbmRocUpHd1hZaVB3eHh3UHdVMW1wNnZlZTR4WWlQUmVWU05KWjlnVlJEaXBkZXpOX2J5QUlMMXZoaHRFSEFTbUhncXhXTHM?oc=5",
-          "source": "iProfesional",
-          "date": "Thu, 10 Dec 2026 23:11:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "226746bee5355b5b",
-      "title": "Bodega famosa por sus vinos espumantes entra al negocio de aperitivos - iProfesional",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "iProfesional"
-      ],
-      "first_seen": "2026-12-13T08:27:17.738116+00:00",
-      "last_seen": "2026-12-13T08:27:17.739209+00:00",
-      "items": [
-        {
-          "title": "Bodega famosa por sus vinos espumantes entra al negocio de aperitivos - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0NrZTRkTkJ5QkpkdGozUW4xamxVVFYyM1U2U0V0QkFPb0JRUGpsdVR6NEROQUV0T0liOXVkNUpGVEE1LVk2d1dtMDZhTktYaW84SDgza1VSMGxQVFVpWjlmcEhOWVB2Qm51LU9YYXF2ZWJHT3dTbjNUdDlWNGc0bFFzOWRkQnZMNnd6VTR6TUY1U0xXaWVhRE5BQ25tQmdqelZZanpPMEtrOHZrbkV3WNIBtgFBVV95cUxNWm1fNkNLa0E5eUN6QlRVSlJwazFPQzhHSUR1WDQ0NjQ4UzBhWWFVb05FVk9BQzg1c3NzWDdyYTBub1dha0ZRX2s3UjBzZG1rT0djOUNCcFJaZmlCYm9qbGhKVk13MDNRclFOMnJMNHZ4Tm1QMGROS1dFRll2M3NxenNEMnk1eVlGUEVuVjFEa2pqdWNfczdFTmU5NXBsWDlSWGpSV0NRcmZUbmhvZkhiZVp2UlN2dw?oc=5",
-          "source": "iProfesional",
-          "date": "Sat, 12 Dec 2026 19:45:00 GMT"
-        },
-        {
-          "title": "Un argentino creó una innovadora IA pensada para el negocio inmobiliario - iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFNpaE1IQ29FWERxOEtiQlBHTC1tYWU1WTZsaTloRldEbkpjeTVyOTI3QnpXcndzRG1MeDNJZk5uY0QtNFBuYTNvSVU0bmRTLThpR0pudlE5N0tfWEJEQks2cU5ZaURINFJ4OEk4T2xGTVdmamNfSDM4UG9qSXZXY0JTWkc5NkZkNHE2NWJTc0kxWE0wdmVaMG53SDZVTUluQ0l2QkZuLV8zZ3JyXzBCRFhzU1JncWZ1WlZV0gHAAUFVX3lxTE15d0FBZ0JNdHlhVHpkT21QYlNnMGYzUVppWGNwQV9BaUhDbVVxc19aSWlmUWRWNHJ2Wm9mak5YYi1uYkd2ekUxalFXaE5yV3VJWjVLWkxfbkNNTjdwdkR0UHZaNngxMWFBazBQXzNLQVpieGpVTFY2SnZ0LVNLWllNLXkxTXRjeGpfaDJXaV9HM3ppZVdMU2hKNXFfTkM0UEp3cUJkcFdPTDhCOWtoRmRYLWk3eGN0djlfWGlMUTFwYQ?oc=5",
-          "source": "iProfesional",
-          "date": "Tue, 08 Dec 2026 10:30:00 GMT"
+          "title": "Nicki Nicole traza un camino de jazmines hacia el amor propio: Las mujeres no tenemos espacio para enojarnos - La Voz del Interior",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjVIaGFkN0VjRHc1RGRlRUlvMll4TUI0NXJIZlJ1Ymw3elh2XzhraUlSUUdWQU4xcDlZUFhJLTU3Njd3QWF5dWhOMFppeGlqTWxHTG4xM3ZjekFHME03YUhLRTdZbjlhc2NzZGZNYzdKTHRxd09ETWJqS0F4NVlwTFpNYUZVS0NxUUhmRkVHQWJmc0V4cHh4WFRfX1lRSE5LMW42dWR2TTlEQmU4SV9TTkJGNDNqdjRtQVdjY0tuc3JncGhxNmZ3?oc=5",
+          "source": "La Voz del Interior",
+          "date": "Sun, 06 Dec 2026 12:53:03 GMT"
         }
       ]
     }

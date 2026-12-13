@@ -1,0 +1,241 @@
+# 15. ESCENARIOS DE ACEPTACIÓN INTEGRAL
+
+La aplicación debe superar estos escenarios con datos reales del repositorio.
+
+**Escenario A — Persona**
+
+Busco el nombre de una persona. Puedo abrir su ficha, ver sus cargos actuales e históricos, documentos, noticias, elecciones, acontecimientos y relaciones. Cada dato relevante permite consultar su respaldo.
+
+**Escenario B — Candidato**
+
+Busco un candidato. Puedo reconstruir su trayectoria electoral, consultar elecciones, listas, agrupaciones, resultados disponibles y cargos posteriores documentados. Puedo ver una línea de tiempo y compararla con la de otra persona.
+
+**Escenario C — Licitación**
+
+Busco una licitación por número, organismo o proveedor. Puedo abrir la ficha, ver sus documentos, fechas, estado, adjudicación y relaciones documentadas.
+
+**Escenario D — Empresa o consultora**
+
+Busco una empresa o consultora. Puedo encontrar información institucional pública, noticias, documentos, contrataciones y relaciones respaldadas, diferenciando cada tipo de fuente.
+
+**Escenario E — Municipio**
+
+Busco un municipio. Puedo consultar autoridades, instituciones, fuentes propias, fuentes provinciales, normativa, licitaciones, elecciones, noticias y mapas, con cobertura real y limitaciones explícitas.
+
+**Escenario F — Documento**
+
+Encuentro un PDF y puedo previsualizarlo dentro de NEWAR cuando técnicamente sea posible, navegarlo, buscar su contenido y consultar su procedencia.
+
+**Escenario G — Investigación transversal**
+
+Busco un acontecimiento y puedo encontrar personas, instituciones, documentos, licitaciones y noticias relacionadas, sin que el sistema invente relaciones.
+
+**Escenario H — Información histórica**
+
+Busco una autoridad que dejó su cargo. El sistema conserva su trayectoria histórica y no la presenta como autoridad actual.
+
+**Escenario I — Información nueva**
+
+Una fuente se actualiza. NEWAR registra la nueva observación, conserva la anterior y permite identificar qué cambió y cuándo fue detectado.
+
+**Escenario J — Ausencia de información**
+
+Busco un dato que no existe o una fuente inaccesible. NEWAR informa claramente que no hay resultados o que no pudo verificar la fuente. No inventa respuestas.
+
+---
+
+# 16. DOCUMENTACIÓN Y ENTREGA
+
+Crear o actualizar una guía final:
+
+`GUIA_CIERRE_INTEGRAL_NEWAR.md`
+
+Debe incluir:
+
+1. Estado real del proyecto.
+2. Auditoría de las Etapas 1 a 9.
+3. Archivos revisados.
+4. Archivos modificados.
+5. Funcionalidades corregidas.
+6. Funcionalidades integradas.
+7. Funcionalidades nuevas.
+8. Fuentes efectivamente conectadas.
+9. Fuentes identificadas pero no integradas.
+10. Fuentes bloqueadas o inaccesibles.
+11. Pruebas ejecutadas.
+12. Resultados de cada prueba.
+13. Errores corregidos.
+14. Errores preexistentes.
+15. Limitaciones técnicas.
+16. Riesgos pendientes.
+17. Instrucciones para reproducir las pruebas.
+18. Estado final de cada escenario de aceptación.
+
+También debe actualizarse la documentación de módulos que hayan cambiado.
+
+No eliminar ni sobrescribir informes anteriores: conservar el historial de las etapas.
+
+---
+
+# 17. CRITERIOS PARA DECLARAR TERMINADA LA ETAPA 10
+
+La Etapa 10 solo podrá considerarse completada cuando:
+
+- La auditoría de las etapas anteriores esté documentada.
+- Las funcionalidades existentes hayan sido verificadas.
+- El buscador integral utilice las colecciones reales.
+- Las fichas estén correctamente interconectadas.
+- Las cronologías funcionen con fechas y fuentes verificables.
+- Las capacidades de búsqueda de licitaciones estén integradas hasta donde permitan las fuentes.
+- La información electoral esté conectada con las personas y sus trayectorias.
+- Las noticias históricas y recientes puedan consultarse según la cobertura real.
+- Los mapas y gráficos utilicen datos identificables y trazables.
+- Los documentos puedan previsualizarse dentro de la aplicación cuando sea técnicamente posible.
+- Las limitaciones de fuentes y cobertura estén visibles.
+- Las rutas y páginas funcionen.
+- Los controles y filtros realicen acciones reales.
+- Las pruebas de regresión, integración, seguridad y navegación se hayan ejecutado.
+- No se hayan eliminado funcionalidades anteriores.
+- La documentación final esté completa.
+
+No es obligatorio que todas las fuentes públicas de Argentina sean automatizables. Sí es obligatorio que las fuentes identificadas tengan un estado real y que NEWAR no presente una cobertura inexistente.
+
+**No declarar el sistema 100 % funcional si existen escenarios de aceptación fallidos, funcionalidades simuladas, páginas desconectadas o errores críticos.**
+
+Si algo no se puede completar por una limitación externa, documentarlo con precisión y explicar qué falta para conseguirlo.
+
+---
+
+# 18. ORDEN DE EJECUCIÓN
+
+Trabajá en este orden:
+
+1. Auditoría real de las Etapas 1 a 9.
+2. Inventario de funcionalidades y brechas.
+3. Corrección de errores críticos y regresiones.
+4. Integración del buscador con todas las colecciones reales.
+5. Integración de personas, cargos, elecciones y cronologías.
+6. Integración de licitaciones, compras y contrataciones.
+7. Integración de empresas, consultoras y noticias.
+8. Integración de mapas, gráficos y relaciones.
+9. Integración del visor documental y búsqueda en PDF.
+10. Mejora de navegación, fichas y experiencia de uso.
+11. Optimización de indexación y rendimiento.
+12. Pruebas integrales.
+13. Correcciones finales.
+14. Documentación y entrega.
+
+Podés reorganizar tareas internamente cuando una dependencia técnica lo justifique, pero no omitas ninguna de las áreas.
+
+No avances sobre una función que dependa de otra que todavía no está operativa sin identificarlo.
+
+No introduzcas cambios innecesarios en módulos que ya funcionan correctamente.
+
+---
+
+# 19. ENTREGA FINAL: INFORME HONESTO Y DEMOSTRABLE
+
+Al terminar, presentá un informe con esta estructura:
+
+### A. Resultado general
+¿Qué quedó realmente operativo?
+
+### B. Auditoría de las Etapas 1 a 9
+¿Qué afirmaciones anteriores se confirmaron y cuáles no?
+
+### C. Funcionalidades
+Tabla con capacidad, estado real, prueba ejecutada y limitaciones.
+
+### D. Buscador integral
+Qué colecciones consulta, qué tipos de información encuentra y qué queda fuera.
+
+### E. Licitaciones y contrataciones
+Qué fuentes se integraron, qué información puede consultarse y qué limitaciones existen.
+
+### F. Personas y elecciones
+Qué datos se pueden consultar, qué cronologías funcionan y qué comparaciones son posibles.
+
+### G. Noticias y organizaciones
+Qué cobertura existe y cómo se diferencian fuentes oficiales y periodísticas.
+
+### H. Mapas y relaciones
+Qué relaciones y visualizaciones funcionan y qué evidencia las respalda.
+
+### I. Documentos y PDF
+Qué formatos se visualizan dentro de NEWAR y qué limitaciones existen.
+
+### J. Fuentes
+Qué fuentes se consultan efectivamente, cuáles son manuales y cuáles están bloqueadas.
+
+### K. Pruebas
+Listado de comandos, resultados y errores encontrados.
+
+### L. Archivos
+Archivos creados, modificados y preservados.
+
+### M. Limitaciones
+Todo aquello que no pudo completarse y la razón concreta.
+
+### N. Evaluación final
+Asigná una calificación de 0 a 10, pero justificá cada punto. No te asignes 10 por haber terminado la tarea: la calificación depende de las pruebas y de los resultados reales.
+
+### O. Estado de entrega
+Indicá expresamente si NEWAR está:
+
+- No lista para demo.
+- Lista para demo limitada.
+- Lista para demo funcional.
+- Lista para uso operativo limitado.
+- Lista para uso operativo según las capacidades efectivamente verificadas.
+
+No confundas una demo funcional con una plataforma que ya posee cobertura total de fuentes, actualización instantánea o infraestructura de producción.
+
+---
+
+# 20. LÍMITE DEL PROYECTO Y SIGUIENTE FASE
+
+Esta es la **ETAPA 10/10** y cierra el plan original.
+
+No crear una Etapa 11.
+
+No implementar todavía planes comerciales, suscripciones, cobros, pasarelas de pago, límites por usuario, licencias ni segmentación comercial de funcionalidades.
+
+Eso corresponde a una fase posterior, una vez que la demo esté verificada.
+
+La futura etapa comercial podrá evaluar:
+
+- NEWAR Ciudadano.
+- NEWAR Professional.
+- NEWAR Enterprise / Premium.
+
+Pero en esta etapa la prioridad absoluta es terminar una aplicación integrada, confiable, funcional y demostrable.
+
+NEWAR debe continuar siendo el producto tecnológico de Nexus Consultora.
+
+---
+
+# INSTRUCCIÓN FINAL
+
+No quiero una respuesta complaciente ni una descripción de lo que sería posible construir.
+
+Quiero que trabajes sobre el repositorio real.
+
+Quiero que compruebes cada capacidad.
+
+Quiero que encuentres los errores antes de que los encuentre un usuario.
+
+Quiero que conectes las funciones que hoy estén aisladas.
+
+Quiero que aproveches todos los datos reales del índice y de las etapas anteriores.
+
+Quiero que las personas, instituciones, municipios, elecciones, noticias, documentos, licitaciones, empresas, consultoras, mapas y relaciones puedan consultarse desde una misma aplicación.
+
+Quiero que NEWAR permita investigar, comparar, reconstruir acontecimientos y seguir información pública con evidencia verificable.
+
+Quiero que una persona pueda entrar, buscar, abrir una ficha, recorrer sus relaciones, consultar documentos, visualizar cronologías y llegar a la fuente original sin perderse entre páginas desconectadas.
+
+**No inventes información. No simules integraciones. No ocultes errores. No declares éxito sin pruebas.**
+
+Si una funcionalidad no puede completarse, explicá exactamente qué impide hacerlo y dejá el mejor resultado real posible sin comprometer la arquitectura ni la confiabilidad del sistema.
+
+**La prioridad es la calidad funcional de NEWAR, no la velocidad de entrega ni la apariencia de haber terminado.**

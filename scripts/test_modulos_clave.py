@@ -22,7 +22,9 @@ RAIZ = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 MARCAS = {
     # El Briefing vive DENTRO de index.html (así no depende de ningún otro archivo): ahí tienen que estar su pestaña,
     # su pantalla y la carga de mundo.js. El archivo briefing.js ya no se usa y no se controla.
-    "index.html": ["['briefing','Briefing']", 'src="mundo.js"', "V.briefing=", "Briefing v2"],
+    "index.html": ['src="app_core.js"', 'src="app_briefing.js"', 'src="mundo.js"'],
+    "app_core.js": ["['briefing','Briefing']"],
+    "app_briefing.js": ["V.briefing=", "Briefing v2"],
     "mundo.js": ["V.mundo", "['mundo','Mundo']"],
     "envivo.js": ["V.envivo", "pared de TV"],
     "elecciones.js": ["V.elecciones", "simulacro", "noticias", "hitos"],

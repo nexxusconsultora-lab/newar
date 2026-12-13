@@ -10,12 +10,17 @@ Guarda todo en data/consultoras_news.json con fecha de publicación, medio y enl
 fuentes respondieron. No inventa nada: cada fila es un titular real con su enlace. Los números que aparecen en el
 título se copian tal como los escribió el medio (NO están verificados).
 """
-import os, re, json, hashlib, calendar, time, unicodedata, urllib.request
+import os, sys, re, json, hashlib, calendar, time, unicodedata, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 from urllib.parse import quote
 
-DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import integracion_fuentes as intf  # noqa: E402
+
+DATA = os.path.join(HERE, "..", "data")
 IN = os.path.join(DATA, "consultoras.json")
 OUT = os.path.join(DATA, "consultoras_news.json")
 UA = "Mozilla/5.0 (compatible; NEWAR/1.0; lector de RSS)"
@@ -29,26 +34,22 @@ MAX_BYTES = 8 * 1024 * 1024  # tope por respuesta: una fuente rota o maliciosa n
 
 def url_ok(u):
     """Sólo http(s). Evita file://, ftp:// y otros esquemas si algún dato llegara con uno raro."""
-    return isinstance(u, str) and re.match(r"^https?://[^\s<>\"']+$", u) is not None and len(u) <= 2000
+    return intf.validar_url_segura(u)
 
 
 def get(url, t=15):
-    if not url_ok(url):
-        raise ValueError("URL no permitida")
-    rq = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*;q=0.5"})
-    with urllib.request.urlopen(rq, timeout=t) as r:
-        datos = r.read(MAX_BYTES + 1)
-    if len(datos) > MAX_BYTES:
-        raise ValueError("respuesta demasiado grande")
+    _, _, datos = intf.descargar_bytes_seguros(
+        url,
+        headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*;q=0.5"},
+        timeout=t,
+        max_bytes=MAX_BYTES,
+    )
     return datos
 
 
 def guardar_json(ruta, obj):
     """Escritura atómica: se escribe en un temporal y se renombra. Si el proceso se corta, el archivo anterior queda intacto."""
-    tmp = ruta + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
-    os.replace(tmp, ruta)
+    intf.escribir_json_atomico(ruta, obj, compact=True, trailing_newline=False)
 
 
 def fold(s):
@@ -190,6 +191,8 @@ def main():
     estado, nuevas = {}, 0
     for f, r in zip(fuentes, res):
         pats = armar_alias(f)
+        rss_url = (f.get("rss") or [None])[0]
+        meta_f = intf.resolver_fuente(url=rss_url, alias=f["id"])
         n_f = 0
         for e in r["rss"]:
             link, tit = e.get("link", ""), limpia(e.get("title", ""))[:300]
@@ -199,8 +202,13 @@ def main():
             if i in vistos:
                 continue
             vistos.add(i)
-            viejas.append({"id": i, "fuente": f["id"], "title": tit, "link": link, "source": f["nombre"],
-                           "published_iso": iso(e), "numeros": numeros(tit), "via": "rss_propio", "collected_at": ahora})
+            item = {"id": i, "fuente": f["id"], "title": tit, "link": link, "source": f["nombre"],
+                    "published_iso": iso(e), "numeros": numeros(tit), "via": "rss_propio", "collected_at": ahora}
+            if meta_f and meta_f.get("fuente_id"):
+                item["fuente_id"] = meta_f["fuente_id"]
+                if meta_f.get("confiabilidad_documental"):
+                    item["confiabilidad_documental"] = meta_f["confiabilidad_documental"]
+            viejas.append(item)
             nuevas += 1
             n_f += 1
         c = 0
@@ -220,13 +228,23 @@ def main():
             if i in vistos:
                 continue
             vistos.add(i)
-            viejas.append({"id": i, "fuente": f["id"], "title": tit2, "link": link, "source": medio or "Google News",
-                           "published_iso": iso(e), "numeros": numeros(tit2), "via": "google_news", "collected_at": ahora})
+            item = {"id": i, "fuente": f["id"], "title": tit2, "link": link, "source": medio or "Google News",
+                    "published_iso": iso(e), "numeros": numeros(tit2), "via": "google_news", "collected_at": ahora}
+            if meta_f and meta_f.get("fuente_id"):
+                item["fuente_id"] = meta_f["fuente_id"]
+                if meta_f.get("confiabilidad_documental"):
+                    item["confiabilidad_documental"] = meta_f["confiabilidad_documental"]
+            viejas.append(item)
             nuevas += 1
             n_f += 1
         ok = bool(r["rss"] or r["gn"])
-        estado[f["id"]] = {"ok": ok if not (r["err"] and not ok) else False, "rss": len(r["rss"]), "gn": len(r["gn"]), "nuevas": n_f,
-                           "message": r["err"] if not ok else None}
+        st_reg = {"ok": ok if not (r["err"] and not ok) else False, "rss": len(r["rss"]), "gn": len(r["gn"]), "nuevas": n_f,
+                  "message": r["err"] if not ok else None}
+        if meta_f and meta_f.get("fuente_id"):
+            st_reg["fuente_id"] = meta_f["fuente_id"]
+            if meta_f.get("confiabilidad_documental"):
+                st_reg["confiabilidad_documental"] = meta_f["confiabilidad_documental"]
+        estado[f["id"]] = st_reg
     corte = (datetime.now(timezone.utc) - timedelta(days=DIAS)).isoformat()
     viejas = [x for x in viejas if (x.get("published_iso") or x.get("collected_at") or "") >= corte]
     viejas.sort(key=lambda x: x.get("published_iso") or x.get("collected_at") or "", reverse=True)

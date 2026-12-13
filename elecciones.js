@@ -105,7 +105,7 @@ function tarjetaPro(x){
  const{e,st}=x,t=ETQ[st]||['',0];
  return`<div class="el-card"><h4><a href="#/elecciones/${encodeURIComponent(e.id)}">${esc(e.nombre)}</a></h4><p class="el-cuenta">${esc(cuenta(e,st))}</p><p class="meta"><span class="el-st${t[1]?' on':''}">${esc(t[0])}</span>${esc(e.ambito||'')}${e.distrito?' · '+esc(e.distrito):''}</p>${claves(e)}${e.nota_fecha?`<p class="note">${esc(e.nota_fecha)}</p>`:''}${e.cargos_nota?`<p class="note">${esc(e.cargos_nota)}</p>`:''}</div>`}
 
-const SUBS=[['proximas','Próximas'],['candidatos','Candidatos'],['resultados','Resultados'],['noticias','Noticias']];
+const SUBS=[['proximas','Próximas'],['candidatos','Candidatos'],['resultados','Resultados'],['noticias','Noticias'],['escenarios','Escenarios D’Hondt']];
 function pastillas(sel,demo,simu){
  return`<nav class="el-sub" aria-label="Secciones de Elecciones">`+SUBS.map(([k,t])=>`<a href="#/elecciones${k==='proximas'?'':'/'+k}"${sel===k?' class="on" aria-current="page"':''}>${t}</a>`).join('')+(demo?`<a href="#/elecciones/demo" class="on" aria-current="page">Ejemplo</a>`:'')+(simu?`<a href="#/elecciones/simulacro" class="on" aria-current="page">Simulacro</a>`:'')+`</nav>`}
 
@@ -119,12 +119,39 @@ function hitosHTML(hitos){
   const fs=(h.fuentes||[]).filter(f=>f&&urlOk(f.url)).map(f=>enlace(f.url,f.titulo||f.url)).join(' · ');
   return`<div class="el-card" role="status" style="border-color:var(--clay)"><h4 style="margin:0">${esc(h.titulo)}</h4>${n!=null?`<p class="el-cuenta">${n>1?'Vigente hasta el '+esc(dia(h.hasta))+' (faltan '+num(n)+' días)':n===1?'Último día mañana: '+esc(dia(h.hasta)):'Último día: hoy'}</p>`:''}<p style="margin:.2rem 0">${esc(h.detalle||'')}</p>${urlOk(h.url)?`<p style="margin:.3rem 0"><a href="${esc(safe(h.url))}" target="_blank" rel="noopener noreferrer"><b>${esc(h.enlace_texto||'Ver más')}</b></a></p>`:''}${fs?`<p class="note">Fuentes: ${fs}</p>`:''}</div>`}).join('')}
 
+function inteligenciaElectoralHTML(){
+ const CORE=window.NewarConsultaCore;
+ if(!CORE||typeof CORE.buildElectoralIntelligence!=='function')return'';
+ const ds={
+  elecciones:E.cfg||(typeof S!=='undefined'&&S.elec)||null,
+  eleccionesNoticias:E.not||(typeof S!=='undefined'&&S.elnot)||null,
+  personas:typeof personas!=='undefined'?personas:[],
+  fuentesIndex:typeof S!=='undefined'?S.fidx:null,
+  obrasSalta:typeof S!=='undefined'?S.obr:null,
+  menciones:typeof MEN!=='undefined'?MEN:[]
+ };
+ const info=CORE.buildElectoralIntelligence(ds);
+ const acts=(info.actores_vinculados||[]).slice(0,12);
+ const terr=(info.territorios||[]).slice(0,10);
+ return`<section class="el-card" aria-label="Inteligencia electoral y territorial agregada" style="margin-top:1rem">
+  <h3 class="sh" style="margin-top:0">Inteligencia electoral, declaraciones y territorio</h3>
+  <p class="meta"><b>Estado real verificado:</b> ${info.elecciones_configuradas} procesos configurados · <b>${info.candidatos_oficializados}</b> candidatos oficializados en <code>data/elecciones.json</code> · ${info.resultados_oficiales_disponibles?'resultados cargados':'<b>sin resultados oficiales ni provisorios cargados</b>'} · ${info.noticias_electorales_total} noticias/boletines electorales indexados.</p>
+  <p class="note">${esc(info.garantia_etica)}</p>
+  ${acts.length?`<h4 style="margin:.7rem 0 .35rem">Actores mencionados en agenda electoral y declaraciones (${acts.length})</h4>
+   <div class="el-grid">${acts.map(a=>`<div class="el-cand"><b>${a.politico_id?`<a href="#/persona/${encodeURIComponent(a.politico_id)}">${esc(a.nombre)}</a>`:esc(a.nombre)}</b><p class="meta">${esc(a.cargo_postulado||'Sin cargo registrado')}</p><p class="meta">${esc(a.estado_candidatura)}</p><p class="meta">${a.noticias_electorales} cobertura(s) electoral(es) · ${a.declaraciones_citadas} cita(s) en prensa sobre agenda electoral</p></div>`).join('')}</div>`
+   :'<p class="note">Sin actores de nómina cruzados con cobertura electoral reciente.</p>'}
+  ${terr.length?`<h4 style="margin:.85rem 0 .35rem">Cobertura institucional y territorial agregada por departamento (Salta)</h4>
+   <p class="note">Indicadores agregados públicos de municipios, portales propios y obras CKAN. No incluye ni deduce preferencias individuales de voto.</p>
+   <div style="overflow-x:auto"><table class="hm" style="width:100%"><thead><tr><th>Departamento</th><th>Municipios</th><th>Portal ejec. propio</th><th>Obras CKAN</th><th>Autoridades en nómina</th><th>Explorar</th></tr></thead><tbody>${terr.map(t=>`<tr><td style="text-align:left"><b>${esc(t.departamento)}</b></td><td>${t.municipios}</td><td>${t.ejecutivo_propio}</td><td>${t.obras_publicas}</td><td>${t.autoridades_en_nomina}</td><td><a href="#/mapa/depto:${encodeURIComponent(t.depto_key)}">Mapa →</a></td></tr>`).join('')}</tbody></table></div>`:''}
+ </section>`}
+
 function proximasHTML(lista,hitos){
  const v=vigentes(lista),fin=lista.filter(x=>x.st==='terminada'),act=v.filter(x=>ACT.includes(x.st));
  return convBanner()+hitosHTML(hitos)+`<p class="lede">Las próximas elecciones de la Argentina y de Salta: cuánto falta, cuándo se habilitan los candidatos y cuándo se pueden seguir los resultados en vivo. Se completa sola a medida que se acercan las fechas.</p>`
  +(act.length?`<p class="note"><b>Hay una elección en curso:</b> mirá <a href="#/elecciones/${act.some(x=>x.st==='candidatos')?'candidatos':'resultados'}">${act.some(x=>x.st==='candidatos')?'los candidatos':'los resultados'}</a>.</p>`:'')
  +(v.length?v.map(tarjetaPro).join(''):'<p class="empty">No hay elecciones cargadas.</p>')
- +(fin.length?`<h3 class="sh">Finalizadas</h3>`+fin.map(tarjetaPro).join(''):'')}
+ +(fin.length?`<h3 class="sh">Finalizadas</h3>`+fin.map(tarjetaPro).join(''):'')
+ +inteligenciaElectoralHTML()}
 
 function candidatosHTML(lista){
  const v=vigentes(lista);
@@ -132,7 +159,8 @@ function candidatosHTML(lista){
  +v.map((x,k)=>{const{e,st}=x;
   if(ACT.includes(st))return`<h3 class="sh">${esc(e.nombre)}</h3>`+candBloque(e,k);
   const d=fechaOk(e.fecha)?(fechaOk(e.candidatos_desde)?e.candidatos_desde:suma(e.fecha,-60)):null;
-  return`<h3 class="sh">${esc(e.nombre)}</h3><div class="el-card"><p style="margin:0"><b>Todavía no se habilitó.</b> ${d?'Los candidatos se muestran desde el '+esc(dia(d))+' ('+(cuenta(e,st).toLowerCase())+' para la elección).':'Se habilita cuando se confirme la fecha de la elección.'}</p><p class="note">Se cargan a medida que la Justicia Electoral oficializa las listas.</p></div>`}).join('')}
+  return`<h3 class="sh">${esc(e.nombre)}</h3><div class="el-card"><p style="margin:0"><b>Todavía no se habilitó.</b> ${d?'Los candidatos se muestran desde el '+esc(dia(d))+' ('+(cuenta(e,st).toLowerCase())+' para la elección).':'Se habilita cuando se confirme la fecha de la elección.'}</p><p class="note">Se cargan a medida que la Justicia Electoral oficializa las listas.</p></div>`}).join('')
+ +inteligenciaElectoralHTML()}
 
 function resultadosHTML(lista){
  const v=vigentes(lista),act=v.filter(x=>x.st==='jornada'||x.st==='post');
@@ -140,7 +168,7 @@ function resultadosHTML(lista){
  if(act.length===1)h+=`<h3 class="sh">${esc(act[0].e.nombre)}</h3><div id="elres" aria-live="polite"><p class="empty" role="status">Cargando resultados…</p></div>`+fuentesRes(act[0].e);
  else if(act.length>1)h+=`<p class="note">Hay varias elecciones con resultados. Elegí una:</p>`+act.map(x=>`<div class="el-card"><h4><a href="#/elecciones/${encodeURIComponent(x.e.id)}">${esc(x.e.nombre)}</a></h4></div>`).join('');
  else h+=`<p class="empty">Hoy no hay ninguna elección con conteo en curso.</p>`+v.map(x=>`<div class="el-card"><h4>${esc(x.e.nombre)}</h4><p style="margin:0">${esc(cuenta(x.e,x.st))}. Los resultados aparecen acá el día de la elección${fechaOk(x.e.fecha)?', desde las '+(x.e.no_publicar_antes&&!isNaN(Date.parse(x.e.no_publicar_antes))?hora(Date.parse(x.e.no_publicar_antes)):'21:00')+' (hora de Argentina)':''}.</p>${fuentesRes(x.e)}</div>`).join('');
- return h}
+ return h+inteligenciaElectoralHTML()}
 const fuentesRes=e=>e.fuente_resultados&&urlOk(e.fuente_resultados.url)?`<p class="note">Fuente oficial de los resultados: ${enlace(e.fuente_resultados.url,e.fuente_resultados.nombre||e.fuente_resultados.url)}.</p>`:'';
 
 async function traerNot(){
@@ -173,6 +201,175 @@ function pintarNot(){
 
 function noticiasHTML(){
  return`<p class="lede">Lo último que publicaron los medios y los boletines oficiales sobre elecciones, separado por Salta y por Argentina. Se arma solo a partir de lo que el proyecto ya recolecta.</p><div id="elnot" aria-live="polite"></div>`}
+
+const SCEN_PRESETS={
+ dip30:{nombre:'Ejercicio teórico · Cuerpo plurinominal (30 bancas, piso 1,5%)',bancasTotal:30,umbralPct:1.5,votosEnBlanco:25000,incluirBlancoEnBase:false,listas:[{nombre:'Lista A (ejemplo)',votos:210000},{nombre:'Lista B (ejemplo)',votos:155000},{nombre:'Lista C (ejemplo)',votos:98000},{nombre:'Lista D (ejemplo)',votos:42000},{nombre:'Lista E (ejemplo)',votos:7500}]},
+ hcd21:{nombre:'Ejercicio teórico · Concejo Deliberante (21 bancas, piso 5%)',bancasTotal:21,umbralPct:5,votosEnBlanco:12000,incluirBlancoEnBase:false,listas:[{nombre:'Frente 1 (ejemplo)',votos:115000},{nombre:'Frente 2 (ejemplo)',votos:89000},{nombre:'Frente 3 (ejemplo)',votos:52000},{nombre:'Lista 4 (ejemplo)',votos:14000}]},
+ nac3:{nombre:'Ejercicio teórico · Cámara Nacional (3 bancas en juego, piso 3%)',bancasTotal:3,umbralPct:3,votosEnBlanco:18000,incluirBlancoEnBase:true,listas:[{nombre:'Espacio 1 (ejemplo)',votos:240000},{nombre:'Espacio 2 (ejemplo)',votos:195000},{nombre:'Espacio 3 (ejemplo)',votos:130000}]}
+};
+const SCEN_ST={
+ nombreEscenario:SCEN_PRESETS.dip30.nombre,
+ bancasTotal:SCEN_PRESETS.dip30.bancasTotal,
+ umbralPct:SCEN_PRESETS.dip30.umbralPct,
+ votosEnBlanco:SCEN_PRESETS.dip30.votosEnBlanco,
+ incluirBlancoEnBase:SCEN_PRESETS.dip30.incluirBlancoEnBase,
+ listas:SCEN_PRESETS.dip30.listas.map(x=>Object.assign({},x)),
+ swingListaIdx:0,
+ swingPct:0
+};
+
+function escenariosHTML(){
+ return`<p class="lede">Calculadora matemática transparente de reparto proporcional D’Hondt, umbral legal, cocientes de asignación, margen a la última banca e índice de desproporcionalidad de Gallagher.</p>
+  <p class="warn" role="note"><b>Simulación matemática explícita (NO es predicción ni encuesta):</b> esta herramienta aplica estrictamente la fórmula D’Hondt sobre las cifras que ingreses manualmente o sobre ejemplos teóricos editables. En <code>data/elecciones.json</code> los comicios futuros de 2027 aún no tienen listas oficializadas ni resultados. Recordá que cuerpos uninominales (como el Senado provincial de Salta por departamento) no reparten por D’Hondt.</p>
+  <div class="el-card">
+   <div class="ctl" style="display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-bottom:.6rem">
+    <span class="meta"><b>Plantillas teóricas modificables:</b></span>
+    <button type="button" class="el-fil" data-el-preset="dip30">30 bancas · piso 1,5%</button>
+    <button type="button" class="el-fil" data-el-preset="hcd21">21 bancas · piso 5%</button>
+    <button type="button" class="el-fil" data-el-preset="nac3">3 bancas · piso 3% (base c/blanco)</button>
+   </div>
+   <div class="el-grid">
+    <label class="meta">Nombre del escenario<input type="text" id="el-sc-nom" class="el-q" style="max-width:100%" value="${esc(SCEN_ST.nombreEscenario)}"></label>
+    <label class="meta">Bancas en juego (1–257)<input type="number" id="el-sc-ban" class="el-q" min="1" max="257" value="${SCEN_ST.bancasTotal}"></label>
+    <label class="meta">Piso / umbral legal (%)<input type="number" id="el-sc-umb" class="el-q" min="0" max="20" step="0.1" value="${SCEN_ST.umbralPct}"></label>
+    <label class="meta">Votos en blanco<input type="number" id="el-sc-bla" class="el-q" min="0" value="${SCEN_ST.votosEnBlanco}"></label>
+   </div>
+   <label class="meta" style="display:inline-flex;align-items:center;gap:.4rem;margin:.3rem 0 .6rem"><input type="checkbox" id="el-sc-incb"${SCEN_ST.incluirBlancoEnBase?' checked':''}> Incluir votos en blanco en la base del umbral legal</label>
+   <h4 style="margin:.6rem 0 .35rem">Listas y votos ingresados</h4>
+   <div id="el-sc-rows"></div>
+   <div style="display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.55rem 0">
+    <button type="button" class="el-fil" id="el-sc-add">+ Agregar lista</button>
+    <label class="meta">Sensibilidad (variación sobre lista): <select id="el-sc-swi" aria-label="Lista para sensibilidad"></select></label>
+    <label class="meta">Variación (% sobre votos positivos): <input type="number" id="el-sc-swp" step="0.5" min="-30" max="30" value="${SCEN_ST.swingPct}" style="width:5.5rem"></label>
+   </div>
+  </div>
+  <div id="el-sc-out" aria-live="polite"></div>`}
+
+function renderEscenarios(){
+ const outEl=document.getElementById('el-sc-out');
+ const rowsEl=document.getElementById('el-sc-rows');
+ const swSel=document.getElementById('el-sc-swi');
+ const CORE=window.NewarConsultaCore;
+ if(!outEl||!rowsEl)return;
+
+ rowsEl.innerHTML=SCEN_ST.listas.map((l,idx)=>`<div class="el-row" style="align-items:center;margin:.3rem 0;gap:.5rem">
+  <input type="text" data-sc-name="${idx}" value="${esc(l.nombre)}" aria-label="Nombre lista ${idx+1}" style="flex:2;min-width:10rem;padding:.35rem .5rem">
+  <input type="number" data-sc-votes="${idx}" min="0" value="${l.votos}" aria-label="Votos lista ${idx+1}" style="flex:1;min-width:7rem;padding:.35rem .5rem">
+  <button type="button" class="el-fil" data-sc-del="${idx}" aria-label="Quitar lista ${idx+1}">✕</button>
+ </div>`).join('');
+
+ if(swSel){
+  swSel.innerHTML=SCEN_ST.listas.map((l,idx)=>`<option value="${idx}"${Number(SCEN_ST.swingListaIdx)===idx?' selected':''}>${esc(l.nombre)}</option>`).join('');
+ }
+
+ if(!CORE||typeof CORE.computeElectoralScenarioMath!=='function'){
+  outEl.innerHTML='<p class="warn">Motor matemático D’Hondt no disponible.</p>';
+  return;
+ }
+ const res=CORE.computeElectoralScenarioMath(SCEN_ST);
+ const b=res.resultados;
+ const altMap={};
+ if(res.escenario_alternativo&&res.escenario_alternativo.resultado){
+  res.escenario_alternativo.resultado.asignadas.forEach(a=>{altMap[a.nombre]=a.bancas});
+ }
+ const m=b.margen_ultima_banca;
+ outEl.innerHTML=`<div class="el-card">
+  <h3 class="sh" style="margin-top:0">Resultado del cálculo: ${esc(res.nombre_escenario)}</h3>
+  <p class="meta"><b>Fórmula aplicada:</b> ${esc(res.formula_aplicada)}</p>
+  <p class="meta"><b>Votos afirmativos totales:</b> ${num(b.sum_positivos)} · <b>Base del umbral:</b> ${num(b.base_umbral)} · <b>Piso mínimo de votos:</b> ${num(b.umbral_votos)} · <b>Índice Gallagher:</b> ${b.desproporcionalidad_gallagher}</p>
+  ${m?`<p class="note"><b>Margen de disputa de la última banca (${res.variables_usadas.bancas_en_juego}ª):</b> quedó para <b>${esc(m.ultima_banca_lista)}</b> (cociente ${num(m.ultima_banca_cociente)}). El primer cociente sin banca fue de <b>${esc(m.siguiente_competidor)}</b> (${num(m.siguiente_cociente)}), que requeriría <b>${num(m.votos_adicionales_para_disputar)}</b> votos adicionales constantes los demás factores.</p>`:''}
+  <div style="overflow-x:auto"><table class="hm" style="width:100%">
+   <thead><tr><th>Lista / Fuerza</th><th>Votos</th><th>% Afirmativos</th><th>Bancas asignadas</th><th>% Bancas</th>${res.escenario_alternativo?'<th>Escenario c/ variación</th>':''}</tr></thead>
+   <tbody>${b.asignadas.map(a=>{
+    const ab=altMap[a.nombre];
+    const diff=ab!=null?ab-a.bancas:0;
+    return`<tr><td style="text-align:left"><b>${esc(a.nombre)}</b></td><td>${num(a.votos)}</td><td>${dos(a.pct_votos_positivos)}%</td><td><b>${a.bancas}</b></td><td>${dos(a.pct_bancas)}%</td>${res.escenario_alternativo?`<td><b>${ab!=null?ab:'—'}</b>${diff?` (${diff>0?'+':''}${diff})`:''}</td>`:''}</tr>`;
+   }).join('')}</tbody>
+  </table></div>
+  ${b.excluidas.length?`<p class="note" style="margin-top:.5rem"><b>Listas excluidas por umbral (${b.excluidas.length}):</b> ${b.excluidas.map(x=>`${esc(x.nombre)} (${num(x.votos)} votos · ${dos(x.pct_positivos)}% · ${esc(x.motivo)})`).join(' · ')}</p>`:''}
+  ${res.escenario_alternativo?`<p class="note"><b>Escenario de sensibilidad:</b> ${esc(res.escenario_alternativo.descripcion)}</p>`:''}
+  <details style="margin-top:.6rem"><summary class="meta"><b>Ver tabla de cocientes D’Hondt (${b.cocientes_top.length} principales hasta la última banca y corte)</b></summary>
+   <div style="overflow-x:auto;margin-top:.4rem"><table class="hm" style="width:100%">
+    <thead><tr><th>#</th><th>Lista</th><th>Divisor</th><th>Cociente</th><th>Estado</th></tr></thead>
+    <tbody>${b.cocientes_top.map(q=>`<tr><td>${q.orden}</td><td style="text-align:left">${esc(q.lista)}</td><td>÷ ${q.divisor}</td><td>${num(q.cociente_redondeado)}</td><td>${q.asignado?'<b>Banca asignada</b>':'Corte / no asignada'}</td></tr>`).join('')}</tbody>
+   </table></div>
+  </details>
+  <details style="margin-top:.5rem"><summary class="meta"><b>Supuestos y límites matemáticos declarados</b></summary>
+   <ul class="meta">${res.supuestos.concat(res.limites_matematicos).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
+  </details>
+ </div>`}
+
+function wireEscenarios(){
+ const box=document.getElementById('elapp');
+ if(!box)return;
+ renderEscenarios();
+ if(box._elScenWired)return;
+ box._elScenWired=true;
+ box.addEventListener('click',e=>{
+  const pre=e.target.closest&&e.target.closest('[data-el-preset]');
+  if(pre&&SCEN_PRESETS[pre.dataset.elPreset]){
+   const p=SCEN_PRESETS[pre.dataset.elPreset];
+   SCEN_ST.nombreEscenario=p.nombre;
+   SCEN_ST.bancasTotal=p.bancasTotal;
+   SCEN_ST.umbralPct=p.umbralPct;
+   SCEN_ST.votosEnBlanco=p.votosEnBlanco;
+   SCEN_ST.incluirBlancoEnBase=p.incluirBlancoEnBase;
+   SCEN_ST.listas=p.listas.map(x=>Object.assign({},x));
+   SCEN_ST.swingListaIdx=0;
+   const setV=(id,v,chk)=>{const el=document.getElementById(id);if(!el)return;if(chk)el.checked=!!v;else el.value=v};
+   setV('el-sc-nom',SCEN_ST.nombreEscenario);
+   setV('el-sc-ban',SCEN_ST.bancasTotal);
+   setV('el-sc-umb',SCEN_ST.umbralPct);
+   setV('el-sc-bla',SCEN_ST.votosEnBlanco);
+   setV('el-sc-incb',SCEN_ST.incluirBlancoEnBase,true);
+   renderEscenarios();
+   return;
+  }
+  const del=e.target.closest&&e.target.closest('[data-sc-del]');
+  if(del&&SCEN_ST.listas.length>2){
+   const idx=parseInt(del.dataset.scDel,10);
+   if(!isNaN(idx)){SCEN_ST.listas.splice(idx,1);if(SCEN_ST.swingListaIdx>=SCEN_ST.listas.length)SCEN_ST.swingListaIdx=0;renderEscenarios();}
+   return;
+  }
+  if(e.target.id==='el-sc-add'){
+   SCEN_ST.listas.push({nombre:'Nueva lista '+(SCEN_ST.listas.length+1),votos:25000});
+   renderEscenarios();
+  }
+ });
+ box.addEventListener('input',e=>{
+  const t=e.target;
+  if(!t)return;
+  if(t.id==='el-sc-nom')SCEN_ST.nombreEscenario=t.value;
+  else if(t.id==='el-sc-ban')SCEN_ST.bancasTotal=Math.max(1,Math.min(257,parseInt(t.value,10)||1));
+  else if(t.id==='el-sc-umb')SCEN_ST.umbralPct=Math.max(0,Math.min(20,parseFloat(t.value)||0));
+  else if(t.id==='el-sc-bla')SCEN_ST.votosEnBlanco=Math.max(0,parseInt(t.value,10)||0);
+  else if(t.id==='el-sc-swp')SCEN_ST.swingPct=parseFloat(t.value)||0;
+  else if(t.dataset&&t.dataset.scName!=null){const i=+t.dataset.scName;if(SCEN_ST.listas[i])SCEN_ST.listas[i].nombre=t.value;}
+  else if(t.dataset&&t.dataset.scVotes!=null){const i=+t.dataset.scVotes;if(SCEN_ST.listas[i])SCEN_ST.listas[i].votos=Math.max(0,parseInt(t.value,10)||0);}
+  else return;
+  if(t.dataset&&(t.dataset.scName!=null||t.dataset.scVotes!=null)){
+   const outEl=document.getElementById('el-sc-out');
+   const CORE=window.NewarConsultaCore;
+   if(outEl&&CORE&&typeof CORE.computeElectoralScenarioMath==='function'){
+    const prevRows=document.getElementById('el-sc-rows');
+    const savedFocus=t.dataset.scName!=null?['data-sc-name',t.dataset.scName,t.selectionStart]:['data-sc-votes',t.dataset.scVotes,t.selectionStart];
+    renderEscenarios();
+    if(prevRows){
+     const nf=document.querySelector(`[${savedFocus[0]}="${savedFocus[1]}"]`);
+     if(nf){nf.focus();try{if(savedFocus[2]!=null)nf.setSelectionRange(savedFocus[2],savedFocus[2])}catch(_){}}
+    }
+    return;
+   }
+  }
+  renderEscenarios();
+ });
+ box.addEventListener('change',e=>{
+  const t=e.target;
+  if(!t)return;
+  if(t.id==='el-sc-incb'){SCEN_ST.incluirBlancoEnBase=!!t.checked;renderEscenarios();}
+  else if(t.id==='el-sc-swi'){SCEN_ST.swingListaIdx=parseInt(t.value,10)||0;renderEscenarios();}
+ });
+}
 
 function candItem(c){
  const per=(typeof byId!=='undefined'&&c.politico_id&&byId[c.politico_id])||null;
@@ -296,7 +493,7 @@ async function pintar(id){
  if(!document.getElementById('elapp'))return;
  document.title='NEWAR — Elecciones';
  const hoy=hoyAR(),lista=c.elecciones.filter(e=>e&&e.id).map(e=>({e,st:estado(e,hoy)}));
- const sub=['','proximas','candidatos','resultados','noticias'].includes(id)?(id||'proximas'):null;
+ const sub=['','proximas','candidatos','resultados','noticias','escenarios'].includes(id)?(id||'proximas'):null;
  const sel=(demo||simu)?lista[0]:(sub?null:lista.find(x=>x.e.id===id));
  const cablear=(l)=>l.forEach((x,k)=>{const q=document.getElementById('elq'+k);if(q)q.oninput=()=>{document.getElementById('elcl'+k).innerHTML=listaCand(x.e.candidatos,q.value)}});
  if(sel){box.innerHTML=pastillas('',demo,simu)+detalle(sel.e,sel.st,demo);
@@ -305,14 +502,15 @@ async function pintar(id){
  else if(sub){
   const v=vigentes(lista);
   if(sub==='proximas')await traerNot();
-  box.innerHTML=pastillas(sub)+(sub==='proximas'?proximasHTML(lista,c.hitos):sub==='candidatos'?candidatosHTML(lista):sub==='noticias'?noticiasHTML():resultadosHTML(lista));
+  box.innerHTML=pastillas(sub)+(sub==='proximas'?proximasHTML(lista,c.hitos):sub==='candidatos'?candidatosHTML(lista):sub==='noticias'?noticiasHTML():sub==='escenarios'?escenariosHTML():resultadosHTML(lista));
   if(sub==='noticias'){await traerNot();pintarNot();clearInterval(E.timerN);E.timerN=setInterval(async()=>{if(!document.getElementById('elnot')){clearInterval(E.timerN);return}await traerNot();pintarNot()},60000)}
+  if(sub==='escenarios')wireEscenarios();
   if(sub==='candidatos')cablear(v);
   if(sub==='resultados'){const a=v.filter(x=>x.st==='jornada'||x.st==='post');if(a.length===1)arrancarRes(a[0].e,a[0].st,false)}}
  else box.innerHTML=pastillas('proximas')+`<p class="warn" role="status">No existe una elección con el código «${esc(id)}».</p>`+proximasHTML(lista,c.hitos)}
 
 V.elecciones=id=>{setTimeout(()=>pintar(id||''),0);return'<h2 class="sec">Elecciones</h2><div id="elapp"><p class="empty" role="status" aria-busy="true">Cargando…</p></div>'};
-NEEDS.elecciones=['pol'];
+NEEDS.elecciones=['pol','men','fidx','obr','sck','of','odd','ev','elnot'];
 
 /* La pestaña «Elecciones» está siempre visible */
 function refrescarNav(){

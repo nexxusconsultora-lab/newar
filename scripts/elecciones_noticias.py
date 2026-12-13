@@ -18,6 +18,10 @@ import os, re, sys, json, unicodedata
 from datetime import datetime, timedelta, timezone
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+if AQUI not in sys.path:
+    sys.path.insert(0, AQUI)
+import integracion_fuentes as intf  # noqa: E402
+
 DATA = os.path.normpath(os.path.join(AQUI, "..", "data"))
 NOTICIAS, OFICIALES, SALIDA = (os.path.join(DATA, f) for f in ("news_general.json", "oficiales.json", "elecciones_noticias.json"))
 DIAS_NOTICIAS, DIAS_OFICIALES, MAX_NOTICIAS, MAX_OFICIALES = 21, 120, 60, 40
@@ -182,6 +186,12 @@ def construir(noticias, oficiales, ahora):
         juris = o.get("jurisdiccion") or ""
         e = {"id": o.get("id"), "titulo": titulo, "url": o.get("url"), "fuente": o.get("fuente"), "jurisdiccion": juris, "tipo": o.get("tipo_acto"),
              "fecha": fp, "nivel": "salta" if juris.startswith("Salta") else "argentina", "convocatoria": False}
+        if o.get("fuente_id"):
+            e["fuente_id"] = o["fuente_id"]
+        if o.get("confiabilidad_documental"):
+            e["confiabilidad_documental"] = o["confiabilidad_documental"]
+        if not e.get("fuente_id"):
+            intf.enriquecer_registro_aditivo(e, url=o.get("url"))
         if CONVOCA.search(plegar(titulo)):
             e["convocatoria"] = True
             e["fecha_detectada"] = fecha_votacion_detectada(titulo + " " + str(o.get("resumen") or ""), fd)
@@ -213,8 +223,7 @@ def main():
         print("Sin cambios: %d noticias, %d oficiales." % (len(res["noticias"]), len(res["oficiales"])))
         return 0
     res["generado"] = ahora.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    with open(SALIDA, "w", encoding="utf-8") as f:
-        json.dump(res, f, ensure_ascii=False, indent=1)
+    intf.escribir_json_atomico(SALIDA, res, indent=1, trailing_newline=False)
     print("Guardado: %d noticias (%d de Salta), %d oficiales, %d posibles convocatorias." % (
         len(res["noticias"]), sum(1 for x in res["noticias"] if x["nivel"] == "salta"), len(res["oficiales"]), len(res["convocatorias"])))
     return 0

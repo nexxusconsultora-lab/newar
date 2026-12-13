@@ -1,306 +1,47 @@
 {
-  "generated_at": "2026-12-13T08:26:57.456957+00:00",
+  "generated_at": "2026-12-07T16:24:02.194408+00:00",
   "by_politician": {
-    "eje-manuela-arancibia": {
-      "total": 25,
-      "positivo": 12,
-      "negativo": 0,
-      "neutral": 13,
-      "score_sum": 52
-    },
-    "concejal-gonzalo-nieva": {
-      "total": 60,
-      "positivo": 0,
-      "negativo": 9,
-      "neutral": 51,
-      "score_sum": -20
-    },
-    "concejal-malvina-gareca": {
-      "total": 58,
-      "positivo": 5,
-      "negativo": 12,
-      "neutral": 41,
-      "score_sum": -19
-    },
-    "concejal-gustavo-farquharson": {
-      "total": 72,
-      "positivo": 5,
-      "negativo": 16,
-      "neutral": 51,
-      "score_sum": -24
-    },
-    "dip-omar-exeni-arminana": {
-      "total": 49,
-      "positivo": 0,
-      "negativo": 3,
-      "neutral": 46,
-      "score_sum": -5
-    },
-    "gustavo-saenz": {
-      "total": 594,
-      "positivo": 185,
-      "negativo": 105,
-      "neutral": 304,
-      "score_sum": 254
-    },
-    "snac-emilia-orozco": {
-      "total": 148,
-      "positivo": 11,
-      "negativo": 32,
-      "neutral": 105,
-      "score_sum": -38
-    },
     "eje-cristina-fiore": {
-      "total": 80,
+      "total": 77,
       "positivo": 10,
-      "negativo": 16,
-      "neutral": 54,
-      "score_sum": -34
-    },
-    "eje-federico-mangione": {
-      "total": 66,
-      "positivo": 10,
-      "negativo": 14,
-      "neutral": 42,
-      "score_sum": -13
-    },
-    "dnac-bernardo-biella": {
-      "total": 56,
-      "positivo": 12,
-      "negativo": 9,
-      "neutral": 35,
-      "score_sum": 7
-    },
-    "snac-flavia-royon": {
-      "total": 169,
-      "positivo": 22,
-      "negativo": 21,
-      "neutral": 126,
-      "score_sum": 14
-    },
-    "sen-sergio-saldano": {
-      "total": 12,
-      "positivo": 2,
-      "negativo": 1,
-      "neutral": 9,
-      "score_sum": 8
-    },
-    "sen-gonzalo-caro-davalos": {
-      "total": 10,
-      "positivo": 2,
-      "negativo": 1,
-      "neutral": 7,
-      "score_sum": 9
-    },
-    "eje-ana-paula-benavides": {
-      "total": 31,
-      "positivo": 1,
-      "negativo": 3,
-      "neutral": 27,
-      "score_sum": -5
-    },
-    "eje-roberto-dib-ashur": {
-      "total": 117,
-      "positivo": 23,
-      "negativo": 10,
-      "neutral": 84,
-      "score_sum": 76
-    },
-    "concejal-jose-garcia-alcazar": {
-      "total": 54,
-      "positivo": 2,
-      "negativo": 17,
-      "neutral": 35,
+      "negativo": 15,
+      "neutral": 52,
       "score_sum": -32
     },
-    "concejal-erica-yanina-castro-nieva": {
-      "total": 5,
-      "positivo": 1,
-      "negativo": 4,
-      "neutral": 0,
-      "score_sum": -8
+    "snac-flavia-royon": {
+      "total": 158,
+      "positivo": 21,
+      "negativo": 20,
+      "neutral": 117,
+      "score_sum": 11
     },
-    "dip-laura-deolinda-cartuccia": {
-      "total": 36,
-      "positivo": 0,
-      "negativo": 8,
-      "neutral": 28,
-      "score_sum": -15
-    },
-    "eje-mario-mimessi": {
-      "total": 51,
-      "positivo": 10,
-      "negativo": 4,
-      "neutral": 37,
-      "score_sum": 15
-    },
-    "concejal-laura-jorge-saravia": {
-      "total": 54,
-      "positivo": 0,
-      "negativo": 17,
-      "neutral": 37,
-      "score_sum": -37
-    },
-    "eje-oriana-nevora": {
-      "total": 18,
-      "positivo": 2,
-      "negativo": 2,
-      "neutral": 14,
-      "score_sum": 0
-    },
-    "eje-nicolas-avellaneda": {
-      "total": 37,
-      "positivo": 19,
-      "negativo": 4,
-      "neutral": 14,
-      "score_sum": 30
-    },
-    "dip-eduardo-jose-virgili": {
-      "total": 16,
+    "sen-gonzalo-caro-davalos": {
+      "total": 9,
       "positivo": 2,
       "negativo": 1,
-      "neutral": 13,
-      "score_sum": 1
-    },
-    "sen-manuel-pailler": {
-      "total": 21,
-      "positivo": 6,
-      "negativo": 2,
-      "neutral": 13,
+      "neutral": 6,
       "score_sum": 9
     },
-    "eje-sergio-camacho": {
-      "total": 54,
-      "positivo": 18,
-      "negativo": 6,
-      "neutral": 30,
-      "score_sum": 53
-    },
-    "concejal-rodrigo-alfredo-perez-quinteros": {
-      "total": 24,
-      "positivo": 1,
-      "negativo": 7,
-      "neutral": 16,
-      "score_sum": -9
-    },
-    "dip-guillermo-alejandro-kripper": {
-      "total": 21,
-      "positivo": 0,
-      "negativo": 1,
-      "neutral": 20,
-      "score_sum": -2
-    },
-    "dip-griselda-edith-galleguillos": {
-      "total": 34,
-      "positivo": 1,
-      "negativo": 5,
-      "neutral": 28,
-      "score_sum": -7
-    },
-    "sen-juan-cruz-cura": {
-      "total": 96,
-      "positivo": 17,
-      "negativo": 8,
-      "neutral": 71,
-      "score_sum": 20
-    },
-    "dnac-carlos-raul-zapata": {
-      "total": 58,
-      "positivo": 5,
-      "negativo": 8,
-      "neutral": 45,
-      "score_sum": -9
-    },
-    "eje-ignacio-jarsun": {
-      "total": 58,
-      "positivo": 13,
-      "negativo": 7,
-      "neutral": 38,
-      "score_sum": 15
-    },
-    "dnac-pablo-outes": {
-      "total": 33,
-      "positivo": 0,
-      "negativo": 4,
-      "neutral": 29,
-      "score_sum": -9
-    },
-    "sen-enrique-cornejo-saravia": {
-      "total": 38,
-      "positivo": 2,
-      "negativo": 11,
-      "neutral": 25,
-      "score_sum": -21
-    },
-    "concejal-eliana-del-valle-chuchuy": {
-      "total": 12,
-      "positivo": 4,
-      "negativo": 1,
-      "neutral": 7,
-      "score_sum": 7
-    },
-    "eje-antonio-marocco": {
-      "total": 48,
-      "positivo": 6,
-      "negativo": 3,
-      "neutral": 39,
-      "score_sum": 33
-    },
-    "dip-luis-gerardo-mendana": {
-      "total": 13,
-      "positivo": 2,
-      "negativo": 4,
-      "neutral": 7,
-      "score_sum": -4
-    },
-    "dip-gaston-guillermo-galindez": {
-      "total": 41,
-      "positivo": 8,
-      "negativo": 3,
-      "neutral": 30,
-      "score_sum": 18
-    },
-    "dnac-julio-moreno-ovalle": {
-      "total": 10,
-      "positivo": 1,
-      "negativo": 1,
-      "neutral": 8,
-      "score_sum": 0
-    },
-    "dip-marianela-ibarra-afranllie": {
-      "total": 5,
-      "positivo": 0,
-      "negativo": 0,
-      "neutral": 5,
-      "score_sum": 0
-    },
-    "dip-gustavo-orlando-orozco": {
-      "total": 57,
-      "positivo": 2,
-      "negativo": 16,
-      "neutral": 39,
-      "score_sum": -33
-    },
-    "dip-german-dario-ralle": {
-      "total": 29,
-      "positivo": 3,
-      "negativo": 2,
-      "neutral": 24,
-      "score_sum": 2
-    },
-    "sen-alejandra-navarro": {
-      "total": 6,
-      "positivo": 0,
-      "negativo": 0,
-      "neutral": 6,
-      "score_sum": 0
-    },
     "snac-gonzalo-guzman-coraita": {
-      "total": 49,
+      "total": 48,
       "positivo": 7,
       "negativo": 6,
-      "neutral": 36,
+      "neutral": 35,
       "score_sum": 2
+    },
+    "gustavo-saenz": {
+      "total": 557,
+      "positivo": 171,
+      "negativo": 101,
+      "neutral": 285,
+      "score_sum": 227
+    },
+    "dip-gaston-guillermo-galindez": {
+      "total": 40,
+      "positivo": 8,
+      "negativo": 3,
+      "neutral": 29,
+      "score_sum": 18
     },
     "concejal-agustina-alvarez-eichele": {
       "total": 74,
@@ -309,6 +50,13 @@
       "neutral": 53,
       "score_sum": -31
     },
+    "dip-german-dario-ralle": {
+      "total": 28,
+      "positivo": 3,
+      "negativo": 2,
+      "neutral": 23,
+      "score_sum": 2
+    },
     "dip-monica-gabriela-juarez": {
       "total": 80,
       "positivo": 15,
@@ -316,12 +64,82 @@
       "neutral": 55,
       "score_sum": 22
     },
+    "sen-enrique-cornejo-saravia": {
+      "total": 37,
+      "positivo": 2,
+      "negativo": 11,
+      "neutral": 24,
+      "score_sum": -21
+    },
+    "eje-roberto-dib-ashur": {
+      "total": 111,
+      "positivo": 22,
+      "negativo": 10,
+      "neutral": 79,
+      "score_sum": 74
+    },
+    "eje-ignacio-jarsun": {
+      "total": 56,
+      "positivo": 11,
+      "negativo": 7,
+      "neutral": 38,
+      "score_sum": 12
+    },
+    "eje-antonio-marocco": {
+      "total": 47,
+      "positivo": 6,
+      "negativo": 3,
+      "neutral": 38,
+      "score_sum": 33
+    },
+    "dip-griselda-edith-galleguillos": {
+      "total": 32,
+      "positivo": 1,
+      "negativo": 5,
+      "neutral": 26,
+      "score_sum": -7
+    },
+    "dip-gustavo-orlando-orozco": {
+      "total": 56,
+      "positivo": 2,
+      "negativo": 16,
+      "neutral": 38,
+      "score_sum": -33
+    },
     "eje-javier-monico": {
       "total": 16,
       "positivo": 2,
       "negativo": 0,
       "neutral": 14,
       "score_sum": 8
+    },
+    "eje-nicolas-avellaneda": {
+      "total": 36,
+      "positivo": 18,
+      "negativo": 4,
+      "neutral": 14,
+      "score_sum": 27
+    },
+    "concejal-gonzalo-nieva": {
+      "total": 58,
+      "positivo": 0,
+      "negativo": 9,
+      "neutral": 49,
+      "score_sum": -20
+    },
+    "eje-ana-paula-benavides": {
+      "total": 28,
+      "positivo": 0,
+      "negativo": 3,
+      "neutral": 25,
+      "score_sum": -13
+    },
+    "concejal-gustavo-farquharson": {
+      "total": 70,
+      "positivo": 5,
+      "negativo": 16,
+      "neutral": 49,
+      "score_sum": -24
     },
     "sen-mashur-lapad": {
       "total": 14,
@@ -337,6 +155,13 @@
       "neutral": 21,
       "score_sum": -4
     },
+    "snac-emilia-orozco": {
+      "total": 144,
+      "positivo": 10,
+      "negativo": 30,
+      "neutral": 104,
+      "score_sum": -40
+    },
     "concejal-maria-florencia-leon": {
       "total": 9,
       "positivo": 1,
@@ -344,12 +169,40 @@
       "neutral": 5,
       "score_sum": -5
     },
+    "dip-eduardo-jose-virgili": {
+      "total": 15,
+      "positivo": 2,
+      "negativo": 1,
+      "neutral": 12,
+      "score_sum": 1
+    },
+    "eje-mario-mimessi": {
+      "total": 50,
+      "positivo": 10,
+      "negativo": 3,
+      "neutral": 37,
+      "score_sum": 17
+    },
     "eje-ignacio-lupion": {
       "total": 12,
       "positivo": 4,
       "negativo": 1,
       "neutral": 7,
       "score_sum": 5
+    },
+    "sen-sergio-saldano": {
+      "total": 35,
+      "positivo": 3,
+      "negativo": 3,
+      "neutral": 29,
+      "score_sum": 6
+    },
+    "concejal-jose-garcia-alcazar": {
+      "total": 49,
+      "positivo": 2,
+      "negativo": 13,
+      "neutral": 34,
+      "score_sum": -26
     },
     "dip-patricio-penalba-arias": {
       "total": 21,
@@ -365,6 +218,34 @@
       "neutral": 39,
       "score_sum": 0
     },
+    "eje-sergio-camacho": {
+      "total": 50,
+      "positivo": 17,
+      "negativo": 6,
+      "neutral": 27,
+      "score_sum": 49
+    },
+    "dnac-pablo-outes": {
+      "total": 31,
+      "positivo": 0,
+      "negativo": 4,
+      "neutral": 27,
+      "score_sum": -9
+    },
+    "eje-federico-mangione": {
+      "total": 64,
+      "positivo": 10,
+      "negativo": 14,
+      "neutral": 40,
+      "score_sum": -13
+    },
+    "dip-laura-deolinda-cartuccia": {
+      "total": 34,
+      "positivo": 0,
+      "negativo": 8,
+      "neutral": 26,
+      "score_sum": -15
+    },
     "sen-manrique-burgos": {
       "total": 8,
       "positivo": 3,
@@ -378,6 +259,13 @@
       "negativo": 27,
       "neutral": 33,
       "score_sum": -51
+    },
+    "concejal-malvina-gareca": {
+      "total": 57,
+      "positivo": 5,
+      "negativo": 11,
+      "neutral": 41,
+      "score_sum": -17
     },
     "sen-leonor-minetti": {
       "total": 8,
@@ -393,6 +281,20 @@
       "neutral": 7,
       "score_sum": 4
     },
+    "concejal-eliana-del-valle-chuchuy": {
+      "total": 11,
+      "positivo": 4,
+      "negativo": 1,
+      "neutral": 6,
+      "score_sum": 7
+    },
+    "dnac-bernardo-biella": {
+      "total": 54,
+      "positivo": 12,
+      "negativo": 9,
+      "neutral": 33,
+      "score_sum": 7
+    },
     "dnac-maria-gabriela-flores": {
       "total": 36,
       "positivo": 1,
@@ -400,12 +302,33 @@
       "neutral": 31,
       "score_sum": -5
     },
+    "concejal-laura-jorge-saravia": {
+      "total": 52,
+      "positivo": 0,
+      "negativo": 16,
+      "neutral": 36,
+      "score_sum": -35
+    },
+    "dip-luis-gerardo-mendana": {
+      "total": 12,
+      "positivo": 2,
+      "negativo": 3,
+      "neutral": 7,
+      "score_sum": -1
+    },
     "concejal-laura-garcia": {
       "total": 64,
       "positivo": 1,
       "negativo": 8,
       "neutral": 55,
       "score_sum": -17
+    },
+    "concejal-erica-yanina-castro-nieva": {
+      "total": 4,
+      "positivo": 1,
+      "negativo": 3,
+      "neutral": 0,
+      "score_sum": -5
     },
     "dip-franco-agustin-lastra": {
       "total": 8,
@@ -421,12 +344,40 @@
       "neutral": 21,
       "score_sum": -6
     },
+    "sen-juan-cruz-cura": {
+      "total": 94,
+      "positivo": 15,
+      "negativo": 8,
+      "neutral": 71,
+      "score_sum": 17
+    },
     "dip-luis-fernando-albeza": {
       "total": 19,
       "positivo": 2,
       "negativo": 3,
       "neutral": 14,
       "score_sum": 7
+    },
+    "concejal-rodrigo-alfredo-perez-quinteros": {
+      "total": 23,
+      "positivo": 1,
+      "negativo": 7,
+      "neutral": 15,
+      "score_sum": -9
+    },
+    "dip-omar-exeni-arminana": {
+      "total": 47,
+      "positivo": 0,
+      "negativo": 3,
+      "neutral": 44,
+      "score_sum": -5
+    },
+    "eje-manuela-arancibia": {
+      "total": 24,
+      "positivo": 12,
+      "negativo": 0,
+      "neutral": 12,
+      "score_sum": 52
     },
     "eje-juan-vilchez": {
       "total": 19,
@@ -449,12 +400,33 @@
       "neutral": 11,
       "score_sum": -2
     },
+    "dnac-julio-moreno-ovalle": {
+      "total": 9,
+      "positivo": 1,
+      "negativo": 1,
+      "neutral": 7,
+      "score_sum": 0
+    },
     "sen-daniel-moreno-ovalle": {
       "total": 41,
       "positivo": 4,
       "negativo": 2,
       "neutral": 35,
       "score_sum": 7
+    },
+    "dnac-carlos-raul-zapata": {
+      "total": 57,
+      "positivo": 5,
+      "negativo": 8,
+      "neutral": 44,
+      "score_sum": -9
+    },
+    "sen-alejandra-navarro": {
+      "total": 5,
+      "positivo": 0,
+      "negativo": 0,
+      "neutral": 5,
+      "score_sum": 0
     },
     "dip-rodrigo-javier-garcia": {
       "total": 7,
@@ -512,6 +484,13 @@
       "neutral": 14,
       "score_sum": 4
     },
+    "eje-oriana-nevora": {
+      "total": 16,
+      "positivo": 1,
+      "negativo": 2,
+      "neutral": 13,
+      "score_sum": -2
+    },
     "sen-jose-guaimas": {
       "total": 2,
       "positivo": 0,
@@ -546,6 +525,13 @@
       "negativo": 1,
       "neutral": 3,
       "score_sum": -4
+    },
+    "sen-manuel-pailler": {
+      "total": 56,
+      "positivo": 8,
+      "negativo": 2,
+      "neutral": 46,
+      "score_sum": 14
     },
     "dip-juan-jose-esteban": {
       "total": 15,
@@ -597,11 +583,11 @@
       "score_sum": 8
     },
     "sen-dani-nolasco": {
-      "total": 9,
-      "positivo": 3,
-      "negativo": 2,
-      "neutral": 4,
-      "score_sum": 7
+      "total": 45,
+      "positivo": 5,
+      "negativo": 4,
+      "neutral": 36,
+      "score_sum": 9
     },
     "concejal-camila-lobo": {
       "total": 12,
@@ -658,6 +644,13 @@
       "negativo": 2,
       "neutral": 8,
       "score_sum": 2
+    },
+    "dip-guillermo-alejandro-kripper": {
+      "total": 20,
+      "positivo": 0,
+      "negativo": 1,
+      "neutral": 19,
+      "score_sum": -2
     },
     "dip-gustavo-bernardo-dantur": {
       "total": 9,
@@ -750,6 +743,13 @@
       "neutral": 2,
       "score_sum": 0
     },
+    "dip-marianela-ibarra-afranllie": {
+      "total": 4,
+      "positivo": 0,
+      "negativo": 0,
+      "neutral": 4,
+      "score_sum": 0
+    },
     "dip-alejandro-fabian-valenzuela-perez": {
       "total": 2,
       "positivo": 1,
@@ -807,11 +807,11 @@
       "score_sum": -10
     },
     "sen-carlos-lopez": {
-      "total": 33,
-      "positivo": 2,
+      "total": 57,
+      "positivo": 3,
       "negativo": 3,
-      "neutral": 28,
-      "score_sum": -2
+      "neutral": 51,
+      "score_sum": 0
     },
     "dip-roque-ramon-cornejo-avellaneda": {
       "total": 9,
@@ -948,786 +948,6 @@
     }
   },
   "by_day": {
-    "2024-11-30": {
-      "eje-manuela-arancibia": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-11-06": {
-      "concejal-gonzalo-nieva": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-06-01": {
-      "concejal-malvina-gareca": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
-    "2024-06-27": {
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-roberto-dib-ashur": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-gonzalo-nieva": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-malvina-gareca": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-ines-bennassar": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2023-11-25": {
-      "dip-omar-exeni-arminana": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-mashur-lapad": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-06-01": {
-      "gustavo-saenz": {
-        "total": 5,
-        "score_sum": 4
-      },
-      "dip-omar-exeni-arminana": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-angel-ortiz": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-12": {
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 6
-      },
-      "eje-ana-paula-benavides": {
-        "total": 1,
-        "score_sum": 8
-      },
-      "gustavo-saenz": {
-        "total": 4,
-        "score_sum": 15
-      },
-      "eje-roberto-dib-ashur": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 2,
-        "score_sum": 5
-      },
-      "concejal-jose-garcia-alcazar": {
-        "total": 1,
-        "score_sum": -1
-      },
-      "concejal-erica-yanina-castro-nieva": {
-        "total": 1,
-        "score_sum": -3
-      },
-      "dip-laura-deolinda-cartuccia": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2018-08-09": {
-      "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-09-12": {
-      "eje-federico-mangione": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": 2
-      }
-    },
-    "2020-10-16": {
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-05-14": {
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-11-29": {
-      "sen-sergio-saldano": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-09-08": {
-      "sen-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-oriana-nevora": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-02-09": {
-      "snac-flavia-royon": {
-        "total": 3,
-        "score_sum": 0
-      }
-    },
-    "2026-10-17": {
-      "snac-flavia-royon": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "dnac-carlos-raul-zapata": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-gonzalo-guzman-coraita": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-roque-cornejo-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 8,
-        "score_sum": 5
-      },
-      "eje-manuela-arancibia": {
-        "total": 1,
-        "score_sum": 19
-      },
-      "eje-roberto-dib-ashur": {
-        "total": 1,
-        "score_sum": 19
-      },
-      "eje-sergio-camacho": {
-        "total": 2,
-        "score_sum": 19
-      },
-      "eje-antonio-marocco": {
-        "total": 1,
-        "score_sum": 19
-      },
-      "eje-cristina-fiore": {
-        "total": 2,
-        "score_sum": 2
-      },
-      "dnac-pablo-outes": {
-        "total": 1,
-        "score_sum": -3
-      }
-    },
-    "2024-02-10": {
-      "snac-flavia-royon": {
-        "total": 5,
-        "score_sum": 0
-      }
-    },
-    "2023-08-03": {
-      "eje-mario-mimessi": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-carlos-raul-zapata": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-11": {
-      "eje-roberto-dib-ashur": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 2,
-        "score_sum": -2
-      },
-      "eje-oriana-nevora": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-nicolas-avellaneda": {
-        "total": 1,
-        "score_sum": 3
-      },
-      "dip-eduardo-jose-virgili": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-sergio-camacho": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-rodrigo-alfredo-perez-quinteros": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-jose-garcia-alcazar": {
-        "total": 2,
-        "score_sum": -4
-      }
-    },
-    "2022-08-08": {
-      "snac-flavia-royon": {
-        "total": 6,
-        "score_sum": 0
-      },
-      "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-01-23": {
-      "concejal-gonzalo-nieva": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-12-09": {
-      "concejal-laura-jorge-saravia": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-08-30": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2023-05-15": {
-      "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-mario-mimessi": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-lino-fernando-yonar": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-matias-monteagudo": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "dip-ana-laura-cordoba": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-04-17": {
-      "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "concejal-dario-madile": {
-        "total": 2,
-        "score_sum": -4
-      },
-      "eje-sergio-camacho": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-angel-ortiz": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "concejal-gonzalo-nieva": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "concejal-laura-jorge-saravia": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "concejal-malvina-gareca": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "concejal-ines-bennassar": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-10": {
-      "eje-federico-mangione": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 12,
-        "score_sum": -3
-      },
-      "eje-roberto-dib-ashur": {
-        "total": 2,
-        "score_sum": 2
-      },
-      "concejal-jose-garcia-alcazar": {
-        "total": 2,
-        "score_sum": -1
-      },
-      "eje-sergio-camacho": {
-        "total": 3,
-        "score_sum": 4
-      },
-      "concejal-laura-jorge-saravia": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "eje-ignacio-jarsun": {
-        "total": 1,
-        "score_sum": 1
-      }
-    },
-    "2022-10-28": {
-      "dip-guillermo-alejandro-kripper": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-pablo-emanuel-lopez": {
-        "total": 1,
-        "score_sum": 2
-      }
-    },
-    "2024-08-28": {
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-german-dario-ralle": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2020-07-20": {
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-09": {
-      "sen-juan-cruz-cura": {
-        "total": 2,
-        "score_sum": 3
-      },
-      "gustavo-saenz": {
-        "total": 9,
-        "score_sum": 9
-      },
-      "sen-enrique-cornejo-saravia": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-06-08": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-monica-gabriela-juarez": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-edgardo-guaymas": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 2
-      }
-    },
-    "2026-06-02": {
-      "gustavo-saenz": {
-        "total": 3,
-        "score_sum": -2
-      },
-      "eje-oriana-nevora": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-gonzalo-nieva": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-12-11": {
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-juan-esteban-romero": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-08-06": {
-      "dnac-carlos-raul-zapata": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-dario-madile": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-07-18": {
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-federico-mangione": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "sen-carlos-lopez": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2023-03-31": {
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-dario-madile": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2022-08-04": {
-      "eje-ana-paula-benavides": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2023-05-31": {
-      "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
-    "2023-08-16": {
-      "dnac-pablo-outes": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-09-13": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-roberto-dib-ashur": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-06-06": {
-      "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-dani-nolasco": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-03-30": {
-      "eje-roberto-dib-ashur": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-roque-cornejo-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-monica-gabriela-juarez": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2023-02-14": {
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
-    "2024-03-28": {
-      "concejal-eliana-del-valle-chuchuy": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gustavo-bernardo-dantur": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-carlos-raul-zapata": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
-    "2024-07-09": {
-      "eje-antonio-marocco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 4
-      }
-    },
-    "2024-02-03": {
-      "dnac-pablo-outes": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-10-14": {
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-dario-madile": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-08": {
-      "dip-luis-gerardo-mendana": {
-        "total": 1,
-        "score_sum": -3
-      },
-      "gustavo-saenz": {
-        "total": 3,
-        "score_sum": 5
-      },
-      "dip-gaston-guillermo-galindez": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-oriana-nevora": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "eje-ignacio-jarsun": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 1
-      }
-    },
-    "2024-12-03": {
-      "dnac-julio-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-ana-paula-benavides": {
-        "total": 3,
-        "score_sum": 0
-      }
-    },
-    "2023-04-03": {
-      "eje-ana-paula-benavides": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-mario-mimessi": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-esteban-amat-lacroix": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2021-11-12": {
-      "dip-marianela-ibarra-afranllie": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-06-28": {
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-laura-deolinda-cartuccia": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-sergio-camacho": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-03-06": {
-      "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-02-22": {
-      "dip-german-dario-ralle": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-sofia-sierra": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-04-29": {
-      "dip-omar-exeni-arminana": {
-        "total": 2,
-        "score_sum": 0
-      }
-    },
-    "2023-10-25": {
-      "sen-alejandra-navarro": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-agustina-alvarez-eichele": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-monica-gabriela-juarez": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-07": {
-      "snac-gonzalo-guzman-coraita": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 5,
-        "score_sum": 8
-      },
-      "dip-gaston-guillermo-galindez": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-agustina-alvarez-eichele": {
-        "total": 1,
-        "score_sum": -1
-      }
-    },
     "2024-08-27": {
       "eje-cristina-fiore": {
         "total": 1,
@@ -1774,12 +994,44 @@
         "score_sum": 0
       }
     },
+    "2026-12-07": {
+      "snac-gonzalo-guzman-coraita": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 4,
+        "score_sum": 5
+      },
+      "dip-gaston-guillermo-galindez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-agustina-alvarez-eichele": {
+        "total": 1,
+        "score_sum": -1
+      }
+    },
     "2023-11-11": {
       "dip-gaston-guillermo-galindez": {
         "total": 1,
         "score_sum": 2
       },
       "eje-mario-mimessi": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2022-08-08": {
+      "snac-flavia-royon": {
+        "total": 5,
+        "score_sum": 0
+      },
+      "eje-cristina-fiore": {
         "total": 1,
         "score_sum": 0
       }
@@ -2378,6 +1630,12 @@
         "score_sum": 0
       }
     },
+    "2024-07-09": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 4
+      }
+    },
     "2025-10-06": {
       "gustavo-saenz": {
         "total": 1,
@@ -2592,6 +1850,10 @@
       "sen-edgardo-guaymas": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-11-27": {
@@ -2708,6 +1970,10 @@
       "sen-luciano-elvira": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": -2
       }
     },
     "2025-02-17": {
@@ -2880,6 +2146,20 @@
         "score_sum": -2
       },
       "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-03-30": {
+      "sen-roque-cornejo-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-monica-gabriela-juarez": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
       }
@@ -3146,6 +2426,10 @@
       "snac-flavia-royon": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-11-26": {
@@ -3254,6 +2538,10 @@
       "dip-matias-monteagudo": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2025-08-28": {
@@ -3266,6 +2554,32 @@
         "score_sum": 0
       },
       "concejal-agustina-alvarez-eichele": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2023-05-15": {
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-mario-mimessi": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-lino-fernando-yonar": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-matias-monteagudo": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "dip-ana-laura-cordoba": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 0
       }
@@ -3290,6 +2604,10 @@
         "score_sum": 0
       },
       "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
       }
@@ -3486,6 +2804,24 @@
       "dip-patricio-penalba-arias": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-06-01": {
+      "gustavo-saenz": {
+        "total": 3,
+        "score_sum": 4
+      },
+      "dip-omar-exeni-arminana": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-angel-ortiz": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-06-17": {
@@ -3555,6 +2891,10 @@
       },
       "dip-juan-esteban-romero": {
         "total": 2,
+        "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
         "score_sum": 0
       }
     },
@@ -3646,6 +2986,48 @@
       "concejal-gonzalo-nieva": {
         "total": 1,
         "score_sum": 0
+      }
+    },
+    "2026-04-17": {
+      "concejal-dario-madile": {
+        "total": 2,
+        "score_sum": -4
+      },
+      "eje-sergio-camacho": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-angel-ortiz": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "concejal-gonzalo-nieva": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "concejal-laura-jorge-saravia": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "concejal-malvina-gareca": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "concejal-ines-bennassar": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "sen-jorge-soto": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": -2
       }
     },
     "2026-09-24": {
@@ -4012,6 +3394,10 @@
         "score_sum": 0
       },
       "dip-gustavo-javier-pantaleon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 0
       }
@@ -4438,6 +3824,20 @@
         "score_sum": 0
       }
     },
+    "2026-06-02": {
+      "gustavo-saenz": {
+        "total": 2,
+        "score_sum": -2
+      },
+      "eje-oriana-nevora": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-gonzalo-nieva": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-11-21": {
       "eje-federico-mangione": {
         "total": 1,
@@ -4638,6 +4038,10 @@
       "eje-ignacio-jarsun": {
         "total": 1,
         "score_sum": 2
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2023-09-06": {
@@ -4680,6 +4084,10 @@
         "score_sum": 0
       },
       "sen-edgardo-guaymas": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-carlos-lopez": {
         "total": 1,
         "score_sum": 0
       }
@@ -5122,6 +4530,24 @@
         "score_sum": 0
       }
     },
+    "2024-03-28": {
+      "concejal-eliana-del-valle-chuchuy": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-gustavo-orlando-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-gustavo-bernardo-dantur": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-carlos-raul-zapata": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
     "2026-05-21": {
       "gustavo-saenz": {
         "total": 2,
@@ -5302,6 +4728,10 @@
         "score_sum": 0
       },
       "sen-edgardo-guaymas": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 0
       }
@@ -5686,6 +5116,16 @@
         "score_sum": 0
       }
     },
+    "2024-09-12": {
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "eje-federico-mangione": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2022-09-08": {
       "concejal-jose-garcia-alcazar": {
         "total": 1,
@@ -5794,6 +5234,14 @@
       "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2025-09-10": {
@@ -5868,6 +5316,10 @@
       "dip-roque-ramon-cornejo-avellaneda": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2025-09-09": {
@@ -5896,6 +5348,10 @@
       "concejal-jose-garcia-alcazar": {
         "total": 3,
         "score_sum": -4
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-11-11": {
@@ -5968,6 +5424,28 @@
         "score_sum": 0
       },
       "concejal-angel-ortiz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-06-27": {
+      "eje-roberto-dib-ashur": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-gonzalo-nieva": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-malvina-gareca": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-ines-bennassar": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
       }
@@ -6072,6 +5550,24 @@
         "score_sum": 0
       }
     },
+    "2023-11-25": {
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-jorge-soto": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-alejandra-navarro": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-mashur-lapad": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-07-28": {
       "dnac-carlos-raul-zapata": {
         "total": 1,
@@ -6080,6 +5576,10 @@
       "concejal-angel-ortiz": {
         "total": 1,
         "score_sum": -2
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 2
       }
     },
     "2025-05-23": {
@@ -6474,6 +5974,10 @@
       "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-04-28": {
@@ -6776,6 +6280,10 @@
         "score_sum": -2
       },
       "dip-sergio-mauricio-lopez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 0
       }
@@ -7156,6 +6664,10 @@
       "snac-emilia-orozco": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-08-24": {
@@ -7460,6 +6972,10 @@
       "dip-eduardo-jose-virgili": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2025-09-11": {
@@ -7594,6 +7110,10 @@
       "dip-gonzalo-caro-davalos": {
         "total": 3,
         "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-08-27": {
@@ -7704,6 +7224,14 @@
         "score_sum": 0
       },
       "sen-jorge-soto": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
       }
@@ -7856,6 +7384,10 @@
       "concejal-dario-madile": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-02-13": {
@@ -7873,6 +7405,10 @@
     "2026-04-29": {
       "snac-emilia-orozco": {
         "total": 3,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
         "score_sum": 0
       }
     },
@@ -7992,6 +7528,20 @@
         "score_sum": 0
       }
     },
+    "2024-11-29": {
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2023-09-07": {
       "concejal-gustavo-farquharson": {
         "total": 1,
@@ -8088,6 +7638,52 @@
       "eje-nicolas-avellaneda": {
         "total": 1,
         "score_sum": 1
+      }
+    },
+    "2026-10-17": {
+      "dnac-carlos-raul-zapata": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-gonzalo-guzman-coraita": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 8,
+        "score_sum": 5
+      },
+      "eje-manuela-arancibia": {
+        "total": 1,
+        "score_sum": 19
+      },
+      "eje-roberto-dib-ashur": {
+        "total": 1,
+        "score_sum": 19
+      },
+      "eje-sergio-camacho": {
+        "total": 2,
+        "score_sum": 19
+      },
+      "eje-antonio-marocco": {
+        "total": 1,
+        "score_sum": 19
+      },
+      "eje-cristina-fiore": {
+        "total": 2,
+        "score_sum": 2
+      },
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-pablo-outes": {
+        "total": 1,
+        "score_sum": -3
       }
     },
     "2024-10-02": {
@@ -8254,6 +7850,16 @@
         "score_sum": 0
       }
     },
+    "2024-06-28": {
+      "eje-sergio-camacho": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2022-09-10": {
       "concejal-pablo-emanuel-lopez": {
         "total": 1,
@@ -8266,6 +7872,12 @@
     },
     "2022-04-08": {
       "dip-monica-gabriela-juarez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-12-09": {
+      "sen-daniel-moreno-ovalle": {
         "total": 1,
         "score_sum": 0
       }
@@ -8614,6 +8226,12 @@
         "score_sum": -2
       }
     },
+    "2024-02-10": {
+      "snac-flavia-royon": {
+        "total": 3,
+        "score_sum": 0
+      }
+    },
     "2026-09-05": {
       "snac-flavia-royon": {
         "total": 1,
@@ -8676,6 +8294,10 @@
         "score_sum": 0
       },
       "dip-matias-monteagudo": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
         "total": 1,
         "score_sum": 0
       }
@@ -9104,6 +8726,10 @@
       "snac-emilia-orozco": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2022-12-01": {
@@ -9510,6 +9136,16 @@
         "score_sum": 0
       }
     },
+    "2026-07-18": {
+      "eje-federico-mangione": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2025-04-30": {
       "dip-guillermo-mario-durand-cornejo": {
         "total": 1,
@@ -9538,6 +9174,10 @@
     },
     "2024-04-25": {
       "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-carlos-lopez": {
         "total": 1,
         "score_sum": 0
       }
@@ -9902,11 +9542,29 @@
       "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2019-11-13": {
       "dip-omar-exeni-arminana": {
         "total": 2,
+        "score_sum": 0
+      }
+    },
+    "2024-12-03": {
+      "eje-ana-paula-benavides": {
+        "total": 3,
         "score_sum": 0
       }
     },
@@ -10056,6 +9714,10 @@
       "eje-roberto-dib-ashur": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2024-07-31": {
@@ -10070,6 +9732,12 @@
     },
     "2024-01-02": {
       "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2023-03-31": {
+      "concejal-dario-madile": {
         "total": 1,
         "score_sum": 0
       }
@@ -10262,6 +9930,10 @@
       "dip-maria-del-socorro-lopez": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2022-10-29": {
@@ -10318,6 +9990,10 @@
       "concejal-gustavo-farquharson": {
         "total": 1,
         "score_sum": -2
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2016-08-27": {
@@ -10522,6 +10198,12 @@
         "score_sum": 0
       }
     },
+    "2024-02-09": {
+      "snac-flavia-royon": {
+        "total": 2,
+        "score_sum": 0
+      }
+    },
     "2024-05-30": {
       "eje-cristina-fiore": {
         "total": 1,
@@ -10560,6 +10242,10 @@
     },
     "2022-09-01": {
       "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-carlos-lopez": {
         "total": 1,
         "score_sum": 0
       }
@@ -10667,6 +10353,12 @@
       }
     },
     "2021-03-29": {
+      "concejal-pablo-emanuel-lopez": {
+        "total": 1,
+        "score_sum": 2
+      }
+    },
+    "2022-10-28": {
       "concejal-pablo-emanuel-lopez": {
         "total": 1,
         "score_sum": 2
@@ -10786,6 +10478,10 @@
       "dip-jose-miguel-gauffin": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2013-10-27": {
@@ -10854,6 +10550,10 @@
         "score_sum": 0
       },
       "dip-esteban-amat-lacroix": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
       }
@@ -11008,6 +10708,20 @@
     },
     "2024-01-12": {
       "eje-federico-mangione": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-09-08": {
+      "eje-oriana-nevora": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
       }
@@ -11340,6 +11054,20 @@
         "score_sum": -2
       }
     },
+    "2023-04-03": {
+      "eje-mario-mimessi": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-esteban-amat-lacroix": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-daniel-moreno-ovalle": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2018-06-30": {
       "eje-mario-mimessi": {
         "total": 1,
@@ -11417,6 +11145,12 @@
       }
     },
     "2024-09-18": {
+      "eje-roberto-dib-ashur": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-09-13": {
       "eje-roberto-dib-ashur": {
         "total": 1,
         "score_sum": 0
@@ -11910,6 +11644,16 @@
         "score_sum": 0
       }
     },
+    "2023-08-03": {
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-carlos-raul-zapata": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2022-12-12": {
       "sen-roque-cornejo-avellaneda": {
         "total": 1,
@@ -11984,6 +11728,22 @@
       "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2024-11-20": {
@@ -12044,6 +11804,10 @@
       "dip-maria-del-socorro-lopez": {
         "total": 1,
         "score_sum": 2
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2022-03-25": {
@@ -12450,6 +12214,14 @@
       "dip-roque-ramon-cornejo-avellaneda": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-05-05": {
@@ -12600,6 +12372,10 @@
         "score_sum": 0
       },
       "sen-daniel-moreno-ovalle": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
         "total": 1,
         "score_sum": 0
       }
@@ -12830,6 +12606,24 @@
         "score_sum": 0
       }
     },
+    "2026-06-08": {
+      "dip-monica-gabriela-juarez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-edgardo-guaymas": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2024-02-05": {
       "dip-jose-miguel-gauffin": {
         "total": 1,
@@ -12860,6 +12654,10 @@
         "score_sum": 0
       },
       "dip-omar-exeni-arminana": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-carlos-lopez": {
         "total": 1,
         "score_sum": 0
       }
@@ -13112,6 +12910,10 @@
       "dip-luis-fernando-albeza": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2022-11-30": {
@@ -13150,10 +12952,32 @@
       "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2024-03-08": {
       "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-10-14": {
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-dario-madile": {
         "total": 1,
         "score_sum": 0
       }
@@ -13223,6 +13047,10 @@
       },
       "sen-juan-cruz-cura": {
         "total": 1,
+        "score_sum": 4
+      },
+      "sen-dani-nolasco": {
+        "total": 2,
         "score_sum": 4
       }
     },
@@ -13366,6 +13194,10 @@
       "snac-emilia-orozco": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2024-11-28": {
@@ -13464,6 +13296,24 @@
     },
     "2021-11-24": {
       "concejal-agustina-alvarez-eichele": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2023-10-25": {
+      "concejal-agustina-alvarez-eichele": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-monica-gabriela-juarez": {
         "total": 1,
         "score_sum": 0
       }
@@ -13640,6 +13490,10 @@
       "dip-omar-exeni-arminana": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2020-11-16": {
@@ -13694,6 +13548,12 @@
         "score_sum": 0
       },
       "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-04-29": {
+      "dip-omar-exeni-arminana": {
         "total": 1,
         "score_sum": 0
       }
@@ -13844,7 +13704,7 @@
         "score_sum": 0
       },
       "sen-sergio-saldano": {
-        "total": 1,
+        "total": 2,
         "score_sum": 0
       },
       "sen-diego-cari": {
@@ -13886,6 +13746,10 @@
       "sen-jose-guaimas": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 2,
+        "score_sum": 0
       }
     },
     "2025-07-05": {
@@ -13924,6 +13788,10 @@
     },
     "2026-05-02": {
       "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 2
       }
@@ -14060,6 +13928,10 @@
     },
     "2024-10-09": {
       "dip-esteban-amat-lacroix": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 0
       }
@@ -14372,6 +14244,16 @@
         "score_sum": 0
       }
     },
+    "2025-08-06": {
+      "concejal-dario-madile": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "sen-daniel-moreno-ovalle": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2023-03-24": {
       "concejal-dario-madile": {
         "total": 1,
@@ -14540,6 +14422,10 @@
       "concejal-malvina-gareca": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-04-15": {
@@ -14670,6 +14556,10 @@
       "concejal-gustavo-farquharson": {
         "total": 1,
         "score_sum": -2
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-02-10": {
@@ -14824,6 +14714,18 @@
       "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2011-07-30": {
@@ -14887,6 +14789,16 @@
       }
     },
     "2022-10-24": {
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2024-06-06": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      },
       "sen-sergio-saldano": {
         "total": 1,
         "score_sum": -2
@@ -15088,6 +15000,10 @@
       "sen-carlos-lopez": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-02-09": {
@@ -15118,6 +15034,10 @@
     },
     "2024-06-12": {
       "dip-esteban-amat-lacroix": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 0
       }
@@ -15312,6 +15232,12 @@
         "score_sum": 0
       }
     },
+    "2024-08-28": {
+      "dip-german-dario-ralle": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2024-02-17": {
       "dip-german-dario-ralle": {
         "total": 1,
@@ -15320,6 +15246,10 @@
     },
     "2025-07-30": {
       "dip-maria-del-socorro-lopez": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 2
       }
@@ -15390,10 +15320,26 @@
       "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2024-12-09": {
       "dip-gonzalo-caro-davalos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
         "total": 1,
         "score_sum": 0
       }
@@ -15410,6 +15356,22 @@
       "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-05-24": {
@@ -15420,6 +15382,14 @@
     },
     "2024-07-10": {
       "dip-gonzalo-caro-davalos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
       }
@@ -15434,6 +15404,18 @@
         "score_sum": 0
       },
       "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
         "total": 1,
         "score_sum": 0
       }
@@ -15474,6 +15456,18 @@
     },
     "2022-09-03": {
       "dip-sofia-sierra": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-02-22": {
+      "dip-sofia-sierra": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-12-11": {
+      "dip-juan-esteban-romero": {
         "total": 1,
         "score_sum": 0
       }
@@ -15670,6 +15664,10 @@
       "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": -2
       }
     },
     "2016-02-14": {
@@ -15736,6 +15734,10 @@
       "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
+      },
+      "sen-manuel-pailler": {
+        "total": 2,
+        "score_sum": 2
       }
     },
     "2025-04-05": {
@@ -15827,6 +15829,190 @@
         "total": 1,
         "score_sum": 0
       }
+    },
+    "2011-12-03": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-05-13": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 2
+      }
+    },
+    "2016-08-01": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2023-03-05": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2014-11-01": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2020-07-16": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2016-11-22": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2014-12-17": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2023-08-08": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2018-04-11": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2023-07-06": {
+      "sen-carlos-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2022-04-30": {
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-07-12": {
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-11-18": {
+      "sen-sergio-saldano": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2021-09-23": {
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-08-02": {
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 2
+      }
+    },
+    "2026-08-29": {
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-04-25": {
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2022-05-27": {
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2020-02-24": {
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2018-05-25": {
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2021-04-09": {
+      "sen-manuel-pailler": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2013-10-08": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2019-08-25": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-09-22": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-11-22": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2020-08-10": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-06-15": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-05-30": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-11-21": {
+      "sen-dani-nolasco": {
+        "total": 1,
+        "score_sum": -2
+      }
     }
   },
   "politicians": [
@@ -15862,7 +16048,7 @@
       "ambito": "Provincial",
       "distrito": "Santa Victoria",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Compromiso por Salta",
@@ -15884,7 +16070,7 @@
       "ambito": "Provincial",
       "distrito": "Cachi",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Compromiso por Salta",
@@ -15907,7 +16093,7 @@
       "ambito": "Provincial",
       "distrito": "Cerrillos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "17 de Junio",
@@ -15929,7 +16115,7 @@
       "ambito": "Provincial",
       "distrito": "Guachipas",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Compromiso por Salta",
@@ -15953,7 +16139,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "La Libertad Avanza",
@@ -15976,7 +16162,7 @@
       "ambito": "Provincial",
       "distrito": "General Güemes",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Unidad",
@@ -15998,7 +16184,7 @@
       "ambito": "Provincial",
       "distrito": "Iruya",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Compromiso por Salta",
@@ -16021,7 +16207,7 @@
       "ambito": "Provincial",
       "distrito": "Chicoana",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "department": "Chicoana",
@@ -16043,7 +16229,7 @@
       "ambito": "Provincial",
       "distrito": "Rivadavia",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Compromiso por Salta",
@@ -16065,7 +16251,7 @@
       "ambito": "Provincial",
       "distrito": "Rosario de Lerma",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Compromiso por Salta",
@@ -16086,7 +16272,7 @@
       "ambito": "Provincial",
       "distrito": "Anta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "department": "Anta",
@@ -16109,7 +16295,7 @@
       "ambito": "Provincial",
       "distrito": "La Poma",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Compromiso por Salta",
@@ -16131,7 +16317,7 @@
       "ambito": "Provincial",
       "distrito": "General José de San Martín",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Unidad",
@@ -16153,7 +16339,7 @@
       "ambito": "Provincial",
       "distrito": "Cafayate",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Unidos por Salta",
@@ -16175,7 +16361,7 @@
       "ambito": "Provincial",
       "distrito": "La Candelaria",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Compromiso por Salta",
@@ -16198,7 +16384,7 @@
       "ambito": "Provincial",
       "distrito": "San Carlos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "department": "San Carlos",
@@ -16220,7 +16406,7 @@
       "ambito": "Provincial",
       "distrito": "Orán",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "department": "Orán",
@@ -16242,7 +16428,7 @@
       "ambito": "Provincial",
       "distrito": "La Viña",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "department": "La Viña",
@@ -16266,7 +16452,7 @@
       "ambito": "Provincial",
       "distrito": "Los Andes",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "department": "Los Andes",
@@ -16289,7 +16475,7 @@
       "ambito": "Provincial",
       "distrito": "Molinos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "department": "Molinos",
@@ -16313,7 +16499,7 @@
       "ambito": "Provincial",
       "distrito": "Metán",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2023",
       "term_end": "2027",
       "department": "Metán",
@@ -16335,7 +16521,7 @@
       "ambito": "Provincial",
       "distrito": "Rosario de la Frontera",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2027",
       "department": "Rosario de la Frontera"
@@ -16356,7 +16542,7 @@
       "ambito": "Provincial",
       "distrito": "La Caldera",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "term_start": "2025",
       "term_end": "2029",
       "department": "La Caldera",
@@ -16380,7 +16566,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-alejandra-beatriz-navarro",
@@ -16398,7 +16584,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-hector-orlando-escobar",
@@ -16416,7 +16602,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-federico-miguel-canizares",
@@ -16434,7 +16620,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-patricio-penalba-arias",
@@ -16453,7 +16639,7 @@
       "ambito": "Provincial",
       "distrito": "Cafayate",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -16472,7 +16658,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-laura-deolinda-cartuccia",
@@ -16492,7 +16678,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -16511,7 +16697,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-isabel-marcelina-de-vita",
@@ -16529,7 +16715,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-omar-exeni-arminana",
@@ -16548,7 +16734,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -16567,7 +16753,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-maria-cristina-frisoli",
@@ -16585,7 +16771,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-monica-gabriela-juarez",
@@ -16604,7 +16790,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Dr. René Favaloro"
     },
     {
@@ -16623,7 +16809,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-david-jesus-leiva",
@@ -16641,7 +16827,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-julieta-estefania-perdigon-weber",
@@ -16659,7 +16845,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-noelia-cecilia-rigo-barea",
@@ -16677,7 +16863,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-juan-esteban-romero",
@@ -16695,7 +16881,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-juan-carlos-francisco-roque-posse",
@@ -16713,7 +16899,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-maria-victoria-saicha-ibanez",
@@ -16731,7 +16917,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-enrique-daniel-sansone",
@@ -16749,7 +16935,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-sofia-sierra",
@@ -16767,7 +16953,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-adrian-alfredo-valenzuela-giantomasi",
@@ -16787,7 +16973,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -16807,7 +16993,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta"
     },
     {
@@ -16827,7 +17013,7 @@
       "ambito": "Provincial",
       "distrito": "Cerrillos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -16846,7 +17032,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-maria-del-socorro-lopez",
@@ -16864,7 +17050,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-german-dario-ralle",
@@ -16883,7 +17069,7 @@
       "ambito": "Provincial",
       "distrito": "Gral. Güemes",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -16904,7 +17090,7 @@
       "ambito": "Provincial",
       "distrito": "Gral. Güemes",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Guachipas Y Por General Güemes"
     },
     {
@@ -16923,7 +17109,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-franco-esteban-francisco-hernandez-berni",
@@ -16941,7 +17127,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-matias-monteagudo",
@@ -16959,7 +17145,7 @@
       "ambito": "Provincial",
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Unión Salteña - Ucr"
     },
     {
@@ -16978,7 +17164,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-jorge-miguel-restom",
@@ -16997,7 +17183,7 @@
       "ambito": "Provincial",
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -17016,7 +17202,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-ernesto-gerardo-guanca",
@@ -17034,7 +17220,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-ricardo-german-vargas",
@@ -17052,7 +17238,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-gustavo-javier-pantaleon",
@@ -17070,7 +17256,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-francisco-fabio-rodriguez",
@@ -17088,7 +17274,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-roberto-angel-bonifacio",
@@ -17106,7 +17292,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-esteban-amat-lacroix",
@@ -17125,7 +17311,7 @@
       "ambito": "Provincial",
       "distrito": "La Viña",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -17144,7 +17330,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-gustavo-bernardo-dantur",
@@ -17163,7 +17349,7 @@
       "ambito": "Provincial",
       "distrito": "Metán",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -17182,7 +17368,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-antonio-sebastian-otero",
@@ -17200,7 +17386,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-fabio-enrique-lopez",
@@ -17219,7 +17405,7 @@
       "ambito": "Provincial",
       "distrito": "Molinos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -17238,7 +17424,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-patricia-del-carmen-hucena",
@@ -17257,7 +17443,7 @@
       "ambito": "Provincial",
       "distrito": "Orán",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -17276,7 +17462,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-martin-miguel-perez",
@@ -17294,7 +17480,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-teodora-ramona-riquelme",
@@ -17312,7 +17498,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-claudia-gloria-seco",
@@ -17330,7 +17516,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-moises-justiniano-balderrama",
@@ -17348,7 +17534,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-rogelio-guaipo-segundo",
@@ -17367,7 +17553,7 @@
       "ambito": "Provincial",
       "distrito": "Rivadavia",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -17386,7 +17572,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-gustavo-orlando-orozco",
@@ -17405,7 +17591,7 @@
       "ambito": "Provincial",
       "distrito": "R. de la Frontera",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta"
     },
     {
@@ -17424,7 +17610,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-mabel-veronica-janeth-barboza",
@@ -17442,7 +17628,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-elena-nahir-diaz",
@@ -17460,7 +17646,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "dip-osvaldo-francisco-acosta",
@@ -17478,7 +17664,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-13"
+      "verificado_en": "2026-12-06"
     },
     {
       "id": "concejal-agustina-alvarez-eichele",
@@ -17495,7 +17681,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17516,7 +17702,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Yo Participo",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/04/16/madile-en-el-acto-por-la-fundacion-de-salta-realizar-la-ceremonia-en-el-barrio-permite-que-los-vecinos-sean-parte-de-esta-fiesta/",
       "bloque_fecha": "2026-04-16",
@@ -17537,7 +17723,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Memoria y Movilización",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17557,7 +17743,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Gustavo Sáenz Conducción",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17578,7 +17764,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17600,7 +17786,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17620,7 +17806,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17639,7 +17825,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17659,7 +17845,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Yo Participo",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17679,7 +17865,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Vamos Salta",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17699,7 +17885,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Pulso Colectivo",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/04/16/madile-en-el-acto-por-la-fundacion-de-salta-realizar-la-ceremonia-en-el-barrio-permite-que-los-vecinos-sean-parte-de-esta-fiesta/",
       "bloque_fecha": "2026-04-16",
@@ -17720,7 +17906,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17740,7 +17926,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17760,7 +17946,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17779,7 +17965,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17799,7 +17985,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Libertad y Progreso",
       "bloque_fuente": "https://cuartopodersalta.com.ar/que-siga-el-show-concejales-y-diputados-que-supimos-conseguir/",
       "bloque_fecha": "2025-12"
@@ -17818,7 +18004,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17837,7 +18023,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Juntos",
       "bloque_fuente": "https://cuartopodersalta.com.ar/que-siga-el-show-concejales-y-diputados-que-supimos-conseguir/",
       "bloque_fecha": "2025-12"
@@ -17856,7 +18042,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Unión Cívica Radical",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/04/16/madile-en-el-acto-por-la-fundacion-de-salta-realizar-la-ceremonia-en-el-barrio-permite-que-los-vecinos-sean-parte-de-esta-fiesta/",
       "bloque_fecha": "2026-04-16",
@@ -17879,7 +18065,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17898,7 +18084,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12"
@@ -17972,7 +18158,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-11-10",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html"
     },
     {
@@ -17991,7 +18177,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-11-10",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html"
     },
     {
@@ -18010,7 +18196,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-11-10",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html"
     },
     {
@@ -18029,7 +18215,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-11-10",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html"
     },
     {
@@ -18047,7 +18233,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-11-10",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html"
     },
     {
@@ -18065,7 +18251,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-11-10",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html"
     },
     {
@@ -18083,7 +18269,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-11-10",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html"
     },
     {
@@ -18101,7 +18287,7 @@
       "distrito": "Anta",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18121,7 +18307,7 @@
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -18141,7 +18327,7 @@
       "distrito": "Los Andes",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18161,7 +18347,7 @@
       "distrito": "Chicoana",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18181,7 +18367,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -18201,7 +18387,7 @@
       "distrito": "Rivadavia",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18221,7 +18407,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -18241,7 +18427,7 @@
       "distrito": "Santa Victoria",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18261,7 +18447,7 @@
       "distrito": "Iruya",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18282,7 +18468,7 @@
       "distrito": "Anta",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18303,7 +18489,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -18323,7 +18509,7 @@
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18343,7 +18529,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -18364,7 +18550,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Conservador Popular",
       "term_start": "2023",
       "term_end": "2027"
@@ -18384,7 +18570,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -18404,7 +18590,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18424,7 +18610,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Unión Cívica Radical",
       "term_start": "2023",
       "term_end": "2027"
@@ -18445,7 +18631,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18465,7 +18651,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18485,7 +18671,7 @@
       "distrito": "Rosario de Lerma",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Griselda Galleguillos",
       "term_start": "2023",
       "term_end": "2027"
@@ -18505,7 +18691,7 @@
       "distrito": "Metán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18525,7 +18711,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Partido De La Reconquista",
       "term_start": "2023",
       "term_end": "2027"
@@ -18545,7 +18731,7 @@
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18565,7 +18751,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Salta Independiente",
       "term_start": "2025",
       "term_end": "2029"
@@ -18586,7 +18772,7 @@
       "distrito": "Cerrillos",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18606,7 +18792,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18627,7 +18813,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18647,7 +18833,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -18667,7 +18853,7 @@
       "distrito": "Metán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -18687,7 +18873,7 @@
       "distrito": "R. de la Frontera",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18707,7 +18893,7 @@
       "distrito": "La Caldera",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18727,7 +18913,7 @@
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18747,7 +18933,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18767,7 +18953,7 @@
       "distrito": "Anta",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18788,7 +18974,7 @@
       "distrito": "Guachipas",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Guachipas Y Por General Güemes",
       "term_start": "2023",
       "term_end": "2027"
@@ -18808,7 +18994,7 @@
       "distrito": "La Candelaria",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18829,7 +19015,7 @@
       "distrito": "Cachi",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18849,7 +19035,7 @@
       "distrito": "Rosario de Lerma",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18869,7 +19055,7 @@
       "distrito": "La Poma",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18888,7 +19074,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18909,7 +19095,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029"
@@ -18929,7 +19115,7 @@
       "distrito": "San Carlos",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027"
@@ -18949,7 +19135,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-13",
+      "verificado_en": "2026-12-06",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029"
@@ -19214,22 +19400,18 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 8
-    },
-    {
-      "term": "flavia",
-      "count": 8
-    },
-    {
-      "term": "royón",
-      "count": 8
+      "count": 15
     },
     {
       "term": "gustavo",
-      "count": 5
+      "count": 10
     },
     {
       "term": "nación",
+      "count": 6
+    },
+    {
+      "term": "tribuno",
       "count": 5
     },
     {
@@ -19237,39 +19419,43 @@
       "count": 4
     },
     {
-      "term": "voces",
+      "term": "pensiones",
       "count": 4
     },
     {
-      "term": "milei",
+      "term": "pidió",
       "count": 4
     },
     {
-      "term": "tiene",
-      "count": 4
-    },
-    {
-      "term": "bono",
-      "count": 4
-    },
-    {
-      "term": "contra",
-      "count": 4
-    },
-    {
-      "term": "avanza",
+      "term": "flavia",
       "count": 3
     },
     {
-      "term": "propuesta",
+      "term": "royón",
       "count": 3
     },
     {
-      "term": "criticas",
+      "term": "millones",
       "count": 3
     },
     {
-      "term": "salteña",
+      "term": "diputados",
+      "count": 3
+    },
+    {
+      "term": "nacional",
+      "count": 3
+    },
+    {
+      "term": "autopista",
+      "count": 3
+    },
+    {
+      "term": "valle",
+      "count": 3
+    },
+    {
+      "term": "lerma",
       "count": 3
     }
   ],
@@ -19285,19 +19471,34 @@
       "count": 13
     },
     {
+      "a": "Dani Raúl Nolasco",
+      "b": "Jorge Pablo Soto",
+      "count": 12
+    },
+    {
       "a": "Laura Jorge Saravia",
       "b": "Malvina Gareca",
       "count": 12
     },
     {
-      "a": "Gonzalo Nieva",
-      "b": "Laura Jorge Saravia",
+      "a": "Dani Raúl Nolasco",
+      "b": "Juan Cruz Curá",
       "count": 11
     },
     {
-      "a": "Roberto Antonio Dib Ashur",
-      "b": "Gustavo Sáenz",
-      "count": 10
+      "a": "Dani Raúl Nolasco",
+      "b": "Manuel Oscar Pailler",
+      "count": 11
+    },
+    {
+      "a": "Dani Raúl Nolasco",
+      "b": "Sergio Rodrigo Saldaño",
+      "count": 11
+    },
+    {
+      "a": "Gonzalo Nieva",
+      "b": "Laura Jorge Saravia",
+      "count": 11
     },
     {
       "a": "Jorge Pablo Soto",
@@ -19306,11 +19507,6 @@
     },
     {
       "a": "Roberto Antonio Dib Ashur",
-      "b": "Sergio Darío Camacho",
-      "count": 9
-    },
-    {
-      "a": "Ignacio Jarsún",
       "b": "Gustavo Sáenz",
       "count": 9
     },
@@ -19322,6 +19518,11 @@
     {
       "a": "Laura García",
       "b": "Malvina Gareca",
+      "count": 9
+    },
+    {
+      "a": "Jorge Pablo Soto",
+      "b": "Manuel Oscar Pailler",
       "count": 9
     },
     {
@@ -19351,28 +19552,13 @@
     },
     {
       "a": "Gonzalo Caro Dávalos",
-      "b": "Juan Cruz Curá",
+      "b": "Dani Raúl Nolasco",
       "count": 9
     },
     {
-      "a": "Flavia Gabriela Royón",
-      "b": "Gonzalo Guzmán Coraita",
-      "count": 8
-    },
-    {
-      "a": "Agustina Álvarez Eichele",
-      "b": "Gustavo Farquharson",
-      "count": 8
-    },
-    {
-      "a": "Ángel Ortiz",
-      "b": "Gonzalo Nieva",
-      "count": 8
-    },
-    {
-      "a": "Laura García",
-      "b": "Laura Jorge Saravia",
-      "count": 7
+      "a": "Gonzalo Caro Dávalos",
+      "b": "Juan Cruz Curá",
+      "count": 9
     }
   ]
 }

@@ -6,7 +6,7 @@
 if(typeof V==='undefined'||typeof TABS==='undefined')return;
 const CK='newar_cifras_v1',VK='newar_int_vis_v1',DAY=864e5;
 let D=null,NW=null,LOAD=null,_c=null,_g=null,_e=null;
-const ST={v:'panel',q:'',kind:'',tipo:'',pais:'',ind:'',ei:'',tol:1,win:180,sel:'',capa:{coincide:1,contradice:1,cita:1,tipo:0},k:'contradice',n:40,ia:'riesgos',msg:'',para:''};
+const ST={v:'panel',q:'',kind:'',tipo:'',pais:'',ind:'',ei:'',tol:1,win:180,sel:'',capa:{coincide:1,contradice:1,cita:1,tipo:0},k:'contradice',n:40,ia:'riesgos',msg:'',para:'',invQ:'Gustavo Sáenz',invRes:null,invBusy:false,evalRes:null};
 const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const f1=(v,d=2)=>typeof v==='number'&&isFinite(v)?v.toLocaleString('es-AR',{maximumFractionDigits:d}):'s/d';
 const num=(v,u)=>typeof v==='number'?f1(v)+(u==='%'?' %':u?' '+u:''):'s/d';
@@ -222,7 +222,7 @@ function informe(){const G=grupos().filter(g=>g.n>=1).sort((a,b)=>b.n-a.n),P=par
  const tb=(h,rows)=>`<table class="inft"><thead><tr>${h.map(x=>'<th>'+x+'</th>').join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`;
  const pr=p=>`<tr><td>${esc(p.def.t)}</td><td>${esc(FU(p.a.fuente).nombre)}<br>${esc(num(p.a.valor,p.def.u))} (${esc(fF(p.a.fecha))})</td><td>${esc(FU(p.b.fuente).nombre)}<br>${esc(num(p.b.valor,p.def.u))} (${esc(fF(p.b.fecha))})</td><td>${esc(f1(p.d))}${p.def.u==='%'?' pp':''}<br>${f1(p.r,1)}× umbral</td></tr>`;
  const el=document.createElement('div');el.id='inf';el.className='inf';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label','Informe de inteligencia de fuentes');
- el.innerHTML=`<div class="barra"><button type="button" onclick="document.getElementById('inf').remove();document.body.classList.remove('pinf')">← Volver</button><button type="button" onclick="window.print()">Imprimir o guardar como PDF</button><span>En el cuadro de impresión elegí «Guardar como PDF».</span></div>
+ el.innerHTML=`<div class="barra"><button type="button" data-inf="close">← Volver</button><button type="button" data-inf="print">Imprimir o guardar como PDF</button><span>En el cuadro de impresión elegí «Guardar como PDF».</span></div>
  <section class="infp"><p class="infk">NEWAR · Inteligencia de fuentes</p><h1>Informe de consenso y divergencias</h1><p>Consultoras, bancos, organismos y encuestadoras sobre Salta y la Argentina</p>${ST.para&&ST.para.trim()?`<p>Preparado para: <b>${esc(ST.para.trim())}</b></p>`:''}<p>Fecha del informe: ${esc(new Date().toLocaleDateString('es-AR',{day:'numeric',month:'long',year:'numeric'}))}</p><p class="infn">Informe automático armado con cifras publicadas por cada fuente, con su fecha y enlace. Verificá cada cifra en la fuente original antes de usarla. No es asesoramiento financiero ni legal.</p></section>
  <h3>1. Resumen ejecutivo</h3><p>Se compararon <b>${CIF().length}</b> cifras de <b>${new Set(CIF().map(c=>c.fuente)).size}</b> fuentes sobre <b>${G.length}</b> indicadores. En <b>${G.filter(g=>g.n>=2).length}</b> hay al menos dos fuentes para contrastar: <b>${co.length}</b> pares coinciden y <b>${ct.length}</b> se contradicen (tolerancia ${ST.tol===.5?'estricta':ST.tol===2?'laxa':'normal'}, ventana ${ST.win>=9999?'completa':ST.win+' días'}).</p>${ct[0]?`<p>La mayor divergencia es <b>${esc(ct[0].def.t)}</b>: ${esc(FU(ct[0].a.fuente).nombre)} ${esc(num(ct[0].a.valor,ct[0].def.u))} frente a ${esc(FU(ct[0].b.fuente).nombre)} ${esc(num(ct[0].b.valor,ct[0].def.u))}.</p>`:''}
  <h3>2. Consenso por indicador</h3>${tb(['Indicador','Fuentes','Mediana','Rango','Dispersión'],G.map(g=>{const d=g.n>1&&Math.abs(g.med)?(g.max-g.min)/Math.abs(g.med):0;return`<tr><td>${esc(g.def.t)}</td><td>${g.n}</td><td>${esc(num(g.med,g.def.u))}</td><td>${g.n>1?esc(f1(g.min))+' – '+esc(f1(g.max)):'—'}</td><td>${g.n<2?'sin comparación':d<.06?'baja':d<.2?'media':'alta'}</td></tr>`}))}
@@ -239,10 +239,158 @@ function informe(){const G=grupos().filter(g=>g.n>=1).sort((a,b)=>b.n-a.n),P=par
 const copiar=async t=>{try{await navigator.clipboard.writeText(t);aviso('Copiado.')}catch(e){const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy');aviso('Copiado.')}catch(z){aviso('No se pudo copiar.')}x.remove()}};
 const nota=(t,x)=>window.NX&&NX.nota?NX.nota(t,x):aviso('El anotador no está disponible.');
 const bajarTxt=(nom,txt,tipo)=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:tipo||'text/plain;charset=utf-8'}));a.download=nom;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
-const VIEWS=[['panel','Panel'],['buscar','Buscar'],['est','Estimaciones'],['contra','Contradicciones'],['red','Red'],['fuentes','Fuentes'],['cargar','Cargar datos'],['informe','Informe e IA']];
+const VIEWS=[['panel','Panel'],['investigar','Investigar con IA'],['eval','Evaluación'],['buscar','Buscar'],['est','Estimaciones'],['contra','Contradicciones'],['red','Red'],['fuentes','Fuentes'],['cargar','Cargar datos'],['informe','Informe e IA']];
+
+function buildInvDatasets(){
+ const nwWs=window.NewarWorkspace;
+ const extraWs=nwWs?{
+  follows:typeof nwWs.getAllFollows==='function'?nwWs.getAllFollows():(typeof nwWs.getFollows==='function'?nwWs.getFollows():[]),
+  dossiersPro:typeof nwWs.loadDossiersPro==='function'?nwWs.loadDossiersPro():[],
+  workspaceSnapshots:typeof nwWs.getSnapshots==='function'?nwWs.getSnapshots():[]
+ }:{};
+ if(window.NewarEtapa10&&typeof window.NewarEtapa10.buildCoreDatasets==='function'){
+  return Object.assign({},window.NewarEtapa10.buildCoreDatasets(),{consultoras:D,consultorasNews:NW},extraWs);
+ }
+ const s=typeof S!=='undefined'?S:{};
+ return Object.assign({
+  personas:typeof personas!=='undefined'?personas:[],
+  fuentesIndex:s.fidx,
+  trazabilidad:s.tdoc,
+  curriculums:s.cur,
+  elecciones:s.elec,
+  eleccionesNoticias:s.elnot,
+  oficiales:(s.of&&s.of.items)||[],
+  oficialesArchivo:(s.ofa&&s.ofa.items)||[],
+  sesiones:(s.odd&&s.odd.items)||[],
+  eventos:(s.ev&&s.ev.events)||[],
+  menciones:typeof MEN!=='undefined'?MEN:[],
+  dossiers:s.dos||{},
+  judicial:s.jud,
+  autoridades:s.aut,
+  poderes:s.pod,
+  nominaStatus:s.nomst,
+  oficialesStatus:s.ofst,
+  autoridadesStatus:s.autst,
+  ordenDelDiaStatus:s.oddst,
+  concejales2026:s.conc26,
+  conexiones:s.cnx,
+  noticias:s.news||[],
+  encuestas:s.en,
+  saltaCkan:s.sck,
+  obrasSalta:s.obr,
+  bcraOficial:s.bcra,
+  indecSalta:s.ind,
+  consultoras:D,
+  consultorasNews:NW
+ },extraWs);
+}
+
+function asegurarDatosInvestigacion(){
+ if(typeof need!=='function')return Promise.resolve();
+ const want=['fidx','tdoc','of','ofa','odd','ev','elec','elres','elnot','sck','obr','bcra','ind','dos','jud','aut','cur','con','conw','en','news','pod','ofst','nomst','autst','oddst','conc26','cnx'].filter(k=>typeof SRC==='undefined'||!!SRC[k]);
+ return need(...want).catch(()=>0);
+}
+
+function runInvestigarNow(qText){
+ const CORE=window.NewarConsultaCore;
+ ST.invQ=String(qText!=null?qText:ST.invQ||'').trim();
+ ST.invBusy=true;
+ paint();
+ asegurarDatosInvestigacion().then(()=>{
+  ST.invBusy=false;
+  if(CORE&&typeof CORE.runInvestigativeQuery==='function'){
+   const ds=buildInvDatasets();
+   const tr=(window.NewarTrazabilidad&&window.NewarTrazabilidad.getTrace)?window.NewarTrazabilidad.getTrace():CORE.buildTraceIndex(ds.trazabilidad,ds.fuentesIndex);
+   ST.invRes=CORE.runInvestigativeQuery(ST.invQ,ds,tr);
+  }
+  paint();
+ });
+}
+
+function runEvalNow(){
+ const CORE=window.NewarConsultaCore;
+ ST.invBusy=true;
+ paint();
+ asegurarDatosInvestigacion().then(()=>{
+  ST.invBusy=false;
+  if(CORE&&typeof CORE.evaluateInvestigativeBenchmark==='function'){
+   const ds=buildInvDatasets();
+   const tr=(window.NewarTrazabilidad&&window.NewarTrazabilidad.getTrace)?window.NewarTrazabilidad.getTrace():CORE.buildTraceIndex(ds.trazabilidad,ds.fuentesIndex);
+   ST.evalRes=CORE.evaluateInvestigativeBenchmark(ds,tr);
+  }
+  paint();
+ });
+}
+
+function vInvestigar(){
+ const ej=['Gustavo Sáenz','¿Qué novedades aparecieron en mis investigaciones?','¿Qué fuentes dejaron de actualizarse?','¿Qué dossiers podrían necesitar actualización?','Presupuesto 2027 Senado proyecto expediente','cambios gabinete nacional justicia','Ministerio de Salud Pública contrataciones CKAN','elecciones Salta 2027 candidatos resultados','Adjudicación Simple','Rosario de la Frontera'];
+ const top=`<div class="nxbx"><h3 class="sh" style="margin-top:0">Asistente de Investigación Profesional sobre fuentes reales de NEWAR</h3>
+  <p class="note">Cruza en forma transversal personas, organismos públicos, empresas/consultoras, contrataciones, órdenes del día, elecciones, justicia, seguimientos activos, estado de recolectores y trazabilidad documental. Distingue <b>relación documentada</b> vs. <b>coincidencia textual</b>, separa hechos de inferencias y muestra contradicciones sin ocultarlas.</p>
+  <div class="ctl"><input type="search" id="inv-q" value="${esc(ST.invQ)}" placeholder="Persona, expediente, organismo, novedad, fuente desactualizada o dossier…" aria-label="Consulta de investigación" style="flex:1;min-width:16rem"><button type="button" class="on" data-i="invgo:1">Investigar con fuentes</button></div>
+  <div class="ctl"><span class="meta">Ejemplos:</span> ${ej.map(x=>`<button type="button" class="nxb" data-i="invex:${esc(x)}">${esc(x)}</button>`).join('')}</div></div>`;
+ if(ST.invBusy)return top+'<p class="empty" role="status">Cruzando índices documentales, declaraciones, organizaciones, elecciones, contrataciones y territorio…</p>';
+ if(!ST.invRes){setTimeout(()=>{if(ST.v==='investigar'&&!ST.invRes&&!ST.invBusy)runInvestigarNow(ST.invQ)},0);return top+'<p class="note" role="status">Preparando investigación transversal con citas…</p>'}
+ const r=ST.invRes;
+ const citLink=(href,url,cita)=>`${cita?` <span class="tag">[${esc(cita)}]</span>`:''}${href?` <a href="${esc(href)}">ver en NEWAR →</a>`:''}${url?` · <a href="${esc(safe(url))}" target="_blank" rel="noopener noreferrer">original ↗</a>`:''}`;
+ const secH=r.hechos_documentados.length?r.hechos_documentados.map(h=>`<div class="row2"><div>${esc(h.texto)}${citLink(h.href,h.url,h.cita)}</div></div>`).join(''):'<p class="empty">Sin hechos documentados coincidentes en los índices cargados.</p>';
+ const secD=r.declaraciones_y_comparacion.length?r.declaraciones_y_comparacion.map(d=>`<div class="row2"><div><span class="tag ind">${esc(d.tipo.replace(/_/g,' '))}</span> ${esc(d.texto)}<div class="meta">${esc(d.nota_rigor||'')}${citLink(d.href,d.url,d.cita)}</div></div></div>`).join(''):'<p class="empty">Sin citas ni declaraciones vinculadas en prensa o boletines.</p>';
+ const secC=r.cruces_institucionales.length?r.cruces_institucionales.map(c=>`<div class="row2"><div>${esc(c.texto)}${citLink(c.href,c.url,c.cita)}</div></div>`).join(''):'<p class="note">Sin cruces institucionales adicionales para esta consulta.</p>';
+ const secI=r.interpretaciones_y_posibilidades.length?'<ul>'+r.interpretaciones_y_posibilidades.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':'<p class="note">Sin hipótesis adicionales.</p>';
+ const secF=r.faltantes_y_limites.length?'<ul>'+r.faltantes_y_limites.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':'<p class="note">Sin faltantes críticos reportados.</p>';
+ const secFu=r.fuentes_citadas.length?r.fuentes_citadas.map(f=>`<div class="row2"><div><b>[${esc(f.id)}]</b> ${esc(f.label)} <span class="meta">(${esc(f.source)}${f.date?' · '+esc(f.date):''})</span></div><div>${f.href?`<a href="${esc(f.href)}">NEWAR →</a>`:''}${f.url?` · <a href="${esc(safe(f.url))}" target="_blank" rel="noopener noreferrer">Original ↗</a>`:''}</div></div>`).join(''):'<p class="empty">Sin fuentes citadas para esta consulta.</p>';
+ const entDet=Array.isArray(r.entidades_detectadas)?r.entidades_detectadas:[];
+ const contrDet=Array.isArray(r.contradicciones_detectadas)?r.contradicciones_detectadas:[];
+ const evEst=Array.isArray(r.evidencias_estructuradas)?r.evidencias_estructuradas:[];
+ const cronEx=Array.isArray(r.cronologia_extraida)?r.cronologia_extraida:[];
+ const busRel=Array.isArray(r.busquedas_relacionadas)?r.busquedas_relacionadas:[];
+ const linInv=Array.isArray(r.lineas_investigacion)?r.lineas_investigacion:[];
+ const repSug=r.report_suggestion||{kind:'institucional',target:'',href:'#/informes',label:'Abrir en Generador de Informes'};
+ const repSugHref=repSug.href||(repSug.tipo?'#/informes/'+encodeURIComponent(repSug.tipo)+':'+encodeURIComponent(repSug.targetId||''):'#/informes');
+ return top+`<div class="nxbx">
+  <div class="ctl" style="justify-content:space-between;align-items:flex-start">
+   <h3 class="sh" style="margin:0">Resumen directo · «${esc(r.query)}»</h3>
+   <div class="ctl" style="margin:0">
+    <button type="button" class="on" data-i="invdos:1">📁 Incorporar a Dossier</button>
+    <a class="nxb" href="${esc(repSugHref)}">📄 ${esc(repSug.label||'Armar informe')}</a>
+    <button type="button" class="nxb" data-i="invmd:1">⭳ Descargar borrador (.md)</button>
+   </div>
+  </div>
+  <p style="margin-top:.5rem">${esc(r.resumen_directo)}</p>
+  ${entDet.length?`<div class="ctl" style="margin-top:.4rem"><span class="meta">Entidades identificadas:</span> ${entDet.map(en=>`<a class="pill" href="${esc(en.href||'#/inicio')}"><span class="meta">${esc(en.tipo)}:</span> ${esc(en.label)}${en.homonimo?' ⚠ homónimo':''}</a>`).join(' ')}</div>`:''}
+  ${contrDet.length?`<div class="warn" role="note" style="margin-top:.55rem"><b>Contradicciones o divergencias registradas (se presentan sin resolución artificial):</b><ul>${contrDet.map(c=>`<li><b>${esc(c.tipo||'Divergencia')}:</b> ${esc(c.descripcion||'')}${c.fuente?` <i>(${esc(c.fuente)})</i>`:''}${c.href?` <a href="${esc(c.href)}">ver ficha →</a>`:''}</li>`).join('')}</ul></div>`:''}
+ </div>
+  ${r.perfil_transversal?`<div class="nxbx"><h3 class="sh" style="margin-top:0">Perfil transversal: ${esc(r.perfil_transversal.nombre)} <span class="tag ind">${esc(r.perfil_transversal.categoria||r.perfil_transversal.tipo)}</span></h3><p>${esc(r.perfil_transversal.resumen)}</p><div class="meta">${(r.perfil_transversal.datos_clave||[]).map(k=>`<span class="tag">${esc(k)}</span>`).join(' ')}</div></div>`:''}
+  <div class="cols">
+   <div class="nxbx"><h3 class="sh" style="margin-top:0">1. Hechos documentados</h3>${secH}</div>
+   <div class="nxbx"><h3 class="sh" style="margin-top:0">2. Declaraciones y comparación</h3>${secD}</div>
+  </div>
+  <div class="cols">
+   <div class="nxbx"><h3 class="sh" style="margin-top:0">3. Cruces institucionales y territoriales</h3>${secC}</div>
+   <div class="nxbx"><h3 class="sh" style="margin-top:0">4. Interpretaciones e hipótesis a verificar</h3>${secI}<h4 class="sh">5. Faltantes, acceso y límites</h4>${secF}</div>
+  </div>
+  ${evEst.length?`<div class="nxbx"><details open><summary><h3 class="sh" style="display:inline">6. Trazabilidad de evidencias y tipo de vínculo (${evEst.length})</h3></summary><p class="note">Separa <b>relación documentada</b> (respaldo directo de expediente/cargo/organismo) de <b>coincidencia textual</b> (apariciones que requieren lectura completa).</p>${evEst.slice(0,25).map(ev=>`<div class="row2"><div><span class="tag ${ev.tipo_relacion==='relacion_documentada'?'vigente':'warnc'}">${esc(ev.tipo_relacion.replace(/_/g,' '))}</span> <span class="tag">${esc(ev.estado_verificacion)}</span> <b>${esc(ev.titulo)}</b><div class="meta"><b>Por qué es relevante:</b> ${esc(ev.por_que_relevante)} · <b>Fuente:</b> ${esc(ev.organismo_emisor||ev.fuente_original)}${ev.fecha_publicacion?' · Pub.: '+esc(ev.fecha_publicacion):''}${ev.fecha_recoleccion?' · Obs.: '+esc(ev.fecha_recoleccion):''}</div></div><div class="meta">${ev.href?`<a href="${esc(ev.href)}">NEWAR →</a>`:''}${ev.url?` · <a href="${esc(safe(ev.url))}" target="_blank" rel="noopener noreferrer">original ↗</a>`:''}</div></div>`).join('')}</details></div>`:''}
+  <div class="cols">
+   <div class="nxbx"><h3 class="sh" style="margin-top:0">7. Cronología extraída (${cronEx.length})</h3>${cronEx.length?cronEx.slice(0,15).map(c=>`<div class="row2"><div><div class="meta"><b>Hecho:</b> ${esc(c.fecha_hecho||'s/f')} · <b>Pub.:</b> ${esc(c.fecha_publicacion||'s/f')} · <span class="tag">${esc(c.categoria||'hito')}</span></div><div>${esc(c.descripcion)}</div><div class="meta">${esc(c.fuente||'')}${c.url?` · <a href="${esc(safe(c.url))}" target="_blank" rel="noopener noreferrer">↗</a>`:''}</div></div></div>`).join(''):'<p class="note">Sin hitos fechados suficientes para armar cronología.</p>'}</div>
+   <div class="nxbx"><h3 class="sh" style="margin-top:0">8. Líneas sugeridas y búsquedas relacionadas</h3>${linInv.length?'<ul>'+linInv.map(l=>`<li class="meta">${esc(l)}</li>`).join('')+'</ul>':''}${busRel.length?`<div class="ctl" style="margin-top:.5rem"><span class="meta">Seguir investigando:</span> ${busRel.map(b=>`<button type="button" class="nxb" data-i="invex:${esc(b)}">${esc(b)}</button>`).join('')}</div>`:'<p class="note">Sin búsquedas relacionadas sugeridas.</p>'}</div>
+  </div>
+  <div class="nxbx"><h3 class="sh" style="margin-top:0">9. Fuentes citadas (${r.fuentes_citadas.length})</h3>${secFu}</div>`;
+}
+
+function vEval(){
+ if(ST.invBusy)return'<p class="empty" role="status">Ejecutando banco de evaluación controlada sobre los datos reales de NEWAR…</p>';
+ if(!ST.evalRes){setTimeout(()=>{if(ST.v==='eval'&&!ST.evalRes&&!ST.invBusy)runEvalNow()},0);return'<p class="note" role="status">Ejecutando evaluación controlada…</p>'}
+ const ev=ST.evalRes;
+ return`<div class="nxbx"><div class="ctl" style="justify-content:space-between"><h3 class="sh" style="margin:0">Banco de evaluación controlada (${ev.passed}/${ev.total} casos aprobados)</h3><button type="button" class="on" data-i="evrun:1">↻ Re-ejecutar evaluación</button></div>
+  <p class="note">${esc(ev.privacy_note)}</p>
+  <div class="news">${kpi(ev.total,'casos evaluados')}${kpi(ev.passed,'aprobados')}${kpi(ev.failed,'con desvíos')}</div>
+  ${ev.results.map(r=>`<div class="row2"><div><div class="nm"><span class="tag ${r.passed?'vigente':'negativo'}">${r.passed?'PASS':'FAIL'}</span> <code>${esc(r.id)}</code> · <b>${esc(r.query)}</b></div><div class="meta">${esc(r.descripcion)}</div><div class="meta">${esc(r.resumen)} (${r.citas_count} citas)</div></div><div class="meta">${r.checks.map(c=>`<span class="tag ${c.ok?'vigente':'negativo'}">${esc(c.name)}</span>`).join(' ')}</div></div>`).join('')}
+ </div>`;
+}
+
 function paint(keepFocus){const el=document.getElementById('int');if(!el||!D)return;const act=document.activeElement,fid=keepFocus&&act&&act.id==='intq'?{p:act.selectionStart}:null,y=scrollY;
- let body='';try{body={panel:vPanel,buscar:vBuscar,est:vEst,contra:vContra,red:vRed,fuentes:vFuentes,cargar:vCargar,informe:vInforme}[ST.v]()}catch(e){console.error('NEWAR Inteligencia',e);body='<p class="warn" role="alert">No se pudo armar esta sección. Probá recargar la página.</p>'}
- el.innerHTML=`<div class="ctl" role="group" aria-label="Secciones de Inteligencia">${VIEWS.map(([k,l])=>`<button type="button" class="${ST.v===k?'on':''}" data-i="v:${k}" aria-pressed="${ST.v===k}">${l}</button>`).join('')}</div><div class="ctl"><span class="meta">Tolerancia:</span>${segb('tol',[[.5,'Estricta'],[1,'Normal'],[2,'Laxa']],ST.tol)}<label class="meta">Ventana <select aria-label="Ventana de fechas" data-sel="win">${[[60,'60 días'],[180,'180 días'],[365,'1 año'],[9999,'Todo']].map(([v,t])=>sel(v,t,ST.win)).join('')}</select></label></div>`+body;
+ let body='';try{body={panel:vPanel,investigar:vInvestigar,eval:vEval,buscar:vBuscar,est:vEst,contra:vContra,red:vRed,fuentes:vFuentes,cargar:vCargar,informe:vInforme}[ST.v]()}catch(e){console.error('NEWAR Inteligencia',e);body='<p class="warn" role="alert">No se pudo armar esta sección. Probá recargar la página.</p>'}
+ const showTolBar=ST.v!=='investigar'&&ST.v!=='eval';
+ el.innerHTML=`<div class="ctl" role="group" aria-label="Secciones de Inteligencia">${VIEWS.map(([k,l])=>`<button type="button" class="${ST.v===k?'on':''}" data-i="v:${k}" aria-pressed="${ST.v===k}">${l}</button>`).join('')}</div>${showTolBar?`<div class="ctl"><span class="meta">Tolerancia:</span>${segb('tol',[[.5,'Estricta'],[1,'Normal'],[2,'Laxa']],ST.tol)}<label class="meta">Ventana <select aria-label="Ventana de fechas" data-sel="win">${[[60,'60 días'],[180,'180 días'],[365,'1 año'],[9999,'Todo']].map(([v,t])=>sel(v,t,ST.win)).join('')}</select></label></div>`:''}`+body;
  if(ST.v==='red')drawRed(false);
  if(fid){const q=document.getElementById('intq');if(q){q.focus();try{q.setSelectionRange(fid.p,fid.p)}catch(e){}}}else window.scrollTo(0,y)}
 const cargarD=()=>LOAD||(LOAD=Promise.all([leer('consultoras'),leer('consultoras_news')]).then(([d,n])=>{D=d&&typeof d==='object'?d:{fuentes:[],cifras:[],indicadores:[]};NW=n&&n.items?n:{items:[]};reset()}));
@@ -250,6 +398,51 @@ const filtPar=p=>(!ST.ind||p.ind===ST.ind)&&(!ST.tipo||FU(p.a.fuente).tipo===ST.
 function accion(a,v,e){const go=()=>{paint();window.scrollTo(0,0)};
  switch(a){
  case'v':ST.v=v;ST.n=40;go();break;
+ case'invgo':{const inp=document.getElementById('inv-q');runInvestigarNow(inp?inp.value:ST.invQ);break}
+ case'invex':runInvestigarNow(v);break;
+ case'invdos':{
+  const r=ST.invRes;if(!r)break;
+  if(window.NewarWorkspace&&typeof window.NewarWorkspace.upsertDossierFromSeed==='function'){
+   const d=window.NewarWorkspace.upsertDossierFromSeed({
+    titulo:'Investigación: '+r.query,
+    tipo_investigacion:(r.report_suggestion&&r.report_suggestion.kind)||'transversal',
+    pregunta_central:'¿Qué evidencia documentada, declaraciones y relaciones verificables existen sobre «'+r.query+'»?',
+    alcance:'Consulta transversal en fuentes públicas indexadas de NEWAR.',
+    objetivo:r.resumen_directo,
+    entidades_documentadas:(r.entidades_detectadas||[]).map(en=>({id:en.id||en.label,tipo:en.tipo,label:en.label,href:en.href,nota:en.homonimo?'Homónimo pendiente de verificar':''})),
+    hechos_comprobados:(r.hechos_documentados||[]).map(h=>({texto:h.texto,fuente:h.cita||'NEWAR',url:h.url||''})),
+    declaraciones_atribuidas:(r.declaraciones_y_comparacion||[]).map(dc=>({persona:r.query,cita_exacta:dc.texto,medio:dc.nota_rigor||dc.tipo,literal:dc.tipo==='cita_textual_prensa',url:dc.url||''})),
+    contradicciones:(r.contradicciones_detectadas||[]).map(c=>({descripcion:c.descripcion,estado:'sin_resolver',fuenteA:c.fuente||''})),
+    cronologia:(r.cronologia_extraida||[]).map(c=>({fecha:c.fecha_hecho||c.fecha_publicacion||'',hecho:c.descripcion,fuente:c.fuente||'NEWAR'})),
+    hipotesis:(r.interpretaciones_y_posibilidades||[]).map(t=>({texto:t,etiqueta:'hipotesis_de_trabajo',estado:'abierta'})),
+    pendientes:(r.faltantes_y_limites||[])
+   });
+   aviso('Se incorporó la investigación al dossier «'+d.titulo+'». Podés editarla y exportarla en Trabajo → Casos.');
+  }else{aviso('El espacio de dossiers no está inicializado aún.');}
+  break;
+ }
+ case'invmd':{
+  const r=ST.invRes,CORE=window.NewarConsultaCore;if(!r||!CORE)break;
+  const ds=buildInvDatasets();
+  const tr=(window.NewarTrazabilidad&&window.NewarTrazabilidad.getTrace)?window.NewarTrazabilidad.getTrace():CORE.buildTraceIndex(ds.trazabilidad,ds.fuentesIndex);
+  const dos=CORE.normalizeDossierPro({
+   titulo:'Investigación: '+r.query,
+   tipo_investigacion:(r.report_suggestion&&r.report_suggestion.kind)||'transversal',
+   pregunta_central:'¿Qué evidencia verificada existe sobre «'+r.query+'»?',
+   alcance:'Investigación asistida sobre fuentes públicas indexadas en NEWAR.',
+   hechos_comprobados:(r.hechos_documentados||[]).map(h=>({texto:h.texto,fuente:h.cita||'NEWAR',url:h.url||''})),
+   declaraciones_atribuidas:(r.declaraciones_y_comparacion||[]).map(dc=>({persona:r.query,cita_exacta:dc.texto,medio:dc.nota_rigor||dc.tipo,literal:dc.tipo==='cita_textual_prensa',url:dc.url||''})),
+   contradicciones:(r.contradicciones_detectadas||[]).map(c=>({descripcion:c.descripcion,estado:'sin_resolver',fuenteA:c.fuente||''})),
+   cronologia:(r.cronologia_extraida||[]).map(c=>({fecha:c.fecha_hecho||c.fecha_publicacion||'',hecho:c.descripcion,fuente:c.fuente||'NEWAR'})),
+   hipotesis:(r.interpretaciones_y_posibilidades||[]).map(t=>({texto:t,etiqueta:'hipotesis_de_trabajo',estado:'abierta'})),
+   pendientes:(r.faltantes_y_limites||[]),
+   conclusiones_respaldadas:[{texto:r.resumen_directo,citas:(r.fuentes_citadas||[]).map(f=>f.id).join(', ')}]
+  });
+  const md=CORE.dossierToMarkdown(dos,ds,tr);
+  bajarTxt('investigacion-'+(slug(r.query)||'newar')+'.md',md,'text/markdown;charset=utf-8');
+  break;
+ }
+ case'evrun':runEvalNow();break;
  case'tol':ST.tol=+v;reset();paint();break;
  case'ficha':ST.sel=v;ST.v='fuentes';go();break;
  case'enred':ST.sel=v;ST.v='red';go();break;
@@ -280,8 +473,9 @@ if(!window._intWired){window._intWired=1;
  document.addEventListener('click',e=>{const box=e.target.closest&&e.target.closest('#int');if(!box)return;const nd=e.target.closest('#intbox g.nd');if(nd){ST.sel=ST.sel===nd.dataset.id?'':nd.dataset.id;hlRed(ST.sel);detRed();return}
   const b=e.target.closest('[data-i]');if(!b)return;if(b.tagName==='A')e.preventDefault();const s=b.dataset.i,i=s.indexOf(':');try{accion(s.slice(0,i),s.slice(i+1),e)}catch(x){console.error('NEWAR Inteligencia',s,x)}});
  document.addEventListener('change',e=>{const t=e.target.closest&&e.target.closest('#int [data-sel]');if(!t)return;const k=t.dataset.sel;ST[k]=k==='win'?+t.value:t.value;if(k==='win')reset();ST.n=40;paint()});
- let tq=0;document.addEventListener('input',e=>{const t=e.target;if(!t||!t.closest||!t.closest('#int'))return;if(t.id==='intq'){clearTimeout(tq);tq=setTimeout(()=>{ST.q=t.value;ST.n=40;paint(true)},260)}else if(t.id==='inf-m')ST.msg=t.value;else if(t.id==='inf-p')ST.para=t.value});
- document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='intq'){clearTimeout(tq);ST.q=e.target.value;paint(true)}})}
+ let tq=0;document.addEventListener('input',e=>{const t=e.target;if(!t||!t.closest||!t.closest('#int'))return;if(t.id==='intq'){clearTimeout(tq);tq=setTimeout(()=>{ST.q=t.value;ST.n=40;paint(true)},260)}else if(t.id==='inv-q'){ST.invQ=t.value}else if(t.id==='inf-m')ST.msg=t.value;else if(t.id==='inf-p')ST.para=t.value});
+ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='intq'){clearTimeout(tq);ST.q=e.target.value;paint(true)}else if(e.key==='Enter'&&e.target.id==='inv-q'){runInvestigarNow(e.target.value)}});
+ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#inf [data-inf]');if(!b)return;if(b.dataset.inf==='close'){const x=document.getElementById('inf');if(x)x.remove();document.body.classList.remove('pinf')}else if(b.dataset.inf==='print')window.print()})}
 const iC=TABS.findIndex(t=>t[0]==='consultoras');if(!TABS.some(t=>t[0]==='inteligencia'))TABS.splice(iC>=0?iC+1:TABS.length,0,['inteligencia','Inteligencia']);
 {const g=(typeof TGRP!=='undefined')&&TGRP.find(x=>x[0]==='Mapas y datos');if(g&&!g[1].includes('inteligencia'))g[1].push('inteligencia')}
 if(typeof NEEDS!=='undefined')NEEDS.inteligencia=[];

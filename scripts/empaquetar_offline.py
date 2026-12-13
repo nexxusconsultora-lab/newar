@@ -40,26 +40,23 @@ def main() -> int:
         embed[n] = json.loads(ruta.read_text(encoding="utf-8"))
     blob = json.dumps(embed, ensure_ascii=False, separators=(",", ":"))
     blob = blob.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
-    marca = "<script>\nconst $=s=>document.querySelector(s);"
+    marca = '<script src="app_core.js"></script>'
     if html.count(marca) != 1:
-        print("ERROR: no encontré el <script> principal de index.html; ¿cambió su inicio?", file=sys.stderr)
+        print("ERROR: no encontré <script src=\"app_core.js\"></script> en index.html", file=sys.stderr)
         return 1
     html = html.replace(marca, f"<script>window.NEWAR_EMBED={blob};</script>\n" + marca)
 
-    # 1b) Módulo Judicial: judicial.js va dentro del mismo archivo
-    js = RAIZ / "judicial.js"
-    if js.exists():
-        html = html.replace('<script src="judicial.js"></script>', "<script>\n" + js.read_text(encoding="utf-8").replace("</script", "<\\/script") + "\n</script>")
+    # 1b) Incrustar todos los <script src="..."> locales dentro del snapshot sin conexión
+    def incrustar_script(m):
+        src = m.group(1).split("?")[0]
+        if src.startswith(("http://", "https://", "//")):
+            return m.group(0)
+        ruta_js = RAIZ / src
+        if not ruta_js.exists():
+            return m.group(0)
+        return "<script>\n" + ruta_js.read_text(encoding="utf-8").replace("</script", "<\\/script") + "\n</script>"
 
-    # 1c) Módulo Argentina (mapa bicontinental): argentina.js también va dentro del archivo
-    js = RAIZ / "argentina.js"
-    if js.exists():
-        html = html.replace('<script src="argentina.js"></script>', "<script>\n" + js.read_text(encoding="utf-8").replace("</script", "<\\/script") + "\n</script>")
-
-    # 1d) Capa visual moderna (modern.js)
-    js = RAIZ / "modern.js"
-    if js.exists():
-        html = html.replace('<script src="modern.js"></script>', "<script>\n" + js.read_text(encoding="utf-8").replace("</script", "<\\/script") + "\n</script>")
+    html = re.sub(r'<script\s+src="([^"]+)"></script>', incrustar_script, html)
 
     # 2) Tipografías como data: URI (bajo file:// el navegador no siempre carga fuentes externas)
     html = re.sub(r'<link rel="preload" href="fonts/[^>]+>\n', "", html)

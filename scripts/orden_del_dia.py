@@ -41,6 +41,7 @@ from urllib.parse import urljoin, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import oficiales as of  # noqa: E402  (reutiliza descarga con robots.txt, enlaces, PDF y detección de personas)
+import integracion_fuentes as intf  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -91,8 +92,7 @@ def ocultar(texto, secretos):
 
 
 def url_segura(url):
-    p = urlparse(url or "")
-    return p.scheme in ("http", "https") and bool(p.hostname)
+    return intf.validar_url_segura(url)
 
 
 def sin_fragmento(url):
@@ -466,18 +466,34 @@ def main():
         for pag in cam.get("paginas", []):
             clave = f"{cam['id']}|{pag['url']}"
             prev = paginas_prev.get(clave, {})
+            meta = intf.resolver_fuente(
+                url=pag["url"],
+                fuente_id=cam.get("fuente_id"),
+                recurso_id=pag.get("recurso_id"),
+                alias=f"odd:{cam['id']}",
+            )
             print(f"   {pag['url']}")
             st, msg, total, docs = leer_pagina(cam, pag, cfg, diagnostico=a.diagnostico)
             print(f"      → {st}: {msg}")
             falla = st != "ok"
             hubo_lectura_ok = hubo_lectura_ok or (st == "ok" and total > 0)
-            reg = {"url": pag["url"], "estado": st, "mensaje": msg, "checked_at": ahora(),
+            checked = ahora()
+            reg = {"url": pag["url"], "estado": st, "mensaje": msg, "checked_at": checked,
+                   "fecha_observacion": checked,
+                   "estado_disponibilidad": intf.normalizar_disponibilidad_observada(estado_recolector=st),
                    "enlaces_en_pagina": total, "coincidencias": len(docs),
-                   "primera_vez": prev.get("primera_vez") or ahora(),
+                   "primera_vez": prev.get("primera_vez") or checked,
                    "coincidencias_total": int(prev.get("coincidencias_total", 0)) + (len(docs) if st == "ok" else 0),
                    "fallos_seguidos": (int(prev.get("fallos_seguidos", 0)) + 1) if falla else 0,
                    "avisado_caida": bool(prev.get("avisado_caida")) and falla,
                    "avisado_sin_coincidencias": bool(prev.get("avisado_sin_coincidencias"))}
+            if meta:
+                if meta.get("fuente_id"):
+                    reg["fuente_id"] = meta["fuente_id"]
+                if meta.get("recurso_id"):
+                    reg["recurso_id"] = meta["recurso_id"]
+                if meta.get("confiabilidad_documental"):
+                    reg["confiabilidad_documental"] = meta["confiabilidad_documental"]
             estado["paginas"][clave] = reg
             if falla and reg["fallos_seguidos"] >= FALLOS_PARA_AVISAR and not reg["avisado_caida"]:
                 avisos_sistema.append((clave, "avisado_caida",
@@ -498,8 +514,18 @@ def main():
                 did = of.id_estable(cam["id"], d["url"])
                 if did in items:
                     continue
+                obs_ts = ahora()
                 doc = {"id": did, "camara": cam["id"], "camara_nombre": cam["nombre"], "ambito": cam.get("ambito", ""),
-                       "titulo": d["titulo"], "url": d["url"], "first_seen": ahora(), "avisado": False}
+                       "titulo": d["titulo"], "url": d["url"], "first_seen": obs_ts, "fecha_observacion": obs_ts,
+                       "avisado": False}
+                intf.enriquecer_registro_aditivo(
+                    doc,
+                    url=pag["url"],
+                    fuente_id=cam.get("fuente_id"),
+                    recurso_id=pag.get("recurso_id"),
+                    alias=f"odd:{cam['id']}",
+                    fecha_observacion=obs_ts,
+                )
                 nuevos.append(doc)
 
         if a.diagnostico:

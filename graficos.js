@@ -24,7 +24,7 @@ const sLs=l=>{try{localStorage.setItem(LSK,JSON.stringify(l))}catch(e){}};
 
 /* ---------- Notas de prensa (con archivo) ---------- */
 let GN=null,GARC=null;
-const arcLoad=()=>GARC||(GARC=(async()=>{if(ES.arc)return ES.arc;try{const ix=await J('archivo/index',null,true),mes=ix&&ix.meses?Object.keys(ix.meses).sort().slice(-2):[];let a=[];for(const m of mes){const d=await J('archivo/'+m,null,true);if(d&&d.items)a=a.concat(d.items)}ES.arc=a}catch(e){ES.arc=ES.arc||[]}return ES.arc})());
+const arcLoad=()=>GARC||(GARC=(typeof ES!=='undefined'&&ES.cargarArchivo)?ES.cargarArchivo(2):Promise.resolve([]));
 const notas=()=>{const raw=(S.news||[]).concat((ES&&ES.arc)||[]),key=raw.length;if(GN&&GN.k===key)return GN.l;
  const seen=new Set(),l=[];raw.forEach(n=>{if(!n||!n.id||seen.has(n.id))return;seen.add(n.id);if(/ - temas - /i.test(n.title||''))return;
   const t=tituloSinMedio(n);l.push({t,f:fold(t),ts:Date.parse(n.published_iso||n.collected_at)||0,mn:medioNombre(n.source),cat:n.category,sent:n.sentiment_label||'sin tono'})});
@@ -218,11 +218,18 @@ const form=()=>{const s=SRC[C.src],f=s.f,gr={};Object.entries(SRC).forEach(([k,v
  <label style="grid-column:1/-1">Título (opcional)<input type="text" data-k="tit" value="${esc(C.tit)}" placeholder="Si lo dejás vacío se arma solo" autocomplete="off"></label></div>`};
 const guardados=()=>{const l=gLs();return l.length?`<h3 class="sh">Mis gráficos guardados</h3><div class="gac"><button type="button" data-ac="tab">Ver todos juntos (tablero)</button></div><div class="gsv">${l.map((x,i)=>`<span><button type="button" data-ld="${i}">${esc(cut(x.name,40))}</button><button type="button" class="x" data-rm="${i}" aria-label="Borrar ${esc(x.name)}">✕</button></span>`).join('')}</div><p class="note">Se guardan solo en este navegador.</p>`:''};
 const covIni=()=>{const t=notas().map(n=>n.ts).filter(Boolean).sort((x,y)=>x-y);return t.length?t[Math.floor(t.length*.02)]:0};
-const cobertura=()=>{const now=Date.now(),l=notas().filter(n=>n.ts),b=l.filter(n=>n.ts>=now-30*DAY).length,a=l.filter(n=>n.ts>=now-60*DAY&&n.ts<now-30*DAY).length,c=l.filter(n=>n.ts>=now-7*DAY).length;if(!l.length)return'';return`<p class="note">Notas cargadas en NEWAR: ${nf(c)} en los últimos 7 días, ${nf(b)} en los últimos 30 y ${nf(a)} en los 30 anteriores.${a<b*.4?' <b>Ojo:</b> el historial es corto, así que períodos largos muestran solo lo que NEWAR guardó.':''}</p>`};
+const cobertura=()=>{const now=Date.now(),l=notas().filter(n=>n.ts),b=l.filter(n=>n.ts>=now-30*DAY).length,a=l.filter(n=>n.ts>=now-60*DAY&&n.ts<now-30*DAY).length,c=l.filter(n=>n.ts>=now-7*DAY).length;if(!l.length)return'';return`<p class="note">Notas cargadas en NEWAR: ${nf(c)} en los últimos 7 días, ${nf(b)} en los últimos 30 y ${nf(a)} en los 30 anteriores.${a<b*.4?' <b>Ojo:</b> el historial es corto, así que períodos largos muestran solo lo que NEWAR guardó.':''}</p>${typeof ES!=='undefined'&&ES.arcNoticeHtml?ES.arcNoticeHtml():''}`};
+const metodologiaGrafico=(s)=>{if(!s)return'';const per=s.f&&s.f.per?(C.per?'Últimos '+C.per+' días':'Todo lo cargado en la instantánea'):'Instantánea vigente';
+ const filt=[C.amb==='sal'?'Solo medios de Salta':(C.amb==='nac'?'Solo medios nacionales':''),C.cam?'Cámara: '+C.cam:'',C.q?'Filtro texto: «'+C.q+'»':''].filter(Boolean).join(' · ')||'Sin recortes adicionales';
+ const fu={Prensa:'data/news_general.json + archivo mensual',Personas:'data/politicians.json + data/mentions.json',Legislativo:'data/politicians.json','Publicaciones oficiales':'data/oficiales.json',Conexiones:'data/conexiones.json (coapariciones en titulares)'}[s.g]||'Instantánea local NEWAR';
+ const formTxt=s.linea?'Recuento semanal por lunes de publicación para cada término o persona':(s.cruce?'Cruce 100% por medio según tono léxico de titulares':(C.tipo==='comparar'?'Recuento ventana actual vs. ventana anterior equivalente':'Agrupamiento por frecuencia de categoría (top '+C.max+' + «Otros» cuando corresponde)'));
+ const falt='Los períodos previos sin recolección histórica completa muestran solo lo archivado; registros sin campo asignado se rotulan explícitamente como «Sin dato» o «Sin tono».';
+ const corte=(typeof GEN!=='undefined'&&GEN)?fD(GEN):fD(Date.now());
+ return`<details class="fsrc"><summary>Metodología, definiciones y fuente del gráfico</summary><ul><li><b>Definición:</b> ${esc(s.t)}${s.nota?' — '+esc(s.nota):''}</li><li><b>Unidad:</b> ${esc(s.u||'registros')}</li><li><b>Período y filtros:</b> ${esc(per)} (${esc(filt)})</li><li><b>Fórmula:</b> ${esc(formTxt)}</li><li><b>Faltantes y límites:</b> ${esc(falt)}</li><li><b>Fuente de datos:</b> ${esc(fu)} · <a href="#/estadisticas">Ver series oficiales BCRA / INDEC →</a></li><li><b>Fecha de corte:</b> ${esc(corte)} (instantánea estática, no es tiempo real)</li></ul><p class="meta"><button type="button" data-ac="csv">⭳ Descargar esta serie en CSV</button></p></details>`};
 const chartLinea=()=>{const box=Q('#gout');if(!box)return;LASTL=null;LAST=null;
  if(!C.terms.trim()){box.innerHTML='<p class="empty">Escribí arriba hasta 5 palabras separadas por coma (ej.: minería, salud, educación).</p>';return}
  const L=serie();LASTL=L;if(!L||!L.vals.some(v=>v.some(x=>x>0))){box.innerHTML='<p class="empty" role="status">Ninguna de esas palabras aparece en los títulos del período.</p>';return}
- box.innerHTML=`<div class="gch" id="gsvg">${svgLinea(L)}</div>${accs()}<p class="note">${esc(SRC[C.src].nota)}</p>${cobertura()}`};
+ box.innerHTML=`<div class="gch" id="gsvg">${svgLinea(L)}</div>${accs()}<p class="note">${esc(SRC[C.src].nota)}</p>${cobertura()}${metodologiaGrafico(SRC[C.src])}`};
 const accs=()=>`<div class="gac"><button type="button" class="pri" data-ac="png">Descargar imagen (PNG)</button><button type="button" data-ac="svg">Descargar SVG</button><button type="button" data-ac="csv">Descargar CSV</button><button type="button" data-ac="save">Guardar esta configuración</button><button type="button" data-ac="link">Copiar enlace</button></div>`;
 const chartComp=()=>{const s=SRC[C.src],box=Q('#gout');if(!box)return;LAST=null;LASTL=null;
  if((C.src==='terminos'||C.src==='menc_elegidas')&&!C.terms.trim()){box.innerHTML='<p class="empty">Escribí arriba las palabras que quieras comparar, separadas por coma.</p>';return}
@@ -232,12 +239,12 @@ const chartComp=()=>{const s=SRC[C.src],box=Q('#gout');if(!box)return;LAST=null;
  LASTC={rows};
  if(!rows.length){box.innerHTML='<p class="empty" role="status">No hay datos para esta combinación.</p>';return}
  let aviso='';if(s.u==='notas'){const TT=rows.reduce((q,x)=>q+x.v,0),PP=rows.reduce((q,x)=>q+x.p,0);if(PP<TT*.4){box.innerHTML=`<p class="empty" role="status">No se puede comparar con honestidad: en los últimos ${C.per} días NEWAR tiene ${nf(TT)} registros y en los ${C.per} anteriores solo ${nf(PP)}, porque el historial guardado es corto. ${C.per>7?'Probá con 7 días. ':''}Así se evita mostrar subas falsas como «▲4000%».</p>`;LASTC=null;return}}
- box.innerHTML=`<div class="gch" id="gsvg">${svgComparar(LASTC)}</div>${accs()}${lecturaComp(LASTC)}${aviso}${s.nota?`<p class="note">${esc(s.nota)}</p>`:''}<details><summary class="note">Ver los números en tabla</summary><table class="gtb"><thead><tr><th>Categoría</th><th>Ahora</th><th>Antes</th><th>Cambio</th></tr></thead><tbody>${rows.map(x=>`<tr><td>${esc(x.l)}</td><td>${nf(x.v)}</td><td>${nf(x.p)}</td><td>${pctTxt(x.v,x.p)}</td></tr>`).join('')}</tbody></table></details>`};
+ box.innerHTML=`<div class="gch" id="gsvg">${svgComparar(LASTC)}</div>${accs()}${lecturaComp(LASTC)}${aviso}${s.nota?`<p class="note">${esc(s.nota)}</p>`:''}<details><summary class="note">Ver los números en tabla</summary><table class="gtb"><thead><tr><th>Categoría</th><th>Ahora</th><th>Antes</th><th>Cambio</th></tr></thead><tbody>${rows.map(x=>`<tr><td>${esc(x.l)}</td><td>${nf(x.v)}</td><td>${nf(x.p)}</td><td>${pctTxt(x.v,x.p)}</td></tr>`).join('')}</tbody></table></details>${metodologiaGrafico(s)}`};
 const chartCruce=()=>{const box=Q('#gout');if(!box)return;LAST=null;LASTL=null;LASTC=null;const L=filtraNotas(),m={};
  L.forEach(n=>{const o=m[n.mn]=m[n.mn]||{l:n.mn,positivo:0,neutral:0,negativo:0,tot:0};const k=n.sent==='positivo'||n.sent==='negativo'?n.sent:'neutral';o[k]++;o.tot++});
  const rows=Object.values(m).sort((a,b)=>b.tot-a.tot).slice(0,Math.max(3,C.max+3));LASTX={rows};
  if(!rows.length){box.innerHTML='<p class="empty" role="status">No hay notas con estos filtros.</p>';return}
- box.innerHTML=`<div class="gch" id="gsvg">${svgCruce(LASTX)}</div>${accs()}<p class="note">${esc(SRC[C.src].nota)}</p>${cobertura()}`};
+ box.innerHTML=`<div class="gch" id="gsvg">${svgCruce(LASTX)}</div>${accs()}<p class="note">${esc(SRC[C.src].nota)}</p>${cobertura()}${metodologiaGrafico(SRC[C.src])}`};
 const chart=()=>{const s=SRC[C.src];LASTC=null;LASTX=null;if(s.linea)return chartLinea();if(s.cruce)return chartCruce();if(C.tipo==='comparar'&&s.f.per)return chartComp();LASTL=null;let d;try{d=agrupa(s.fn(),C.max,s.fijo)}catch(e){console.error('NEWAR Gráficos',e);d=[]}
  LAST=d;const box=Q('#gout');if(!box)return;
  if((C.src==='terminos'||C.src==='menc_elegidas')&&!C.terms.trim()){box.innerHTML='<p class="empty">Escribí arriba las palabras que quieras comparar, separadas por coma.</p>';return}
@@ -248,7 +255,7 @@ const chart=()=>{const s=SRC[C.src];LASTC=null;LASTX=null;if(s.linea)return char
  ${lectura(d,s)}
  ${s.nota?`<p class="note">${esc(s.nota)}</p>`:''}
  ${s.u==='notas'?cobertura():''}
- <details><summary class="note">Ver los números en tabla</summary><table class="gtb"><thead><tr><th>Categoría</th><th>${esc(s.u||'Valor')}</th><th>%</th></tr></thead><tbody>${d.map(x=>`<tr><td>${esc(x.l)}</td><td>${nf(x.v)}</td><td>${(x.v/tot*100).toFixed(1)}%</td></tr>`).join('')}</tbody></table></details>`};
+ <details><summary class="note">Ver los números en tabla</summary><table class="gtb"><thead><tr><th>Categoría</th><th>${esc(s.u||'Valor')}</th><th>%</th></tr></thead><tbody>${d.map(x=>`<tr><td>${esc(x.l)}</td><td>${nf(x.v)}</td><td>${(x.v/tot*100).toFixed(1)}%</td></tr>`).join('')}</tbody></table></details>${metodologiaGrafico(s)}`};
 const dibuja=()=>{const f=Q('#gformbox');if(f)f.innerHTML=form();chart();const g=Q('#gsave');if(g)g.innerHTML=guardados()};
 const archivo=()=>{if(ES.arc&&ES.arc.length)return;arcLoad().then(()=>{GN=null;if(Q('#gout'))chart()})};
 

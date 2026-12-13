@@ -52,6 +52,11 @@ from pathlib import Path
 from urllib import robotparser
 from urllib.parse import urljoin, urlparse
 
+HERE = Path(__file__).resolve().parent
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
+import integracion_fuentes as intf  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 
@@ -118,10 +123,7 @@ def cargar_json(path: Path, default):
 
 
 def guardar_json(path: Path, data) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    intf.escribir_json_atomico(path, data, indent=2)
 
 
 def id_estable(*partes: str) -> str:
@@ -166,19 +168,26 @@ def robots_permite(url: str) -> bool:
         return True
 
 
-def descargar(url: str, timeout: int = 25) -> str:
-    req = urllib.request.Request(
+def descargar(url: str, timeout: int = 25, max_bytes: int = 12 * 1024 * 1024) -> str:
+    _, hdrs, crudo = intf.descargar_bytes_seguros(
         url,
         headers={
             "User-Agent": USER_AGENT,
             "Accept-Language": "es-AR,es;q=0.9",
             "Accept": "text/html,application/xhtml+xml",
         },
+        timeout=timeout,
+        max_bytes=max_bytes,
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        crudo = resp.read()
-        charset = resp.headers.get_content_charset() or "utf-8"
+    charset = "utf-8"
+    ctype = hdrs.get("content-type", "")
+    m = re.search(r"charset=([A-Za-z0-9_\-]+)", ctype, re.I)
+    if m:
+        charset = m.group(1)
+    try:
         return crudo.decode(charset, errors="replace")
+    except LookupError:
+        return crudo.decode("utf-8", errors="replace")
 
 
 def diagnosticar_conexion(url: str, espera: int = 8) -> str:
@@ -799,7 +808,8 @@ def armar_item(fuente: dict, enlace: dict, abs_url: str, politicos,
     if jurisdiccion not in ("Salta", "Salta Capital"):
         menciona_salta = "salta" in fold(texto_para_buscar)
 
-    return {
+    ahora = ahora_iso()
+    item = {
         "id": f"{fuente['id']}-{id_estable(fuente['id'], abs_url)}",
         "titulo": titulo,
         "url": abs_url,
@@ -814,8 +824,18 @@ def armar_item(fuente: dict, enlace: dict, abs_url: str, politicos,
         "contexto": contexto,
         **({"contextos": contextos_pdf} if contextos_pdf else {}),
         "menciona_salta": menciona_salta,
-        "first_seen": ahora_iso(),
+        "first_seen": ahora,
+        "fecha_observacion": ahora,
     }
+    intf.enriquecer_registro_aditivo(
+        item,
+        url=fuente.get("url") or abs_url,
+        fuente_id=fuente.get("fuente_id"),
+        recurso_id=fuente.get("recurso_id"),
+        alias=fuente.get("id"),
+        fecha_observacion=ahora,
+    )
+    return item
 
 
 # ---------------------------------------------------------------------------
@@ -826,16 +846,38 @@ def procesar_fuente(fuente: dict, politicos, urls_ya_guardadas, presupuesto_deta
     fid = fuente["id"]
     nombre = fuente.get("name", fid)
     url = fuente["url"]
-    estado = {"name": nombre, "url": url, "checked_at": ahora_iso()}
+    ahora = ahora_iso()
+    meta = intf.resolver_fuente(
+        url=url,
+        fuente_id=fuente.get("fuente_id"),
+        recurso_id=fuente.get("recurso_id"),
+        alias=fid,
+    )
+    estado = {"name": nombre, "url": url, "checked_at": ahora, "fecha_observacion": ahora}
+    if meta:
+        if meta.get("fuente_id"):
+            estado["fuente_id"] = meta["fuente_id"]
+        if meta.get("recurso_id"):
+            estado["recurso_id"] = meta["recurso_id"]
+        if meta.get("confiabilidad_documental"):
+            estado["confiabilidad_documental"] = meta["confiabilidad_documental"]
 
     if not fuente.get("enabled", True):
         estado["state"] = "desactivada"
+        estado["estado_disponibilidad"] = "desconocida"
         estado["message"] = "Fuente desactivada en fuentes_oficiales.json."
+        return estado, []
+
+    if not intf.validar_url_segura(url):
+        estado["state"] = "error"
+        estado["estado_disponibilidad"] = "no_disponible"
+        estado["message"] = "La URL configurada no es http(s) válida y segura."
         return estado, []
 
     try:
         if not robots_permite(url):
             estado["state"] = "bloqueada"
+            estado["estado_disponibilidad"] = "bloqueada_por_waf"
             estado["message"] = ("El robots.txt de este sitio no permite el acceso "
                                   "automático. No se accede, tal como pide el sitio.")
             return estado, []
@@ -846,10 +888,12 @@ def procesar_fuente(fuente: dict, politicos, urls_ya_guardadas, presupuesto_deta
         html_texto = descargar_con_reintentos(url)
     except urllib.error.HTTPError as e:
         estado["state"] = "error"
+        estado["estado_disponibilidad"] = intf.normalizar_disponibilidad_observada(ok=False, http_status=e.code)
         estado["message"] = f"El sitio respondió con un error HTTP {e.code}."
         return estado, []
     except Exception as e:
         estado["state"] = "error"
+        estado["estado_disponibilidad"] = "no_disponible"
         estado["message"] = (f"No se pudo descargar la página tras 3 intentos "
                              f"({type(e).__name__}: {e}). " + diagnosticar_conexion(url)).strip()
         return estado, []
@@ -858,6 +902,7 @@ def procesar_fuente(fuente: dict, politicos, urls_ya_guardadas, presupuesto_deta
         enlaces = extraer_enlaces(html_texto)
     except Exception as e:
         estado["state"] = "error"
+        estado["estado_disponibilidad"] = "degradada_o_inestable"
         estado["message"] = f"No se pudo interpretar el HTML de la página ({e})."
         return estado, []
 
@@ -872,6 +917,8 @@ def procesar_fuente(fuente: dict, politicos, urls_ya_guardadas, presupuesto_deta
         if not href or href.startswith("#") or href.lower().startswith(("javascript:", "mailto:")):
             continue
         abs_url = urljoin(url, href)
+        if not intf.validar_url_segura(abs_url):
+            continue
         if fuente.get("skip_query"):
             abs_url = abs_url.split("?")[0]
         if not (patron.search(abs_url) or patron.search(href)):
@@ -887,6 +934,7 @@ def procesar_fuente(fuente: dict, politicos, urls_ya_guardadas, presupuesto_deta
 
     if not candidatos:
         estado["state"] = "sin_resultados"
+        estado["estado_disponibilidad"] = "disponible"
         estado["message"] = ("Se pudo leer la página pero no se encontró ningún enlace "
                               "que coincida con el patrón configurado. Puede que el sitio "
                               "haya cambiado de diseño, o que arme su listado con JavaScript.")
@@ -934,6 +982,7 @@ def procesar_fuente(fuente: dict, politicos, urls_ya_guardadas, presupuesto_deta
             nuevos.append(item)
 
     estado["state"] = "ok"
+    estado["estado_disponibilidad"] = "disponible"
     if nuevos:
         estado["message"] = f"{len(nuevos)} publicación(es) nueva(s) en esta corrida."
     elif not pdf_fallos:
@@ -944,6 +993,7 @@ def procesar_fuente(fuente: dict, politicos, urls_ya_guardadas, presupuesto_deta
         estado["message"] += f" {pdf_leidos} PDF leído(s) por dentro."
     if pdf_fallos:
         estado["state"] = "parcial"
+        estado["estado_disponibilidad"] = "degradada_o_inestable"
         estado["message"] += (f" {len(pdf_fallos)} PDF no se pudo leer y se reintenta en la próxima "
                               f"corrida ({'; '.join(sorted(set(pdf_fallos)))}).")
 

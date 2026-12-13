@@ -1,0 +1,399 @@
+# 10. FUENTES OFICIALES Y COBERTURA INSTITUCIONAL
+
+Quiero que NEWAR aproveche al máximo las fuentes públicas oficiales disponibles de Salta, de los municipios y de la Nación Argentina.
+
+No quiero una lista decorativa de enlaces: quiero fuentes que puedan consultarse, procesarse o utilizarse de manera trazable.
+
+### 10.1. Fuentes nacionales
+
+Revisá el registro existente y las fuentes oficiales pertinentes de:
+
+- Poder Ejecutivo Nacional.
+- Ministerios y organismos descentralizados.
+- Congreso de la Nación.
+- Cámara de Diputados.
+- Senado.
+- Boletín Oficial.
+- InfoLEG.
+- SAIJ.
+- Poder Judicial.
+- Corte Suprema.
+- Ministerio Público Fiscal.
+- Ministerio Público de la Defensa.
+- Justicia Electoral.
+- Cámara Nacional Electoral.
+- Dirección Nacional Electoral.
+- ARCA.
+- ANSES.
+- Economía y Finanzas.
+- Presupuesto.
+- BCRA.
+- CNV.
+- INDEC.
+- Datos Argentina.
+- IGN.
+- GeoRef.
+- Auditoría General de la Nación.
+- SIGEN.
+- Oficina Anticorrupción.
+- AAIP.
+- COMPR.AR.
+- CONTRAT.AR.
+- Organismos reguladores.
+- Universidades públicas.
+- Otros organismos y repositorios oficiales relevantes.
+
+### 10.2. Fuentes provinciales
+
+Revisá las fuentes oficiales de:
+
+- Gobierno de Salta.
+- Ministerios.
+- Secretarías.
+- Organismos descentralizados.
+- Boletín Oficial.
+- Legislatura.
+- Poder Judicial.
+- Ministerio Público Fiscal.
+- Ministerio Público de la Defensa.
+- Tribunal Electoral.
+- Organismos de control.
+- Datos abiertos.
+- Estadísticas.
+- Presupuesto.
+- Compras y contrataciones.
+- Obras públicas.
+- Empresas y entes públicos.
+- Universidades y organismos públicos pertinentes.
+
+### 10.3. Los 60 municipios
+
+La cobertura municipal debe tratarse de forma individual.
+
+Verificá el listado canónico de los 60 municipios mediante una fuente provincial oficial antes de utilizarlo.
+
+Para cada municipio, investigá y registrá, cuando existan:
+
+- Portal oficial del Ejecutivo.
+- Intendencia.
+- Secretarías.
+- Concejo Deliberante.
+- Boletín u ordenanzas.
+- Normativa.
+- Presupuesto.
+- Transparencia.
+- Compras.
+- Licitaciones.
+- Obras públicas.
+- Información institucional.
+- Noticias oficiales.
+- Redes institucionales verificables.
+- Otros repositorios públicos pertinentes.
+
+No reemplaces las fuentes municipales por un portal provincial genérico.
+
+Si un municipio no posee una fuente propia verificable, indicá qué se buscó y qué fuentes alternativas oficiales existen.
+
+Diferenciá la cobertura municipal propia de la cobertura a través de fuentes provinciales centralizadas.
+
+### 10.4. Clasificación de fuentes
+
+Conservá la clasificación existente y revisá que se aplique según la naturaleza de la evidencia, no solamente según si el organismo es público o privado.
+
+Diferenciá:
+
+- Fuente oficial primaria.
+- Fuente oficial secundaria.
+- Fuente estadística.
+- Fuente institucional.
+- Fuente periodística.
+- Fuente privada.
+- Fuente complementaria.
+- Fuente inaccesible.
+- Fuente no verificada.
+
+Una noticia no debe sustituir una resolución oficial cuando esta sea necesaria para acreditar un hecho.
+
+### 10.5. Actualización y disponibilidad
+
+Por fuente, registrar:
+
+- URL exacta.
+- Organismo responsable.
+- Tipo de información.
+- Método de consulta.
+- Disponibilidad comprobada.
+- Fecha de última verificación.
+- Última observación.
+- Frecuencia posible de actualización.
+- Restricciones.
+- Recursos disponibles.
+- Limitaciones conocidas.
+
+Diferenciar que un portal exista de que su contenido sea accesible y de que NEWAR lo haya integrado.
+
+---
+
+# 11. EXPERIENCIA DE USO: UNA APLICACIÓN COHERENTE
+
+Quiero que todas las funciones anteriores se puedan utilizar desde una misma aplicación.
+
+No quiero páginas que solamente tengan títulos, tarjetas visuales o botones sin comportamiento real.
+
+### 11.1. Navegación
+
+Revisá todas las rutas existentes y comprobá:
+
+- Que abran correctamente.
+- Que no generen errores.
+- Que los enlaces internos funcionen.
+- Que los enlaces profundos funcionen.
+- Que exista una forma clara de volver.
+- Que no haya páginas vacías.
+- Que las fichas se abran desde los resultados.
+- Que los documentos puedan consultarse.
+- Que los filtros produzcan resultados reales.
+- Que los estados vacíos sean claros.
+
+No cambies la identidad visual de NEWAR innecesariamente.
+
+### 11.2. Pantalla principal
+
+La pantalla principal debe permitir acceder de forma clara a:
+
+- Buscador integral.
+- Personas.
+- Instituciones.
+- Municipios.
+- Licitaciones.
+- Empresas y consultoras.
+- Elecciones.
+- Noticias.
+- Documentos.
+- Mapas.
+- Relaciones.
+- Estadísticas.
+- Fuentes.
+- Trazabilidad.
+
+No sobrecargues la pantalla principal. Priorizá la búsqueda y la navegación útil.
+
+### 11.3. Fichas interconectadas
+
+Desde una ficha de persona debería poder llegarse a sus cargos, elecciones, documentos, noticias y relaciones.
+
+Desde una licitación debería poder llegarse al organismo, proveedor, empresa, documentos y acontecimientos asociados.
+
+Desde una institución debería poder llegarse a sus autoridades, normativa, contrataciones, noticias y actividad.
+
+Desde un municipio debería poder llegarse a sus autoridades, instituciones, elecciones, documentos, contrataciones, mapas y noticias.
+
+Todas las conexiones deben estar respaldadas por datos existentes y referencias verificables.
+
+### 11.4. Diseño adaptable
+
+Verificá:
+
+- Escritorio.
+- Tableta.
+- Móvil.
+
+No debe existir desbordamiento horizontal injustificado, contenido cortado ni controles imposibles de utilizar.
+
+Priorizá legibilidad, velocidad y facilidad de consulta.
+
+---
+
+# 12. CALIDAD, CONFIABILIDAD Y TRANSPARENCIA
+
+NEWAR debe mostrar no solamente información, sino también qué tan respaldada está.
+
+### 12.1. Estados visibles
+
+Diferenciar claramente:
+
+- Dato documentado.
+- Dato respaldado por una fuente.
+- Dato contradictorio.
+- Dato pendiente de verificación.
+- Dato histórico.
+- Dato reemplazado.
+- Inferencia.
+- Información no disponible.
+- Fuente inaccesible.
+
+No ocultar contradicciones.
+
+### 12.2. Actualización
+
+Mostrar cuándo se actualizó una fuente y cuándo fue observada por última vez.
+
+No confundir la fecha de publicación de un documento con la fecha de actualización del sistema.
+
+### 12.3. Prevención de errores
+
+Verificar:
+
+- Duplicados.
+- Relaciones incorrectas.
+- Homónimos.
+- Fechas imposibles.
+- Montos sin unidad.
+- URLs rotas.
+- Fuentes atribuidas incorrectamente.
+- Documentos sin procedencia.
+- Datos históricos eliminados.
+- Afirmaciones sin respaldo.
+- Resultados aproximados presentados como exactos.
+
+### 12.4. Protección de personas
+
+La plataforma trabaja con información pública, pero eso no elimina las obligaciones de cuidado.
+
+No recopilar ni exponer contraseñas, datos personales sensibles, información privada, datos de autenticación ni información reservada.
+
+No construir perfiles sobre atributos sensibles ni presentar acusaciones como hechos.
+
+La información judicial debe tratarse con especial rigor y contexto.
+
+---
+
+# 13. RENDIMIENTO, INDEXACIÓN Y ESCALABILIDAD
+
+La aplicación debe poder trabajar con el volumen real de información que ya contiene y con el crecimiento futuro de sus fuentes.
+
+Revisá:
+
+- Tiempo de búsqueda.
+- Tamaño de índices.
+- Duplicación de datos.
+- Consultas innecesarias.
+- Cargas repetidas.
+- Archivos demasiado pesados.
+- Rendimiento de mapas.
+- Rendimiento de gráficos.
+- Navegación entre fichas.
+- Carga de documentos.
+- Uso de memoria.
+- Errores de red.
+- Comportamiento con colecciones vacías.
+
+No sacrifiques trazabilidad ni exactitud para mejorar velocidad.
+
+La indexación debe ser reproducible y verificable.
+
+Los índices derivados deben poder regenerarse desde los datos originales y sus reglas documentadas.
+
+No crear una segunda base de datos paralela sin justificación.
+
+---
+
+# 14. PRUEBAS OBLIGATORIAS
+
+No alcanza con que la aplicación compile.
+
+Ejecutá las pruebas existentes y agregá las necesarias para verificar las funciones nuevas o corregidas.
+
+### 14.1. Pruebas del buscador
+
+Probar búsquedas de:
+
+- Persona.
+- Homónimo.
+- Institución.
+- Municipio.
+- Licitación.
+- Empresa.
+- Consultora.
+- Elección.
+- Documento.
+- Noticia histórica.
+- Noticia reciente.
+- Número de expediente.
+- Término sin resultados.
+- Término con acentos y variantes.
+
+Comprobar que los resultados correspondan a datos reales.
+
+### 14.2. Pruebas de cronologías
+
+Probar:
+
+- Línea de tiempo de una persona.
+- Línea de tiempo de un candidato.
+- Línea de tiempo electoral.
+- Línea de tiempo institucional.
+- Línea de tiempo de una licitación.
+- Comparación entre dos cronologías.
+
+Comprobar fechas, orden, fuentes y estados.
+
+### 14.3. Pruebas de licitaciones
+
+Probar:
+
+- Búsqueda por número.
+- Búsqueda por organismo.
+- Búsqueda por proveedor.
+- Apertura de ficha.
+- Consulta de documentos.
+- Historial.
+- Comparación.
+- Enlace a fuente original.
+
+### 14.4. Pruebas de documentos
+
+Probar:
+
+- PDF accesible.
+- PDF con texto extraíble.
+- PDF escaneado.
+- PDF bloqueado o inaccesible.
+- Búsqueda dentro del documento.
+- Apertura dentro de la aplicación.
+- Navegación por páginas.
+- Acceso a la fuente original.
+
+### 14.5. Pruebas de relaciones
+
+Probar conexiones entre:
+
+- Persona y cargo.
+- Persona y elección.
+- Persona e institución.
+- Empresa y contratación.
+- Organismo y licitación.
+- Municipio y autoridad.
+- Documento y afirmación.
+- Noticia y acontecimiento.
+
+Comprobar que no aparezcan relaciones sin respaldo.
+
+### 14.6. Pruebas de interfaz
+
+Probar los flujos completos en escritorio y móvil.
+
+No limitarse a comprobar que una URL abre: realizar las acciones que un usuario real utilizaría.
+
+### 14.7. Seguridad
+
+Ejecutar las verificaciones de seguridad existentes.
+
+Revisar especialmente:
+
+- URLs externas.
+- Inyección de contenido.
+- Manejo de archivos.
+- Documentos.
+- Rutas.
+- Datos no confiables.
+- Dependencias.
+- Secretos.
+- Scripts.
+- Permisos.
+- Manejo de errores.
+
+No desactivar controles para conseguir que una prueba pase.
+
+---
+

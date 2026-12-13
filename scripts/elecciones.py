@@ -36,6 +36,10 @@ from urllib.parse import urlparse, urljoin, urlencode
 from datetime import datetime, timezone, timedelta
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+if AQUI not in sys.path:
+    sys.path.insert(0, AQUI)
+import integracion_fuentes as intf  # noqa: E402
+
 RAIZ = os.path.normpath(os.path.join(AQUI, ".."))
 CFG = os.path.join(RAIZ, "data", "elecciones.json")
 DIAG = os.path.join(RAIZ, "data", "elecciones_diagnostico.json")
@@ -488,8 +492,7 @@ def _historial(e, limpio, destino):
                    "v": [[l["nombre"][:40], l["votos"]] for l in ls[:5]]})
     h["muestras"].append({"t": limpio["actualizado"], "m": m["escrutadas"], "n": m["total"], "c": cs})
     h["muestras"] = h["muestras"][-500:]
-    with open(ruta, "w", encoding="utf-8") as f:
-        json.dump(h, f, ensure_ascii=False, separators=(",", ":"))
+    intf.escribir_json_atomico(ruta, h, compact=True, trailing_newline=False)
 
 
 def _pasada():
@@ -550,12 +553,21 @@ def _pasada():
             log("  AVISO:", a)
         m = limpio["mesas"]
         completos.append(m["escrutadas"] == m["total"])
+        fr = e.get("fuente_resultados") or {}
+        if fr.get("adaptador") != "simulacro":
+            meta = intf.resolver_fuente(
+                url=fr.get("url") or fr.get("datos_url"),
+                alias=fr.get("adaptador"),
+            )
+            if meta and meta.get("fuente_id"):
+                limpio["fuente_id"] = meta["fuente_id"]
+                if meta.get("confiabilidad_documental"):
+                    limpio["confiabilidad_documental"] = meta["confiabilidad_documental"]
         if _igual(limpio, previo):
             log("  Sin cambios respecto de lo guardado.")
             continue
         limpio["recolectado"] = t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        with open(destino, "w", encoding="utf-8") as f:
-            json.dump(limpio, f, ensure_ascii=False, indent=1)
+        intf.escribir_json_atomico(destino, limpio, indent=1, trailing_newline=False)
         _historial(e, limpio, destino)
         r["cambios"] = True
         r["resumen"] = f"{m['escrutadas']} de {m['total']} mesas escrutadas"
@@ -708,6 +720,14 @@ def diagnosticar():
     res = {"generado": ahora().astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sitios": []}
     for url in DIAG_URLS:
         s = {"url": url}
+        meta = intf.resolver_fuente(url=url)
+        if meta:
+            if meta.get("fuente_id"):
+                s["fuente_id"] = meta["fuente_id"]
+            if meta.get("recurso_id"):
+                s["recurso_id"] = meta["recurso_id"]
+            if meta.get("confiabilidad_documental"):
+                s["confiabilidad_documental"] = meta["confiabilidad_documental"]
         res["sitios"].append(s)
         try:
             if not permitido(url):
@@ -739,8 +759,7 @@ def diagnosticar():
         except Exception as x:
             s["error"] = f"{type(x).__name__}: {x}"
             log(f"{url}: ERROR {s['error']}")
-    with open(DIAG, "w", encoding="utf-8") as f:
-        json.dump(res, f, ensure_ascii=False, indent=1)
+    intf.escribir_json_atomico(DIAG, res, indent=1, trailing_newline=False)
     log("Diagnóstico guardado en data/elecciones_diagnostico.json")
     return 0
 
@@ -749,7 +768,10 @@ def diagnosticar():
 def probar_dine():
     """Consulta la API con una elección ya terminada (generales 2023) para ver si pide token y cómo se llaman los distritos."""
     token = os.environ.get("DINE_TOKEN", "")
-    res = {"generado": ahora().astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "con_token": bool(token), "distritos": [], "categorias": []}
+    meta = intf.resolver_fuente(alias="dine")
+    res = {"generado": ahora().astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+           "fuente_id": (meta or {}).get("fuente_id") or "NAC-ELEC-DINE",
+           "con_token": bool(token), "distritos": [], "categorias": []}
     base = {"anioEleccion": 2023, "tipoRecuento": 1, "tipoEleccion": 2}
 
     def resumen(r):
@@ -774,8 +796,7 @@ def probar_dine():
         return True
     if barrido("distritos", range(1, 25), lambda d: dict(base, categoriaId=1, distritoId=d)):
         barrido("categorias", range(1, 13), lambda c: dict(base, categoriaId=c))
-    with open(os.path.join(RAIZ, "data", "elecciones_diagnostico_dine.json"), "w", encoding="utf-8") as f:
-        json.dump(res, f, ensure_ascii=False, indent=1)
+    intf.escribir_json_atomico(os.path.join(RAIZ, "data", "elecciones_diagnostico_dine.json"), res, indent=1, trailing_newline=False)
     log("Guardado en data/elecciones_diagnostico_dine.json")
     return 0
 

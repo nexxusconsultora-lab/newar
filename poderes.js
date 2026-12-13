@@ -150,7 +150,7 @@ const paint=async(p,s)=>{const b=Q('#pbody');if(!b)return;
   if(['resumen','noticias','estadisticas'].includes(s)&&!((ES&&ES.arc)||[]).length&&typeof ES!=='undefined'){arcLoad().then(()=>{PN=null;if(Q('#pbody')&&CUR.p===p&&CUR.s===s){const y=scrollY;Q('#pbody').innerHTML=BUILD[p][s]();scrollTo(0,y)}})}
  }catch(e){console.error('NEWAR Poderes',e);if(Q('#pbody'))Q('#pbody').innerHTML='<p class="warn" role="alert">No se pudo armar esta sección. Probá recargar la página.</p>'}};
 /* archivo de prensa compartido con Estadísticas */
-let ARCP=null;const arcLoad=()=>ARCP||(ARCP=(async()=>{if(ES.arc)return ES.arc;try{const ix=await J('archivo/index',null,true),mes=ix&&ix.meses?Object.keys(ix.meses).sort().slice(-2):[];let a=[];for(const m of mes){const d=await J('archivo/'+m,null,true);if(d&&d.items)a=a.concat(d.items)}ES.arc=a}catch(e){ES.arc=ES.arc||[]}return ES.arc})());
+let ARCP=null;const arcLoad=()=>ARCP||(ARCP=(typeof ES!=='undefined'&&ES.cargarArchivo)?ES.cargarArchivo(2):Promise.resolve([]));
 const repaint=()=>{const y=scrollY;paint(CUR.p,CUR.s).then(()=>scrollTo(0,y))};
 const mk=(p,orig)=>{const nombre=p==='eje'?'ejecutivo':'legislativo';
  return function(id){const s=BUILD[p][id]?id:'resumen';CUR={p,s};PS[p].sec=s;setTimeout(()=>paint(p,s),0);

@@ -1,0 +1,414 @@
+# 5. ELECCIONES, CANDIDATOS Y LÍNEAS DE TIEMPO
+
+Esta es otra capacidad prioritaria.
+
+Quiero poder reconstruir la historia política y electoral de una persona, una candidatura, un partido, una agrupación o una jurisdicción.
+
+### 5.1. Información electoral
+
+Integrá las fuentes oficiales disponibles de:
+
+- Cámara Nacional Electoral.
+- Dirección Nacional Electoral.
+- Justicia Electoral.
+- Organismos electorales provinciales.
+- Tribunal Electoral de Salta.
+- Boletines oficiales.
+- Legislaturas.
+- Municipios.
+- Otras fuentes institucionales pertinentes.
+
+Buscar y relacionar:
+
+- Elecciones nacionales.
+- Elecciones provinciales.
+- Elecciones municipales.
+- Elecciones legislativas.
+- Elecciones ejecutivas.
+- Elecciones constituyentes, cuando existan.
+- Primarias, cuando correspondan.
+- Candidatos.
+- Listas.
+- Agrupaciones.
+- Partidos.
+- Cargos en disputa.
+- Resultados.
+- Votos.
+- Porcentajes.
+- Participación electoral.
+- Bancas obtenidas.
+- Asunción de autoridades.
+- Reemplazos y sucesiones.
+
+No completar datos históricos mediante estimaciones.
+
+### 5.2. Línea de tiempo individual
+
+Cada persona debe poder tener una línea de tiempo cronológica con eventos documentados, como:
+
+- Primera aparición institucional verificable.
+- Designaciones.
+- Asunciones.
+- Renuncias.
+- Cambios de cargo.
+- Candidaturas.
+- Elecciones.
+- Resultados.
+- Asunción de bancas.
+- Proyectos legislativos.
+- Votaciones relevantes.
+- Resoluciones.
+- Eventos institucionales.
+- Noticias históricas.
+- Noticias recientes.
+- Documentos asociados.
+
+Cada evento debe tener fecha, descripción, fuente y enlace al respaldo disponible.
+
+Si una fecha es aproximada, incompleta o solamente corresponde a la publicación de una noticia, indicarlo.
+
+### 5.3. Línea de tiempo electoral
+
+Debe poder reconstruirse la trayectoria de un candidato:
+
+- Elecciones en las que participó.
+- Año.
+- Jurisdicción.
+- Categoría electoral.
+- Agrupación.
+- Lista.
+- Cargo al que se postuló.
+- Resultado.
+- Votos y porcentajes, si están disponibles.
+- Fuente oficial.
+- Documentación respaldatoria.
+- Cargos posteriores, si se encuentran acreditados.
+
+No asumir que una candidatura se tradujo en un cargo.
+
+### 5.4. Líneas de tiempo comparativas
+
+Permitir comparar cronologías de dos o más personas, instituciones o acontecimientos.
+
+Ejemplos:
+
+- Dos candidatos y sus trayectorias electorales.
+- Un intendente y los cambios de autoridades de su municipio.
+- Una institución y sus titulares históricos.
+- Dos empresas y sus contrataciones públicas documentadas.
+- Un acontecimiento político y sus consecuencias institucionales documentadas.
+
+La herramienta debe permitir filtrar períodos y abrir la fuente de cada acontecimiento.
+
+---
+
+# 6. NOTICIAS, ACTUALIDAD E HISTORIAL INFORMATIVO
+
+NEWAR debe integrar información periodística sin confundirla con fuentes oficiales.
+
+Quiero encontrar noticias actuales y antiguas relacionadas con:
+
+- Personas.
+- Candidatos.
+- Funcionarios.
+- Exfuncionarios.
+- Empresas.
+- Consultoras.
+- Instituciones.
+- Municipios.
+- Legislaturas.
+- Organismos judiciales.
+- Elecciones.
+- Licitaciones.
+- Obras públicas.
+- Economía.
+- Política.
+- Relaciones institucionales.
+- Acontecimientos de interés público.
+
+### 6.1. Noticias históricas y recientes
+
+Debe ser posible:
+
+- Buscar noticias por persona.
+- Buscar por empresa o consultora.
+- Buscar por organismo.
+- Buscar por municipio.
+- Buscar por tema.
+- Buscar por fecha.
+- Reconstruir noticias relacionadas con un acontecimiento.
+- Consultar noticias antiguas y recientes.
+- Ordenar cronológicamente.
+- Comparar distintas coberturas de un mismo hecho.
+
+Diferenciar:
+
+- Fecha del acontecimiento.
+- Fecha de publicación.
+- Fecha de actualización del artículo.
+- Fecha en que NEWAR lo observó.
+
+No presentar una noticia antigua como actualidad.
+
+### 6.2. Actualización de información
+
+Quiero que el sistema detecte nueva información tan pronto como las fuentes permitan obtenerla.
+
+Para conseguirlo:
+
+1. Revisá los recolectores existentes.
+2. Identificá qué fuentes permiten actualización automatizada.
+3. Identificá cuáles necesitan consulta periódica.
+4. Identificá cuáles son manuales o inaccesibles.
+5. Priorizá fuentes oficiales y de alto valor.
+6. Evitá descargar o procesar repetidamente el mismo contenido.
+7. Registrá errores, fechas y resultados de cada consulta.
+8. Conservá los datos históricos.
+
+No afirmes que NEWAR ofrece información en tiempo real si la fuente se actualiza una vez al día, una vez a la semana o mediante publicación manual.
+
+La interfaz debe mostrar la última actualización comprobada de cada fuente o conjunto de datos.
+
+### 6.3. Seguimiento de temas
+
+Cuando los datos existentes lo permitan, incorporá la posibilidad de seguir:
+
+- Personas.
+- Instituciones.
+- Empresas.
+- Consultoras.
+- Municipios.
+- Temas.
+- Licitaciones.
+- Procesos electorales.
+- Acontecimientos.
+
+Las alertas y seguimientos deben ser funcionales, no botones decorativos. Si necesitan una infraestructura adicional que no existe, dejá documentada la limitación y no simules notificaciones.
+
+---
+
+# 7. EMPRESAS, CONSULTORAS Y ACTIVIDAD ECONÓMICA
+
+NEWAR debe poder investigar organizaciones y su actividad pública documentada.
+
+Incluir, cuando existan fuentes públicas y registros disponibles:
+
+- Empresas.
+- Consultoras.
+- Proveedores.
+- Contratistas.
+- Cámaras empresariales.
+- Organizaciones.
+- Sociedades.
+- Entidades públicas y privadas de relevancia institucional.
+
+### 7.1. Fichas de organizaciones
+
+Mostrar, cuando esté documentado:
+
+- Nombre.
+- Tipo de organización.
+- Actividad declarada.
+- Jurisdicción.
+- Fuentes oficiales.
+- Sitio web institucional.
+- Noticias.
+- Contrataciones públicas.
+- Licitaciones.
+- Adjudicaciones.
+- Organismos con los que se relaciona.
+- Documentos públicos.
+- Participación en acontecimientos.
+- Historial de información observada.
+
+No inventar datos societarios ni asumir que dos empresas son la misma por tener nombres similares.
+
+No publicar información privada, domicilios particulares ni datos protegidos.
+
+### 7.2. Consultoras y sector privado
+
+Quiero que el buscador permita encontrar noticias, documentos, contratos, menciones públicas y relaciones institucionales documentadas de consultoras y empresas.
+
+Diferenciar claramente:
+
+- Información registral oficial.
+- Información contractual pública.
+- Información institucional publicada por la propia organización.
+- Noticias periodísticas.
+- Inferencias.
+- Información no verificada.
+
+No presentar una noticia como prueba de una relación contractual.
+
+### 7.3. Comparación de organizaciones
+
+Cuando haya datos suficientes, permitir comparar:
+
+- Actividad pública.
+- Contrataciones.
+- Organismos relacionados.
+- Montos documentados.
+- Períodos.
+- Noticias.
+- Documentos.
+- Fuentes.
+
+No crear indicadores de desempeño sin metodología ni datos verificables.
+
+---
+
+# 8. MAPAS, RELACIONES Y GRÁFICOS
+
+NEWAR debe aprovechar sus módulos de mapas, gráficos y relaciones existentes.
+
+No crear módulos duplicados si ya existe una función que puede ampliarse.
+
+### 8.1. Mapas
+
+Integrar la información territorial disponible de:
+
+- Provincia de Salta.
+- Departamentos.
+- 60 municipios.
+- Organismos.
+- Instituciones.
+- Obras públicas.
+- Licitaciones.
+- Acontecimientos.
+- Información electoral.
+- Indicadores económicos y sociales.
+- Fuentes de información.
+
+Cuando los datos lo permitan, permitir seleccionar un municipio y consultar:
+
+- Autoridades.
+- Instituciones.
+- Concejo Deliberante.
+- Fuentes oficiales.
+- Normativa.
+- Licitaciones.
+- Obras públicas.
+- Noticias.
+- Información electoral.
+- Documentos.
+- Datos históricos.
+
+No mostrar un municipio como completamente cubierto si solamente existe una fuente provincial centralizada.
+
+### 8.2. Mapas de relaciones
+
+Quiero poder visualizar conexiones documentadas entre:
+
+- Personas.
+- Cargos.
+- Organismos.
+- Instituciones.
+- Empresas.
+- Consultoras.
+- Licitaciones.
+- Contratos.
+- Documentos.
+- Acontecimientos.
+
+Cada conexión debe explicar por qué existe y qué fuente la respalda.
+
+Diferenciar visualmente relaciones directas documentadas de relaciones inferidas.
+
+No representar coincidencias nominales como relaciones reales.
+
+### 8.3. Gráficos
+
+Aprovechar los datos reales para construir:
+
+- Evolución temporal.
+- Comparaciones entre períodos.
+- Distribución territorial.
+- Actividad legislativa.
+- Resultados electorales.
+- Contrataciones por organismo.
+- Montos por período.
+- Actividad institucional.
+- Evolución de autoridades.
+- Cobertura de fuentes.
+- Otros indicadores pertinentes.
+
+Cada gráfico debe indicar:
+
+- Fuente.
+- Período.
+- Unidad de medida.
+- Jurisdicción.
+- Cobertura.
+- Fecha de actualización.
+- Limitaciones.
+
+No transformar datos faltantes en cero. No presentar muestras parciales como estadísticas completas.
+
+---
+
+# 9. DOCUMENTOS Y VISUALIZACIÓN DE PDF DENTRO DE NEWAR
+
+Esta funcionalidad es prioritaria.
+
+Quiero poder consultar documentos desde la propia aplicación sin tener que descargarlos obligatoriamente para leerlos.
+
+### 9.1. Visor de documentos
+
+Implementá un visor integrado que permita previsualizar, cuando el formato y el acceso lo permitan:
+
+- PDF.
+- Boletines oficiales.
+- Leyes.
+- Decretos.
+- Resoluciones.
+- Ordenanzas.
+- Pliegos de licitación.
+- Actas.
+- Sentencias.
+- Informes.
+- Presupuestos.
+- Documentos institucionales.
+
+El usuario debe poder abrir el documento dentro de NEWAR, sin abandonar la aplicación cuando técnicamente sea posible.
+
+### 9.2. Funciones del visor PDF
+
+Cuando el documento lo permita:
+
+- Mostrar el documento dentro de la aplicación.
+- Navegar por páginas.
+- Ampliar y reducir.
+- Buscar texto dentro del documento.
+- Seleccionar y copiar texto.
+- Mostrar número de página.
+- Consultar metadatos.
+- Abrir el documento original.
+- Consultar la fuente.
+- Relacionar el PDF con personas, instituciones, licitaciones y acontecimientos.
+- Acceder a su cadena de trazabilidad.
+
+La descarga puede estar disponible como opción, pero no debe ser el mecanismo obligatorio de consulta.
+
+### 9.3. Limitaciones
+
+Si el PDF está bloqueado, requiere autenticación, tiene restricciones o no permite visualización embebida:
+
+- Informarlo claramente.
+- Mostrar la fuente original.
+- Evitar errores de consola.
+- Ofrecer una alternativa de consulta cuando exista.
+
+Para documentos escaneados, identificar si tienen texto extraíble o requieren OCR. No afirmar que el contenido está indexado cuando solamente se almacena el enlace al archivo.
+
+No introducir una dependencia paga. Aprovechar primero las herramientas y bibliotecas existentes o soluciones gratuitas compatibles.
+
+### 9.4. Búsqueda dentro de documentos
+
+Integrar los documentos al buscador general cuando exista contenido extraíble.
+
+Permitir encontrar palabras, nombres, números de expediente, artículos y referencias dentro de documentos indexados.
+
+Los resultados deben indicar documento y página cuando esa información esté disponible.
+
+---
+

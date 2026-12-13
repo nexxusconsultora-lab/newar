@@ -1,0 +1,517 @@
+# NEWAR — ETAPA 10/10
+## CIERRE INTEGRAL, AUDITORÍA FINAL, INTEGRACIÓN TOTAL DE DATOS Y FUNCIONALIDAD OPERATIVA
+
+**INSTRUCCIÓN PRINCIPAL: esta es la última etapa del plan original de diez etapas. No crear una Etapa 11. No declarar terminado aquello que no haya sido comprobado. No simular funcionalidades, datos, conexiones, resultados, fuentes ni actualizaciones.**
+
+Quiero que realices el cierre integral de NEWAR, el sistema de inteligencia institucional desarrollado por Nexus Consultora.
+
+Esta etapa no consiste solamente en corregir errores, ordenar archivos o mejorar la interfaz. Su objetivo es conseguir que NEWAR sea una aplicación integrada, navegable, coherente y verdaderamente útil para investigar, consultar, relacionar, comparar y seguir información pública.
+
+El resultado debe ser una demo funcional y verificable del producto, con sus capacidades reales claramente identificadas, sus limitaciones transparentes y una base preparada para una futura etapa comercial.
+
+**No quiero que me entregues un informe diciendo que todo funciona si no lo comprobaste. Quiero que inspecciones, pruebes, corrijas, integres y vuelvas a probar.**
+
+---
+
+# 0. REGLAS INNEGOCIABLES
+
+## 0.1. Trabajar sobre el proyecto real
+
+Antes de modificar cualquier archivo:
+
+1. Inspeccioná el repositorio completo y su estado actual.
+2. Revisá la rama activa, los últimos cambios, los archivos existentes y los cambios pendientes.
+3. Comprobá que las Etapas 1 a 9 estén efectivamente implementadas.
+4. Contrastá los informes anteriores con el contenido real de los archivos.
+5. Identificá qué funcionalidades existen, cuáles están conectadas, cuáles funcionan parcialmente y cuáles solamente están documentadas.
+6. Identificá datos duplicados, inconsistencias, rutas rotas, fuentes inexistentes, enlaces incorrectos y funcionalidades que dependan de archivos que no estén presentes.
+7. No supongas que un archivo existe porque aparece mencionado en un informe anterior.
+
+No reconstruyas el proyecto desde cero.
+
+No reemplaces archivos completos cuando sea posible realizar modificaciones puntuales.
+
+No elimines funciones, módulos, secciones, datos históricos, fuentes o capacidades existentes para simplificar el trabajo.
+
+## 0.2. Preservar la identidad y arquitectura de NEWAR
+
+Debe conservarse la arquitectura epistemológica:
+
+SOURCE → OBSERVATION → EVIDENCE → [INFERENCE →] ASSERTION → ASSERTION_DECISION → PROJECTION.
+
+También deben conservarse los principios ya establecidos:
+
+- Las fuentes originales deben poder identificarse.
+- Las observaciones deben conservar su procedencia.
+- Las evidencias deben distinguir respaldo y contradicción.
+- Las inferencias deben estar identificadas como tales.
+- Las afirmaciones deben mantener su historial.
+- Las decisiones sobre afirmaciones deben ser trazables.
+- Las proyecciones no deben convertirse en una fuente independiente de verdad.
+- Los datos históricos no deben desaparecer cuando cambia una autoridad, un cargo o una situación.
+- Los homónimos no deben fusionarse automáticamente.
+- Las fechas de publicación, observación, vigencia real y vigencia canónica deben mantenerse diferenciadas.
+
+No modificar el modelo epistemológico, el esquema de datos ni la arquitectura central sin una necesidad demostrada y una autorización expresa.
+
+## 0.3. Restricciones económicas y de seguridad
+
+- Presupuesto de implementación: cero.
+- No contratar servicios.
+- No incorporar suscripciones, APIs pagas, servidores pagos o dependencias comerciales.
+- No introducir claves, contraseñas o tokens en el repositorio.
+- No desactivar controles de seguridad.
+- No eludir CAPTCHA, autenticaciones, restricciones de acceso o políticas de robots.
+- No realizar accesos no autorizados ni recopilar información privada.
+- Utilizar información pública y fuentes legalmente accesibles.
+- Respetar las condiciones de uso y las restricciones técnicas de cada fuente.
+
+Si una capacidad necesita infraestructura que actualmente no existe, documentarla y ofrecer una alternativa gratuita viable. No fingir que está operativa.
+
+## 0.4. Protocolo de cambios
+
+Antes de cada grupo de modificaciones importantes:
+
+1. Explicá qué problema encontraste.
+2. Indicá qué archivo o módulo afecta.
+3. Explicá qué cambiarías.
+4. Justificá el beneficio funcional.
+5. Indicá el riesgo de regresión.
+6. Comprobá que no se esté modificando simultáneamente un archivo crítico desde dos procesos.
+
+Después de cada grupo:
+
+1. Ejecutá las pruebas correspondientes.
+2. Comprobá que no se hayan roto funciones anteriores.
+3. Registrá los resultados.
+4. Continuá con el siguiente grupo si no existen bloqueos.
+
+No solicites autorización para cada corrección menor, segura y necesaria que esté dentro del alcance de esta Etapa 10. Sí detenete y solicitá autorización si necesitás cambiar la arquitectura, eliminar información, modificar sustancialmente el modelo de datos, introducir costos o alterar una función existente de manera incompatible.
+
+---
+
+# 1. AUDITORÍA REAL DE LAS ETAPAS 1 A 9
+
+La primera tarea consiste en verificar que el trabajo anterior esté realmente integrado.
+
+Inspeccioná especialmente:
+
+- `data/fuentes_registro.json`
+- `data/fuentes_index.json`
+- `data/trazabilidad_documental.json`
+- `scripts/fuentes_index.py`
+- `scripts/trazabilidad_documental.py`
+- `consulta_core.js`
+- `trazabilidad_ui.js`
+- `GUIA_INTERFAZ_CONSULTA_NEWAR.md`
+- Los archivos de personas, autoridades, instituciones, municipios, noticias, documentos, eventos, mapas y demás colecciones existentes.
+- Los recolectores y automatizaciones.
+- Las pruebas unitarias, de integración, seguridad y compilación.
+- Los módulos de búsqueda, mapas, gráficos, relaciones, consultoría y trazabilidad.
+
+No te limites a los archivos mencionados: descubrí y revisá todos los archivos relevantes del repositorio.
+
+### 1.1. Verificación especial de la Etapa 9
+
+El informe anterior afirma, entre otras cosas:
+
+- Existencia de un buscador unificado.
+- Integración de trazabilidad documental.
+- Fichas de personas.
+- Fichas institucionales.
+- Catálogo de fuentes.
+- Mapa territorial.
+- Integración de documentos oficiales.
+- Navegación por rutas internas.
+- Pruebas unitarias y de integración aprobadas.
+- Verificación en Chromium para escritorio y móvil.
+
+Comprobá cada afirmación individualmente.
+
+No des por válida una prueba solamente porque aparece mencionada en un informe. Ejecutala cuando sea posible y verificá sus resultados.
+
+Revisá especialmente las cifras municipales informadas en la Etapa 9:
+
+- 13 municipios con portal ejecutivo propio verificado.
+- 46 cubiertos únicamente por un portal provincial centralizado.
+- 1 sin portal web propio verificado.
+- 5 con fuente propia de Concejo Deliberante.
+
+Comprobá qué significa cada categoría, si existen superposiciones y si las cifras coinciden con el registro real de fuentes. No sumes categorías que se superponen ni presentes cobertura provincial como si fuera cobertura municipal propia.
+
+Revisá también si las rutas internas mencionadas funcionan realmente y si las fichas, documentos, mapas y búsquedas muestran datos reales.
+
+### 1.2. Matriz obligatoria de auditoría
+
+Creá una matriz que clasifique cada capacidad:
+
+- OPERATIVA: funciona y fue probada.
+- PARCIAL: funciona, pero tiene limitaciones.
+- DESCONECTADA: existe, pero no está correctamente integrada.
+- INACTIVA: está implementada, pero no funciona.
+- NO IMPLEMENTADA: todavía no existe.
+- BLOQUEADA POR FUENTE: depende de un tercero o de una limitación de acceso.
+- NO VERIFICADA: no hay evidencia suficiente para afirmar que funciona.
+
+No conviertas una capacidad parcial en operativa por el simple hecho de que exista su interfaz.
+
+---
+
+# 2. OBJETIVO CENTRAL: UNIFICAR TODA LA INFORMACIÓN DE NEWAR
+
+Quiero que NEWAR pueda consultar y relacionar toda la información que efectivamente contiene su base de datos y sus fuentes integradas.
+
+No quiero múltiples buscadores aislados que no se comuniquen entre sí.
+
+Quiero un núcleo de consulta que permita buscar información desde una única experiencia, aprovechando:
+
+- El índice de fuentes.
+- La trazabilidad documental.
+- Las colecciones existentes.
+- Las personas.
+- Las autoridades.
+- Las instituciones.
+- Los municipios.
+- Los documentos.
+- Las noticias.
+- Las sesiones legislativas.
+- Las normas.
+- Las licitaciones.
+- Los contratos y adjudicaciones.
+- Los eventos.
+- Los mapas.
+- Los gráficos.
+- Las relaciones.
+- Los antecedentes históricos.
+- Las demás bases de datos públicas que estén incorporadas al sistema.
+
+El buscador debe consultar las colecciones reales disponibles, no solamente una selección de ellas.
+
+### 2.1. Búsqueda integral
+
+Una búsqueda debe poder encontrar, según la información existente:
+
+- Personas.
+- Candidatos.
+- Funcionarios.
+- Exfuncionarios.
+- Legisladores.
+- Exlegisladores.
+- Intendentes y exintendentes.
+- Concejales y exconcejales.
+- Autoridades judiciales.
+- Autoridades administrativas.
+- Instituciones.
+- Organismos.
+- Empresas.
+- Consultoras.
+- Contratistas del Estado.
+- Proveedores.
+- Licitaciones.
+- Concursos.
+- Compras públicas.
+- Contratos.
+- Adjudicaciones.
+- Presupuestos.
+- Obras públicas.
+- Expedientes y documentos públicos.
+- Leyes y decretos.
+- Resoluciones.
+- Ordenanzas.
+- Sesiones.
+- Votaciones.
+- Noticias actuales.
+- Noticias históricas.
+- Elecciones.
+- Candidaturas.
+- Resultados electorales.
+- Relaciones institucionales.
+- Acontecimientos y cronologías.
+- Información geográfica.
+- Estadísticas e indicadores.
+
+La lista no debe limitarse artificialmente a estas categorías: debe incluir las demás categorías presentes en los datos reales.
+
+### 2.2. Búsqueda inteligente y precisa
+
+El buscador debe:
+
+- Ignorar diferencias irrelevantes entre mayúsculas y minúsculas.
+- Tolerar acentos y variantes razonables de escritura.
+- Permitir búsquedas por nombre, apellido, institución, cargo, municipio, fecha, número de expediente, número de licitación, organismo y palabras clave.
+- Admitir coincidencias exactas y aproximadas.
+- Identificar resultados relacionados sin presentarlos como coincidencias exactas.
+- Permitir buscar dentro de documentos cuando exista texto extraíble.
+- Buscar en títulos, metadatos, contenido indexado y referencias.
+- Mostrar por qué aparece cada resultado.
+- Mostrar la fuente que respalda cada coincidencia.
+- Permitir abrir el resultado directamente.
+- Permitir continuar investigando desde el resultado hacia sus relaciones, documentos y antecedentes.
+
+La búsqueda aproximada nunca debe fusionar personas ni entidades diferentes.
+
+### 2.3. Filtros
+
+Implementá filtros útiles cuando existan datos suficientes:
+
+- Fecha desde/hasta.
+- Tipo de entidad.
+- Municipio.
+- Departamento.
+- Provincia.
+- Organismo.
+- Cargo.
+- Partido o agrupación, cuando corresponda.
+- Tipo de documento.
+- Tipo de contratación.
+- Estado de licitación.
+- Estado de afirmación.
+- Estado canónico.
+- Fuente.
+- Confiabilidad de la fuente.
+- Período histórico.
+- Coincidencia exacta o aproximada.
+
+No mostrar filtros vacíos o ficticios.
+
+### 2.4. Resultados y trazabilidad
+
+Cada resultado debe mostrar, según corresponda:
+
+- Nombre o título.
+- Tipo de registro.
+- Fecha.
+- Organismo relacionado.
+- Municipio o jurisdicción.
+- Estado.
+- Breve descripción.
+- Fuente.
+- Fecha de publicación.
+- Fecha de observación.
+- Enlace al documento o registro original.
+- Nivel de respaldo disponible.
+- Relaciones con otras entidades.
+
+Debe existir una navegación clara entre resultado, ficha, documento y cadena de trazabilidad.
+
+No presentar una inferencia como hecho confirmado.
+
+---
+
+# 3. LICITACIONES, COMPRAS PÚBLICAS Y CONTRATACIONES
+
+Esta es una capacidad prioritaria.
+
+Quiero que NEWAR permita investigar licitaciones y contrataciones públicas de Salta y de la Nación Argentina, incorporando también las fuentes municipales que efectivamente existan.
+
+### 3.1. Información que debe poder encontrarse
+
+- Licitaciones públicas.
+- Licitaciones privadas, cuando sean públicas.
+- Concursos de precios.
+- Contrataciones directas.
+- Compras.
+- Concursos de antecedentes.
+- Concesiones.
+- Contratos públicos.
+- Adjudicaciones.
+- Proveedores.
+- Empresas participantes, cuando la fuente lo informe.
+- Organismos contratantes.
+- Presupuestos oficiales.
+- Montos ofertados.
+- Montos adjudicados.
+- Plazos.
+- Objetos de contratación.
+- Expedientes.
+- Pliegos.
+- Actas de apertura.
+- Dictámenes.
+- Resoluciones.
+- Modificaciones.
+- Prórrogas.
+- Rescisiones.
+- Información de ejecución contractual, cuando exista.
+- Obras públicas y sus avances documentados.
+
+### 3.2. Fuentes
+
+Integrá y aprovechá las fuentes nacionales, provinciales y municipales que ya estén en el registro, y verificá si existen recursos oficiales adicionales.
+
+Entre otras, investigá las fuentes oficiales pertinentes de:
+
+- COMPR.AR.
+- CONTRAT.AR.
+- Boletín Oficial de la República Argentina.
+- Organismos nacionales contratantes.
+- Portales de compras y contrataciones de Salta.
+- Boletín Oficial de Salta.
+- Organismos provinciales.
+- Municipios.
+- Concejos Deliberantes, cuando publiquen información pertinente.
+- Organismos de control.
+
+No inventes APIs ni endpoints.
+
+No afirmes que una plataforma está integrada solamente porque se puede abrir su página web.
+
+### 3.3. Ficha individual de licitación
+
+Cada licitación o contratación debe contar con una ficha que, cuando los datos estén disponibles, muestre:
+
+- Identificador o número.
+- Organismo.
+- Jurisdicción.
+- Objeto.
+- Tipo de procedimiento.
+- Fecha de publicación.
+- Fecha de apertura.
+- Fecha de cierre.
+- Presupuesto oficial.
+- Ofertas.
+- Adjudicatario.
+- Monto adjudicado.
+- Estado del procedimiento.
+- Expediente.
+- Documentos asociados.
+- Fuente original.
+- Historial de modificaciones.
+- Relación con proveedores, empresas, funcionarios y organismos.
+
+Los campos no publicados deben figurar como no disponibles, no estimarse.
+
+### 3.4. Investigación y comparación
+
+Permití:
+
+- Comparar licitaciones del mismo organismo.
+- Comparar contrataciones por período.
+- Comparar montos.
+- Buscar un proveedor en distintos procedimientos.
+- Encontrar adjudicaciones relacionadas.
+- Consultar antecedentes de una empresa en registros públicos.
+- Identificar relaciones documentadas entre contrataciones, organismos y empresas.
+- Construir una cronología de un procedimiento.
+
+No califiques una contratación como irregular por una coincidencia, una relación o una diferencia de montos. Mostrá datos verificables y dejá clara la diferencia entre observación, hipótesis y conclusión.
+
+---
+
+# 4. PERSONAS, CARGOS, ANTECEDENTES Y COMPARACIÓN
+
+Quiero que NEWAR permita investigar personas a partir de información pública, documentada y legalmente accesible.
+
+### 4.1. Fichas completas
+
+Las fichas deben poder reunir información existente sobre:
+
+- Nombre.
+- Identificadores internos.
+- Cargos actuales.
+- Cargos anteriores.
+- Organismos donde trabajó o ejerció funciones.
+- Períodos documentados.
+- Candidaturas.
+- Participación electoral.
+- Afiliaciones o pertenencias políticas únicamente cuando estén documentadas en fuentes públicas pertinentes.
+- Actividad legislativa.
+- Proyectos.
+- Votaciones.
+- Sesiones.
+- Resoluciones.
+- Designaciones.
+- Renuncias.
+- Nombramientos.
+- Declaraciones oficiales publicadas.
+- Documentos relacionados.
+- Noticias vinculadas.
+- Eventos.
+- Relaciones institucionales documentadas.
+- Fuentes que respaldan cada dato.
+
+La ficha debe diferenciar claramente entre cargo actual, cargo histórico, candidatura, mención periodística y relación inferida.
+
+### 4.2. Cargos y trayectoria
+
+Debe ser posible consultar:
+
+- Qué cargos ocupó una persona.
+- En qué institución.
+- En qué jurisdicción.
+- Desde cuándo y hasta cuándo, si existen fechas verificadas.
+- Qué documentos acreditan esos cargos.
+- Qué personas ocuparon antes o después el mismo cargo.
+- Qué cambios de autoridades ocurrieron.
+- Qué información sigue vigente y cuál es histórica.
+
+No inferir que una persona ocupó un cargo solamente porque aparece mencionada en una noticia.
+
+### 4.3. Comparación de personas
+
+Quiero una herramienta para seleccionar dos o más personas y comparar:
+
+- Trayectoria institucional.
+- Cargos.
+- Períodos.
+- Participación electoral.
+- Candidaturas.
+- Resultados electorales disponibles.
+- Actividad legislativa.
+- Proyectos y votaciones.
+- Instituciones relacionadas.
+- Documentos.
+- Noticias.
+- Eventos.
+- Relaciones documentadas.
+
+La comparación debe indicar qué información existe para cada persona y qué información falta.
+
+No realizar rankings subjetivos ni asignar puntuaciones arbitrarias.
+
+### 4.4. Identidad y homónimos
+
+Implementá controles estrictos:
+
+- No fusionar automáticamente personas con nombres similares.
+- No asociar un expediente a una persona por coincidencia nominal únicamente.
+- No trasladar antecedentes entre personas diferentes.
+- Mostrar advertencias cuando exista ambigüedad.
+- Permitir revisar la evidencia que justifica una identidad.
+- Conservar las decisiones de identificación y su historial.
+
+### 4.5. Información judicial
+
+Permitir encontrar y consultar información judicial pública disponible en fuentes oficiales:
+
+- Expedientes y actuaciones publicados.
+- Resoluciones.
+- Sentencias.
+- Fallos.
+- Comunicados oficiales.
+- Información institucional del Poder Judicial.
+- Ministerio Público Fiscal.
+- Ministerio Público de la Defensa.
+- Organismos de control.
+- Información pública sobre causas, cuando la fuente permita su consulta.
+
+Distinguir rigurosamente:
+
+- Denuncia.
+- Investigación.
+- Imputación.
+- Procesamiento, si corresponde.
+- Acusación.
+- Juicio.
+- Sentencia.
+- Condena no firme.
+- Condena firme.
+- Absolución.
+- Archivo.
+- Sobreseimiento.
+
+No presentar una investigación como culpabilidad ni una mención periodística como antecedente judicial confirmado.
+
+Respetar la presunción de inocencia, la privacidad y las restricciones legales de publicación. No recolectar datos judiciales reservados ni información personal sensible que no corresponda divulgar.
+
+---
+

@@ -21,7 +21,7 @@ const cov=(all,days)=>{const now=Date.now(),c=all.filter(n=>n.ts>=now-days*DAY).
 
 /* ---------- Archivo de prensa (se comparte con Estadísticas) ---------- */
 let JARC=null;
-const jArc=()=>JARC||(JARC=(async()=>{if(ES.arc)return ES.arc;try{const ix=await J('archivo/index',null,true),mes=ix&&ix.meses?Object.keys(ix.meses).sort().slice(-2):[];let a=[];for(const m of mes){const l=await J('archivo/'+m,[],true);a=a.concat(l||[])}ES.arc=a}catch(e){ES.arc=ES.arc||[]}return ES.arc})());
+const jArc=()=>JARC||(JARC=(typeof ES!=='undefined'&&ES.cargarArchivo)?ES.cargarArchivo(2):Promise.resolve([]));
 
 /* ---------- Detección por vocabulario (solo título) ---------- */
 const EXC=/defensa y justicia|tribunal de disciplina|(deficit|ajuste|politica|presion|superavit|equilibrio|cuentas?|resultado|reforma|gasto|pacto|consolidacion|esfuerzo|control|crisis|ancla|situacion|cepo|dato|numeros|saneamiento|sustentabilidad|responsabilidad|frente|emision|estimulo|impulso|exceso|desequilibrio|beneficios?|carga|bache|inocencia|presupuesto|tierras?|hectareas) fiscal(es)?\b|\bfiscal (primario|financiero|y monetari\w+)\b|justicia social|justicialist|\ -\ temas\ -\ /g;
@@ -156,7 +156,7 @@ function sNoticias(){
  return`<p class="lede">Notas de prensa con vocabulario judicial y publicaciones oficiales, siempre con su fecha. El filtro mira solo el título.</p>
  <div id="jnf"><div class="ctl">${segB('amb',[['','Todas'],['nac','Nación'],['sal','Salta']],JU.amb)}${segB('per',[[7,'7 d'],[30,'30 d'],[90,'90 d'],[0,'Todo']],JU.per)}<input type="search" id="jnq" placeholder="Buscar en títulos" value="${esc(JU.q)}" aria-label="Buscar en los títulos"></div>
  <div class="ctl">${segB('tema',[['','Todos los temas'],...TEMAS.map(([k,l])=>[k,l])],JU.tema)}<label class="chk"><input type="checkbox" id="jnx"${JU.ext?' checked':''}> Incluir justicia de otros países</label><button type="button" data-jcsv="not">⭳ CSV</button></div></div>
- <p class="note" role="status"><b>${L.length}</b> nota${L.length===1?'':'s'} judicial${L.length===1?'':'es'} · <b>${of.length}</b> ${of.length===1?'publicación oficial':'publicaciones oficiales'}${ES.arc&&ES.arc.length?'':' · cargando el archivo de días anteriores…'}</p>
+ <p class="note" role="status"><b>${L.length}</b> nota${L.length===1?'':'s'} judicial${L.length===1?'':'es'} · <b>${of.length}</b> ${of.length===1?'publicación oficial':'publicaciones oficiales'}${ES.arc!==null?'':' · cargando el archivo de días anteriores…'}</p>${typeof ES!=='undefined'&&ES.arcNoticeHtml?ES.arcNoticeHtml():''}
  <h3 class="sh">Prensa</h3>${L.slice(0,JU.n).map(noteRow).join('')||'<p class="empty">No hay notas con estos filtros.</p>'}${L.length>JU.n?`<p><button type="button" data-jmore="1">Mostrar más (${L.length-JU.n} restantes)</button></p>`:''}
  <h3 class="sh">Publicaciones oficiales (Poder Judicial de Salta, Corte Suprema y Boletín Oficial)</h3>${of.slice(0,30).map(ofRow).join('')||'<p class="empty">No hay publicaciones oficiales con estos filtros.</p>'}${of.length>30?`<p class="note">Se muestran las 30 más recientes de ${of.length}. Ver todas en <a href="#/oficiales">Oficiales</a>.</p>`:''}`}
 
@@ -193,7 +193,7 @@ function sEstadisticas(){
  <h3 class="sh">Autoridades judiciales más nombradas</h3>${P.length?barras(P.map(o=>[o.p.nombre+' · '+o.p.cargo,o.n]),P[0].n,'var(--indigo)'):'<p class="empty">Ninguna autoridad cargada aparece nombrada en el período.</p>'}
  <h3 class="sh">Día de la semana</h3><div class="jlg">${dn.map((d,i)=>`<span>${d} <b>${dow[i]}</b></span>`).join('')}</div>${barras(dn.map((d,i)=>[d,dow[i]]),dmx,'var(--neu)')}
  <h3 class="sh">Publicaciones oficiales por organismo</h3>${ofL.length?barras(ofL,ofL[0][1],'var(--ink)'):'<p class="empty">Sin publicaciones oficiales judiciales en el período.</p>'}
- <h3 class="sh">Calidad de este cálculo</h3><p class="note">${cur.length} notas detectadas por vocabulario; ${sd} sin fecha de publicación propia (se usó la fecha de recolección). Falsos positivos posibles (por ejemplo «fiscal» como adjetivo económico se descarta, pero no todo). ${ES.arc&&ES.arc.length?'Incluye el archivo de días anteriores ('+ES.arc.length+' notas).':'El archivo de días anteriores todavía no se cargó.'}</p>`}
+ <h3 class="sh">Calidad de este cálculo</h3><p class="note">${cur.length} notas detectadas por vocabulario; ${sd} sin fecha de publicación propia (se usó la fecha de recolección). Falsos positivos posibles (por ejemplo «fiscal» como adjetivo económico se descarta, pero no todo). ${ES.arc&&ES.arc.length?'Incluye el archivo de días anteriores ('+ES.arc.length+' notas).':'El archivo de días anteriores todavía no se cargó.'}</p>${typeof ES!=='undefined'&&ES.arcNoticeHtml?ES.arcNoticeHtml():''}`}
 
 /* --- Red judicial: quién y qué aparecen juntos en las notas judiciales --- */
 const INST=[['i:csjn','Corte Suprema',/corte suprema|csjn/],['i:casacion','Cámara de Casación',/casacion/],['i:py','Comodoro Py',/comodoro py/],['i:cm','Consejo de la Magistratura',/consejo de la magistratura/],['i:jury','Jury / juicio político',/jurado de enjuiciamiento|jury de enjuiciamiento|juicio politico/],['i:mp','Ministerio Público',/ministerio publico|procuracion general|procurador/],['i:fed','Justicia Federal',/justicia federal|juzgado federal|camara federal|juez federal|jueza federal/],['i:sal','Justicia de Salta',/corte de justicia de salta|justicia de salta|poder judicial de salta|justicia salteña/],['i:mj','Ministerio de Justicia',/ministerio de justicia|ministro de justicia/]];
@@ -262,7 +262,9 @@ async function paint(sec,keepScroll){const b=Q('#jbody');if(!b)return;
  }catch(e){console.error('NEWAR Judicial',e);if(Q('#jbody'))Q('#jbody').innerHTML='<p class="warn" role="alert">No se pudo armar esta sección. Probá recargar la página.</p>'}}
 const repaint=()=>{const y=window.scrollY;paint(CUR).then(()=>window.scrollTo(0,y))};
 V.judicial=(id)=>{CUR=BUILD[id]?id:'resumen';setTimeout(()=>paint(CUR),0);
- return`<h2 class="sec">Poder Judicial · Nación y Salta</h2>${nav(CUR)}<div id="jbody"><p class="empty" role="status">Cargando…</p></div>`};
+ return`<h2 class="sec">Poder Judicial · Nación y Salta</h2>
+ <p class="note" style="margin:.35rem 0 .6rem"><b>Criterio de rigor judicial:</b> En causas o coberturas judiciales, <b>denuncia ≠ imputación ≠ procesamiento/elevación a juicio ≠ condena firme</b>. Toda cobertura periodística figura diferenciada de resoluciones judiciales firmes. · <a href="#/casos">Dossiers →</a> · <a href="#/instituciones">Instituciones →</a> · <a href="#/calidad">Calidad de datos →</a></p>
+ ${nav(CUR)}<div id="jbody"><p class="empty" role="status">Cargando…</p></div>`};
 NEEDS.judicial=['news','of'];
 if(!TABS.some(t=>t[0]==='judicial')){const i=TABS.findIndex(t=>t[0]==='legislativo');TABS.splice(i<0?TABS.length:i+1,0,['judicial','Judicial'])}
 

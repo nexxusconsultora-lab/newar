@@ -44,15 +44,23 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
+HERE = Path(__file__).resolve().parent
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
+import integracion_fuentes as intf  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 POLITICIANS_PATH = ROOT / "data" / "politicians.json"
 STATUS_PATH = ROOT / "data" / "nomina_status.json"
 
 USER_AGENT = "Mozilla/5.0 (compatible; RadarPoliticoSalta/1.0; lectura de nomina publica)"
+_ROBOTS_CACHE: dict = {}
 
 FUENTES = [
     {
         "id": "diputados-salta",
+        "fuente_id": "SAL-LEG-DIP",
+        "recurso_id": "REC-SAL-DIP-NOMINA",
         "nombre": "Cámara de Diputados de Salta — nómina oficial",
         "tipo": "tabla",
         "chamber": "Diputados",
@@ -66,6 +74,8 @@ FUENTES = [
     },
     {
         "id": "senado-salta",
+        "fuente_id": "SAL-LEG-SEN",
+        "recurso_id": "REC-SAL-SEN-NOMINA-DEP",
         "nombre": "Cámara de Senadores de Salta — nómina oficial",
         "tipo": "tabla",
         "chamber": "Senado",
@@ -82,6 +92,8 @@ FUENTES = [
     },
     {
         "id": "concejo-salta",
+        "fuente_id": "MUN-CAP-HCD",
+        "recurso_id": "REC-MUN-CAP-CONCEJALES",
         "nombre": "Concejo Deliberante de la Ciudad de Salta — concejales",
         "tipo": "concejo",
         "chamber": "Concejo Deliberante",
@@ -97,6 +109,8 @@ FUENTES = [
     },
     {
         "id": "diputados-nacion",
+        "fuente_id": "NAC-LEG-HCDN",
+        "recurso_id": "REC-NAC-HCDN-BLOQUES",
         "nombre": "Cámara de Diputados de la Nación — diputados por Salta",
         "tipo": "hcdn",
         "chamber": "Diputados de la Nación",
@@ -107,6 +121,22 @@ FUENTES = [
         "minimo_esperado": 5,    # Salta tiene 7 bancas
         "maximo_esperado": 10,
         "max_altas": 0,          # los diputados nacionales no se agregan solos
+    },
+    {
+        "id": "senado-nacion",
+        "fuente_id": "NAC-LEG-SEN",
+        "recurso_id": "REC-NAC-SEN-JSON-SENADORES",
+        "nombre": "Senado de la Nación — senadores por Salta (datos abiertos)",
+        "tipo": "senado_json",
+        "chamber": "Senado de la Nación",
+        "cargo": "Senador/a nacional",
+        "ambito": "Nacional",
+        "distrito": "Salta",
+        "prefijo": "snac",
+        "urls": ["https://www.senado.gob.ar/micrositios/DatosAbiertos/ExportarListadoSenadores/json"],
+        "minimo_esperado": 2,    # Salta tiene 3 bancas en el Senado Nacional
+        "maximo_esperado": 4,
+        "max_altas": 3,
     },
 ]
 
@@ -175,15 +205,25 @@ def cargar_json(path, default):
 
 
 def guardar_json(path, data):
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
-    Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    intf.escribir_json_atomico(path, data, indent=2)
 
 
 def descargar(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "es-AR,es;q=0.9"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        crudo = resp.read()
-        cs = resp.headers.get_content_charset() or "utf-8"
+    if not intf.validar_url_segura(url):
+        raise ValueError(f"URL no segura: {url}")
+    if not intf.robots_permite_url(url, user_agent=USER_AGENT, cache=_ROBOTS_CACHE):
+        raise PermissionError(f"robots.txt prohíbe el acceso automático a {url}")
+    _, hdrs, crudo = intf.descargar_bytes_seguros(
+        url,
+        headers={"User-Agent": USER_AGENT, "Accept-Language": "es-AR,es;q=0.9"},
+        timeout=timeout,
+        max_bytes=8 * 1024 * 1024,
+    )
+    cs = "utf-8"
+    ctype = hdrs.get("content-type", "")
+    m = re.search(r"charset=([A-Za-z0-9_\-]+)", ctype, re.I)
+    if m:
+        cs = m.group(1)
     try:
         return crudo.decode(cs, errors="replace")
     except LookupError:
@@ -438,6 +478,62 @@ def entradas_hcdn_salta(html_texto):
 
 # ------------------------------------------------------------ proceso principal
 
+def entradas_senado_nacion_json(json_texto):
+    """Lee el JSON abierto del Senado de la Nación (REC-NAC-SEN-JSON-SENADORES)
+    y devuelve dicts {apellido_nombre, departamento, bloque, inicio, fin} de Salta."""
+    data = json.loads(json_texto)
+    filas_raw = []
+    if isinstance(data, list):
+        filas_raw = data
+    elif isinstance(data, dict):
+        for k in ("table", "rows", "senadores", "data", "items"):
+            if isinstance(data.get(k), list):
+                filas_raw = data[k]
+                break
+        if not filas_raw and isinstance(data.get("table"), dict) and isinstance(data["table"].get("rows"), list):
+            filas_raw = data["table"]["rows"]
+
+    salida = []
+    for r in filas_raw:
+        if not isinstance(r, dict):
+            continue
+        norm = {fold(k): v for k, v in r.items()}
+        prov = fold(norm.get("provincia") or norm.get("distrito") or "")
+        if "salta" not in prov:
+            continue
+        apellido = str(norm.get("apellido") or "").strip()
+        nombre = str(norm.get("nombre") or "").strip()
+        if apellido and nombre:
+            ap_nom = f"{apellido}, {nombre}"
+        else:
+            completo = str(norm.get("senador") or norm.get("nombre_completo") or norm.get("apenom") or "").strip()
+            if not completo:
+                continue
+            if "," in completo:
+                ap_nom = completo
+            else:
+                partes = completo.split()
+                ap_nom = f"{partes[-1]}, {' '.join(partes[:-1])}" if len(partes) >= 2 else completo
+        bloque = str(norm.get("bloque") or norm.get("partido") or norm.get("espacio") or "").strip()
+        mandato = str(norm.get("mandato") or norm.get("periodo") or "")
+        m = RE_MANDATO.search(mandato)
+        if m:
+            inicio, fin = m.group(1), m.group(2)
+        else:
+            mi = re.search(r"(20\d{2})", str(norm.get("inicio") or norm.get("inicioperiodo") or norm.get("desde") or ""))
+            mf = re.search(r"(20\d{2})", str(norm.get("fin") or norm.get("cese") or norm.get("hasta") or ""))
+            inicio = mi.group(1) if mi else ""
+            fin = mf.group(1) if mf else ""
+        salida.append({
+            "apellido_nombre": ap_nom,
+            "departamento": "Salta",
+            "bloque": bloque,
+            "inicio": inicio,
+            "fin": fin,
+        })
+    return salida
+
+
 def _descargar_filas(fuente):
     """Devuelve (filas, url_usada, ultimo_error)."""
     filas, usada, err = [], fuente["urls"][0], None
@@ -450,6 +546,8 @@ def _descargar_filas(fuente):
                 filas = filas_de_concejales(html_texto)
             elif fuente["tipo"] == "hcdn":
                 filas = entradas_hcdn_salta(html_texto)
+            elif fuente["tipo"] == "senado_json":
+                filas = entradas_senado_nacion_json(html_texto)
             usada = url
             if len(filas) >= fuente["minimo_esperado"]:
                 break
@@ -460,6 +558,10 @@ def _descargar_filas(fuente):
 
 def _error_estado(estado, fuente, n, err):
     estado["state"] = "error"
+    estado["estado_disponibilidad"] = intf.normalizar_disponibilidad_observada(
+        ok=False,
+        http_status=403 if err and "403" in err else None,
+    )
     estado["message"] = (
         f"Se leyeron {n} filas y se esperaban al menos {fuente['minimo_esperado']}. "
         "Por seguridad esta fuente NO se modificó. "
@@ -469,7 +571,21 @@ def _error_estado(estado, fuente, n, err):
     return estado
 
 
-def procesar_hcdn(fuente, filas, politicos, hoy, estado):
+def _aplicar_procedencia_estado(estado, fuente, meta):
+    fid = (meta or {}).get("fuente_id") or fuente.get("fuente_id")
+    rid = (meta or {}).get("recurso_id") or fuente.get("recurso_id")
+    conf = (meta or {}).get("confiabilidad_documental")
+    if fid:
+        estado["fuente_id"] = fid
+    if rid:
+        estado["recurso_id"] = rid
+    if conf:
+        estado["confiabilidad_documental"] = conf
+    estado.setdefault("fecha_observacion", estado.get("checked_at"))
+    return estado
+
+
+def procesar_hcdn(fuente, filas, politicos, hoy, estado, meta=None):
     """Diputados nacionales: solo verifica vigencia (el sitio no separa
     apellido y nombre, así que no se agregan solos)."""
     propios = [p for p in politicos if p.get("chamber") == fuente["chamber"]]
@@ -481,6 +597,9 @@ def procesar_hcdn(fuente, filas, politicos, hoy, estado):
             continue
         reg.update({"vigencia": "vigente", "term_start": fila["inicio"], "term_end": fila["fin"],
                     "verificado_en": hoy, "source_url": estado["url"], "role": fuente["cargo"] + " por Salta"})
+        intf.enriquecer_registro_aditivo(reg, url=estado["url"], fuente_id=fuente.get("fuente_id"),
+                                         recurso_id=fuente.get("recurso_id"), alias=fuente["id"],
+                                         fecha_observacion=estado.get("checked_at"))
         reg.pop("ex_desde", None)
         vistos.add(id(reg))
     pasan = 0
@@ -491,25 +610,39 @@ def procesar_hcdn(fuente, filas, politicos, hoy, estado):
                 p["ex_desde"] = hoy
             p.update({"vigencia": "ex", "verificado_en": hoy, "role": f"Ex {fuente['cargo'].lower()} por Salta"})
     estado["state"] = "ok"
+    estado["estado_disponibilidad"] = "disponible"
     estado["message"] = f"{len(filas)} diputados por Salta en el sitio oficial; {pasan} pasaron a 'ex'."
     if sin_cargar:
         estado["message"] += (" ATENCIÓN: figuran en el sitio y no están en tu lista: "
                               + "; ".join(sin_cargar) + ". Agregalos con el formulario 'Agregar político'.")
-    return estado
+    return _aplicar_procedencia_estado(estado, fuente, meta)
 
 
 def procesar_fuente(fuente, politicos, hoy):
-    estado = {"name": fuente["nombre"], "url": fuente["urls"][0], "checked_at": ahora_iso()}
+    ahora = ahora_iso()
+    meta = intf.resolver_fuente(
+        url=fuente["urls"][0],
+        fuente_id=fuente.get("fuente_id"),
+        recurso_id=fuente.get("recurso_id"),
+        alias=fuente["id"],
+    )
+    estado = {"name": fuente["nombre"], "url": fuente["urls"][0], "checked_at": ahora, "fecha_observacion": ahora}
+    _aplicar_procedencia_estado(estado, fuente, meta)
+
     filas, estado["url"], err = _descargar_filas(fuente)
     if len(filas) < fuente["minimo_esperado"]:
-        return _error_estado(estado, fuente, len(filas), err)
+        res = _error_estado(estado, fuente, len(filas), err)
+        if fuente.get("tipo") == "senado_json":
+            res["fallback"] = "semilla_o_registro_previo"
+        return res
     if len(filas) > fuente.get("maximo_esperado", 10**6):
         estado["state"] = "error"
+        estado["estado_disponibilidad"] = "degradada_o_inestable"
         estado["message"] = (f"Se leyeron {len(filas)} filas y se esperaban como máximo {fuente['maximo_esperado']}. "
                              "Por seguridad esta fuente NO se modificó: el sitio puede haber cambiado de estructura.")
         return estado
     if fuente["tipo"] == "hcdn":
-        return procesar_hcdn(fuente, filas, politicos, hoy, estado)
+        return procesar_hcdn(fuente, filas, politicos, hoy, estado, meta=meta)
 
     chamber = fuente["chamber"]
     propios = [p for p in politicos if p.get("chamber") == chamber]
@@ -526,6 +659,7 @@ def procesar_fuente(fuente, politicos, hoy):
     altas = sum(1 for _, _, _, r in plan if r is None)
     if altas > fuente.get("max_altas", 10**6):
         estado["state"] = "error"
+        estado["estado_disponibilidad"] = "degradada_o_inestable"
         estado["message"] = (f"La nómina traería {altas} personas nuevas de golpe (el máximo razonable es "
                              f"{fuente['max_altas']}). Por seguridad esta fuente NO se modificó; revisala a mano.")
         return estado
@@ -568,6 +702,14 @@ def procesar_fuente(fuente, politicos, hoy):
             reg.pop("ex_desde", None)
             reg["aliases"] = sorted(set(reg.get("aliases") or []) | set(generar_aliases(apellido, nombre)))
             actualizados += 1
+        intf.enriquecer_registro_aditivo(
+            reg,
+            url=estado["url"],
+            fuente_id=fuente.get("fuente_id"),
+            recurso_id=fuente.get("recurso_id"),
+            alias=fuente["id"],
+            fecha_observacion=ahora,
+        )
         vistos.add(id(reg))
 
     pasan_a_ex = 0
@@ -584,6 +726,7 @@ def procesar_fuente(fuente, politicos, hoy):
         p["verificado_en"] = hoy
 
     estado["state"] = "ok"
+    estado["estado_disponibilidad"] = "disponible"
     estado["message"] = (
         f"{len(filas)} en la nómina oficial: {actualizados} ya estaban, {agregados} nuevos agregados, "
         f"{pasan_a_ex} pasaron a 'ex'."
@@ -652,15 +795,6 @@ def main():
         estado = procesar_fuente(fuente, politicos, hoy)
         resultado["sources"][fuente["id"]] = estado
         print(f"[{estado['state']}] {fuente['nombre']}: {estado['message']}")
-
-    resultado["sources"]["senado-nacion"] = {
-        "name": "Senado de la Nación — senadores por Salta",
-        "url": "https://www.senado.gob.ar/",
-        "state": "manual",
-        "checked_at": ahora_iso(),
-        "message": "Cargados a mano (Royón, Orozco, Guzmán Coraita; mandato hasta 2031). No se verifican solos: "
-                   "si alguien cambia, usá el formulario 'Agregar político'.",
-    }
 
     completar_campos(politicos)
     guardar_json(POLITICIANS_PATH, politicos)

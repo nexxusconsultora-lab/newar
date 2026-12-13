@@ -36,14 +36,20 @@ import urllib.request
 from datetime import datetime, timezone, timedelta
 from html.parser import HTMLParser
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import integracion_fuentes as intf  # noqa: E402
+
 URL = "https://senadosalta.gob.ar/institucional/autoridades-de-camara/"
 CAMARA = "Senado"
 USER_AGENT = "Mozilla/5.0 (compatible; RadarPoliticoSalta/1.0; lectura de autoridades publicas)"
-RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAIZ = os.path.dirname(HERE)
 F_AUT = os.path.join(RAIZ, "data", "autoridades.json")
 F_POL = os.path.join(RAIZ, "data", "politicians.json")
 F_EST = os.path.join(RAIZ, "data", "autoridades_status.json")
 MIN_FILAS = 5
+_ROBOTS_CACHE: dict = {}
 
 
 def hoy_ar():
@@ -96,20 +102,40 @@ def leer_json(ruta, defecto):
 
 
 def escribir_json(ruta, obj):
-    with open(ruta, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    intf.escribir_json_atomico(ruta, obj, indent=2)
 
 
-def estado(ok, mensaje, avisos=None):
-    escribir_json(F_EST, {"ok": ok, "fecha": hoy_ar(), "fuente": URL, "mensaje": mensaje, "avisos": avisos or []})
+def estado(ok, mensaje, avisos=None, *, estado_disponibilidad=None):
+    meta = intf.resolver_fuente(url=URL, alias="autoridades-senado-salta")
+    obs_ts = intf.ahora_utc_iso()
+    reg = {
+        "ok": ok,
+        "fecha": hoy_ar(),
+        "fecha_observacion": obs_ts,
+        "fuente": URL,
+        "fuente_id": (meta or {}).get("fuente_id") or "SAL-LEG-SEN",
+        "recurso_id": (meta or {}).get("recurso_id") or "REC-SAL-SEN-AUTORIDADES",
+        "confiabilidad_documental": (meta or {}).get("confiabilidad_documental") or "A",
+        "estado_disponibilidad": estado_disponibilidad or ("disponible" if ok else "no_disponible"),
+        "mensaje": mensaje,
+        "avisos": avisos or [],
+    }
+    escribir_json(F_EST, reg)
     print(("OK: " if ok else "SIN CAMBIOS: ") + mensaje)
 
 
 def descargar():
-    req = urllib.request.Request(URL, headers={"User-Agent": USER_AGENT, "Accept-Language": "es-AR,es;q=0.9"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", "replace")
+    if not intf.validar_url_segura(URL):
+        raise ValueError("URL no segura")
+    if not intf.robots_permite_url(URL, user_agent=USER_AGENT, cache=_ROBOTS_CACHE):
+        raise PermissionError("robots.txt prohíbe leer autoridades del Senado")
+    _, _, raw = intf.descargar_bytes_seguros(
+        URL,
+        headers={"User-Agent": USER_AGENT, "Accept-Language": "es-AR,es;q=0.9"},
+        timeout=30,
+        max_bytes=4 * 1024 * 1024,
+    )
+    return raw.decode("utf-8", "replace")
 
 
 def limpiar_cargo(c):
@@ -148,6 +174,9 @@ def parsear(html):
 def main():
     try:
         html = descargar()
+    except PermissionError as e:
+        estado(False, "robots.txt bloqueó la lectura (%s); se conserva lo anterior" % e, estado_disponibilidad="bloqueada_por_waf")
+        return
     except Exception as e:
         estado(False, "no se pudo descargar la página del Senado (%s); se conserva lo anterior" % type(e).__name__)
         return
@@ -177,8 +206,15 @@ def main():
             nombre = coin[0]["name"]  # nombre completo y con tildes, como en la nómina
         else:
             nombre = nombres_previos.get(tk, nombre)  # conserva tildes ya cargadas
-        nuevas.append({"camara": CAMARA, "cargo": cargo, "nombre": nombre,
-                       "id": coin[0]["id"] if len(coin) == 1 else "", "fuente": URL, "fecha": hoy_ar()})
+        reg_aut = {"camara": CAMARA, "cargo": cargo, "nombre": nombre,
+                   "id": coin[0]["id"] if len(coin) == 1 else "", "fuente": URL, "fecha": hoy_ar()}
+        intf.enriquecer_registro_aditivo(
+            reg_aut,
+            url=URL,
+            alias="autoridades-senado-salta",
+            fecha_observacion=intf.ahora_utc_iso(),
+        )
+        nuevas.append(reg_aut)
 
     if not nuevas:
         estado(False, "no se encontró ninguna autoridad para cargar; no se tocó autoridades.json")

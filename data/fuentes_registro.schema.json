@@ -1,0 +1,338 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nexxusconsultora-lab.github.io/salta-monitor/data/fuentes_registro.schema.json",
+  "title": "NEWAR — Registro Maestro de Fuentes",
+  "description": "Esquema de validación para el catálogo maestro centralizado de fuentes y recursos de NEWAR (Etapa 2/10).",
+  "type": "object",
+  "required": [
+    "version",
+    "etapa",
+    "actualizado",
+    "criterios_confiabilidad",
+    "fuentes",
+    "recursos",
+    "cobertura_municipal_salta",
+    "hallazgos_y_duplicados"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "etapa": {
+      "type": "string",
+      "minLength": 1
+    },
+    "actualizado": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "nota": {
+      "type": "string"
+    },
+    "criterios_confiabilidad": {
+      "type": "object",
+      "required": ["A", "B", "C", "D"],
+      "properties": {
+        "A": { "type": "string", "minLength": 1 },
+        "B": { "type": "string", "minLength": 1 },
+        "C": { "type": "string", "minLength": 1 },
+        "D": { "type": "string", "minLength": 1 }
+      }
+    },
+    "fuentes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/fuente" }
+    },
+    "recursos": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/recurso" }
+    },
+    "cobertura_municipal_salta": {
+      "type": "object",
+      "required": ["total_municipios_provincia", "politica", "municipios_registrados"],
+      "properties": {
+        "total_municipios_provincia": { "type": "integer", "const": 60 },
+        "politica": { "type": "string", "minLength": 1 },
+        "municipios_registrados": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["municipio", "departamento", "fuente_id", "estado_digital"],
+            "properties": {
+              "municipio": { "type": "string", "minLength": 1 },
+              "departamento": { "type": "string", "minLength": 1 },
+              "fuente_id": { "type": ["string", "null"] },
+              "hcd_fuente_id": { "type": ["string", "null"] },
+              "estado_digital": {
+                "type": "string",
+                "enum": [
+                  "portal_propio_verificado",
+                  "portal_provincial_centralizado",
+                  "pendiente_verificacion",
+                  "sin_portal_verificado"
+                ]
+              },
+              "observaciones": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "hallazgos_y_duplicados": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["hallazgo_id", "tipo", "archivos_afectados", "descripcion", "accion_recomendada"],
+        "properties": {
+          "hallazgo_id": { "type": "string", "minLength": 1 },
+          "tipo": {
+            "type": "string",
+            "enum": [
+              "duplicado_url",
+              "duplicado_organismo",
+              "subpaginas_dispersas",
+              "fuente_secundaria_indebida",
+              "enlace_inseguro_http",
+              "enlace_placeholder",
+              "comentario_contradictorio",
+              "restriccion_acceso",
+              "desfase_agregador"
+            ]
+          },
+          "archivos_afectados": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "fuentes_relacionadas": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "descripcion": { "type": "string", "minLength": 1 },
+          "accion_recomendada": { "type": "string", "minLength": 1 },
+          "conserva_historico": { "type": "boolean" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "fuente": {
+      "type": "object",
+      "required": [
+        "fuente_id",
+        "nombre_oficial",
+        "organismo_responsable",
+        "jurisdiccion",
+        "categoria_tematica",
+        "url_original",
+        "contenido",
+        "formato",
+        "frecuencia_actualizacion",
+        "ultima_verificacion",
+        "disponibilidad",
+        "condiciones_licencia",
+        "confiabilidad_documental",
+        "observaciones_limitaciones",
+        "modulo_destino",
+        "tipo_acceso",
+        "endpoints",
+        "autenticacion",
+        "respeta_robots",
+        "url_canonica",
+        "idioma",
+        "alcance_geografico",
+        "temas",
+        "estado_verificacion",
+        "fecha_alta",
+        "fecha_ultima_revision",
+        "origen_registro"
+      ],
+      "properties": {
+        "fuente_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)+$"
+        },
+        "nombre_oficial": { "type": "string", "minLength": 1 },
+        "organismo_responsable": { "type": "string", "minLength": 1 },
+        "jurisdiccion": { "type": "string", "minLength": 1 },
+        "categoria_tematica": { "type": "string", "minLength": 1 },
+        "url_original": {
+          "type": ["string", "null"],
+          "pattern": "^https?://.+"
+        },
+        "contenido": { "type": "string", "minLength": 1 },
+        "formato": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["html", "pdf", "json", "csv", "xlsx", "xls", "xml", "rss", "geojson", "shp", "gpkg", "wms_wfs", "txt", "sin_dato"]
+          }
+        },
+        "frecuencia_actualizacion": { "type": ["string", "null"] },
+        "ultima_verificacion": {
+          "type": ["string", "null"],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "disponibilidad": {
+          "type": "string",
+          "enum": [
+            "disponible",
+            "degradada",
+            "bloqueada_403",
+            "timeout",
+            "requiere_token",
+            "requiere_captcha",
+            "sin_portal_verificado",
+            "pendiente"
+          ]
+        },
+        "condiciones_licencia": { "type": ["string", "null"] },
+        "confiabilidad_documental": {
+          "type": "string",
+          "enum": ["A", "B", "C", "D"]
+        },
+        "observaciones_limitaciones": { "type": "string" },
+        "modulo_destino": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "tipo_acceso": {
+          "type": "string",
+          "enum": [
+            "api_rest",
+            "descarga",
+            "html_estatico",
+            "html_dinamico",
+            "pdf",
+            "rss",
+            "manual",
+            "mixto",
+            "sin_acceso_digital"
+          ]
+        },
+        "endpoints": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^https?://.+" }
+        },
+        "autenticacion": {
+          "type": "string",
+          "enum": [
+            "ninguna",
+            "token_jwt",
+            "api_key_gratuita",
+            "captcha",
+            "usuario_habilitado",
+            "pendiente_verificar"
+          ]
+        },
+        "respeta_robots": {
+          "type": "string",
+          "enum": [
+            "verificado_permitido",
+            "verificado_restringido",
+            "error_consulta_robots",
+            "no_aplica_api",
+            "pendiente"
+          ]
+        },
+        "url_canonica": {
+          "type": ["string", "null"],
+          "pattern": "^https?://.+"
+        },
+        "idioma": { "type": "string", "minLength": 2 },
+        "alcance_geografico": { "type": "string", "minLength": 1 },
+        "temas": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "estado_verificacion": {
+          "type": "string",
+          "enum": ["verificada", "parcialmente_verificada", "pendiente", "no_disponible"]
+        },
+        "fecha_alta": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "fecha_ultima_revision": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "origen_registro": {
+          "type": "string",
+          "enum": ["inventario_etapa_1", "descubrimiento_nuevo", "revision_manual", "repositorio_existente"]
+        }
+      }
+    },
+    "recurso": {
+      "type": "object",
+      "required": [
+        "recurso_id",
+        "fuente_id",
+        "nombre",
+        "url",
+        "tipo_recurso",
+        "contenido",
+        "metodo_acceso",
+        "frecuencia_actualizacion",
+        "estado_verificacion",
+        "ultima_verificacion",
+        "observaciones"
+      ],
+      "properties": {
+        "recurso_id": {
+          "type": "string",
+          "pattern": "^REC-[A-Z0-9-]+$"
+        },
+        "fuente_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)+$"
+        },
+        "nombre": { "type": "string", "minLength": 1 },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://.+"
+        },
+        "tipo_recurso": {
+          "type": "string",
+          "enum": [
+            "institucional",
+            "organigrama",
+            "autoridades",
+            "noticias",
+            "normativa",
+            "documentos",
+            "presupuesto",
+            "contrataciones",
+            "datos_abiertos",
+            "api",
+            "nomina",
+            "orden_del_dia",
+            "boletin",
+            "expedientes",
+            "estadisticas",
+            "escrutinio",
+            "padron",
+            "canal_vivo"
+          ]
+        },
+        "contenido": { "type": "string", "minLength": 1 },
+        "metodo_acceso": {
+          "type": "string",
+          "enum": ["api_rest", "descarga", "html_estatico", "html_dinamico", "pdf", "rss", "manual", "mixto"]
+        },
+        "frecuencia_actualizacion": { "type": ["string", "null"] },
+        "estado_verificacion": {
+          "type": "string",
+          "enum": ["verificada", "parcialmente_verificada", "pendiente", "no_disponible"]
+        },
+        "ultima_verificacion": {
+          "type": ["string", "null"],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "observaciones": { "type": "string" }
+      }
+    }
+  }
+}

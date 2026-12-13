@@ -19,6 +19,11 @@ from email.utils import parsedate_to_datetime
 from urllib.parse import quote
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import integracion_fuentes as intf  # noqa: E402
+
 ENTRADA = os.path.join(BASE, "data", "fuentes_candidatas.json")
 SALIDA = os.path.join(BASE, "data", "fuentes_candidatas_status.json")
 ACTIVA_MIN = 5          # notas en 7 días para llamarla «activa»
@@ -30,9 +35,13 @@ def url_de(dominio):
 
 
 def descargar(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; NEWAR-verificador/1.0)"})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return r.read()
+    _, _, raw = intf.descargar_bytes_seguros(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; NEWAR-verificador/1.0)"},
+        timeout=25,
+        max_bytes=4 * 1024 * 1024,
+    )
+    return raw
 
 
 def leer_items(xml_bytes):
@@ -77,6 +86,12 @@ def main():
         if not dom:
             continue
         reg = {"dominio": dom, "ambito": c.get("ambito"), "area": c.get("area")}
+        cruce = intf.cruzar_dominio_con_indice(dom)
+        reg["en_registro"] = cruce["en_registro"]
+        if cruce["fuente_id"]:
+            reg["fuente_id_existente"] = cruce["fuente_id"]
+            reg["nombre_en_registro"] = cruce["nombre_oficial"]
+            reg["confiabilidad_existente"] = cruce["confiabilidad_documental"]
         try:
             if prueba:
                 n = (sum(map(ord, dom)) % 9)
@@ -90,7 +105,8 @@ def main():
             reg.update(evaluar(items, ahora))
         except Exception as exc:  # noqa: BLE001
             reg.update({"estado": "error", "mensaje": str(exc)[:160]})
-        print(f"{reg['dominio']:28} {reg['estado']:15} {reg.get('notas_7_dias', '-')}")
+        marca = f" [ya en registro: {cruce['fuente_id']}]" if cruce["en_registro"] else ""
+        print(f"{reg['dominio']:28} {reg['estado']:15} {reg.get('notas_7_dias', '-')}{marca}")
         res.append(reg)
     orden = {"activa": 0, "poca_actividad": 1, "sin_notas": 2, "error": 3}
     res.sort(key=lambda r: (orden.get(r["estado"], 9), -(r.get("notas_7_dias") or 0)))
@@ -98,9 +114,7 @@ def main():
         print("(modo prueba: no se guarda nada)")
         return
     salida = {"generado": ahora.isoformat(), "criterio": f"activa = {ACTIVA_MIN} o más notas en 7 días en Google News", "fuentes": res}
-    with open(SALIDA, "w", encoding="utf-8") as fh:
-        json.dump(salida, fh, ensure_ascii=False, indent=1)
-        fh.write("\n")
+    intf.escribir_json_atomico(SALIDA, salida, indent=1)
     print(f"Listo: {len(res)} dominios verificados.")
 
 

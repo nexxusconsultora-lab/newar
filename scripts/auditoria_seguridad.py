@@ -68,7 +68,7 @@ PATRONES_SECRETOS = [
     ("contraseña o clave asignada", re.compile(
         r"""(?i)\b(?:password|passwd|contrase[nñ]a|secret|api[_-]?key|access[_-]?token|auth[_-]?token)\b\s*[:=]\s*['"]([A-Za-z0-9_\-+/=.]{16,})['"]""")),
 ]
-ARCHIVOS_PROHIBIDOS = re.compile(r"(^|/)(\.env(\..*)?|.*\.pem|.*\.p12|.*\.pfx|id_rsa|id_ed25519|.*\.key|credentials\.json|secrets\.json)$")
+ARCHIVOS_PROHIBIDOS = re.compile(r"(^|/)((?!\.env\.example$)\.env(\..*)?|.*\.pem|.*\.p12|.*\.pfx|id_rsa|id_ed25519|.*\.key|credentials\.json|secrets\.json)$")
 EXT_BINARIAS = {".woff", ".woff2", ".ttf", ".otf", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".pdf", ".zip", ".gz"}
 IGNORAR_DIRS = {".git", "node_modules", "__pycache__"}
 
@@ -108,7 +108,7 @@ def revisar_secretos(raiz):
 # ----------------------------------------------------------------------------------------------
 # 2. CSP y protecciones del index.html
 # ----------------------------------------------------------------------------------------------
-def revisar_csp(html):
+def revisar_csp(html, texto_antiframe=""):
     m = re.search(r'<meta[^>]+http-equiv=["\']Content-Security-Policy["\'][^>]+content="([^"]*)"', html, re.I)
     if not m:
         error("index.html", "falta la política de contenido (<meta http-equiv=\"Content-Security-Policy\">)")
@@ -138,11 +138,15 @@ def revisar_csp(html):
         if v.startswith("https://") and "nexxusconsultora-lab.github.io" not in v:
             error("index.html", f"connect-src permite conectarse a {v}, que no es el propio sitio")
     if "'unsafe-inline'" in dirs.get("script-src", []):
-        aviso("index.html", "script-src usa 'unsafe-inline' (limitación conocida: la página es un solo archivo con scripts en línea)")
+        error("index.html", "script-src permite 'unsafe-inline' (los scripts deben vivir en archivos externos bajo 'self')")
+    for sm in re.finditer(r"<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>", html, re.I | re.S):
+        if sm.group(2).strip():
+            error(f"index.html:{linea_de(html, sm.start())}", "bloque <script> inline no permitido con CSP estricta")
     if not re.search(r"""<meta[^>]+name=["']referrer["'][^>]+content=["']no-referrer["']""", html, re.I):
         error("index.html", "falta <meta name=\"referrer\" content=\"no-referrer\">")
-    if not re.search(r"window\.top|top\s*!==?\s*(window\.)?self|self\s*!==?\s*(window\.)?top", html):
-        aviso("index.html", "no se encontró la protección anti-frame (comparar window.top con window.self)")
+    fuente_af = html + "\n" + (texto_antiframe or "")
+    if not re.search(r"window\.top|top\s*!==?\s*(window\.)?self|self\s*!==?\s*(window\.)?top", fuente_af):
+        error("index.html", "no se encontró la protección anti-frame (comparar window.top con window.self)")
 
 
 # ----------------------------------------------------------------------------------------------
@@ -177,49 +181,52 @@ def linea_completa(texto, pos):
     return texto[a:b if b >= 0 else len(texto)]
 
 
-def revisar_plantillas(html):
-    inter = interpolaciones(html)
+def revisar_plantillas(texto, origen="index.html"):
+    inter = interpolaciones(texto)
     # 3. Campos de fuentes externas pegados tal cual
     for pos, expr in inter:
         e = expr.strip()
         if re.fullmatch(r"[\w$]+(?:\.[\w$]+|\[[^\]]+\])*", e) and re.search(r"(?:^|\.)" + CAMPOS_EXTERNOS + r"$", e):
-            if "audit:ok" in linea_completa(html, pos):
+            if "audit:ok" in linea_completa(texto, pos):
                 continue
-            error(f"index.html:{linea_de(html, pos)}", f"«${{{e}}}» se inserta sin esc(): un texto externo podría meter HTML")
-    # 4a. Manejadores en línea (onclick="...", onchange="..."): todo dato debe ir por jq()
-    for m in re.finditer(r"""\bon[a-z]+\s*=\s*"([^"]*)\"""", html):
-        valor = m.group(1)
-        if "${" not in valor:
-            if re.search(r"javascript:", valor, re.I):
-                error(f"index.html:{linea_de(html, m.start())}", "manejador con javascript:")
+            error(f"{origen}:{linea_de(texto, pos)}", f"«${{{e}}}» se inserta sin esc(): un texto externo podría meter HTML")
+    # 4a. Manejadores HTML en línea (onclick="...", onchange="...") prohibidos bajo CSP estricta
+    for m in re.finditer(r"""\bon(?:click|change|input|keydown|keyup|submit|mouseover|mouseout|load|error)\s*=\s*["']""", texto, re.I):
+        if "audit:ok" in linea_completa(texto, m.start()):
             continue
-        if "audit:ok" in linea_completa(html, m.start()):
-            continue
-        for _, expr in interpolaciones(valor):
-            e = expr.strip()
-            if e.startswith("jq(") or re.fullmatch(r"[ijkn]", e) or re.fullmatch(r"!+[\w.]+", e):
-                continue  # jq() o un índice numérico o un booleano
-            error(f"index.html:{linea_de(html, m.start())}",
-                  f"dato «${{{e[:50]}}}» en un manejador en línea sin jq(): esc() no alcanza ahí dentro")
+        error(f"{origen}:{linea_de(texto, m.start())}", f"manejador HTML en línea prohibido ({m.group(0).strip()})")
     # 4b. href/src con datos: tienen que pasar por safe() (o ser un hash interno, o estar validados antes)
-    for m in re.finditer(r"""\b(?:href|src|action|formaction)\s*=\s*["']\$\{""", html):
+    for m in re.finditer(r"""\b(?:href|src|action|formaction)\s*=\s*["']\$\{""", texto):
         ini = m.end() - 2
         for pos, expr in inter:
             if pos == ini:
                 e = expr.strip()
-                previo = html[max(0, pos - 120):pos]
+                previo = texto[max(0, pos - 120):pos]
                 if ("safe(" in e or re.search(r"['\"`]#", e) or "en(" in e or re.fullmatch(r"(?:esc\()?SITIO\)?", e) or e == "href"
-                        or re.search(r"\.test\(", previo) or "audit:ok" in linea_completa(html, pos)):
+                        or re.search(r"\.test\(", previo) or "audit:ok" in linea_completa(texto, pos)):
                     break
-                error(f"index.html:{linea_de(html, pos)}", f"enlace con «${{{e[:50]}}}» sin safe(): podría ser javascript:")
+                error(f"{origen}:{linea_de(texto, pos)}", f"enlace con «${{{e[:50]}}}» sin safe(): podría ser javascript:")
                 break
     # 4c. href="javascript:..." escrito a mano
-    for m in re.finditer(r"""(?:href|src)\s*=\s*["']\s*javascript:""", html, re.I):
-        error(f"index.html:{linea_de(html, m.start())}", "enlace con javascript:")
+    for m in re.finditer(r"""(?:href|src)\s*=\s*["']\s*javascript:""", texto, re.I):
+        error(f"{origen}:{linea_de(texto, m.start())}", "enlace con javascript:")
     # 4d. enlaces que abren pestaña nueva sin noopener
-    for m in re.finditer(r"<a\b[^>]*target=\"_blank\"[^>]*>", html):
+    for m in re.finditer(r"<a\b[^>]*target=\"_blank\"[^>]*>", texto):
         if "noopener" not in m.group(0):
-            aviso(f"index.html:{linea_de(html, m.start())}", "enlace target=\"_blank\" sin rel=\"noopener\"")
+            error(f"{origen}:{linea_de(texto, m.start())}", "enlace target=\"_blank\" sin rel=\"noopener\"")
+
+
+def revisar_js_estatico(nombre, texto):
+    for m in re.finditer(r"""\bon(?:click|change|input|keydown|keyup|submit|mouseover|mouseout|load|error)\s*=\s*["']""", texto, re.I):
+        if "audit:ok" in linea_completa(texto, m.start()):
+            continue
+        error(f"{nombre}:{linea_de(texto, m.start())}", f"manejador HTML en línea prohibido ({m.group(0).strip()})")
+    for m in re.finditer(r"""<iframe\b""", texto, re.I):
+        error(f"{nombre}:{linea_de(texto, m.start())}", "uso de <iframe> incompatible con frame-src 'none'")
+    for m in re.finditer(r"(?<![\w.])eval\(", texto):
+        error(f"{nombre}:{linea_de(texto, m.start())}", "uso prohibido de eval()")
+    for m in re.finditer(r"""(?:href|src)\s*=\s*["']\s*javascript:""", texto, re.I):
+        error(f"{nombre}:{linea_de(texto, m.start())}", "enlace con javascript:")
 
 
 # ----------------------------------------------------------------------------------------------
@@ -368,8 +375,22 @@ def main():
     if html is None:
         error("index.html", "no se encontró")
     else:
-        revisar_csp(html)
-        revisar_plantillas(html)
+        anti_frame = leer(os.path.join(raiz, "app_theme.js")) or ""
+        revisar_csp(html, anti_frame)
+        revisar_plantillas(html, "index.html")
+        scripts = re.findall(r'<script[^>]+src="([^"]+)"', html, re.I)
+        for src in scripts:
+            rel_js = src.split("?")[0]
+            if rel_js.startswith(("http://", "https://", "//")):
+                continue
+            txt_js = leer(os.path.join(raiz, rel_js))
+            if txt_js is None:
+                error("index.html", f"falta el script enlazado {rel_js}")
+                continue
+            if rel_js.startswith("app_"):
+                revisar_plantillas(txt_js, rel_js)
+            else:
+                revisar_js_estatico(rel_js, txt_js)
     revisar_secretos(raiz)
     revisar_datos(raiz)
     revisar_workflows(raiz)

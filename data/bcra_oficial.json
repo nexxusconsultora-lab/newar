@@ -1,0 +1,1790 @@
+{
+  "fuente_id": "NAC-FIN-BCRA",
+  "fuente": "Banco Central de la República Argentina (BCRA) — APIs Oficiales Públicas",
+  "licencia": "Acceso público oficial BCRA (sin clave de API)",
+  "fetched_at": "2026-12-11T14:25:35.999834+00:00",
+  "catalogo_total_variables": 1000,
+  "variables": [
+    {
+      "idVariable": 1,
+      "descripcion": "Reservas internacionales",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Saldos",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En millones de USD",
+      "moneda": "ME",
+      "primerFechaInformada": "1996-01-03",
+      "ultFechaInformada": "2026-12-04",
+      "ultValorInformado": 49259.0,
+      "serie_reciente": [
+        {
+          "fecha": "2026-10-20",
+          "valor": 50201.0
+        },
+        {
+          "fecha": "2026-10-21",
+          "valor": 50228.0
+        },
+        {
+          "fecha": "2026-10-22",
+          "valor": 50169.0
+        },
+        {
+          "fecha": "2026-10-23",
+          "valor": 50208.0
+        },
+        {
+          "fecha": "2026-10-26",
+          "valor": 50482.0
+        },
+        {
+          "fecha": "2026-10-27",
+          "valor": 50579.0
+        },
+        {
+          "fecha": "2026-10-28",
+          "valor": 50603.0
+        },
+        {
+          "fecha": "2026-10-29",
+          "valor": 50164.0
+        },
+        {
+          "fecha": "2026-10-30",
+          "valor": 48565.0
+        },
+        {
+          "fecha": "2026-11-02",
+          "valor": 50439.0
+        },
+        {
+          "fecha": "2026-11-03",
+          "valor": 50298.0
+        },
+        {
+          "fecha": "2026-11-04",
+          "valor": 50437.0
+        },
+        {
+          "fecha": "2026-11-05",
+          "valor": 49586.0
+        },
+        {
+          "fecha": "2026-11-11",
+          "valor": 49336.0
+        },
+        {
+          "fecha": "2026-11-12",
+          "valor": 49073.0
+        },
+        {
+          "fecha": "2026-11-13",
+          "valor": 49600.0
+        },
+        {
+          "fecha": "2026-11-16",
+          "valor": 49474.0
+        },
+        {
+          "fecha": "2026-11-17",
+          "valor": 49741.0
+        },
+        {
+          "fecha": "2026-11-18",
+          "valor": 49553.0
+        },
+        {
+          "fecha": "2026-11-19",
+          "valor": 49442.0
+        },
+        {
+          "fecha": "2026-11-20",
+          "valor": 49367.0
+        },
+        {
+          "fecha": "2026-11-24",
+          "valor": 48819.0
+        },
+        {
+          "fecha": "2026-11-25",
+          "valor": 48748.0
+        },
+        {
+          "fecha": "2026-11-26",
+          "valor": 48733.0
+        },
+        {
+          "fecha": "2026-11-27",
+          "valor": 48706.0
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 47434.0
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 49371.0
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 48805.0
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 49167.0
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 49259.0
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
+    },
+    {
+      "idVariable": 4,
+      "descripcion": "Tipo de cambio minorista (promedio vendedor)",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Tipo de cambio",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "Pesos argentinos por dólar estadounidense",
+      "moneda": "ML",
+      "primerFechaInformada": "2010-06-01",
+      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1653.75,
+      "serie_reciente": [
+        {
+          "fecha": "2026-10-22",
+          "valor": 1549.75
+        },
+        {
+          "fecha": "2026-10-23",
+          "valor": 1549.77
+        },
+        {
+          "fecha": "2026-10-26",
+          "valor": 1560.4
+        },
+        {
+          "fecha": "2026-10-27",
+          "valor": 1559.94
+        },
+        {
+          "fecha": "2026-10-28",
+          "valor": 1560.12
+        },
+        {
+          "fecha": "2026-10-29",
+          "valor": 1560.67
+        },
+        {
+          "fecha": "2026-10-30",
+          "valor": 1562.04
+        },
+        {
+          "fecha": "2026-11-02",
+          "valor": 1567.17
+        },
+        {
+          "fecha": "2026-11-03",
+          "valor": 1572.65
+        },
+        {
+          "fecha": "2026-11-04",
+          "valor": 1571.4
+        },
+        {
+          "fecha": "2026-11-05",
+          "valor": 1571.84
+        },
+        {
+          "fecha": "2026-11-11",
+          "valor": 1572.92
+        },
+        {
+          "fecha": "2026-11-12",
+          "valor": 1571.79
+        },
+        {
+          "fecha": "2026-11-13",
+          "valor": 1571.8
+        },
+        {
+          "fecha": "2026-11-16",
+          "valor": 1573.65
+        },
+        {
+          "fecha": "2026-11-17",
+          "valor": 1576.4
+        },
+        {
+          "fecha": "2026-11-18",
+          "valor": 1582.68
+        },
+        {
+          "fecha": "2026-11-19",
+          "valor": 1589.35
+        },
+        {
+          "fecha": "2026-11-20",
+          "valor": 1601.32
+        },
+        {
+          "fecha": "2026-11-24",
+          "valor": 1619.1
+        },
+        {
+          "fecha": "2026-11-25",
+          "valor": 1632.65
+        },
+        {
+          "fecha": "2026-11-26",
+          "valor": 1628.75
+        },
+        {
+          "fecha": "2026-11-27",
+          "valor": 1628.21
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 1632.57
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 1641.58
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 1643.53
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 1641.17
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 1643.94
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 1647.32
+        },
+        {
+          "fecha": "2026-12-10",
+          "valor": 1653.75
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/4"
+    },
+    {
+      "idVariable": 5,
+      "descripcion": "Tipo de cambio mayorista de referencia",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Tipo de cambio",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "Pesos argentinos por dólar estadounidense",
+      "moneda": "ML",
+      "primerFechaInformada": "2002-03-04",
+      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1628.0915,
+      "serie_reciente": [
+        {
+          "fecha": "2026-10-22",
+          "valor": 1527.8511
+        },
+        {
+          "fecha": "2026-10-23",
+          "valor": 1528.263
+        },
+        {
+          "fecha": "2026-10-26",
+          "valor": 1540.4751
+        },
+        {
+          "fecha": "2026-10-27",
+          "valor": 1538.741
+        },
+        {
+          "fecha": "2026-10-28",
+          "valor": 1538.4739
+        },
+        {
+          "fecha": "2026-10-29",
+          "valor": 1539.593
+        },
+        {
+          "fecha": "2026-10-30",
+          "valor": 1537.3487
+        },
+        {
+          "fecha": "2026-11-02",
+          "valor": 1544.6507
+        },
+        {
+          "fecha": "2026-11-03",
+          "valor": 1549.7194
+        },
+        {
+          "fecha": "2026-11-04",
+          "valor": 1548.4941
+        },
+        {
+          "fecha": "2026-11-05",
+          "valor": 1545.3974
+        },
+        {
+          "fecha": "2026-11-11",
+          "valor": 1547.9128
+        },
+        {
+          "fecha": "2026-11-12",
+          "valor": 1544.432
+        },
+        {
+          "fecha": "2026-11-13",
+          "valor": 1547.0336
+        },
+        {
+          "fecha": "2026-11-16",
+          "valor": 1549.6732
+        },
+        {
+          "fecha": "2026-11-17",
+          "valor": 1552.2627
+        },
+        {
+          "fecha": "2026-11-18",
+          "valor": 1558.2427
+        },
+        {
+          "fecha": "2026-11-19",
+          "valor": 1562.9893
+        },
+        {
+          "fecha": "2026-11-20",
+          "valor": 1575.9572
+        },
+        {
+          "fecha": "2026-11-24",
+          "valor": 1592.0227
+        },
+        {
+          "fecha": "2026-11-25",
+          "valor": 1608.6204
+        },
+        {
+          "fecha": "2026-11-26",
+          "valor": 1600.6872
+        },
+        {
+          "fecha": "2026-11-27",
+          "valor": 1600.8752
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 1608.4695
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 1619.2463
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 1617.5855
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 1618.8328
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 1619.0835
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 1624.4364
+        },
+        {
+          "fecha": "2026-12-10",
+          "valor": 1628.0915
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/5"
+    },
+    {
+      "idVariable": 7,
+      "descripcion": "Tasa de interés BADLAR de bancos privados",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Tasa de interés",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje nominal anual",
+      "moneda": "ML",
+      "primerFechaInformada": "1999-01-04",
+      "ultFechaInformada": "2026-12-09",
+      "ultValorInformado": 22.375,
+      "serie_reciente": [
+        {
+          "fecha": "2026-10-21",
+          "valor": 22.375
+        },
+        {
+          "fecha": "2026-10-22",
+          "valor": 22.9375
+        },
+        {
+          "fecha": "2026-10-23",
+          "valor": 23.0625
+        },
+        {
+          "fecha": "2026-10-26",
+          "valor": 22.1875
+        },
+        {
+          "fecha": "2026-10-27",
+          "valor": 23.5
+        },
+        {
+          "fecha": "2026-10-28",
+          "valor": 22.1875
+        },
+        {
+          "fecha": "2026-10-29",
+          "valor": 23.125
+        },
+        {
+          "fecha": "2026-10-30",
+          "valor": 22.75
+        },
+        {
+          "fecha": "2026-11-02",
+          "valor": 22.3125
+        },
+        {
+          "fecha": "2026-11-03",
+          "valor": 22.75
+        },
+        {
+          "fecha": "2026-11-04",
+          "valor": 21.5
+        },
+        {
+          "fecha": "2026-11-05",
+          "valor": 22.5
+        },
+        {
+          "fecha": "2026-11-11",
+          "valor": 22.375
+        },
+        {
+          "fecha": "2026-11-12",
+          "valor": 22.125
+        },
+        {
+          "fecha": "2026-11-13",
+          "valor": 22.4375
+        },
+        {
+          "fecha": "2026-11-16",
+          "valor": 22.6875
+        },
+        {
+          "fecha": "2026-11-17",
+          "valor": 23.25
+        },
+        {
+          "fecha": "2026-11-18",
+          "valor": 22.125
+        },
+        {
+          "fecha": "2026-11-19",
+          "valor": 22.625
+        },
+        {
+          "fecha": "2026-11-20",
+          "valor": 22.5
+        },
+        {
+          "fecha": "2026-11-24",
+          "valor": 22.1875
+        },
+        {
+          "fecha": "2026-11-25",
+          "valor": 21.9375
+        },
+        {
+          "fecha": "2026-11-26",
+          "valor": 23.0
+        },
+        {
+          "fecha": "2026-11-27",
+          "valor": 22.0625
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 22.125
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 23.3125
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 22.4375
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 23.5625
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 22.0625
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 22.375
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/7"
+    },
+    {
+      "idVariable": 12,
+      "descripcion": "Tasa de interés de depósitos a 30 días de plazo en entidades financieras",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Tasa de interés",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje nominal anual",
+      "moneda": "ML",
+      "primerFechaInformada": "1985-08-26",
+      "ultFechaInformada": "2026-12-09",
+      "ultValorInformado": 21.17,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/12"
+    },
+    {
+      "idVariable": 15,
+      "descripcion": "Base monetaria",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Saldos",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En millones de ARS",
+      "moneda": "ML",
+      "primerFechaInformada": "1996-01-02",
+      "ultFechaInformada": "2026-12-04",
+      "ultValorInformado": 51934779.0,
+      "serie_reciente": [
+        {
+          "fecha": "2026-10-20",
+          "valor": 46996299.0
+        },
+        {
+          "fecha": "2026-10-21",
+          "valor": 47197874.0
+        },
+        {
+          "fecha": "2026-10-22",
+          "valor": 47084498.0
+        },
+        {
+          "fecha": "2026-10-23",
+          "valor": 46812899.0
+        },
+        {
+          "fecha": "2026-10-26",
+          "valor": 46804518.0
+        },
+        {
+          "fecha": "2026-10-27",
+          "valor": 45569923.0
+        },
+        {
+          "fecha": "2026-10-28",
+          "valor": 45680819.0
+        },
+        {
+          "fecha": "2026-10-29",
+          "valor": 46205273.0
+        },
+        {
+          "fecha": "2026-10-30",
+          "valor": 47321620.0
+        },
+        {
+          "fecha": "2026-11-02",
+          "valor": 47241558.0
+        },
+        {
+          "fecha": "2026-11-03",
+          "valor": 46998823.0
+        },
+        {
+          "fecha": "2026-11-04",
+          "valor": 46845363.0
+        },
+        {
+          "fecha": "2026-11-05",
+          "valor": 49662576.0
+        },
+        {
+          "fecha": "2026-11-11",
+          "valor": 51603144.0
+        },
+        {
+          "fecha": "2026-11-12",
+          "valor": 50355637.0
+        },
+        {
+          "fecha": "2026-11-13",
+          "valor": 48768448.0
+        },
+        {
+          "fecha": "2026-11-16",
+          "valor": 48539878.0
+        },
+        {
+          "fecha": "2026-11-17",
+          "valor": 47231268.0
+        },
+        {
+          "fecha": "2026-11-18",
+          "valor": 47361165.0
+        },
+        {
+          "fecha": "2026-11-19",
+          "valor": 47164454.0
+        },
+        {
+          "fecha": "2026-11-20",
+          "valor": 47146751.0
+        },
+        {
+          "fecha": "2026-11-24",
+          "valor": 47515607.0
+        },
+        {
+          "fecha": "2026-11-25",
+          "valor": 45894059.0
+        },
+        {
+          "fecha": "2026-11-26",
+          "valor": 46550099.0
+        },
+        {
+          "fecha": "2026-11-27",
+          "valor": 47731995.0
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 49208724.0
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 49008467.0
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 48644383.0
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 49377237.0
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 51934779.0
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/15"
+    },
+    {
+      "idVariable": 16,
+      "descripcion": "Circulación monetaria",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Saldos",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En millones de ARS",
+      "moneda": "ML",
+      "primerFechaInformada": "1996-01-02",
+      "ultFechaInformada": "2026-12-04",
+      "ultValorInformado": 30832029.0,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/16"
+    },
+    {
+      "idVariable": 25,
+      "descripcion": "Variación interanual del promedio móvil de 30 días del M2 privado.",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Variación",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje",
+      "moneda": "ML",
+      "primerFechaInformada": "2004-02-01",
+      "ultFechaInformada": "2026-12-08",
+      "ultValorInformado": 24.5,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/25"
+    },
+    {
+      "idVariable": 26,
+      "descripcion": "Préstamos de las entidades financieras al sector privado",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Saldos",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En millones de ARS",
+      "moneda": "MEyML",
+      "primerFechaInformada": "1996-04-01",
+      "ultFechaInformada": "2026-12-04",
+      "ultValorInformado": 157303904.0,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/26"
+    },
+    {
+      "idVariable": 27,
+      "descripcion": "Inflación mensual.",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Variación",
+      "periodicidad": "M",
+      "frecuencia_etiqueta": "Mensual (no es tiempo real)",
+      "es_diaria": false,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje",
+      "moneda": "ML",
+      "primerFechaInformada": "1943-03-31",
+      "ultFechaInformada": "2026-10-31",
+      "ultValorInformado": 2.2,
+      "serie_reciente": [
+        {
+          "fecha": "2024-05-31",
+          "valor": 4.2
+        },
+        {
+          "fecha": "2024-06-30",
+          "valor": 4.6
+        },
+        {
+          "fecha": "2024-07-31",
+          "valor": 4.0
+        },
+        {
+          "fecha": "2024-08-31",
+          "valor": 4.2
+        },
+        {
+          "fecha": "2024-09-30",
+          "valor": 3.5
+        },
+        {
+          "fecha": "2024-10-31",
+          "valor": 2.7
+        },
+        {
+          "fecha": "2024-11-30",
+          "valor": 2.4
+        },
+        {
+          "fecha": "2024-12-31",
+          "valor": 2.7
+        },
+        {
+          "fecha": "2025-01-31",
+          "valor": 2.2
+        },
+        {
+          "fecha": "2025-02-28",
+          "valor": 2.4
+        },
+        {
+          "fecha": "2025-03-31",
+          "valor": 3.7
+        },
+        {
+          "fecha": "2025-04-30",
+          "valor": 2.8
+        },
+        {
+          "fecha": "2025-05-31",
+          "valor": 1.5
+        },
+        {
+          "fecha": "2025-06-30",
+          "valor": 1.6
+        },
+        {
+          "fecha": "2025-07-31",
+          "valor": 1.9
+        },
+        {
+          "fecha": "2025-08-31",
+          "valor": 1.9
+        },
+        {
+          "fecha": "2025-09-30",
+          "valor": 2.1
+        },
+        {
+          "fecha": "2025-10-31",
+          "valor": 2.3
+        },
+        {
+          "fecha": "2025-11-30",
+          "valor": 2.5
+        },
+        {
+          "fecha": "2025-12-31",
+          "valor": 2.8
+        },
+        {
+          "fecha": "2026-01-31",
+          "valor": 2.9
+        },
+        {
+          "fecha": "2026-02-28",
+          "valor": 2.9
+        },
+        {
+          "fecha": "2026-03-31",
+          "valor": 3.4
+        },
+        {
+          "fecha": "2026-04-30",
+          "valor": 2.6
+        },
+        {
+          "fecha": "2026-05-31",
+          "valor": 2.1
+        },
+        {
+          "fecha": "2026-06-30",
+          "valor": 1.9
+        },
+        {
+          "fecha": "2026-07-31",
+          "valor": 2.1
+        },
+        {
+          "fecha": "2026-08-31",
+          "valor": 1.7
+        },
+        {
+          "fecha": "2026-09-30",
+          "valor": 1.9
+        },
+        {
+          "fecha": "2026-10-31",
+          "valor": 2.2
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/27"
+    },
+    {
+      "idVariable": 28,
+      "descripcion": "Inflación interanual.",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Variación",
+      "periodicidad": "M",
+      "frecuencia_etiqueta": "Mensual (no es tiempo real)",
+      "es_diaria": false,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje",
+      "moneda": "ML",
+      "primerFechaInformada": "1944-01-31",
+      "ultFechaInformada": "2026-10-31",
+      "ultValorInformado": 33.1,
+      "serie_reciente": [
+        {
+          "fecha": "2024-05-31",
+          "valor": 276.4
+        },
+        {
+          "fecha": "2024-06-30",
+          "valor": 271.5
+        },
+        {
+          "fecha": "2024-07-31",
+          "valor": 263.4
+        },
+        {
+          "fecha": "2024-08-31",
+          "valor": 236.7
+        },
+        {
+          "fecha": "2024-09-30",
+          "valor": 209.0
+        },
+        {
+          "fecha": "2024-10-31",
+          "valor": 193.0
+        },
+        {
+          "fecha": "2024-11-30",
+          "valor": 166.0
+        },
+        {
+          "fecha": "2024-12-31",
+          "valor": 117.8
+        },
+        {
+          "fecha": "2025-01-31",
+          "valor": 84.5
+        },
+        {
+          "fecha": "2025-02-28",
+          "valor": 66.9
+        },
+        {
+          "fecha": "2025-03-31",
+          "valor": 55.9
+        },
+        {
+          "fecha": "2025-04-30",
+          "valor": 47.3
+        },
+        {
+          "fecha": "2025-05-31",
+          "valor": 43.5
+        },
+        {
+          "fecha": "2025-06-30",
+          "valor": 39.4
+        },
+        {
+          "fecha": "2025-07-31",
+          "valor": 36.6
+        },
+        {
+          "fecha": "2025-08-31",
+          "valor": 33.6
+        },
+        {
+          "fecha": "2025-09-30",
+          "valor": 31.8
+        },
+        {
+          "fecha": "2025-10-31",
+          "valor": 31.3
+        },
+        {
+          "fecha": "2025-11-30",
+          "valor": 31.4
+        },
+        {
+          "fecha": "2025-12-31",
+          "valor": 31.5
+        },
+        {
+          "fecha": "2026-01-31",
+          "valor": 32.4
+        },
+        {
+          "fecha": "2026-02-28",
+          "valor": 33.1
+        },
+        {
+          "fecha": "2026-03-31",
+          "valor": 32.6
+        },
+        {
+          "fecha": "2026-04-30",
+          "valor": 32.4
+        },
+        {
+          "fecha": "2026-05-31",
+          "valor": 33.2
+        },
+        {
+          "fecha": "2026-06-30",
+          "valor": 33.5
+        },
+        {
+          "fecha": "2026-07-31",
+          "valor": 33.8
+        },
+        {
+          "fecha": "2026-08-31",
+          "valor": 33.5
+        },
+        {
+          "fecha": "2026-09-30",
+          "valor": 33.4
+        },
+        {
+          "fecha": "2026-10-31",
+          "valor": 33.1
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/28"
+    },
+    {
+      "idVariable": 29,
+      "descripcion": "Mediana de la variación interanual próximos 12 meses del índice de precios al consumidor del relevamiento de expectativas de mercado",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Variación",
+      "periodicidad": "M",
+      "frecuencia_etiqueta": "Mensual (no es tiempo real)",
+      "es_diaria": false,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje",
+      "moneda": "ML",
+      "primerFechaInformada": "2004-01-31",
+      "ultFechaInformada": "2026-11-30",
+      "ultValorInformado": 23.5,
+      "serie_reciente": [
+        {
+          "fecha": "2024-06-30",
+          "valor": 63.3
+        },
+        {
+          "fecha": "2024-07-31",
+          "valor": 53.7
+        },
+        {
+          "fecha": "2024-08-31",
+          "valor": 44.7
+        },
+        {
+          "fecha": "2024-09-30",
+          "valor": 40.9
+        },
+        {
+          "fecha": "2024-10-31",
+          "valor": 35.0
+        },
+        {
+          "fecha": "2024-11-30",
+          "valor": 29.4
+        },
+        {
+          "fecha": "2024-12-31",
+          "valor": 25.9
+        },
+        {
+          "fecha": "2025-01-31",
+          "valor": 21.9
+        },
+        {
+          "fecha": "2025-02-28",
+          "valor": 22.2
+        },
+        {
+          "fecha": "2025-03-31",
+          "valor": 24.5
+        },
+        {
+          "fecha": "2025-04-30",
+          "valor": 26.3
+        },
+        {
+          "fecha": "2025-05-31",
+          "valor": 20.9
+        },
+        {
+          "fecha": "2025-06-30",
+          "valor": 20.8
+        },
+        {
+          "fecha": "2025-07-31",
+          "valor": 21.1
+        },
+        {
+          "fecha": "2025-08-31",
+          "valor": 20.9
+        },
+        {
+          "fecha": "2025-09-30",
+          "valor": 21.9
+        },
+        {
+          "fecha": "2025-10-31",
+          "valor": 20.8
+        },
+        {
+          "fecha": "2025-11-30",
+          "valor": 21.0
+        },
+        {
+          "fecha": "2025-12-31",
+          "valor": 20.1
+        },
+        {
+          "fecha": "2026-01-31",
+          "valor": 21.0
+        },
+        {
+          "fecha": "2026-02-28",
+          "valor": 22.3
+        },
+        {
+          "fecha": "2026-03-31",
+          "valor": 23.8
+        },
+        {
+          "fecha": "2026-04-30",
+          "valor": 24.2
+        },
+        {
+          "fecha": "2026-05-31",
+          "valor": 23.3
+        },
+        {
+          "fecha": "2026-06-30",
+          "valor": 22.3
+        },
+        {
+          "fecha": "2026-07-31",
+          "valor": 21.8
+        },
+        {
+          "fecha": "2026-08-31",
+          "valor": 21.0
+        },
+        {
+          "fecha": "2026-09-30",
+          "valor": 21.1
+        },
+        {
+          "fecha": "2026-10-31",
+          "valor": 21.8
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 23.5
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/29"
+    },
+    {
+      "idVariable": 30,
+      "descripcion": "Coeficiente de estabilización de referencia (base 2.2.02=1)",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Índice",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "Índice base 2.2.02=1",
+      "moneda": "ML",
+      "primerFechaInformada": "2002-02-02",
+      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 887.2704001418,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/30"
+    },
+    {
+      "idVariable": 31,
+      "descripcion": "Unidad de valor adquisitivo (base 31.3.16=14.05)",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Unidad de cuenta",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En ARS",
+      "moneda": "ML",
+      "primerFechaInformada": "2016-03-31",
+      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 2239.02,
+      "serie_reciente": [
+        {
+          "fecha": "2026-11-16",
+          "valor": 2196.12
+        },
+        {
+          "fecha": "2026-11-17",
+          "valor": 2200.38
+        },
+        {
+          "fecha": "2026-11-18",
+          "valor": 2201.98
+        },
+        {
+          "fecha": "2026-11-19",
+          "valor": 2203.58
+        },
+        {
+          "fecha": "2026-11-20",
+          "valor": 2205.17
+        },
+        {
+          "fecha": "2026-11-21",
+          "valor": 2206.78
+        },
+        {
+          "fecha": "2026-11-22",
+          "valor": 2206.78
+        },
+        {
+          "fecha": "2026-11-23",
+          "valor": 2206.78
+        },
+        {
+          "fecha": "2026-11-24",
+          "valor": 2206.78
+        },
+        {
+          "fecha": "2026-11-25",
+          "valor": 2213.19
+        },
+        {
+          "fecha": "2026-11-26",
+          "valor": 2214.79
+        },
+        {
+          "fecha": "2026-11-27",
+          "valor": 2216.4
+        },
+        {
+          "fecha": "2026-11-28",
+          "valor": 2218.01
+        },
+        {
+          "fecha": "2026-11-29",
+          "valor": 2218.01
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 2218.01
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 2222.84
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 2224.45
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 2226.07
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 2227.68
+        },
+        {
+          "fecha": "2026-12-05",
+          "valor": 2229.3
+        },
+        {
+          "fecha": "2026-12-06",
+          "valor": 2229.3
+        },
+        {
+          "fecha": "2026-12-07",
+          "valor": 2229.3
+        },
+        {
+          "fecha": "2026-12-08",
+          "valor": 2229.3
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 2229.3
+        },
+        {
+          "fecha": "2026-12-10",
+          "valor": 2237.4
+        },
+        {
+          "fecha": "2026-12-11",
+          "valor": 2239.02
+        },
+        {
+          "fecha": "2026-12-12",
+          "valor": 2240.65
+        },
+        {
+          "fecha": "2026-12-13",
+          "valor": 2240.65
+        },
+        {
+          "fecha": "2026-12-14",
+          "valor": 2240.65
+        },
+        {
+          "fecha": "2026-12-15",
+          "valor": 2245.53
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/31"
+    },
+    {
+      "idVariable": 32,
+      "descripcion": "Unidad de vivienda (base 31.3.16=14.05)",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Unidad de cuenta",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En ARS",
+      "moneda": "ML",
+      "primerFechaInformada": "2016-03-31",
+      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 1630.67,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/32"
+    },
+    {
+      "idVariable": 35,
+      "descripcion": "Tasa de interés BADLAR de bancos privados",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Tasa de interés",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje efectivo anual",
+      "moneda": "ML",
+      "primerFechaInformada": "2020-01-23",
+      "ultFechaInformada": "2026-12-09",
+      "ultValorInformado": 24.81,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/35"
+    },
+    {
+      "idVariable": 40,
+      "descripcion": "Índice para Contratos de Locación (base 30.6.20=1)",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Índice",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "Índice base 30.6.20=1",
+      "moneda": "ML",
+      "primerFechaInformada": "2020-07-01",
+      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 38.14,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/40"
+    },
+    {
+      "idVariable": 44,
+      "descripcion": "Tasa de interes TAMAR de bancos privados",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Tasa de interés",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje nominal anual",
+      "moneda": "ML",
+      "primerFechaInformada": "2024-10-01",
+      "ultFechaInformada": "2026-12-09",
+      "ultValorInformado": 24.75,
+      "serie_reciente": [
+        {
+          "fecha": "2026-10-21",
+          "valor": 24.1875
+        },
+        {
+          "fecha": "2026-10-22",
+          "valor": 24.5
+        },
+        {
+          "fecha": "2026-10-23",
+          "valor": 24.375
+        },
+        {
+          "fecha": "2026-10-26",
+          "valor": 24.125
+        },
+        {
+          "fecha": "2026-10-27",
+          "valor": 24.5625
+        },
+        {
+          "fecha": "2026-10-28",
+          "valor": 23.5625
+        },
+        {
+          "fecha": "2026-10-29",
+          "valor": 24.125
+        },
+        {
+          "fecha": "2026-10-30",
+          "valor": 24.0625
+        },
+        {
+          "fecha": "2026-11-02",
+          "valor": 23.9375
+        },
+        {
+          "fecha": "2026-11-03",
+          "valor": 24.0
+        },
+        {
+          "fecha": "2026-11-04",
+          "valor": 23.5625
+        },
+        {
+          "fecha": "2026-11-05",
+          "valor": 24.125
+        },
+        {
+          "fecha": "2026-11-11",
+          "valor": 24.4375
+        },
+        {
+          "fecha": "2026-11-12",
+          "valor": 24.3125
+        },
+        {
+          "fecha": "2026-11-13",
+          "valor": 24.125
+        },
+        {
+          "fecha": "2026-11-16",
+          "valor": 24.125
+        },
+        {
+          "fecha": "2026-11-17",
+          "valor": 24.0
+        },
+        {
+          "fecha": "2026-11-18",
+          "valor": 23.4375
+        },
+        {
+          "fecha": "2026-11-19",
+          "valor": 23.6875
+        },
+        {
+          "fecha": "2026-11-20",
+          "valor": 23.75
+        },
+        {
+          "fecha": "2026-11-24",
+          "valor": 23.4375
+        },
+        {
+          "fecha": "2026-11-25",
+          "valor": 23.4375
+        },
+        {
+          "fecha": "2026-11-26",
+          "valor": 23.9375
+        },
+        {
+          "fecha": "2026-11-27",
+          "valor": 23.3125
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 23.875
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 24.25
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 24.125
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 24.75
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 24.5625
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 24.75
+        }
+      ],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/44"
+    },
+    {
+      "idVariable": 45,
+      "descripcion": "Tasa de interés TAMAR de bancos privados",
+      "categoria": "Principales Variables",
+      "tipoSerie": "Tasa de interés",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje efectivo anual",
+      "moneda": "ML",
+      "primerFechaInformada": "2024-10-01",
+      "ultFechaInformada": "2026-12-09",
+      "ultValorInformado": 27.74,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/45"
+    },
+    {
+      "idVariable": 160,
+      "descripcion": "Tasas de interés de política monetaria",
+      "categoria": "Series.xlsm",
+      "tipoSerie": "Tasa de interés",
+      "periodicidad": "D",
+      "frecuencia_etiqueta": "Diaria (días hábiles)",
+      "es_diaria": true,
+      "es_tiempo_real": false,
+      "unidadExpresion": "En porcentaje nominal anual",
+      "moneda": "ML",
+      "primerFechaInformada": "2015-12-16",
+      "ultFechaInformada": "2025-07-10",
+      "ultValorInformado": 29.0,
+      "serie_reciente": [],
+      "url_fuente": "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/160"
+    }
+  ],
+  "cotizaciones": {
+    "fecha": "2026-12-10",
+    "periodicidad": "D",
+    "frecuencia_etiqueta": "Diaria (rueda cambiaria BCRA)",
+    "total_monedas": 39,
+    "detalle": [
+      {
+        "codigo": "BRL",
+        "descripcion": "REAL",
+        "tipoPase": 0.173656,
+        "tipoCotizacion": 282.712512
+      },
+      {
+        "codigo": "CLP",
+        "descripcion": "PESO CHILENO",
+        "tipoPase": 0.000962,
+        "tipoCotizacion": 1.566077
+      },
+      {
+        "codigo": "CNY",
+        "descripcion": "YUAN CNY RENMINBI",
+        "tipoPase": 0.149748,
+        "tipoCotizacion": 243.789215
+      },
+      {
+        "codigo": "EUR",
+        "descripcion": "EURO",
+        "tipoPase": 1.0791,
+        "tipoCotizacion": 1756.7748
+      },
+      {
+        "codigo": "GBP",
+        "descripcion": "LIBRA ESTERLINA",
+        "tipoPase": 1.293,
+        "tipoCotizacion": 2105.004
+      },
+      {
+        "codigo": "JPY",
+        "descripcion": "YENS",
+        "tipoPase": 0.006192,
+        "tipoCotizacion": 10.079871
+      },
+      {
+        "codigo": "PYG",
+        "descripcion": "GUARANIES",
+        "tipoPase": 0.000159,
+        "tipoCotizacion": 0.259637
+      },
+      {
+        "codigo": "USD",
+        "descripcion": "DOLAR E.E.U.U.",
+        "tipoPase": 0.0,
+        "tipoCotizacion": 1628.0
+      },
+      {
+        "codigo": "UYU",
+        "descripcion": "PESO URUGUAYO",
+        "tipoPase": 0.024157,
+        "tipoCotizacion": 39.327946
+      },
+      {
+        "codigo": "XAU",
+        "descripcion": "ORO FINO (1 ONZA)",
+        "tipoPase": 3720.81,
+        "tipoCotizacion": 0.0
+      }
+    ],
+    "url_fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones"
+  },
+  "transparencia_plazos_fijos": {
+    "total_registros_api": 855,
+    "total_entidades_tradicional": 72,
+    "tea_min": 14.93,
+    "tea_max": 97.08,
+    "tea_mediana": 23.38,
+    "top_entidades": [
+      {
+        "codigoEntidad": 72614,
+        "entidad": "MUTUAL DE DOCENTES DE NEUQUEN",
+        "teaMinima": 97.08,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-11-05"
+      },
+      {
+        "codigoEntidad": 55244,
+        "entidad": "MUTUAL DEL AGRO LA INDUSTRIA Y EL COMERCIO DE SANTA FE",
+        "teaMinima": 69.61,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 3,
+        "fecha": "2026-11-25"
+      },
+      {
+        "codigoEntidad": 55002,
+        "entidad": "AMEPORT Mutual del Personal del Estado Nacional Provincial Municipal y afines",
+        "teaMinima": 30.61,
+        "canal": "Todos los canales",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-11-19"
+      },
+      {
+        "codigoEntidad": 45072,
+        "entidad": "REBA COMPAÑIA FINANCIERA S.A.",
+        "teaMinima": 30.06,
+        "canal": "Home banking",
+        "plazoMinimoDias": 5,
+        "fecha": "2026-11-30"
+      },
+      {
+        "codigoEntidad": 55052,
+        "entidad": "Asociación Mututal 18 de Julio",
+        "teaMinima": 30.0,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-12-04"
+      },
+      {
+        "codigoEntidad": 315,
+        "entidad": "BANCO DE FORMOSA S.A.",
+        "teaMinima": 28.06,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 3,
+        "fecha": "2026-11-30"
+      },
+      {
+        "codigoEntidad": 384,
+        "entidad": "UALA BANK S.A.U.",
+        "teaMinima": 28.0,
+        "canal": "Home banking",
+        "plazoMinimoDias": 5,
+        "fecha": "2026-11-30"
+      },
+      {
+        "codigoEntidad": 65203,
+        "entidad": "CRÉDITO REGIONAL COMPAÑÍA FINANCIERA S.A.U.",
+        "teaMinima": 27.16,
+        "canal": "Todos los canales",
+        "plazoMinimoDias": 3,
+        "fecha": "2026-11-13"
+      },
+      {
+        "codigoEntidad": 338,
+        "entidad": "BANCO DE SERVICIOS Y TRANSACCIONES SAU",
+        "teaMinima": 27.0,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 2,
+        "fecha": "2026-11-30"
+      },
+      {
+        "codigoEntidad": 319,
+        "entidad": "BANCO CMF S.A.",
+        "teaMinima": 26.83,
+        "canal": "Home banking",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-12-01"
+      },
+      {
+        "codigoEntidad": 426,
+        "entidad": "BANCO BICA S.A.",
+        "teaMinima": 26.83,
+        "canal": "Cajero automático",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-10-23"
+      },
+      {
+        "codigoEntidad": 432,
+        "entidad": "BANCO DE COMERCIO S.A.",
+        "teaMinima": 26.83,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-11-13"
+      },
+      {
+        "codigoEntidad": 55152,
+        "entidad": "Asociación Mutual de protección Familiar",
+        "teaMinima": 26.83,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-11-25"
+      },
+      {
+        "codigoEntidad": 55227,
+        "entidad": "Mutual Federada 25 de junio SPR",
+        "teaMinima": 26.82,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-11-13"
+      },
+      {
+        "codigoEntidad": 55482,
+        "entidad": "Asociación Mutual de Ayuda Entre Asociados y Adherentes de Romang Futbol Club",
+        "teaMinima": 26.82,
+        "canal": "Ventanilla de sucursal",
+        "plazoMinimoDias": 1,
+        "fecha": "2026-11-30"
+      }
+    ],
+    "url_fuente": "https://api.bcra.gob.ar/transparencia/v1.0/PlazosFijos"
+  },
+  "informe_monetario_diario": {
+    "disponible": true,
+    "url": "https://www.bcra.gob.ar/informe-monetario-diario/",
+    "enlaces_pdf": [
+      {
+        "titulo": "Informe Monetario Diario (PDF)",
+        "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/infomondiae.pdf"
+      },
+      {
+        "titulo": "Metodología Series (PDF)",
+        "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Metodologia_Series.pdf"
+      }
+    ]
+  },
+  "endpoints_consulta_puntual": [
+    {
+      "nombre": "Central de Deudores v1.0",
+      "plantilla_url": "https://api.bcra.gob.ar/centraldedeudores/v1.0/Deudas/{cuit}",
+      "modo": "consulta_puntual_por_cuit",
+      "nota": "No permite descarga masiva sin CUIT; se documenta el endpoint oficial para verificación puntual."
+    },
+    {
+      "nombre": "Cheques Denunciados v1.0",
+      "plantilla_url": "https://api.bcra.gob.ar/cheques/v1.0/denunciados/{codigoEntidad}/{numeroCheque}",
+      "modo": "consulta_puntual_por_entidad_y_numero",
+      "nota": "Consulta puntual por código de entidad financiera y número de cheque."
+    }
+  ],
+  "errores_recoleccion": [],
+  "faltantes": [
+    "Ninguno en las APIs públicas monetarias, cambiarias y de transparencia consultadas."
+  ]
+}

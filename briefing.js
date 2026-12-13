@@ -440,7 +440,7 @@ a.row2:hover { padding-left: 1rem !important; }
 <h2 class="sec">Temas del día</h2>
 <div class="bf-temas">
   ${temas.slice(0, 10).map(t => `
-  <div class="bf-tema-row" onclick="irArea(${JSON.stringify(t.tema || '')})">
+  <div class="bf-tema-row" data-bf-area="${esc2(t.tema || '')}" role="button" tabindex="0">
     <span>${esc2(t.tema)}</span>
     <div class="bf-tema-bar"><i style="width:${Math.max(4, (t.historias || 0) / mx * 100).toFixed(1)}%"></i></div>
     <span class="bf-tema-n">${t.historias}</span>
@@ -560,6 +560,20 @@ a.row2:hover { padding-left: 1rem !important; }
   <p>El Briefing se arma a partir de los resúmenes diarios que genera el monitor automáticamente. Cuando haya datos en <code>data/resumenes/</code>, esta pantalla los va a mostrar.</p>
   <p style="margin-top:.8rem"><a href="#/diario">Ir al Diario →</a></p>
 </div>`;
+  }
+
+  if (!window._bfWired) {
+    window._bfWired = 1;
+    document.addEventListener('click', function (e) {
+      var r = e.target.closest && e.target.closest('.bf-tema-row[data-bf-area]');
+      if (r && typeof irArea === 'function') irArea(r.getAttribute('data-bf-area') || '');
+    });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.bf-tema-row[data-bf-area]')) {
+        e.preventDefault();
+        if (typeof irArea === 'function') irArea(e.target.getAttribute('data-bf-area') || '');
+      }
+    });
   }
 
 })();

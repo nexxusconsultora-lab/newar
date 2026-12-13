@@ -1,0 +1,39 @@
+AUDITORÍA DEL INFORME DE CIERRE NEWAR — ETAPA 10/10
+Basada únicamente en el informe que compartiste; no valida por sí sola el repositorio ni las pruebas reportadas.
+
+DICTAMEN
+El informe respalda una demo con funciones conectadas a una instantánea de JSON local. No respalda cobertura completa ni actualización en tiempo real. La nota 8,2/10 es provisional hasta resolver estos puntos.
+
+P0 — BLOQUEANTES
+1. Conteos por conciliar: hay 109 procedimientos, pero 107 con número de procedimiento + 3 con expediente suman 110 si son categorías excluyentes. Aclarar solapamientos con IDs únicos. También desglosar los 3.984 documentos por fuente/tipo/duplicados/texto/OCR: solo se explican 435 con texto y 78 sin texto.
+2. Ruta judicial defectuosa: el informe registra 404/CORS por archivos 2026-10 y 2026-11 faltantes. Corregir referencias/archivos o presentar claramente la falta de cobertura; nunca mostrar un fallo como ausencia de resultados.
+3. Diez fallas históricas de pruebas: revisar una por una. Actualizar expectativas solo cuando el catálogo canónico lo justifique; mantener pruebas de regresión reales. No silenciar fallas.
+4. Seguridad incompleta: auditoría CSP con frame-src fallido y avisos unsafe-inline/anti-frame. Resolver con política mínima segura o justificar excepción puntual; no declarar PASS.
+5. Sobreafirmación de “operativo”: los datos son JSON estáticos y la fecha informada es 7/12/2026. Separar interfaz funcional, datos locales, fuente externa, última consulta y actualización real.
+
+P1 — FUENTES/FRESCURA
+6. El Portal de Datos de Salta ofrece un dataset de 7.225 procedimientos de contratación (2023–2026) y un histórico de publicaciones 2014–2026; contrastar con los 109 registros locales e integrar solo después de verificar ID, licencia, fecha y campos.
+7. También publica un padrón georreferenciado de 2.947 obras (2020–2026), con monto, financiamiento, etapa, avance, municipio y ubicación. Priorizar el cruce obra/contrato/organismo/proveedor.
+8. El cierre no refleja integración BCRA. Revisar las APIs oficiales de estadísticas monetarias v4, estadísticas cambiarias, cheques denunciados, Central de Deudores y régimen de transparencia, más Informe Monetario Diario, series y comunicados. Publicar la frecuencia de cada variable; una serie mensual no es tiempo real.
+9. Evaluar Datos Argentina y API-INDEC. API-INDEC requiere registro/token y límites; mantener credenciales en servidor o entorno local, nunca en el cliente.
+10. Para consultoras/encuestas, añadir el Registro CNE y sus fichas técnicas públicas. Separar encuestadora, consultora contratada, proveedor, organismo y mención periodística; no inferir clientes o afiliaciones no publicadas.
+
+P2 — PRODUCTO
+11. Inventariar rutas, componentes y funciones duplicadas. Consolidar redundancias sin retirar capacidades únicas; probar equivalencia y enlaces.
+12. Unificar búsqueda y relaciones entre personas, cargos, elecciones, empresas/consultoras, contratos, obras, organismos, municipios, normas, documentos, noticias y datos económicos con IDs estables y procedencia.
+13. Hacer estadísticas fáciles de leer y comprobar: definición, unidad, periodo, fórmula, faltantes, fuente, fecha y tabla descargable junto al gráfico.
+14. Incluir heurísticas de posibles riesgos de integridad en compras (baja competencia, recurrencia, concentración, cambios/prórrogas y comparaciones de precio válidas). Cada señal debe explicar cálculo, fuentes, límites y alternativas; jamás afirmar corrupción o culpabilidad. Una señal aislada no prueba nada.
+
+FUENTES OFICIALES A PRIORIZAR
+Salta contratación: https://datospublicos.salta.gob.ar/dataset/procedimientos-contratacion-publica-salta
+Histórico de publicaciones de Salta: https://datospublicos.salta.gob.ar/dataset/serie-mensual-publicaciones-contrataciones-salta
+Portal de datos Salta: https://datospublicos.salta.gob.ar/dataset
+APIs BCRA: https://www.bcra.gob.ar/apis-banco-central/
+Informe Monetario Diario: https://www.bcra.gob.ar/informe-monetario-diario/
+Datos Argentina: https://www.datos.gob.ar/dataset
+API-INDEC: https://api.indec.gob.ar/
+Registro CNE de encuestadoras: https://www.electoral.gob.ar/nuevo/paginas/cne/empresas.php
+Registro Nacional de Sociedades: https://www.argentina.gob.ar/justicia/registro-nacional-sociedades (verificar corte: la página advierte referencia a base 2018; no tratar como dato societario en vivo).
+
+CONCLUSIÓN
+Priorizar conteos, 404/CORS, pruebas y seguridad antes de añadir pantallas. Ampliar fuentes por calidad y valor; diferenciar catalogada, consultable, ingestada y actualizada. La actualización solo es “casi en tiempo real” si existe conector real, frecuencia documentada y observación reciente.

@@ -17,9 +17,15 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-SALIDA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "indec_salta.json")
+HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import integracion_fuentes as intf  # noqa: E402
+
+SALIDA = os.path.join(HERE, "..", "data", "indec_salta.json")
 API = "https://apis.datos.gob.ar/series/api/series/"
 TIMEOUT = 40
+MAX_BYTES = 2 * 1024 * 1024
 
 # id de la serie -> (clave interna, título para mostrar, unidad, cuántos períodos guardar)
 SERIES = [
@@ -33,9 +39,14 @@ LINK = "https://datos.gob.ar/series/api/series/?ids={id}"
 
 def pedir(sid):
     q = urllib.parse.urlencode({"ids": sid, "format": "json", "metadata": "full", "last": 40})
-    req = urllib.request.Request(API + "?" + q, headers={"User-Agent": "newar-salta-monitor/1.0"})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-        return json.load(r)
+    url = API + "?" + q
+    _, _, raw = intf.descargar_bytes_seguros(
+        url,
+        headers={"User-Agent": "newar-salta-monitor/1.0"},
+        timeout=TIMEOUT,
+        max_bytes=MAX_BYTES,
+    )
+    return json.loads(raw.decode("utf-8"))
 
 
 def periodo(fecha, frecuencia):
@@ -81,7 +92,8 @@ def extraer(sid, clave, titulo, unidad, n):
     if not filas:
         raise ValueError("sin datos")
     filas = filas[-n:]
-    return {
+    obs_ts = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    item = {
         "clave": clave,
         "titulo": titulo,
         "unidad": unidad,
@@ -90,8 +102,11 @@ def extraer(sid, clave, titulo, unidad, n):
         "fuente": "INDEC · EPH continua, vía datos.gob.ar",
         "enlace": LINK.format(id=sid),
         "ultimo": {"fecha": filas[-1][0], "periodo": periodo(filas[-1][0], frec), "valor": round(filas[-1][1] * 100, 1)},
+        "fecha_observacion": obs_ts,
         "serie": [{"fecha": f, "periodo": periodo(f, frec), "valor": round(v * 100, 1)} for f, v in filas],
     }
+    intf.enriquecer_registro_aditivo(item, url=API, alias="datosgob", fecha_observacion=obs_ts)
+    return item
 
 
 def main():
@@ -115,8 +130,16 @@ def main():
     if not out:
         print("No hay indicadores para guardar; se deja el archivo como estaba.", file=sys.stderr)
         return
+    ahora_ts = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    meta = intf.resolver_fuente(url=API, alias="datosgob")
+    disp = "disponible" if not fallos else ("degradada_o_inestable" if len(fallos) < len(SERIES) else "no_disponible")
     nuevo = {
-        "actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "actualizado": ahora_ts,
+        "fecha_observacion": ahora_ts,
+        "fuente_id": (meta or {}).get("fuente_id") or "NAC-EST-DATOSGOB",
+        "recurso_id": (meta or {}).get("recurso_id") or "REC-NAC-DATOSGOB-SERIES",
+        "confiabilidad_documental": (meta or {}).get("confiabilidad_documental") or "B",
+        "estado_disponibilidad": disp,
         "nota": "Indicadores provinciales del INDEC. 'ultimo' es el último período publicado; no es de hoy.",
         "indicadores": out,
         "no_actualizados": fallos,
@@ -125,9 +148,7 @@ def main():
     if previo and {x["clave"]: x for x in out} == previo and not fallos:
         print("Sin cambios en los indicadores.")
         return
-    os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
-    with open(SALIDA, "w", encoding="utf-8") as f:
-        json.dump(nuevo, f, ensure_ascii=False, indent=1)
+    intf.escribir_json_atomico(SALIDA, nuevo, indent=1, trailing_newline=False)
 
 
 if __name__ == "__main__":
