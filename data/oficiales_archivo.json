@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:43:20+00:00",
+  "generated_at": "2026-12-13T00:04:13+00:00",
   "items": [
     {
       "id": "economiasalta-noticias-9a0f27f38c07",
@@ -22616,6 +22616,74 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-20T04:45:59+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-07367026a967",
+      "titulo": "Inició la diplomatura en Epidemiología con orientación en Vigilancia Ambiental",
+      "url": "https://www.salta.gob.ar/prensa/noticias/inicio-la-diplomatura-en-epidemiologia-con-orientacion-en-vigilancia-ambiental-110683",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-10-21T18:36:39+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-365244abc152",
+      "titulo": "Avanza la obra del nuevo pozo en Plaza España que mejorará el servicio para más de 20.000 vecinos",
+      "url": "https://www.salta.gob.ar/prensa/noticias/avanza-la-obra-del-nuevo-pozo-en-plaza-espania-que-mejorara-el-servicio-para-mas-de-20000-vecinos-110682",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz"
+      ],
+      "contexto": "tro del plan de obras impulsado por el gobernador Gustavo Sáenz, que prioriza el acceso al agua como un eje centr",
+      "menciona_salta": false,
+      "first_seen": "2026-10-21T18:36:40+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-18b7842d4e7d",
+      "titulo": "Sáenz impulsa políticas de cuidado para las personas mayores junto al CFI",
+      "url": "https://www.salta.gob.ar/prensa/noticias/saenz-impulsa-politicas-de-cuidado-para-las-personas-mayores-junto-al-cfi-110681",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz"
+      ],
+      "contexto": "puestas sostenibles. En este marco, el gobernador Gustavo Sáenz destacó la importancia de invertir en estas polít",
+      "menciona_salta": false,
+      "first_seen": "2026-10-21T18:36:41+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-8c0e44cbe1cf",
+      "titulo": "El programa Estado Presente brindará atención a los vecinos de Vaqueros",
+      "url": "https://www.salta.gob.ar/prensa/noticias/el-programa-estado-presente-brindara-atencion-a-los-vecinos-de-vaqueros-110680",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-10-21T18:36:42+00:00",
+      "fecha_intentos": 3
     }
   ]
 }
