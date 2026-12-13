@@ -1,5 +1,10 @@
 {
- "actualizado": "2026-12-06T18:46:19+00:00",
+ "actualizado": "2026-12-13T15:28:49+00:00",
+ "fecha_observacion": "2026-12-13T15:28:49+00:00",
+ "fuente_id": "NAC-EST-DATOSGOB",
+ "recurso_id": "REC-NAC-DATOSGOB-SERIES",
+ "confiabilidad_documental": "B",
+ "estado_disponibilidad": "degradada_o_inestable",
  "nota": "Indicadores provinciales del INDEC. 'ultimo' es el último período publicado; no es de hoy.",
  "indicadores": [
   {
@@ -71,6 +76,7 @@
     "periodo": "2026-01-01",
     "valor": 22.5
    },
+   "fecha_observacion": "2026-12-13T15:28:48+00:00",
    "serie": [
     {
      "fecha": "2022-07-01",
@@ -112,7 +118,10 @@
      "periodo": "2026-01-01",
      "valor": 22.5
     }
-   ]
+   ],
+   "fuente_id": "NAC-EST-DATOSGOB",
+   "recurso_id": "REC-NAC-DATOSGOB-SERIES",
+   "confiabilidad_documental": "B"
   },
   {
    "clave": "desempleo",
@@ -183,6 +192,7 @@
     "periodo": "2026-04-01",
     "valor": 43.2
    },
+   "fecha_observacion": "2026-12-13T15:28:49+00:00",
    "serie": [
     {
      "fecha": "2024-07-01",
@@ -224,12 +234,14 @@
      "periodo": "2026-04-01",
      "valor": 43.2
     }
-   ]
+   ],
+   "fuente_id": "NAC-EST-DATOSGOB",
+   "recurso_id": "REC-NAC-DATOSGOB-SERIES",
+   "confiabilidad_documental": "B"
   }
  ],
  "no_actualizados": [
   "pobreza_personas",
-  "desempleo",
-  "empleo"
+  "desempleo"
  ]
 }
