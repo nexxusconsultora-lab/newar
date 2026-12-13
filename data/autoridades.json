@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-10-12",
+  "actualizado": "2026-12-13",
   "_como_cargar": "Agregá una fila por persona dentro de \"autoridades\". camara: Senado, Diputados, Concejo Deliberante o Corte de Justicia. cargo: por ejemplo Presidente, Vicepresidente 1°, Presidente provisorio, Secretario Administrativo, Secretario Parlamentario, Presidente de bloque. fuente: link donde se confirma. id (opcional): el id de la persona en politicians.json, para que el recuadro lleve a su ficha. Nunca cargar un nombre sin fuente. El Presidente del Senado es el vicegobernador y sale solo de politicians.json.",
   "_ejemplo": {
     "camara": "Diputados",
@@ -88,7 +88,11 @@
       "nombre": "Mashur Lapad",
       "id": "sen-mashur-lapad",
       "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-      "fecha": "2026-01-07"
+      "fecha": "2026-01-07",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+      "confiabilidad_documental": "A",
+      "fecha_observacion": "2026-12-13T15:28:44+00:00"
     },
     {
       "camara": "Senado",
@@ -96,7 +100,11 @@
       "nombre": "Esteban D'Andrea Cornejo",
       "id": "sen-esteban-dandrea-cornejo",
       "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-      "fecha": "2026-01-07"
+      "fecha": "2026-01-07",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+      "confiabilidad_documental": "A",
+      "fecha_observacion": "2026-12-13T15:28:44+00:00"
     },
     {
       "camara": "Senado",
@@ -104,7 +112,11 @@
       "nombre": "Enrique Antonio Cornejo Saravia",
       "id": "sen-enrique-cornejo-saravia",
       "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-      "fecha": "2026-01-07"
+      "fecha": "2026-01-07",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+      "confiabilidad_documental": "A",
+      "fecha_observacion": "2026-12-13T15:28:44+00:00"
     },
     {
       "camara": "Senado",
@@ -112,7 +124,11 @@
       "nombre": "Luis Guillermo López Mirau",
       "id": "",
       "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-      "fecha": "2026-01-07"
+      "fecha": "2026-01-07",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+      "confiabilidad_documental": "A",
+      "fecha_observacion": "2026-12-13T15:28:44+00:00"
     },
     {
       "camara": "Senado",
@@ -120,7 +136,11 @@
       "nombre": "Diego Sebastián Pérez",
       "id": "",
       "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-      "fecha": "2026-01-07"
+      "fecha": "2026-01-07",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+      "confiabilidad_documental": "A",
+      "fecha_observacion": "2026-12-13T15:28:44+00:00"
     },
     {
       "camara": "Senado",
@@ -128,7 +148,11 @@
       "nombre": "Carlos Daniel Porcelo",
       "id": "",
       "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-      "fecha": "2026-01-07"
+      "fecha": "2026-01-07",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+      "confiabilidad_documental": "A",
+      "fecha_observacion": "2026-12-13T15:28:44+00:00"
     },
     {
       "camara": "Senado",
@@ -136,7 +160,11 @@
       "nombre": "Marcelo Federico Herrera",
       "id": "",
       "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-      "fecha": "2026-01-07"
+      "fecha": "2026-01-07",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+      "confiabilidad_documental": "A",
+      "fecha_observacion": "2026-12-13T15:28:44+00:00"
     },
     {
       "camara": "Senado",
@@ -144,7 +172,11 @@
       "nombre": "Pedro Gerónimo Liverato",
       "id": "",
       "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-      "fecha": "2026-01-07"
+      "fecha": "2026-01-07",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+      "confiabilidad_documental": "A",
+      "fecha_observacion": "2026-12-13T15:28:44+00:00"
     }
   ]
 }

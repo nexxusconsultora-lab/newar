@@ -1,7 +1,12 @@
 {
   "ok": true,
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-13",
+  "fecha_observacion": "2026-12-13T15:28:44+00:00",
   "fuente": "https://senadosalta.gob.ar/institucional/autoridades-de-camara/",
-  "mensaje": "sin cambios: la cúpula del Senado sigue igual (8 autoridades)",
+  "fuente_id": "SAL-LEG-SEN",
+  "recurso_id": "REC-SAL-SEN-AUTORIDADES",
+  "confiabilidad_documental": "A",
+  "estado_disponibilidad": "disponible",
+  "mensaje": "cúpula del Senado actualizada: 8 autoridades leídas de la página oficial",
   "avisos": []
 }
