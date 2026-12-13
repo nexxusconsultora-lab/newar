@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-12T19:59:58.158973+00:00",
+  "generated_at": "2026-12-13T08:26:58.388759+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 810,
+      "total_mentions": 813,
       "sentiment_breakdown": {
         "positivo": 57,
         "negativo": 73,
-        "neutral": 680
+        "neutral": 683
       },
       "sentiment_by_day": {
+        "2026-12-09": {
+          "total": 15,
+          "score_sum": -4
+        },
+        "2026-12-11": {
+          "total": 6,
+          "score_sum": -2
+        },
         "2026-12-12": {
           "total": 4,
           "score_sum": 0
         },
-        "2026-12-11": {
-          "total": 5,
-          "score_sum": -2
-        },
         "2026-12-10": {
           "total": 15,
           "score_sum": 4
-        },
-        "2026-12-09": {
-          "total": 13,
-          "score_sum": -4
         },
         "2026-12-08": {
           "total": 3,
@@ -440,11 +440,11 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 135
+          "count": 137
         },
         {
           "term": "presupuesto",
-          "count": 99
+          "count": 97
         },
         {
           "term": "informate",
@@ -452,11 +452,11 @@
         },
         {
           "term": "intransigente",
-          "count": 55
+          "count": 53
         },
         {
           "term": "diputados",
-          "count": 23
+          "count": 22
         },
         {
           "term": "pasa",
@@ -578,6 +578,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Las estaciones de servicio suspenderán la venta de combustibles en Navidad y Año Nuevo: qué días y en qué hora - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ0JRQlZPN2x2b2RhVldqNWJkMFZjdmtsZnhucDl6ZVpEOUNhemdYaU1nNEhia1JSeVdaZ0JzOHdvOEk3VXZTOHZJTmduYU0tVGxsSDNnQ2VNazBiYXpDdDRBc3RQNnJTb2UwWHNCUUpQR3RWZHFBMzhHc083VjhrUzZKcFZOb19zMlNDSVNZT2E3X3NpQmY5ZkowZGdoQnZhSkotNXhydUM3a2x5anR1dTFuVUFBZ0x2OHp2MzBlOHVZUVlJaUVoMFBSNXl4cGo4cVRhTHQyUDJ3dHVVZWY5ZEJmOTdCOW5KM3hqMFNuTDZCT2F5WGZ6OVVDSUbSAYICQVVfeXFMTVEyZlJPRjlhel9BRVctOVRpd01NX3doSW5EbFVYdzJMX2tZOWtRSzU3eGxucURINnYzbDlfNUc4Qkt4eEc1TzRCMTMxTzdfa19YUWU5WldYUjMxVElPSHd3LTlic1ZZa05xTVY0ZGNqazlSX3BxZDg2b3NDLXBoaW1qUURLWm9tbjdySGllOGJzNzBEMEsyMjREd3Blanh0dVJOMWdENjFnZTBGLWdmTjhsdUM1NV9VR1dJakdZOVRSSnEzdTRyVjNHdkFiRUdXcWJxbkptUWRwcDlXa2E3d1VlbWYzVFV1eFpxUjEtenpqMlc0NkU1MXlMdEdPMXQ0REF3?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 09 Dec 2026 21:57:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Wanda Nara festejará sus 40 en el palacio donde se casó con Mauro Icardi - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNTc5ZktpTUVKY2hLLXRTd2xzTjNvVmlZWVcwbmpJOHNDeExEbzBybnRvXzVCb3JnRjM1SjN6dkZVZzYtTjFIbGJFVDlBNUJ5VHdoejc2S0tmWHFBV0xyWkZGcFJ5RmM0UFpqMGo3NURhQU9hZ2JkZmtsTEsyZEhvNlZJR25SOXMtcFNvcWs0U0h0SmRIY1ItUjJRZDR2VXRKNVFEaHdaUERIM0lLZk9PelU0MVVFZE1tVlJrZ1FadER1SFFxSVd30gHMAUFVX3lxTE5fb1E3NG12ZXhfSmJaeEppd0hnUXNwOGEyR1Z2XzBZdGVZVUI1VXJiUHZiZVB5RUpwYlJ6emxIS0JxaUpnRGJBQjFIanEzR1l5a3NoV003QWdfM1hQbFhvdE1UX1NheFN5aHZGdVBhVHlzUEhqa2VyWmNSVi1xMmVoY2Fkdk1uaGQwWWF5MkpFODdERDRDZUJZbkFiMFk0VWdnWkJWNlpiYUdrMGhxWHN2eldIb1RxYlFsTWtxYUw0YXAxSXRpVTlyZ0ZLaw?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 09 Dec 2026 12:59:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "¿Por qué anuncian tormentas que no llegan? Los límites del pronóstico meteorológico en el NOA - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjVZeUVPc3ExR2NzWWxJWGtncXB2V3ZOYWkxc0tKYnBMVXEwTjZXN21JY3d2R2Jaa1BONUdyOU4xeE1tTW9nUWtHQ1R1eTQzaW1MejZzRjhtVG91LVMxVGVXYzN4S1B6NGplcEcyUXZkSnZ6bk5MZlBTWmZDXzlYUmlPVFkxcHlGQ082TXp2dWVlZHBWOEZoZUU5dFlrYnM2Um5PVEZOeVVtWGMyM0ZITjkwczNhY3c2Y29vV3ViSEZZWHV3VXlaQnkwbFlUcE5FUUhUNnNXQkpUSFdudDA5NFp1NjFyVkg50gHuAUFVX3lxTFBWRTl4TElxMC1uNDM1N3lOSThjajJUTVk5T3l6REtIdDhkcm1vMS1xcVRrNmdoTFFZRXY2VFNrVGhCYlI1dFZYbXBlaGNRYUFzd3RKeUh0M3YzQi11cF9sSEEzWnU4RnFVUVNoVXdXYUN1LUZja05xQXRjQVI3RUo1d1VTZUw3cmlyaDFKOFVsd3J4VUt4bFgyOUpiTDhpQlZrY0F2VlhkWUNMc1hnbl9TNHE0cFZnTWg1V05aSndhV3hPbmphVEhLZmFQejh0YkMwWEJ4Tm1FM3hKc0ppY2s0QW1CRC1hSVp6Y05DMWc?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 11 Dec 2026 13:36:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Los ejes de la gestión para frenar al crimen organizado en Santa Fe - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdXNFTXJPLVBtX1BRNkNTRHZhbzk2aG1SVnRoamhqVE0zSTdSWkpSLW1aTHZYMFhTVUtVcmVQME83R3d6T3JGcG84eXdhbnFRY2hIdmtpaW91Z0xyTkFxTHdQdmVtS0R1X3NqV3U1LVE1R1RRUFh0RDNFNmlIczZvZENlN2VwZkFwUGxRNERna2YxcDdFMjlMQnFrbGpNVXJTMUQtLWpodE44bFp1dk9nRHpsNEZCZnZHUkRLRNIBwgFBVV95cUxQX0ZFWUIyOHhCYzNSRnJVdllZdkhFeWFRc2o3bXdBbXpXSkFMcGp1Y0oxa014YVE3ZGNYUlVrMl9jTlFFa1RZRXNWdU9TdUFOdnRvUXNoejJfZ0Z6N09wOU8xeklFdDZDZndXT0tBX1lrX0E0c25wRVV6UUZFN1Q1QWRKVFVjNlBpTk5QRmViZk1nNnQzUlNTc21BdU93MWxTeHpwWV8xdGhtZTlpWThBT1FwZTRleDJLMERfVFNDSXlCZw?oc=5",
@@ -765,27 +786,6 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFFKT2JxbmlGTVpmNy1USEZCeDJqOTNoUnVPUmItM2E0SUZDdllXM2s3eGMyNHdSQXFZOEMtRmdIa2FVWUVfTldySzBqLTVXTFZqMEF4bmdQbVBoUjMwVFFpRUxDOTZ0aU02Q2VJUlpZMHJEM2cyblgyb1BLOW9sSHJyeDN2MENnY3FydHo3bUNjZw?oc=5",
           "source": "Elintra.com.ar",
           "date": "Thu, 10 Dec 2026 17:22:28 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: La Libertad Avanza consiguió dictamen en el Senado tras un acuerdo con sus aliados - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ25nUjVLY3pxVmt0NWFISnE4SWdzRFpSazRURTVMYVdkVHYzUEJEaHlVWmVJS3ctdjlNNzdteklHNnNsLV9hVW8yWnJObll5MktnU0d6WFQ5ci1reDY1ZkFCRXpoVDVRUzVmenVKUlJOMnJfOEpnS0dCd2RrZy04Z0ZtRHN0ejF0OGVnbEdPbDJtU2hFWEltT1VEYzRLWXJ6VmJONERfS2ZSSmJMLXBZUHRLTXU?oc=5",
-          "source": "El Intransigente",
-          "date": "Thu, 10 Dec 2026 20:47:49 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Robótica: tres chicos salteños representan al país en la final de la WRO, en Puerto Rico - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXJwbGhLSktJdWo2Yk9uQk42aGNyLUlVcG4xa2pTLXlPc0I0WVpSOFZ5VmtQcWdnS1Z2TGVLT08zNFdLSkg1RzM3ZDU5Ymc5WU1KVk1faEEwT0pfZ0JNQ1NvYlQ0ZElpSi1lVS1SdkxYWXhkaFlaQ2M2X0F5VFQtdVFuUzZ5MkxyVWduazBLekhqX21QLWNkbEhKcUFNaWpCdklPeC14blNGRkdwSkpxUTJVMjNBdmUyRVZldmhraU94LVlk0gHKAUFVX3lxTE9PNmUtckF3V1JQNGRiMnJzUGRLUlNIV1dGQzJzSGFUZVN1eU13OTdMcTVsOWpyZ0xTN0EzMkJpbC1md0RxbjVxQVNfVzJzSUdrRzgyc2VtYm53eHJFdlVHSjEyU2Z4NmJxRTd1ckdwc3RzSU5fTGlQSm1FVzNXMElaRHpuc2wybDg5Y1ZsY0pTc29IcmRiWExBQS1fakNkc0pvcGIwOEFMbGtXczVyd0pXQTFJSDdCdW9HM0xVZndYRkVrVk1LZU9ZdVE?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 20:04:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Las universidades rechazaron la oferta del Gobierno: exigen cumplir la ley de financiamiento - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS1FnSWU4YzZ1VHZlbTZYeXZYb0pkVUpvdzhILWl5c2ljSklya0ZubDhqa21ZajVHeGM4ZXhTVGNvOERHZUdLT2x3MjJYQkN3VnU3Y1Y0NEZFUnk4aksweFRKYVA2dDNRbGRHaFE1aHpiV2FENk9OZ25iR0N0cWhwZElVSG9VcU5KQ3ZhN015N0R4bDNtX19tcjJKMURHekc0RklybjA2VkgtTlVETHNKTThxTUtScjlhaGpJOGVSMk9aY2dTZDgwZEh1T2RmUzIzM1ctcnlET055bWhMVnp3Vm5VbDcxcnZhWUM3MUxEMNIB_gFBVV95cUxPT1FrT01JRUZrNXJfSlJPNWY2Y1NOcHktSmtxNGc3cXNiZVIteVdyWUs4U0h5N044aWJNNmFWelNqVVdwQkNIUHpWMURYWk82eGhPSUhsT3BTRlc1SnEzUkdnd1M2YUVhdkc4MU5BOFR1M0wyN2Rpek5LUWd0bC12eEhXd2Q4NXYxZi1pQUY5aGJqT05EQkw5QzlHWXl2RVJmV3pidy1UM1RrLWJma2lJemF6Z1cxWDZTclBzcTN6SmZWbXlEYmpfNDB3VEM5NEpFY3BzY2EtTHdsVFBEX2NfNm81aUdHclZyVnpBZUMyRC1JdzdoaGNkMW9NMkZmdw?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 09 Dec 2026 21:00:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
