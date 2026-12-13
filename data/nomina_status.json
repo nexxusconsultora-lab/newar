@@ -1,40 +1,65 @@
 {
-  "generated_at": "2026-12-06T18:02:05+00:00",
+  "generated_at": "2026-12-13T15:28:42+00:00",
   "sources": {
     "diputados-salta": {
       "name": "Cámara de Diputados de Salta — nómina oficial",
       "url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "checked_at": "2026-12-06T18:02:05+00:00",
+      "checked_at": "2026-12-13T15:28:42+00:00",
+      "fecha_observacion": "2026-12-13T15:28:42+00:00",
+      "fuente_id": "SAL-LEG-DIP",
+      "recurso_id": "REC-SAL-DIP-NOMINA",
+      "confiabilidad_documental": "A",
       "state": "ok",
+      "estado_disponibilidad": "disponible",
       "message": "60 en la nómina oficial: 60 ya estaban, 0 nuevos agregados, 0 pasaron a 'ex'."
     },
     "senado-salta": {
       "name": "Cámara de Senadores de Salta — nómina oficial",
       "url": "https://senadosalta.gob.ar/senadores/nomina-de-senadores-departamento/",
-      "checked_at": "2026-12-06T18:02:09+00:00",
+      "checked_at": "2026-12-13T15:28:45+00:00",
+      "fecha_observacion": "2026-12-13T15:28:45+00:00",
+      "fuente_id": "SAL-LEG-SEN",
+      "recurso_id": "REC-SAL-SEN-NOMINA-DEP",
+      "confiabilidad_documental": "A",
       "state": "ok",
+      "estado_disponibilidad": "disponible",
       "message": "23 en la nómina oficial: 23 ya estaban, 0 nuevos agregados, 0 pasaron a 'ex'."
     },
     "concejo-salta": {
       "name": "Concejo Deliberante de la Ciudad de Salta — concejales",
       "url": "https://cdsalta.gob.ar/index.php/concejales/",
-      "checked_at": "2026-12-06T18:02:12+00:00",
+      "checked_at": "2026-12-13T15:28:50+00:00",
+      "fecha_observacion": "2026-12-13T15:28:50+00:00",
+      "fuente_id": "MUN-CAP-HCD",
+      "recurso_id": "REC-MUN-CAP-CONCEJALES",
+      "confiabilidad_documental": "A",
       "state": "ok",
+      "estado_disponibilidad": "disponible",
       "message": "21 en la nómina oficial: 21 ya estaban, 0 nuevos agregados, 0 pasaron a 'ex'."
     },
     "diputados-nacion": {
       "name": "Cámara de Diputados de la Nación — diputados por Salta",
       "url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
-      "checked_at": "2026-12-06T18:02:12+00:00",
-      "state": "error",
-      "message": "Se leyeron 0 filas y se esperaban al menos 5. Por seguridad esta fuente NO se modificó. Último error: HTTPError: HTTP Error 403: Forbidden. Puede que el sitio haya cambiado de diseño o cargue su lista con JavaScript."
+      "checked_at": "2026-12-13T15:28:51+00:00",
+      "fecha_observacion": "2026-12-13T15:28:51+00:00",
+      "fuente_id": "NAC-LEG-HCDN",
+      "recurso_id": "REC-NAC-HCDN-BLOQUES",
+      "confiabilidad_documental": "A",
+      "state": "ok",
+      "estado_disponibilidad": "disponible",
+      "message": "7 diputados por Salta en el sitio oficial; 0 pasaron a 'ex'."
     },
     "senado-nacion": {
-      "name": "Senado de la Nación — senadores por Salta",
-      "url": "https://www.senado.gob.ar/",
-      "state": "manual",
-      "checked_at": "2026-12-06T18:02:13+00:00",
-      "message": "Cargados a mano (Royón, Orozco, Guzmán Coraita; mandato hasta 2031). No se verifican solos: si alguien cambia, usá el formulario 'Agregar político'."
+      "name": "Senado de la Nación — senadores por Salta (datos abiertos)",
+      "url": "https://www.senado.gob.ar/micrositios/DatosAbiertos/ExportarListadoSenadores/json",
+      "checked_at": "2026-12-13T15:28:55+00:00",
+      "fecha_observacion": "2026-12-13T15:28:55+00:00",
+      "fuente_id": "NAC-LEG-SEN",
+      "recurso_id": "REC-NAC-SEN-JSON-SENADORES",
+      "confiabilidad_documental": "A",
+      "state": "ok",
+      "estado_disponibilidad": "disponible",
+      "message": "3 en la nómina oficial: 3 ya estaban, 0 nuevos agregados, 0 pasaron a 'ex'."
     }
   }
 }
