@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:04:13+00:00",
+  "generated_at": "2026-12-13T13:23:27+00:00",
   "items": [
     {
       "id": "economiasalta-noticias-9a0f27f38c07",
@@ -22683,6 +22683,74 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-21T18:36:42+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-765b4d607897",
+      "titulo": "Convocan a referentes de Puntos Digitales a capacitarse en robótica, impresión 3D e inteligencia artificial",
+      "url": "https://www.salta.gob.ar/prensa/noticias/convocan-a-referentes-de-puntos-digitales-a-capacitarse-en-robotica-impresion-3d-e-inteligencia-artificial-110687",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-10-21T18:36:35+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-faee38d5e473",
+      "titulo": "Por la gran convocatoria, la charla del científico argentino de la NASA se realizará en la Usina Cultural",
+      "url": "https://www.salta.gob.ar/prensa/noticias/por-la-gran-convocatoria-la-charla-del-cientifico-argentino-de-la-nasa-se-realizara-en-la-usina-cultural-110686",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-10-21T18:36:36+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-d4926f87dcae",
+      "titulo": "El Ministerio de Seguridad respalda el accionar de la Policía de Salta en el uso legítimo de la fuerza pública",
+      "url": "https://www.salta.gob.ar/prensa/noticias/el-ministerio-de-seguridad-respalda-el-accionar-de-la-policia-de-salta-en-el-uso-legitimo-de-la-fuerza-publica-110685",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "eje-nicolas-avellaneda"
+      ],
+      "contexto": "uridad 21/10/2026 12:43 El ministro de Seguridad, Nicolás Avellaneda, ratificó el respaldo institucional al personal d",
+      "menciona_salta": false,
+      "first_seen": "2026-10-21T18:36:37+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-fe1e479209cd",
+      "titulo": "Reordenan provisoriamente el funcionamiento del hospital de Coronel Moldes",
+      "url": "https://www.salta.gob.ar/prensa/noticias/reordenan-provisoriamente-el-funcionamiento-del-hospital-de-coronel-moldes-110684",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "eje-federico-mangione"
+      ],
+      "contexto": ", “por disposición del ministro de Salud Pública, Federico Mangione, los pacientes que requieran internación serán de",
+      "menciona_salta": false,
+      "first_seen": "2026-10-21T18:36:38+00:00",
       "fecha_intentos": 3
     }
   ]
