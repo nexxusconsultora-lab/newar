@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-13T15:31:41.648377+00:00",
+  "generated_at": "2026-12-14T00:03:27.718973+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 798,
+      "total_mentions": 801,
       "sentiment_breakdown": {
-        "positivo": 57,
+        "positivo": 58,
         "negativo": 72,
-        "neutral": 669
+        "neutral": 671
       },
       "sentiment_by_day": {
+        "2026-12-10": {
+          "total": 15,
+          "score_sum": 6
+        },
         "2026-12-09": {
-          "total": 11,
+          "total": 12,
           "score_sum": 0
         },
-        "2026-12-10": {
-          "total": 14,
-          "score_sum": 4
+        "2026-12-11": {
+          "total": 5,
+          "score_sum": -2
         },
         "2026-12-07": {
           "total": 5,
           "score_sum": 0
-        },
-        "2026-12-11": {
-          "total": 4,
-          "score_sum": -2
         },
         "2026-12-12": {
           "total": 3,
@@ -444,35 +444,35 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 122
+          "count": 125
         },
         {
           "term": "presupuesto",
-          "count": 98
+          "count": 97
         },
         {
           "term": "informate",
-          "count": 56
+          "count": 53
         },
         {
           "term": "intransigente",
-          "count": 54
-        },
-        {
-          "term": "diputados",
-          "count": 21
+          "count": 52
         },
         {
           "term": "pasa",
           "count": 20
         },
         {
+          "term": "diputados",
+          "count": 20
+        },
+        {
           "term": "senado",
-          "count": 16
+          "count": 15
         },
         {
           "term": "milei",
-          "count": 16
+          "count": 15
         }
       ],
       "politicians_involved": [
@@ -582,6 +582,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Reconocimiento del Concejo Deliberante de Tartagal para Narices Chatas - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXhGemxBVUpWZ280d0RScFpxTl9NaDR5R2tyTXBzSUdxa01XUnBsTEFKSE5hTzFTUzlvaThCaWJHU2lNbnFuRGZfeWIyNXdTeFZFeGdIc1dkQklPcjVydmtaUlhIN2tLOUdacjRBcGtwbzVzRWFUaHNfMGpsOTA0VW5DemVubWdDY0x6bEhYR2R0dmN6T2Nsb0JNRDg5UXFvMHkwY0FadGJBZVcyZnZmcjh0OHQtRDdET3UzZ1c2LVLSAcYBQVVfeXFMTW5QYlJQVHJmNEt2YzdfNGtSS1NwanQ5dHBRbl9zdHRmVERIWEJVN0NRV3o5aDVLSGZ5SjFia0VOUGFMcDYxQ2xCUnozV2tSODdWWHg0U3kwblgzMmg2Z3BQWC02eVVNaF82RWxfVWg2eVVpeUhhZi1VN1QtaTV4dUN2aGU0MEhoaUFUbHlSLTlMYld5bXhoLXpLb3RJb0ZlQzlla1VuZEhnLW9mb1VYNGRIQVlWZ2FDR04xUVNONHV2ZFBVWTR3?oc=5",
+          "source": "El Tribuno",
+          "date": "Thu, 10 Dec 2026 03:34:00 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Mirá cuáles fueron las 10 búsquedas más populares de Google en Argentina durante 2026 - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3lkV2U1NkVnS3NLbXdsakhRRXNGdTVadWtBdk5pZHB3WFFfNE40a1BYYWhSU0tTTWhrRlZrU3F1blhDR0RMcW5YbEhYaU83RmxQc1VFOXFVT1N6OGtQcjZtYnRrWnZWWmhvZklXMk4wRVJMRnBNMWM1NVFIWWtxNVB0aERYc1dNQUp1aXpselBqOHMycG1mVTdxVkE5aWdkeGhUUWVnMS0zRVBHdHdHaXpOOVZPY2tEc2E0VWRsUzlreUFSMXQxWjR2cVAyWXBUeXBYTEd30gHbAUFVX3lxTFBjTUxnVGpQbUhSSWVfcmRQclNROWZyZ3J4bnhhZE5GNlVHbDhDWDhwbmZtN3I4RnZnS1k4dGZOMzROYWtaME04dm5KRV93bFFBWVJkY3RkcjNaTDhQVGo1cEJMRkZDSWZCYXRMSFpRSzhxMko5QnEzaHBTbHhud3d0djB1WWxmWE84b2t2RUVYUUtUSEVmelBmbkRPV01KUldfNlFyOTRRdFpsZHJSM2MwWlhXaDZZWWl6Q2VvdlpRT1NvR3NJZDlJMzRzT0xyRGRwZ0JmT05YdnNXSQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 09 Dec 2026 22:03:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "VIDEO. Sáenz apuntó contra exgobernadores, dirigentes y la Nación - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWFuV1Z0Tm44SXdaNExOYUZpWDhyWVFfVWpHVmR0SGdRRlJaVW5IZVJtYzhIeEEyb1FQdHNSV2FRQXRvYVQ0TV80RTV5eUsyR2xiUmEza2hqNmhpZ3Y4V3RtX0xUaklpWURGclpKcFVsZG4taVZBUUdOUzFFaGREb0FpUkkyVnl6XzdGM3NxRDY5ZXdGOEtoTUtBWWVEc3p6REJvaFlpWURxNkVMa2lBWVlDVdIBuAFBVV95cUxQRFc0dlU2QWIza3NlaU1aS0gtMTRmS0JRN1E2ZEdLNkoyTVdVZXVQcF80MXlJQjdPS0hSWi1VbS0xYTdMOUJWbmlhYjdsZUhRamZGemcwUDlVVXJid2pSWVJwYkszY0szNTRHUXZ0LW5TMUxjWVI1bVI0MEJ1NWVoNW1EcGNkR2NVcEg5N0tjVkRZU3B1blQ5dENfQkxjSzhQNFpEaGhwVGpvb2gycGswRVcwS01pQXFI?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 11 Dec 2026 00:03:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Las estaciones de servicio suspenderán la venta de combustibles en Navidad y Año Nuevo: qué días y en qué hora - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ0JRQlZPN2x2b2RhVldqNWJkMFZjdmtsZnhucDl6ZVpEOUNhemdYaU1nNEhia1JSeVdaZ0JzOHdvOEk3VXZTOHZJTmduYU0tVGxsSDNnQ2VNazBiYXpDdDRBc3RQNnJTb2UwWHNCUUpQR3RWZHFBMzhHc083VjhrUzZKcFZOb19zMlNDSVNZT2E3X3NpQmY5ZkowZGdoQnZhSkotNXhydUM3a2x5anR1dTFuVUFBZ0x2OHp2MzBlOHVZUVlJaUVoMFBSNXl4cGo4cVRhTHQyUDJ3dHVVZWY5ZEJmOTdCOW5KM3hqMFNuTDZCT2F5WGZ6OVVDSUbSAYICQVVfeXFMTVEyZlJPRjlhel9BRVctOVRpd01NX3doSW5EbFVYdzJMX2tZOWtRSzU3eGxucURINnYzbDlfNUc4Qkt4eEc1TzRCMTMxTzdfa19YUWU5WldYUjMxVElPSHd3LTlic1ZZa05xTVY0ZGNqazlSX3BxZDg2b3NDLXBoaW1qUURLWm9tbjdySGllOGJzNzBEMEsyMjREd3Blanh0dVJOMWdENjFnZTBGLWdmTjhsdUM1NV9VR1dJakdZOVRSSnEzdTRyVjNHdkFiRUdXcWJxbkptUWRwcDlXa2E3d1VlbWYzVFV1eFpxUjEtenpqMlc0NkU1MXlMdEdPMXQ0REF3?oc=5",
@@ -770,27 +791,6 @@
           "source": "El Intransigente",
           "date": "Thu, 10 Dec 2026 20:47:49 GMT",
           "sentiment_label": "positivo"
-        },
-        {
-          "title": "Obras para 2027: por vecino, el municipio invertirá en la Capital $190.000 y la Provincia $80.000 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXzNVaWFsbWVFRHRReThsU0RvVGozM2RBVzNMb0s2S1F3c3RhMmdncER4aEJYN3R0N0Noc3RLOTVSbzRfUkpJbXJVRmJjYnFiaE5UcktlQkxNMi1ZQVVJLVF0cjBMXzhNM1FRR3hGeTVLdGJzWmV3d0prSE5XSHR6b3QyNG40R1VqTzZZUmdCaEJCSHcwZlJKaFZCbnFZbXFPN0tDMXBLblZiUXBINGI1S2lScFNuWUI4ZEtfMWZwYUxSbFp4WlVJQlkwb1hyNnNrN1lqd0tkOHY?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 04:36:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: El municipio proyecta $605.000 por vecino en obras y servicios en Salta - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZTlSc25aVGlDSDhOcnFkcVFFLWxrT194X1B2T3VQUG1wcUYyYUZ3cWhoUnBCQjl6cUlrLVNoV01ORTAtOWp4S3ZsUzloaC1vUGZkUVpEdDlSMl9WVGN3MkZBTmNFaE5hcG1yWkNMOElaUmRaWmd2NjdZd1NJTlh2Yzh3MEpua1pYRTU1cGcybDBWZ0M5bzAxUmcwMG5zcmpxQmExWkIyTjdHX2FBZXpCMFRMNW1VODUzNWQ3dDFoWjl1UFZLX0ExUmFlWDQwbDA5aG9YVDZMbjZzQmRlcUZ1MXpNdEFfY0czNlHSAfgBQVVfeXFMT1BNeDFoMDF3QUE1eVlBLURTUlJnZEk4SzAwaXZyaFlwWWtKSEZFV1hIeHIwX0dDTThucFhaUC1wT2RKMkNMMWJsZkZHSnNUclJ2cGdZREZDYmNnLW1ZZmktMnRnbE9HWjFqOWVFUWxJTVRQbDdXMkxTdmZZTzJxekR6WTMtbjZxbzdJeUdPVldUOE5JelB1cFg0V1k1WHM0WjlaYTVCeTJKQ2dQZFdmNERmaDJ3eXBRVDJwT0xHRVRGMGJyX2V0VW5zU1luM1lFVzYwOFd6UEZKSHRWeU9NVGg0TjlUQ2w5b0NfWUhUMTZIaER3RnhYTFg?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 09 Dec 2026 15:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027 de Salta: cuánto dinero se destinará a salud, educación, seguridad y obras - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWRCeFpqc1BCZWRQa3YxSW50WEtvaEhCM0g5RzlndTBOb1F5ZHJyU1NuaDV3WjFaNUlpeDFncFg0bTlhUEdsUDNoWUNfRDc3Z2xXTGFKeVVhNjZmaXFxZlJyRTFMQ2Q3MFFiSzJZZHZFR3hWRkhMN0VfS0RPZVUtZ0YxdHYyLTBfNC1HQ1V0Q2pUWWw5bUZzbdIBmAFBVV95cUxQRWRCeFpqc1BCZWRQa3YxSW50WEtvaEhCM0g5RzlndTBOb1F5ZHJyU1NuaDV3WjFaNUlpeDFncFg0bTlhUEdsUDNoWUNfRDc3Z2xXTGFKeVVhNjZmaXFxZlJyRTFMQ2Q3MFFiSzJZZHZFR3hWRkhMN0VfS0RPZVUtZ0YxdHYyLTBfNC1HQ1V0Q2pUWWw5bUZzbQ?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Sun, 13 Dec 2026 12:59:17 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },
