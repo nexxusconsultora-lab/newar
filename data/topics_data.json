@@ -1,19 +1,23 @@
 {
-  "generated_at": "2026-12-15T11:15:56.096103+00:00",
+  "generated_at": "2026-12-15T14:40:30.551356+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 821,
+      "total_mentions": 831,
       "sentiment_breakdown": {
         "positivo": 60,
-        "negativo": 73,
-        "neutral": 688
+        "negativo": 75,
+        "neutral": 696
       },
       "sentiment_by_day": {
         "2026-12-14": {
-          "total": 11,
+          "total": 20,
+          "score_sum": -4
+        },
+        "2026-12-15": {
+          "total": 3,
           "score_sum": -2
         },
         "2026-12-09": {
@@ -23,10 +27,6 @@
         "2026-12-10": {
           "total": 16,
           "score_sum": 10
-        },
-        "2026-12-15": {
-          "total": 2,
-          "score_sum": 0
         },
         "2026-12-12": {
           "total": 4,
@@ -452,7 +452,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 131
+          "count": 141
         },
         {
           "term": "presupuesto",
@@ -468,7 +468,7 @@
         },
         {
           "term": "diputados",
-          "count": 26
+          "count": 27
         },
         {
           "term": "pasa",
@@ -476,7 +476,7 @@
         },
         {
           "term": "senado",
-          "count": 16
+          "count": 17
         },
         {
           "term": "milei",
@@ -590,6 +590,76 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Angustia en Metán por el crimen de Macarena: todavía no pueden trasladar sus restos a Salta - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd1dXb2YxMTdxUEF3TWVrX3NrSUFWN3NWaWVCb3ZyeFhWQmltbFhrR3M5M180Y01YR2RaaUR2dFpiaGhfeVQ1bnZIRllsb3doQl9TalFNdHJHWjREQ1BfcTZab1dWUFFySnU3SkVFSllpTnc0UEtpcExYVXBKcjVYNHNVeEVwSUJLdzJ5Sy1UbjU4d2xsTlVyQ1FHR21vaXJqenBKdjRRU3NDUDBLb3VuT3kxUEVYVlZpWnZMSGpaX0hsOXJXLUt6cVpGUTlPY0J3NFRyQlFxck5wNExP0gHiAUFVX3lxTE9XcmpMc0tfVm42Q3JxSXpJMzEtdVJlZTZ5cjdHMTdKNW9BSi1xWmNIMDg0ZC1LUUxGWXhidmo1MDlZUDNUMFZ4eTlLSk91d3c1TXBiMGJST1VJb1dzS1JRdDdfNEY3SDZNTFhhTkJWN0lYTDM3blFSZXE2N0ZYdmR2WC01S2MyRHFURDJoQ0VtUTJsZmxEd1dWcFJzeFpydndUVlFDc21saFRDV0JmSEYzMHd5Q3JZMV9DNjZmRnNEQTZLTFNIYjFkbFpKMkE0LW9yUXBFbHV3N18tdDVlQ1Mxb0E?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 21:31:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "ALTO NOA vive la magia de la Navidad con shows en vivo, regalos y actividades para toda la familia - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPazd4Z2FUZG1YblFFOU5VOVFuM1BsaENsWU00Skl2YXJkZW9UeXhLdDY3UnRDWmdsc3QwMGlhVnFDRFJvTTJHZnJ3UTh2cm1XMEwxQ3FaZWZIR09yaUhscks0SW5SaURWb2drYkEwU2ZEbFFrUFRKNTMzLVNTOFJvN0lROEZPNXBVdkVJWVF2T3ZNaGUxZDZxczNuX2FpXzF1dHZhT2pxaHF0QlVtc3hqNjVJTnBHeG1lZTV1bFJLcGdTMGI3a2xrVlhsY3J1YVNINWxxUWVRSnVKZ0FyeGptRTFR?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 20:10:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El FET pierde US$50 millones al año y los productores, en crisis - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU5SV3pTNGJ4OTdnY056dU9IVUcwVllZcW9wdHpyekY3bGlxOW9yN1pXTU9SYmg5Nno0b2RBWXBxeU1xdlJjdld3bE1zN0o3NFFDdzc3LUdPQ1ZXM2ZieGVBdmg3bmFmNXZ0V3gxdTVQTm83QWtTVjk1b3VEWkUtQUNZeFg0QWNUNk1EWm5MWDgzNi1tS3dSRTZlZDZ1dW56RFZ1T0pVTVBOZW1oTm9ST2Jn0gG3AUFVX3lxTE1BOUlfT3g0U3oyeVNwd2ZNcUQxenZFY053cy1SQ0VvejBQdDNOSnJkZVZQY0lhY3lGSnRpa19hcVlMVXFUZ05Ta2lUd0RRS3FvNEhjMlNKcElJT2RpWVFOeWVjUkhvc0FuX2xfNGEycHVTOXhzSnVBWEJiY0ViQjFaR081Wlg0aVR2dlA4X3BwQVRwWktkWl9HZzAwc0RQcnZSNy1JMm1iWk12NHhwbHg2cVpBR0Zudw?oc=5",
+          "source": "El Tribuno",
+          "date": "Tue, 15 Dec 2026 04:42:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "La Cámara de Diputados homenajea hoy al Sub-13 bicampeón nacional - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2NyOFc2N1FUeTdia0tWaXVkMElCRVlvSWZOYjBPcEgyc2pqbVFybUh0ZVRTTTk3SUJ4RWFuZXp3WnVObTItSlhZV043ZnFCclZSd3JOZ2cxVzJPaVNFdEtyMVZvVEdnblU5X0t5UVZwWlc0VXd6WXVENGlJWVI5bXNjeUduS29XSzkyTHpwNnp1ZzEwcnE1a1R0WUZTdFV2LXN0SFk0c19OQ0ljVVJ2MXcwX3EtaXBIUEhj?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 04:42:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Cuánto cuesta acampar en San Carlos, Cafayate y Cachi - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWXR6OXFzRC1MMktPZUN0QldpYWJWRFJSLW1iNUhlYWFqVlZTaG5vbnNGVG13MWNyRVZ6N2R5MGtGV3d4LV9CYmlwTl9DRUZVNVhKVWpCUk1xdVh3YklDVklZdE9vZjkxdDZRMUh1VTNBVDlSZVRLckpWRDRtNzdnd0w3TnlrZ25UNHVXZ01FWHNoTFB0bDZaaGNoR0kxWlRORE1pZkln0gGrAUFVX3lxTE1MU0QtczZoQ090MjhydVoweDI0MXp5MUI5U1RyWTdiQTlZM2N0Q1BjYk41Yk0tdUVTS1dubXF2eDhkRzAtX251T19manZNS2NQNmRVLUlvVThoWTQ1MHprYXZNLVRyZFd4X0JkR1prbGFjMHdOeEl5a0x4WVVfTVJFSFRsdHpjakRuSW9uci0zVUlFZlNsWkRRQmNQZzhIZVlrMU5vTWxMUW1XYw?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 22:40:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "A 36 años del último recital de Soda Stereo en Salta: la gira de Canción Animal que se hizo espera en el Delmi - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZUktUXdQYnViM2hBbWVPRDN6ZGVwOW4xVDN4OFZtVVlOYy1VamdPMi00eE5pQmoyNGlNV1JvNHdHOXAxU1F5MXd6bXFiQVlQMlRlc0NzczUtX2Y3aDFpMGUzbmxtcU9memRWNTdyS0tUS25URlc0elg1LXpPNkhFSHlaYVlxRUxqMm01R1R4QXFBUXJTM3FCVGM5QW1QR0xFLXlYc3NMdGJyQmtrTVdmTm5STmRPRWFIUEFhOUZfLUozMXp0ZVQwNGNVZ2FUb1ZmdW0zQ1hGblVlRGJBN0RrRjBuVWxJRGpTTWgtZndPbzRzdDkteWFUVVhsZ9IBgAJBVV95cUxPZmlhem9sWHVNOTJueHJtYms4UGF2LXdNbmM5Y1d4ZF9Yd0RoV0pCQU5SaEVqWnh2a0lIT2dpQ2VveW9vZUdtLWdBVXJOOFl0Z2o0MzNIRm1WMHhYWi1aXzRCb1FKUkRybzN6NU82TUdwbnQ3dHZDNDBKOWlneTJULTBDMkwxZVhkQzY1UTc4OVF1eVFnUG15a1hvaGxXZFpFYXREa0pGeDFfeGJ4bkxyNldkTldCeFVaY2k0TEplRmktYWtESS1DSjdPeGxsX2hrV3h5Zk10Z3kza2dmM053OVRDeFZYSTlncUhIcC1Ocjl2Y3E5ZmNObGZaSDZURjZK?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 14:02:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Maratón Nancy Bellone: un homenaje a 43 años de pasión por el atletismo - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlh4VHBraU5HaURBY01vSHpsRFV6U1FUYnJoemxtOWxrMUxaeWljSnQ1dHd1ZEtMOXcyQUNYVDI1MVhaT0pfRnUtLThQRzNlaEgyTjB2LVBWelBjcEtDa1hJZTd1d214dzd5RjlmTEpySkVjaURpRkcybU9QbEhWcDlvS1RnX0Exak5GV0hfQ0ltMExieGRIYmFraHdORnpRTDQwQmYwbXZ1ZmZLQTc1bDJFR2ZTeWJFUUhsU0stdGtYQdIBxwFBVV95cUxPdkVvU05MT0M4YTg2YVNHOTdjRUhvMmRkVVl1SUx2VVpLcm5IM1RPVkxMekVXVmZ5dE1hM1Y5VXNBSGxrWlJERjk0UjktV1ZSNmFEQlJ0TjFtM0F3VEdHek1jU1E0bTdUS1hsWVJPSzdBWG1ZM1VpYmZGR1pzbW5uWXF0QTlGc3JLaTFTbmltSjBwS1d5dFJ0YS12cG9YS0ZjcGZ2UmwyQ01icDRVd2wzTmNpOGN0dnBETjJ4MGx1MVFvNUFsWmc0?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 18:23:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Colectivos en Salta: otra vez los empresarios anuncian una reducción de frecuencias, pero no explican cómo ser - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWVpDYW05SWY0THVJQWZ6TmFkQzdIWUFfN2Y3NFJ5LVB5VUZzd1BFMmN3YnRMZmpQQk5lS2Q1RkxuMWx4dHBLOE91Z3Bhd0ZkYkFHaHlJcVd1VFU4ZWh5Skhlc1JsdmdqbDFzVURjTHRVaFA4akVoS08yYWhQenNjX3hGR2ZhNEdRVTc1VURXYTFURDZMbExMYTdRWUlhRVltaDh4TU82NWwzZTQxc1loaWVMcEpCNXVNa1lnWmotV1lsclQ2UUVwUHppSVhSUHNQYUNRclRtem4yRXFrQThJS19tRkMxU1JD0gHuAUFVX3lxTE5Lc2ZGdXRRc0xPNjNpYkdQekhHaGxsMl9pYkw0TGtiRUVKVTJIYjJNZ0Q3aTd5UFNuT1VIbHB2aXlUYlNSQ05wOVdSdGsxUFFuTGN1UE94MkNWZWxaVzd4WjdJTlhyNmhCNjZoNFc0dW5HdjN4OXlFb2V3RUpwS21EdzBJMGFEZUVuMmg2aWlXX09UdDFHdEhwZ1dSNTllMTk5cjQ5STJFbHRTWm9MVUxsTTN3clRLTU1tSUpYZlZxaG5wTzZiRnNNS1Vjc3hrS3R5Ry02aExNUlhiN05fV3RUTGNDc2ZSamVuNEMwQUE?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 23:59:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Guzmán Coraita convoca en el Senado a una jornada sobre deepfakes y violencia digital - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYzBmZTVuS0tEUXhyVnJ0bVNjRXlCT184bWFRNlMtc3NLSVVwR0dpcW1LNktDTFNKWW0yVzAxQWNlanhta0hENG44RkQxRUhzLXlMYzhPMGZwSEdva0E4VndndENHWFVRTmRyQ3d4QkNPQ2J6NndBZEtBcU5meHY1WVZKbWNncTFEaVB6WEtySlg2ZllzbDFvekJSaHpqV3MtVExiUkdDZjdqOEh1Zk1jM2hieU1sMEdkNGhybHVkcTM5bjRxUnhBWXRuNXdkT1JENWfSAdcBQVVfeXFMUFZ5S0JDLVBTZUdwQlVxVGgyLVJ3OEFGclJzaWpaMFRNN3BVejNlLUgtR2QycmNxWl9uVjZONU5CYTdTUDRSX2dJMFRuUmE1R0xRVTA3alpLclUweXdDV3M3Nk55T3RKRW80b2ZTMlk5aGQ4enotWHVSNFlqUjNrc3ZzY3pXN2o4SV9iMllpRnhPOEp6VTVRa1p6Q2ZVaHZnRWdpc19YdUNQd1FvRkNFb19XS2ZVMzVOYWV6azdVZ3NQZTlLcEZScTZRT04zU0dlQ0dLY0tUOG8?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 21:18:27 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Detrás de una donación, hay un conflicto de intereses en puerta - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHRsRVJjZktyb0YwZ0E5ZC1TM1ZiYVd3WExsM1B0N1pud203bHBFN2xIRDJ3WVRNbHNOSU1LX0RkZ2ZTOHFET1p4V2JoeHF2bjdMLU95VERiaGhqQTJoZGpWMHczYUswZElxdzBlTmI4VC1aWFJQQkg5aUlEcmMzS205dnR3QjdhQUtjLVNxeUo0Q0ZrTDdFZFBUUlAyZWc5dGlNZ2hGTl91UEE4ODlqcdIBtgFBVV95cUxPWXAyRTBaXzlpYnE5N1o2TUp5TmFDQk5UY2hfaC0tVlBBTFVGUGp6emx6MFdBblhZaHZNZHNPNmlPQ0lCa19XQXUyZlM2OEt0SVc4cHZtZXZJdmdLRzZGRFk2WTdIdUxYUGtneldsLVhnYUVYTnZfSGxJb1haMF9KZmJrWnZCOF80LUZOYUtiMmNOaGxnbnV1REFGM3IxU2R6dVJMOExlRUxSaEhxc3YxNUZ4Q0xNQQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Mon, 14 Dec 2026 04:42:00 GMT",
+          "sentiment_label": "negativo"
+        },
         {
           "title": "Dos salteños fueron imputados en Mendoza por hurtar un utilitario y usar una tarjeta - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVENwZlMxdFR3bDZvcjFIcUt1LVA0RmRjbDUzNFAzUFVtS2NsX0dUYjJjc2RxNF9TY21PUUs3V0dyWndlQnRKcE5vVXI2bVFzaWlSR2tGWFE0Y1k4cmtlcnpLMG14T1U0YWp1RzZ1UW1ydnFYS1JQVzM1VnF1OF9oNGdGNVhNZ3dDdzZUa2lJY2NoM21mcVVsenRTOExreXNzQi1QNnNiTHBZM0tPMkpIaTZuZGszVmh5aUt1NThodFRTUDl6UklqY0NHQU1wTmdGUFhXedIB2gFBVV95cUxPYTdrSWtQOFdhVEt0Yy1XRmhDSHR1NVBKVHBEZ2J3NFV3bGtVb211d1c0RHNZR2JYdC1nLWxLTmlNT3REU0NvQXpvVjZWMmxZSWIzNUtUR2dLa0tZQnRGX1dPUlphOExxcHNRMDdFRkMtQTBZQ2hrUnhRQ3YtSmJVd2hQUVEyMW5WU1hGc2RRRXB5QjhwRk41ZW9jUFNfWmxMYURpX0FpV0lWMVRrNUlLVDBJLXl6QVZVZk9FZHhlSkpTaGl2OVA2SXZvMzR6cER1UWdNU0NtS3VlZw?oc=5",
@@ -728,76 +798,6 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTjNHbjlmaVBpTk9uRnFXRUpoT0VtS2pPcFpFSUM2TFNhUXlDQkFNSHZFWER2WGRYUVdPM1BJR2hQMkQ3VV9DdVpTZnJBMDI5YUJBNk5VTWV5Rkh6RS1DdXBWV1lvTUhXNmVWaG5vUDJRVzBaTGE3aEx3RnM1WUhZelppVExKNFVsZVR3MTdQaUNVNUVlSHhSbmVrc1F4OXNFRVBwZDZVX3ZIXzBSRXlLYThNUXlLTndoVFVr0gHAAUFVX3lxTE1BWUZEMjE4UGNPUEtqYTA1blhKUTBRcGVhUGdtSFgySHhVbnNfanN2OUI1SlRhakNPaFprYUZ3a1BQLWFVYTNER1VyZElCVElMV0RBUUo1UTkzcDM3c1VRSHBWcHJ0bnVIb1Q0VURvOS10WnZCRkk1SWFrVkVsVENzR0JtMWhfcGtKbFpDTWV6NGZHVXhtMEJEUzNEYXZiX0JoZS1lZXpzdk4wTlVxcld6QXRFUVNNdm56dE1DVDI5Nw?oc=5",
           "source": "El Tribuno",
           "date": "Mon, 14 Dec 2026 04:42:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Reconocimiento del Concejo Deliberante de Tartagal para Narices Chatas - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXhGemxBVUpWZ280d0RScFpxTl9NaDR5R2tyTXBzSUdxa01XUnBsTEFKSE5hTzFTUzlvaThCaWJHU2lNbnFuRGZfeWIyNXdTeFZFeGdIc1dkQklPcjVydmtaUlhIN2tLOUdacjRBcGtwbzVzRWFUaHNfMGpsOTA0VW5DemVubWdDY0x6bEhYR2R0dmN6T2Nsb0JNRDg5UXFvMHkwY0FadGJBZVcyZnZmcjh0OHQtRDdET3UzZ1c2LVLSAcYBQVVfeXFMTW5QYlJQVHJmNEt2YzdfNGtSS1NwanQ5dHBRbl9zdHRmVERIWEJVN0NRV3o5aDVLSGZ5SjFia0VOUGFMcDYxQ2xCUnozV2tSODdWWHg0U3kwblgzMmg2Z3BQWC02eVVNaF82RWxfVWg2eVVpeUhhZi1VN1QtaTV4dUN2aGU0MEhoaUFUbHlSLTlMYld5bXhoLXpLb3RJb0ZlQzlla1VuZEhnLW9mb1VYNGRIQVlWZ2FDR04xUVNONHV2ZFBVWTR3?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 10 Dec 2026 03:34:00 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Mirá cuáles fueron las 10 búsquedas más populares de Google en Argentina durante 2026 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3lkV2U1NkVnS3NLbXdsakhRRXNGdTVadWtBdk5pZHB3WFFfNE40a1BYYWhSU0tTTWhrRlZrU3F1blhDR0RMcW5YbEhYaU83RmxQc1VFOXFVT1N6OGtQcjZtYnRrWnZWWmhvZklXMk4wRVJMRnBNMWM1NVFIWWtxNVB0aERYc1dNQUp1aXpselBqOHMycG1mVTdxVkE5aWdkeGhUUWVnMS0zRVBHdHdHaXpOOVZPY2tEc2E0VWRsUzlreUFSMXQxWjR2cVAyWXBUeXBYTEd30gHbAUFVX3lxTFBjTUxnVGpQbUhSSWVfcmRQclNROWZyZ3J4bnhhZE5GNlVHbDhDWDhwbmZtN3I4RnZnS1k4dGZOMzROYWtaME04dm5KRV93bFFBWVJkY3RkcjNaTDhQVGo1cEJMRkZDSWZCYXRMSFpRSzhxMko5QnEzaHBTbHhud3d0djB1WWxmWE84b2t2RUVYUUtUSEVmelBmbkRPV01KUldfNlFyOTRRdFpsZHJSM2MwWlhXaDZZWWl6Q2VvdlpRT1NvR3NJZDlJMzRzT0xyRGRwZ0JmT05YdnNXSQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 22:03:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "VIDEO. Sáenz apuntó contra exgobernadores, dirigentes y la Nación - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWFuV1Z0Tm44SXdaNExOYUZpWDhyWVFfVWpHVmR0SGdRRlJaVW5IZVJtYzhIeEEyb1FQdHNSV2FRQXRvYVQ0TV80RTV5eUsyR2xiUmEza2hqNmhpZ3Y4V3RtX0xUaklpWURGclpKcFVsZG4taVZBUUdOUzFFaGREb0FpUkkyVnl6XzdGM3NxRDY5ZXdGOEtoTUtBWWVEc3p6REJvaFlpWURxNkVMa2lBWVlDVdIBuAFBVV95cUxQRFc0dlU2QWIza3NlaU1aS0gtMTRmS0JRN1E2ZEdLNkoyTVdVZXVQcF80MXlJQjdPS0hSWi1VbS0xYTdMOUJWbmlhYjdsZUhRamZGemcwUDlVVXJid2pSWVJwYkszY0szNTRHUXZ0LW5TMUxjWVI1bVI0MEJ1NWVoNW1EcGNkR2NVcEg5N0tjVkRZU3B1blQ5dENfQkxjSzhQNFpEaGhwVGpvb2gycGswRVcwS01pQXFI?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 11 Dec 2026 00:03:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Las estaciones de servicio suspenderán la venta de combustibles en Navidad y Año Nuevo: qué días y en qué hora - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ0JRQlZPN2x2b2RhVldqNWJkMFZjdmtsZnhucDl6ZVpEOUNhemdYaU1nNEhia1JSeVdaZ0JzOHdvOEk3VXZTOHZJTmduYU0tVGxsSDNnQ2VNazBiYXpDdDRBc3RQNnJTb2UwWHNCUUpQR3RWZHFBMzhHc083VjhrUzZKcFZOb19zMlNDSVNZT2E3X3NpQmY5ZkowZGdoQnZhSkotNXhydUM3a2x5anR1dTFuVUFBZ0x2OHp2MzBlOHVZUVlJaUVoMFBSNXl4cGo4cVRhTHQyUDJ3dHVVZWY5ZEJmOTdCOW5KM3hqMFNuTDZCT2F5WGZ6OVVDSUbSAYICQVVfeXFMTVEyZlJPRjlhel9BRVctOVRpd01NX3doSW5EbFVYdzJMX2tZOWtRSzU3eGxucURINnYzbDlfNUc4Qkt4eEc1TzRCMTMxTzdfa19YUWU5WldYUjMxVElPSHd3LTlic1ZZa05xTVY0ZGNqazlSX3BxZDg2b3NDLXBoaW1qUURLWm9tbjdySGllOGJzNzBEMEsyMjREd3Blanh0dVJOMWdENjFnZTBGLWdmTjhsdUM1NV9VR1dJakdZOVRSSnEzdTRyVjNHdkFiRUdXcWJxbkptUWRwcDlXa2E3d1VlbWYzVFV1eFpxUjEtenpqMlc0NkU1MXlMdEdPMXQ0REF3?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 21:57:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "La democracia resistió las crisis y hoy necesita poner en valor el diálogo - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNEhFb3pOWHlZYzRsU29uWlRLcmdRdExYWklUcEFOTDNodTNfendUZHlJS3lDZU9PSzVWVWxSb09zcEYzemxZbXFWeHNZdjhRWk84RGdHbHJqZnM2OXh5M0dNOFZnTTd1ZTk5bG1PaVVsMG9EaUxUd2dXUGlvVzN0V0ZqRDF2aGRZR1pzcTdnZFFpcElfODVzVktpMk1rT2pqUmZETDlVaU9zS29SS3pFT1Q2NHpXYTM3akdkdm04Q1BZT21ybWRz?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 10 Dec 2026 04:32:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Clima en Salta: dejó de regir la alerta meteorológica, pero siguen las probabilidades de lluvia - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMTdtVVM5Vzl2MlJYX1FSei13SEJfakxfM2Y4bXk1bml1cFRONEdVVlRnVUplTjVsaXdzRTBIMjFRN0g3ZlNrYjIzdUVKZHMzazY5ZFBfTWZhczBhOThqZEtnMmk4YWpISzJLcVgwQWpxbmprR2ZVT2hvR0phaWFlM05RZ2EzNzQ2SWxKZFVWWlgzRnpkczlwMEpqaC1NQk8wWWpHcl94YUJLakxSRWV6WkhMSXQxal9BejY0R2ZfTHl6T29QN3hwQndodjEzY05Zc0JCZUd2dG5OX0XSAeABQVVfeXFMUEF4ODcyYUhwVWg3Y0ZXTm0zSGRtNlNOeUlvUmdJWl9ZX3VuUmhwLTNIam9BS0dZcnpKRGI3ZHUwRWVic0hfbzIwTUp6bW1MdTRXQ0ZxVUtjYW54dk1JVEhjVzZZZlg5Ti1jb1Jyd1EtSUpaVVhCWU5LSEJSVXM3YXRFYmNxM1JkQnJtV0tFUHA2RlEzNkFSMUNOMHFnR0tuWXFrU0lTOFF4Q2Z3aEVTZFBSOFJBeGxNNUVoNmczcVl6S05nM18xb3V2NVhEbXdfc1lkd2xCUW9RSWtDZmVJa3E?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 10 Dec 2026 00:22:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Wanda Nara festejará sus 40 en el palacio donde se casó con Mauro Icardi - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNTc5ZktpTUVKY2hLLXRTd2xzTjNvVmlZWVcwbmpJOHNDeExEbzBybnRvXzVCb3JnRjM1SjN6dkZVZzYtTjFIbGJFVDlBNUJ5VHdoejc2S0tmWHFBV0xyWkZGcFJ5RmM0UFpqMGo3NURhQU9hZ2JkZmtsTEsyZEhvNlZJR25SOXMtcFNvcWs0U0h0SmRIY1ItUjJRZDR2VXRKNVFEaHdaUERIM0lLZk9PelU0MVVFZE1tVlJrZ1FadER1SFFxSVd30gHMAUFVX3lxTE5fb1E3NG12ZXhfSmJaeEppd0hnUXNwOGEyR1Z2XzBZdGVZVUI1VXJiUHZiZVB5RUpwYlJ6emxIS0JxaUpnRGJBQjFIanEzR1l5a3NoV003QWdfM1hQbFhvdE1UX1NheFN5aHZGdVBhVHlzUEhqa2VyWmNSVi1xMmVoY2Fkdk1uaGQwWWF5MkpFODdERDRDZUJZbkFiMFk0VWdnWkJWNlpiYUdrMGhxWHN2eldIb1RxYlFsTWtxYUw0YXAxSXRpVTlyZ0ZLaw?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 09 Dec 2026 12:59:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto universitario 2027: negocian $9,3 billones antes del debate en el Senado - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlqREs4NldRNFcwWjVTYURCZVdDcUdHQWF1YlpWTWVXaEZ5TkJ0S2dNNzBpRFhidUJaZEc3NjBTbUxILXNtMkJWZVVzNHdiaU1nRl9nd3pjTmszWTNQUlEwcWVfTTl1Y0luOUZhMXZCbTBkeFM2MzhXR0RBTXdWZVUySVBOX2d5WnExRWxwUzc3Y1NvbW5hYVZPaGNnUW800gGgAUFVX3lxTE54aWpESzg2V1E0VzBaNVNhREJlV0NxR0dBYXViWlZNZVdoRnlOQnRLZ003MGlEWGJ1QlpkRzc2MFNtTEgtc20yQlZlVXM0d2JpTWdGX2d3emNOazNZM1BSUTBxZV9NOXVjSW45RmExdkJtMGR4UzYzOFdHREFNd1ZlVTJJUE5fZ3lacTFFbHBTNzdjU29tbmFhVk9oY2dRbzQ?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Mon, 07 Dec 2026 20:48:06 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Polémica en Animaná: María Rodríguez continuaría como intendenta, mientras lo define la Corte de Justicia - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdHJCNWV0UEFDcGNYX3FnVkx2NHZ6eGxZTTlwcGsyaEswdFFzNG1FNWhoTUppZGxmdVI3YTR4QVppVGp2dkdvbE1fanpqb1hsV01hMFhKSzY2aFRySk5xcGpJMGp1N1RDRVNOejQzTHJRRFRUVmR4MW5FTGgzS1lZNEFHbzR1R1B0Mi0tdWQzejg2Yjl2c2dlMkk1bGZyNXJtbXc4U2wxOEtkOGNWV05tcjBIaXE5REJaUk1QRDhtYlJUMzdwZXdGX0RFNUhRbGpEajZ5bEROajlld2NvcG16NGFfbWhqLTdYaEY5QWFQS0_SAfYBQVVfeXFMTld2Vk9ydVU2WUNFRDFUQTY3NjZZdzQwV25sQXZTdVhvaVpuckFpSHl0bnVfY2pmUFVlVEV3T0lfTXlLeDFuelo4azJzSjI2SUhsX1ExeDQwblBzUE5qbzhtLTM1SnQtMlFQMWo1SmZPYk5VemxXNDRPUWxTYnJJYm96bmw2UnpvbENaQnNxc0xjUjRMal93NlpXaGtnOGVVMFRGUTZmd2duczB2cWkxX2JMelFXUWhXb2dkanhVeXllLXdqdGFrR1ZjLVI5X1U5dmdnZHZIQUx1dzRHTDluUzJaMGNneFF1cXdIbTNWeUNMcEhVa3RR?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 11 Dec 2026 21:36:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Un país que también emigró - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT01sYUR3ZnU1anVIQjlkdDN0bDlDbDdvcE85eHdiOXJUNEQ4SkozVmxrN0dYc01SeFBLN2xlMVZyTW50dmcwNENEN0ZzbVdJNlRTbWFsbXVlV3Q2alBsQllwYWFwUXpkdHhlZVBybzEyRk5tczMxWkVpTWt0VGk0N0J5S3VSd9IBiwFBVV95cUxPRDA1TDFKSzF0OG8xZ3pmTk42dVJlMDZHQXh6aERJY0pxYkhVaEJiTlI0dVh1eU1JUEozd2R0akdBdHRjcGxfMUh2YXU2VDFYZU1XbDRua0hhMUhoWXY2MWY1UzZTLW04cFNsS0pCY0NlTXU5M2xrYjRoUXVaWlpKc255UkNuRm5MZnhn?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 10 Dec 2026 04:32:00 GMT",
           "sentiment_label": "neutral"
         }
       ]

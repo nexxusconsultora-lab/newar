@@ -3,13 +3,17 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 577,
+    "total_mentions": 578,
     "sentiment_breakdown": {
       "positivo": 177,
       "negativo": 102,
-      "neutral": 298
+      "neutral": 299
     },
     "sentiment_by_day": {
+      "2023-07-10": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-14": {
         "total": 3,
         "score_sum": 7
@@ -638,7 +642,7 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 17
+        "count": 18
       },
       {
         "term": "gustavo",
@@ -646,7 +650,7 @@
       },
       {
         "term": "gobernador",
-        "count": 4
+        "count": 5
       },
       {
         "term": "elintra",
@@ -657,15 +661,15 @@
         "count": 4
       },
       {
+        "term": "entregó",
+        "count": 3
+      },
+      {
         "term": "nación",
         "count": 3
       },
       {
-        "term": "destacó",
-        "count": 2
-      },
-      {
-        "term": "vaqueros",
+        "term": "nuevos",
         "count": 2
       }
     ],
@@ -770,6 +774,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "En Cerrillos, el gobernador Sáenz entregó las llaves de sus casas a 300 nuevos propietarios - INSTITUTO PROVINCIAL DE VIVIENDA »",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94U2s5YndyMnFNNEtfbkp0b3ZoVm1xNGtqUUxrRHJ1cFM2aFZfOHRPRjhYdXFmRk5laTQ3ZE40Yl94ZzJlS0pn?oc=5",
+        "source": "INSTITUTO PROVINCIAL DE VIVIENDA »",
+        "date": "Mon, 10 Jul 2023 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Gustavo Sáenz destacó los avances de los puentes sobre el río Vaqueros",
         "link": "https://www.vocescriticas.com/noticias/2026/12/14/230554-gustavo-saenz-destaco-los-avances-de-los-puentes-sobre-el-rio-vaqueros",
@@ -972,13 +983,6 @@
         "source": "Voces Críticas",
         "date": "Sat, 05 Dec 2026 20:57:31 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "VIDEO. Presupuesto nacional 2027: el Gobierno de Gustavo Sáenz reclama más fondos para obras en Salta y advier - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdXZNOTBTM1hIYzllcEdQOGRIM0NmQ3ZUZUJRcUR4Q2V5aVEwR3l5RWV5cXp6dExrY0VDM29PbGZtT2tmZE9mS2duWC1jeFViS0pxaWxiY0d6czNpYVBMaFhXdVZzUEpONl85bTZJS0pjUVBST3NydmpNRnh5WEd2anZDNTdKS19zN2JLZ1pIZTdSeTJCZ0RjVVV3eVRBZDFsdnB3U0RJekY2Tmg4TkEtTWVUMll5Szg1S2k2YklPM0x3R3Z3T1pQTFRxTmFSOEVTeks5bzBQZ3VHbTjSAeABQVVfeXFMTnJjdDRRYVFtNDc3azZCNmFWdTZrN1J2TGt1aHYzTGVmUGhMTWExREtPTlRPM0dOVWdzanhIZjhzQU51UjU3OFoydFZ4R24wZFhOU2M3ZVliTFh1a2FTdjdMMmxzMnJZWHEtRXo3bm5xQXJqalBZNUtjQ0hqYzg5Q1lwWUZmUUdoQnhFUHhFenBnXy1FTjRUUm5lay03V054WTdnSGJwU0ota3ZCRm9fUWZVLXN0bDV6Q0ljRHBnQkxJbnhWMzdENHRFNGVrSnJxZHVhd0FKbGFYWnBTNE5rbmM?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 18 Sep 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -3353,13 +3357,17 @@
     "id": "sen-sergio-saldano",
     "name": "Sergio Rodrigo Saldaño",
     "role": "Senador/a provincial por Cafayate",
-    "total_mentions": 11,
+    "total_mentions": 12,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 1,
-      "neutral": 8
+      "neutral": 9
     },
     "sentiment_by_day": {
+      "2024-11-29": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-04": {
         "total": 1,
         "score_sum": 5
@@ -3423,6 +3431,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Cafayate: Rita Guevara ya tiene competidor porque Sergio Saldaño anticipó que buscará ser intendente - Salta 4400",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdnlPQVA0b0Z5NW42TlRDMmdmSjh2TGFtNHI5eWtyUmtCVjhBQUdVQ3E0VXFRMjRKU3V6RFhsN3B2VzRGYnhiWWFFU3RleHdoaDhkYlJURHVwendBYTRuTzlWOFl5ZER6NXlJeGc1SzNMOExmUlgwS29vYlZLeXpNSk14MmZMcU9hVTZwYTdiTm51aWZ4MUhVU3ZEY0VQMmFfY3lTcHplV1NSdmlUUnQ1dlAwU2s4Sm1JN3VUdFF4WV9kcFhGMzVNWTNPYzJCZFpZUFhSaGhEXzM5Z9IB3wFBVV95cUxPMnFQbG5YUTBmRDJkc3ZPYnBTYW9WWTZqUVZHd19XblhPS3NfSlBZRDNUSmdXaEgzNXRWYTRpczlMV2p5eEZtMU0xTWtoX1VpZVVhSDhPNV8zSHFnSlY1bDVwemU3X1M4MjhlQW85VWhKR1dBSVJfMEFrdGVEcnRkWUR4NEVGaVRqaGlicGQwbF9zNVItUHZjU1h1VlVOcDBpMHozWFpLY3AwVWY2VWg3Q2RaUS1tQ2M3ZFBqQ2Z5SzFnTHdNZ1ZWcUxPTlVfNDdGT1AzWFpHQS1mTnE4RF9N?oc=5",
+        "source": "Salta 4400",
+        "date": "Fri, 29 Nov 2024 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Cafayate será la Capital Provincial del Vino y busca potenciar el turismo",
         "link": "https://informatesalta.com.ar/turismo/cafayate-sera-la-capital-provincial-del-vino-y-busca-potenciar-el-turismo_a6b12d0e121b373160b4d6843",
@@ -3506,11 +3521,11 @@
     "id": "sen-carlos-lopez",
     "name": "Carlos Fabián López",
     "role": "Senador/a provincial por La Candelaria",
-    "total_mentions": 53,
+    "total_mentions": 46,
     "sentiment_breakdown": {
       "positivo": 3,
       "negativo": 3,
-      "neutral": 47
+      "neutral": 40
     },
     "sentiment_by_day": {
       "2026-06-07": {
@@ -3688,34 +3703,6 @@
       "2023-07-03": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-04-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-05-17": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2016-11-22": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2014-12-17": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-03-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-11-21": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-08-08": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -3799,12 +3786,6 @@
         "source": "informatesalta.com.ar",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaldaVFRFZFhLQVhjanBHTVlpVHhBa0xEMUJacGx3Z0dhMTZRSFFxdFFMLXRod1A2bjNMaXZEdkpPaWEyQU9ocmZBY3g2LUpBeXBxV3ppUjJOc1Q2WEc1dlRBMTZ0Mmd5Q2JreW9kRWNHbEd6OUM1THdCSmo4QzRWa3ZjZENMWDdaVm1QTUxJbmhNQWFMaVpNSmlFVTBPWGtUS3VRbExycWpBR1hH0gG7AUFVX3lxTFBYaVMxYlB3UUp6OVlaRDZyVk13QmFObjE2cXFuZlhzYzNyT05NVkt3N0dERE5oZ0haMW1WVWgtejNSN3dKeW9IVjZhVDlJY2t4T0FCSmJmRnRSWmtveHBfWkdPN2d0SWtSZjlvWVpuUDJfU1FQY2VXajB6RGhNWk94TjR6enJ4dWlCcjNkdWw3bzNGbEZlQXJxaGxqeFY0ZmxWRHVMQV90cXd3eEN4VTVscmwzNUFUUmRsOFE?oc=5",
         "date": "Tue, 09 Apr 2019 07:00:00 GMT"
-      },
-      {
-        "title": "Postergan un juicio por tierras de Anta y lo dejan al borde de prescribir - El Tribuno",
-        "source": "El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1VqaFBEMmJWQ0NQRnlJVG5NOVg0S2M2OUM5UDV1X0FURlA2WXRLbENtVlBDLWxxZlBfVElQajMyQ2pVMlA0WHhleWY0TUxrclljUS00Tk1iNnNEUkNvcFNRRzBDUG4zYjVsWUt1NzZYcUVGZk9RRjBNeEx5dE5zS1hvaGZIZmRsdUZLYl9DV0FJUExoSHlNSXdJOVpTREcyUmttbm5zcmZPZ2kteWVnXzlhWkszRE42TkxCUmNZOA?oc=5",
-        "date": "Wed, 17 Dec 2014 08:00:00 GMT"
       }
     ],
     "recent_articles": [
@@ -21071,15 +21052,15 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 172,
+    "total_mentions": 173,
     "sentiment_breakdown": {
       "positivo": 23,
       "negativo": 22,
-      "neutral": 127
+      "neutral": 128
     },
     "sentiment_by_day": {
       "2026-12-14": {
-        "total": 1,
+        "total": 2,
         "score_sum": 1
       },
       "2026-08-06": {
@@ -21562,11 +21543,11 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 14
+        "count": 15
       },
       {
         "term": "royón",
-        "count": 13
+        "count": 14
       },
       {
         "term": "minería",
@@ -21585,11 +21566,11 @@
         "count": 3
       },
       {
-        "term": "salteña",
+        "term": "impulsoras",
         "count": 2
       },
       {
-        "term": "secretaria",
+        "term": "mercado",
         "count": 2
       }
     ],
@@ -21712,6 +21693,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Flavia Royón, una de las impulsoras de la ley de mercado de carbono que busca aprobar Diputados - Voces Criticas - Salta",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkdQMlU2WWJROUczdk9ieGZ1RXh2NDBvTTZLV3BMNUFsWllqSnhRdHZzU1llQXlTaUF0bzE0RE4tTmxVX2luMXpqZktGa3I3T3dlME5OSG54ZFhUTTFneWg3MVFiY011VjRxUkszaTFSM1FVLWx5WWtXNmZzd3B1QTJEMF85bWI4M21YaUpHSFBjMGxRT0V5NFRLUmgzbzA5Z0VGRWpXNGdpRWJzU2lFMGRKNzJHdHFMSU1scE9nT2o2bjJyT0hwQy1mLThtWlR5WThYUHJQMkNydTNxSFhLMVB2QkxvZ9IB6wFBVV95cUxQRjhQRjd6eGRhcjNkc25oVHZFVDl3X1lhdzNsakQ0UWVZRkJuUHBLNS1rSGs2RnBFWlFKa3lRZEQwQkl3blNRTTJmUG1sN25xeGVETEZzeVVxbVZqdDFyVXBGb0pxMFcza3BfRDZnQm1maWpuNmNUUlB6amxVQ3NlSmdKdDM3cU1iN2x2bTg5NHZyRHBlNVI1Uk1hZnRrUDV5T2ptSW4wVC1sT3VleXJYY3paa25zU3FUeWVQYUJYLWhqUVJpZUxPTnlxOEJVX3JHQzhxRmZ4d0lzbUduR0Jpa2prd2Q2NEw2VzBj?oc=5",
+        "source": "Voces Criticas - Salta",
+        "date": "Mon, 14 Dec 2026 22:27:42 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Flavia Royón, una de las impulsoras de la ley de mercado de carbono que busca aprobar Diputados",
         "link": "https://www.vocescriticas.com/noticias/2026/12/14/230581-flavia-royon-una-de-las-impulsoras-de-la-ley-de-mercado-de-carbono-que-busca-aprobar-diputados",
@@ -21914,13 +21902,6 @@
         "source": "Aries On Line",
         "date": "Fri, 15 Dec 2023 08:00:00 GMT",
         "sentiment_label": "negativo"
-      },
-      {
-        "title": "Según Flavia Royón, su “compromiso es con el empleo salteño” - Aries On Line",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT21lMkVqc2RwM3V0X2VVWm1TQjZYeHF1bUJLbkVHdXdaNkdDbThZYmtsTjZra1JWOVA1U1pXeGthWDUzMHNIXzF2Y1VnY002a2FzNEJqcWxsaGxKdUFELTdnNWtHOXpaa0w4eVRTNFhTSFA2TXpnTWdXM1lIV0g5OFUzWm5tTThCTzZfQ3IzVUw0YzZfMHI1VTlGMVg4aVpEQmVZ0gGbAUFVX3lxTE52U0NWelBCd250Mjlra3lzdS1scnFLSHBiRWdlbm9zSm9fdlBUWDBWN0ZIczdqVkxvMGFjc3piZmhmLTcwYmtVbHNidWQ3clhIcXI2Ukd1UDZicmRpcVR3andES0FSVGpCWHZpZVhFZFBodTl5dDRpb0w0NUx0a0MzcG1MVVRXN3R4SFU2MUJSbVpCbHdaUFNqWXd3?oc=5",
-        "source": "Aries On Line",
-        "date": "Fri, 24 Oct 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -26866,13 +26847,17 @@
     "id": "dip-gaston-guillermo-galindez",
     "name": "Gastón Guillermo Galíndez",
     "role": "Diputado/a provincial por Capital",
-    "total_mentions": 41,
+    "total_mentions": 42,
     "sentiment_breakdown": {
       "positivo": 8,
-      "negativo": 3,
+      "negativo": 4,
       "neutral": 30
     },
     "sentiment_by_day": {
+      "2026-12-15": {
+        "total": 1,
+        "score_sum": -3
+      },
       "2023-03-09": {
         "total": 1,
         "score_sum": 0
@@ -27034,8 +27019,19 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "galíndez",
+        "count": 2
+      }
+    ],
     "quotes": [
+      {
+        "quote": "Los pagos están hechos, que las empresas abran los libros",
+        "source": "Informate Salta",
+        "link": "https://informatesalta.com.ar/legislativa/colectivos---los-pagos-estan-hechos--que-las-empresas-abran-los-libros---dijo-galindez_a6b214a86d642ae6fefba32a1",
+        "date": "Tue, 15 Dec 2026 14:15:00 GMT"
+      },
       {
         "quote": "Es equilibrado y con responsabilidad fiscal",
         "source": "Informate Salta",
@@ -27105,6 +27101,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Colectivos: “Los pagos están hechos, que las empresas abran los libros”, dijo Galíndez",
+        "link": "https://informatesalta.com.ar/legislativa/colectivos---los-pagos-estan-hechos--que-las-empresas-abran-los-libros---dijo-galindez_a6b214a86d642ae6fefba32a1",
+        "source": "Informate Salta",
+        "date": "Tue, 15 Dec 2026 14:15:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Últimas noticias de Gastón Galíndez hoy - Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XRHFYM0Nta0lDZkw3eVdSek1PYnBBZ0FkQktvNWtWTXVQbzlLbUE3TmRzTmZmYldsbXVHdG5lRlprLXJCOS1YcTFqYzJ0VzZKVWdtQi12c01qcG9TNVN1eVRQZFA0SE9i?oc=5",
@@ -27307,13 +27310,6 @@
         "source": "Nuevo Diario de Salta",
         "date": "Wed, 21 May 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Para Gastón Galíndez, la intervención del PJ Salta puede venir porque “acompañamos a Quintela en la interna” - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdm5qZE9aeTNwaHhpd3prMDRzNHJ2cnU4OXk1UGQ1ck9mMmg1Y0xtUldQSkxJSGdyM2FoQnlDcEkwMW1qNEVZeWY3RzhmcVdWem1KRTNXYlNUUk82bDdaazRlaUYwZ3hhSUtSYkFCT3NKdUI4cElOczlNY0NuYWlqVzgwY2NDNlhHMFlMQmQ4ZWFLZWxYSEd4RGFreEE4S0pqRjkyeXF3X3FNS1A5VWdBSzNyWjFfMUNzM2F3bXNjZlBWa2dsWjhHZVFqRG93WjJlQlFmSUZkSQ?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Thu, 27 Feb 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -27321,13 +27317,17 @@
     "id": "dip-griselda-edith-galleguillos",
     "name": "Griselda Edith Galleguillos",
     "role": "Diputado/a provincial por Rosario de Lerma",
-    "total_mentions": 33,
+    "total_mentions": 34,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 5,
-      "neutral": 27
+      "neutral": 28
     },
     "sentiment_by_day": {
+      "2025-03-25": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2024-08-28": {
         "total": 1,
         "score_sum": 0
@@ -27457,7 +27457,16 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "griselda",
+        "count": 2
+      },
+      {
+        "term": "galleguillos",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Hoy me estoy casando con mi gente",
@@ -27529,6 +27538,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Todos contra Griselda Galleguillos: unión de intendentes para ganarle a la cómica legisladora - Salta 4400",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYTV5NFZVM0pqOUpZUUlya0NwOVdfdHRuY1lET3R6bGRleDRiUDhpRjlBdjc2SUVlczlkc3BIeFQ4aHRXWjdoYUhrTFZNeE9zWjR4NUl4SjdHcnBrX1NpS01HWHJJQlZTaDRvakVOb2NzNnE3UmcwRUZSVnJITjdMdnF3ZHpXOFpFOS1XRVJPak5teXQtVG9YQS0wbU1EUzNabXRuUzRKTnRhdFIxR1dhcDZsNHdRSUxWSTVLb1VoSnJPeU52TmFSZ3Y3SzM4ZkJa0gHWAUFVX3lxTFBYbC1rVGNZdmg4VE9jSVFfWjRXMjJlME94c0gzYmJyQmo2RHBUVHRRWFhtVGlKeFQySkpOTnhRdGVLTGRXN2lLOGZBaER0dEdmZ3NKME11cEtYVkN4REFsYjFhOHhYbkViLU9xa25EN0VZa29MeTBWdjBLZjk3STJmRnpxcDdlaWIweHNwSTBPVEJ0bUVfZldwdzNvU3pmbDgxRFBpTWVBcXVXaGxyMzNvVTd6VnA2Q2xVdWZ4SW9UZmFaSEtReXFMcnc2WVgwYzNRcHRBSWc?oc=5",
+        "source": "Salta 4400",
+        "date": "Tue, 25 Mar 2025 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Griselda Galleguillos presentó un proyecto para incorporar la materia «Introducción a la Minería» en la educación salteña - Salta 4400",
         "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObG11NG9RcjFSRUR4ajhxZkVOXzFJNWZNaXV0S20yWHB5YzJweDAtQmdRZ1lid21DMWtQQW1CRjRLeVRMS01ZdTIwU3lpZjB1Z0FPUjVoRElqZlFXUmJ4NGVzcV93eldnaG9HMXFacGMwRzNUcml0d0JTX3p6WVJzWXFZSDZWLTJKSGpCb2ZFTEl1ZVZ5YkwwbEhGVC00c0dSMEY2bW1tLVBpV0o1QnA5YTljd09xRkppaDlMWjBJWHFOMVNUd1doZGhhMjRzVjJQSDV4RzJZSjJlX1pjcEw3NktJSjMySV9zWnNrMzYwU05Pd3Zo0gH6AUFVX3lxTE5FNWRsb0I3cnRTcWVqQTRwRXZLcUhpT05sSzJOVk5qOGhHb1RpVUMtSkpuVVozRi1ndi1ENHZnZ0ludUgtcy0zSnplRXVxWG1GRE1haE5yVEV5NUdpM1JacGhVczVmRWkyaVRLMG5xWmNyOUM2TGp4MnZFNnQ4RlVjMzlONWxlajBSVldidnFNZGE3akdIVXFmNjRLV1ZyZmFpQm1LcTZJeHp0NXJiX0R2OG82TmZxaWk1TjdXWGZ4ekZOY0t3S0xJaTVDaUxkeDdENXV6NUVaV0MwdHZPVi1LOW5sM0hsN1Ayc1NVZlpfZnZ6ZVFDcjJXcEE?oc=5",
@@ -27730,13 +27746,6 @@
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdVQ1pNSDJQWTBxMWpGRUgydWc2VWduNjlxNndBVlotcW5vSkJhMUpiQ0F2RDlzMmxybFZfRjBYR1BjcnU0TGM4MTFKZkVvbkxmRDFibUpGUnlOYjg0eDRNQmVpMXdzWGhXNzhtNmdWNXFWeHoxdVlTRk5Ib29LVGd3YUZ5MC04ZmhNdVBJb0RjX1Y3WmlBb25xblVoZVl1akdpUFh3Vl9xZ2VkVTBuSnBNS3dYUEVBTVlUd1RLQ3lSb0FXbk9feTc3REhJaERPTkZudlU3N3VnTElveUHSAewBQVVfeXFMUGFnSXY5SzBra1ZNMEJTbjd1emZGUlBTZnBXZE10aHhFZy1fTkp5cnplYVRYUGxsZk1TNEl0MzVsN3RtYmIyWmV0Sm1JMGozVGNYeS0tR0JTRVFtc0JZenhPeF9sX3NsUkZzYTFBYnRENWxoNkpuSTdfRW1NdWdUZXJYeXBOZ1E2R0VHTjVRUTh2YkZrVjMtS3lhTk1rdFJXYlNLaVdkQ0dGWl9PTEk2eDJha0NEekw5MU1QZzdQSUpuQ1RMMUxWaHFpa3VRU0FTc0ltS2dlSDJHUDQyeTVsbE1FVk93TzVTX1drXzU?oc=5",
         "source": "Informate Salta",
         "date": "Tue, 31 Mar 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Griselda Galleguillos, en inglés, le advirtió a Donald Trump que no amenace a los argentinos - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUxKRzJPM0prYXhfUzBpdU52NUF0ZWcwWGpxa2RhSTE3UnBKVGlpUVZiM2Z6WHZDX2k2QTJqdThFV3E5c3MzYWg2M3k1X0FnMVdBNENlRENQWk0tc0FDZ2lRdlMtTjVBMUNIZVJrbDZJVEtxM3ZtWTBCcjJVMlBiQXNHSjhseklkeHM4bDVPX29zZjRPLUs1ZllabjhxYXJOa28zb3otaUtxM3pPWFd1bkZGaVF4RFZHWmNzMVRNUmVPNTJhWHd4ZUVtZ3VwUzY5TkxUQmJuMTc0d3dQMkhoWUIwMU5mSkExRTdTSUJqcTVRd9IBgAJBVV95cUxPZ1ZYbmZGZGRRQnpfLTBfWnhQdTMzeE15REh2VUgtZ0s5VEYzMkpXbWxTbWtfRVJfWk5nUks5alY4ZlF0M0M4WjRMYmF0X3dNRjIwVVVWb2MxQVZXazlOZG90dmhxZThtdWg3WWxkU3FWOUU1dU5PaWlIY0FmejBOWWw1TlloRWZ4WXZxVElvZ1IySWtSM0VTMk1VQTA3dGx4TUt4YmhJVmhMMWVpSkFMOC1QeDRmNnktME43OFdLd2VRbExJR3c3aVh4WFdKOHdhdVE4dXF2aE5kVUxJekRtUVd0LWxsbEVTZlFRd0l5SWhFTkpsWm9VS1hSWU12Znpt?oc=5",
-        "source": "Informate Salta",
-        "date": "Tue, 14 Oct 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -28297,13 +28306,17 @@
     "id": "dip-marianela-ibarra-afranllie",
     "name": "Marianela Ibarra Afranllie",
     "role": "Diputado/a provincial por Capital",
-    "total_mentions": 5,
+    "total_mentions": 6,
     "sentiment_breakdown": {
-      "positivo": 0,
+      "positivo": 1,
       "negativo": 0,
       "neutral": 5
     },
     "sentiment_by_day": {
+      "2026-12-15": {
+        "total": 1,
+        "score_sum": 3
+      },
       "2021-11-12": {
         "total": 1,
         "score_sum": 0
@@ -28336,6 +28349,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Felipe Biella fue reelecto por unanimidad al frente del COPAIPA",
+        "link": "https://informatesalta.com.ar/sociedad/felipe-biella-fue-reelecto-por-unanimidad-al-frente-del-copaipa_a6b212b64431223b0c6aa84c5",
+        "source": "Informate Salta",
+        "date": "Tue, 15 Dec 2026 13:15:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Últimas noticias de Marianela Ibarra hoy - Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YdG5LWjlFM05FcTJJa2VwdGstNnhzWTAyQVAtM2tudjlDS18wTnhueHhVSm0yVzNncVkzam5KWXJmZlpHRk1kOEN6MGF6TFA4SGJZdWI4QnBKM2dzSEduNkM1TG1qdFhld0E?oc=5",
@@ -31290,13 +31310,17 @@
     "id": "eje-roberto-dib-ashur",
     "name": "Roberto Antonio Dib Ashur",
     "role": "Ministro de Economía y Servicios Públicos",
-    "total_mentions": 114,
+    "total_mentions": 115,
     "sentiment_breakdown": {
-      "positivo": 22,
+      "positivo": 23,
       "negativo": 10,
       "neutral": 82
     },
     "sentiment_by_day": {
+      "2026-12-10": {
+        "total": 1,
+        "score_sum": 2
+      },
       "2026-12-11": {
         "total": 2,
         "score_sum": 0
@@ -31625,7 +31649,7 @@
     "top_topics": [
       {
         "term": "ashur",
-        "count": 3
+        "count": 4
       },
       {
         "term": "confirmó",
@@ -31757,6 +31781,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Roberto Dib Ashur impulsa nuevas inversiones del BID en Salta - Agroempresario",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0EybVZxZHQybjVvcjQtRkxxamltb1JwQ1JaTmlRVnRBWVl6bTFhZHRzajlBVVFYNFlnQnYtMFlHOVhaNk9KZmtMUUpGQXlqWjN2ejdJNjJNT3JiZHNiUkZDZlByOElJNmJ0MVZiYzlKeG93T1g2eThlR0tDd2ZQVWh6Z1B3YVoxdEgtMFRETmhUYThLc1V5OExsUEwzRTZEcXljalJ3ZGhrdWt4?oc=5",
+        "source": "Agroempresario",
+        "date": "Thu, 10 Dec 2026 19:09:55 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Dib Ashur confirmó la actualización del incentivo docente y anticipó qué pasará con el bono - Informate Salta",
         "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRi1xMFhaendQTE1NWUt2Wkt0Y3B4QmVnZ2ZsM0xlSjJ1QUE5WWpxYmpPUFp5M2k4aDZhYndVbGhQcDF5NXpfeFNQYm1FYmZ3SHoyOGxvbjhoOVRJYXhMcEtJdWUxY3JYc0FWTWlwMzZ4Y1hHMEJHb0RxVVdDN2M3NERTTFpXaFhCOEhLNnlReWcwU1pQZXoxZ1J2LWJ5RzlYaUFqaUh4SWtHNXdxTHFVTDUwRmE0Wl9jY0Z6T2RmczlCSEFQU2hwVUtTOUFVVm9Idi1YZVk3UlRKc3NwaTdCTFI5WVhnYXVGNmdFamdPRmRsSWlJ0gGDAkFVX3lxTE9UMG9FM1JKN2JXTF9CY1BlcjdNOHVKVDc5cGtNdVhlZEppbkFhYWhqMy1meEU3cU9QdVozdmZ1cHV4VFJWaWNXNWFVbmV0bDcwWlBtV1dNS2xUTUFVZVFFZ3V5WENzQ2x0Z1pxdXdVZU5Pek1Fczg0bTJ4OXdLZTZtci1RUG1SQjQ1MjJMejVUSzZaMW5JRnByeXAxVTlQcUxFb2ktaHhQRkVIVWx5NXZGQUtBUGQ4NG1ISzViTkRFRzQ5UVlVOEQ4bWY3TUFHMU9sbV9jRl9uNVhEaGJNTHdnUVducEt2aFRmNFNISVZqVHY3YzFGUHcyZzFNN2lTdElfTFE?oc=5",
@@ -31958,13 +31989,6 @@
         "link": "https://www.eltribuno.com/salta/2026-11-24-15-5-0-salta-tendra-un-presupuesto-de-5-2-billones-y-destinara-el-87-a-salud-educacion-y-seguridad",
         "source": "El Tribuno - Salta",
         "date": "Tue, 24 Nov 2026 18:05:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Dib Ashur afirmó que Salta tiene equilibrio fiscal y que no tiene qué más recortar - Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkttb3NLdVprNEJySDhoMEdRZUdueHVrVVRYUTVrcENvU1hMRG9oLU5NVXc2UDhaM3FXaGxaS2ZiYWFMXzFWbnBza0tDTE5kM1o5b1lMMU0tdmp1UmVaLVRKVHdyQnBQYndHTENqNjhHQXVFZ3Y3TWs4ejh4VXRHTldYMzlua2JGRjJiZWZnZTRYN2ZPT0xxQ3U5OU5YS2t4VUlrbnFQSlAxWFRHS2QxR0UzMS1XQ1dU?oc=5",
-        "source": "Nuevo Diario de Salta",
-        "date": "Tue, 17 Sep 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
