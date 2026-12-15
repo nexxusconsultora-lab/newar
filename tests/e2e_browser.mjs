@@ -226,6 +226,261 @@ async function main() {
     assert.match(segMsg2, /duplicados evitados/i);
     recordStep('Jornada F. Exportación JSON, recuperación ante corrupción e importación idempotente', true, 'Integridad verificada y duplicados evitados');
 
+    // Jornada G — Centro de Comando Ontológico, Agentes IA + Suite Eval y Grafo Multi-Salto
+    await page.goto(`${BASE_URL}/#/inicio`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-cmd-onto');
+    const ontoCmdTxt = await page.locator('#e10-cmd-onto').innerText();
+    assert.ok(ontoCmdTxt.includes('Entidades en ontología') && ontoCmdTxt.includes('Playbooks sugeridos'));
+    const confirmBtn = page.locator('#e10-cmd-onto button[data-op-confirm]').first();
+    if (await confirmBtn.count()) {
+      await confirmBtn.click();
+      await page.waitForTimeout(200);
+      const opsLogLen = await page.evaluate(() => JSON.parse(localStorage.getItem('newar_ops_log_v1') || '[]').length);
+      assert.ok(opsLogLen >= 1, 'Confirmar revisión de playbook debe registrar decisión en bitácora local');
+    }
+
+    await page.goto(`${BASE_URL}/#/inteligencia/investigar`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#inv-agent');
+    await page.selectOption('#inv-agent', 'economico');
+    await page.fill('#inv-q', 'rubro');
+    await page.locator('button[data-i="invag:1"]').click();
+    await page.waitForTimeout(350);
+    await page.locator('button[data-i="invev:1"]').click();
+    await page.waitForTimeout(350);
+    const agTxt = await page.locator('#int').innerText();
+    assert.ok(agTxt.includes('Suite de Evaluación de Agentes (6/6 aprobadas · 100%)'), 'Suite de agentes debe aprobar 6/6 en navegador');
+    assert.ok(agTxt.includes('Suite OSINT Atlas Global (6/6 aprobadas · 100%)'), 'Suite OSINT Atlas Global debe aprobar 6/6 en navegador');
+
+    await page.goto(`${BASE_URL}/#/grafo`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-grf-onto');
+    await page.selectOption('#e10-grf-depth', '3');
+    await page.waitForTimeout(250);
+    await page.locator('#e10-path-go').click();
+    await page.waitForTimeout(250);
+    const grfTxt = await page.locator('#e10-grf-onto').innerText();
+    assert.ok(grfTxt.includes('Brandes') && grfTxt.includes('NO demuestran influencia ilícita'));
+    recordStep('Jornada G. Ontología en Inicio, Agentes 6/6 y Grafo Multi-Salto/Brandes', true, 'Playbook confirmado, agentes 6/6 OK y métricas Brandes verificadas');
+
+    // Jornada H — Mapa Geoespacial por capas, Comparador 2 períodos y Cola de Entidades/Linaje
+    await page.goto(`${BASE_URL}/#/mapa`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-mapa-capas');
+    await page.locator('button[data-geo-layer="prestamos"]').click();
+    await page.waitForTimeout(200);
+    const mapTxt = await page.locator('#e10-mapa-capas').innerText();
+    assert.ok(mapTxt.includes('23 departamentos') && mapTxt.includes('Préstamos BCRA'));
+
+    await page.goto(`${BASE_URL}/#/comparar/temporal:autoridades`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#cmp-win-go');
+    await page.locator('#cmp-win-go').click();
+    await page.waitForTimeout(250);
+    const cmpTxt = await page.locator('#app').innerText();
+    assert.ok(cmpTxt.includes('Publicación vs. Detección NEWAR') && cmpTxt.includes('Series oficiales INDEC / BCRA'));
+
+    await page.goto(`${BASE_URL}/#/calidad`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-calidad-audit');
+    await page.waitForTimeout(250);
+    const calTxt = await page.locator('#e10-calidad-audit').innerText();
+    assert.ok(calTxt.includes('Linaje de Datos e Integración (8 etapas') && calTxt.includes('Resolución de Entidades y Protección de Homónimos'));
+    recordStep('Jornada H. Capas Georef en Mapa, Comparador 2 ventanas y Linaje/Entidades en Calidad', true, '23 deptos Georef, 8 etapas linaje y protección homónimos activos');
+
+    // Jornada I — Atlas Global de Inteligencia OSINT (#/atlas) y cruces en Inicio/Radar/Calidad
+    await page.goto(`${BASE_URL}/#/atlas`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-atlas-body');
+    const panTxt = await page.locator('#e10-atlas-body').innerText();
+    assert.ok(/8\/8\s+aprobados/i.test(panTxt) && panTxt.includes('Validación de los 8 Casos Operativos Obligatorios (8/8 verificados)'), 'Panorámica Atlas debe validar 8/8 casos obligatorios en navegador');
+
+    await page.locator('button[data-at-tab="actores"]').click();
+    await page.waitForSelector('#at-act-q');
+    await page.fill('#at-act-q', 'ProYungas');
+    await page.dispatchEvent('#at-act-q', 'change');
+    await page.waitForTimeout(200);
+    const actTxt = await page.locator('#e10-atlas-body').innerText();
+    assert.ok(actTxt.includes('ProYungas') && /nuevo\s+osint/i.test(actTxt), 'Filtro de actores debe encontrar Fundación ProYungas');
+
+    await page.locator('button[data-at-tab="descubrimiento"]').click();
+    await page.waitForSelector('#at-rev-q');
+    await page.locator('button[data-at-rev-pre="Minería"]').click();
+    await page.waitForTimeout(200);
+    const revTxt = await page.locator('#e10-atlas-body').innerText();
+    assert.ok(revTxt.includes('Descubrimiento Inverso') && revTxt.includes('Actores Desconocidos Detectados'), 'Descubrimiento e inversa deben mostrar conexiones y candidatos sin auto-alta');
+
+    await page.locator('button[data-at-tab="financiamiento"]').click();
+    await page.waitForSelector('#at-fin-q');
+    const finTxt = await page.locator('#e10-atlas-body').innerText();
+    assert.ok(finTxt.includes('BID monto aprobado') && finTxt.includes('IATI ejecutado'), 'Financiamiento debe separar etapas financieras');
+
+    await page.locator('button[data-at-tab="convocatorias"]').click();
+    await page.waitForSelector('#at-opp-q');
+    const oppTxt = await page.locator('#e10-atlas-body').innerText();
+    assert.ok(oppTxt.includes('Convocatorias abiertas verificadas') && oppTxt.includes('Convocatorias cerradas o vencidas'), 'Convocatorias deben separar abiertas vs cerradas');
+
+    await page.locator('button[data-at-tab="sectores"]').click();
+    await page.waitForSelector('#at-sec-sel');
+    await page.locator('button[data-at-tab="estadisticas"]').click();
+    await page.waitForSelector('#at-st-q');
+    await page.locator('button[data-at-tab="fuentes"]').click();
+    await page.waitForSelector('#at-fnt-est');
+    const fntTxt = await page.locator('#e10-atlas-body').innerText();
+    assert.ok(fntTxt.includes('gratuidad vs permiso comercial') && fntTxt.includes('bloqueadas'), 'Fuentes deben separar uso comercial y bloqueadas');
+
+    await page.goto(`${BASE_URL}/#/radar`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-rad-emergentes');
+    recordStep('Jornada I. Atlas OSINT completo (8 subvistas, 8/8 casos, descubrimiento y licencias)', true, 'Todas las subvistas de #/atlas y radar de actores emergentes verificados sin errores');
+
+    // Jornada J — Macro-07: Cobertura 7D, 8 Casos Nexus, Ficha 17D, Finanzas 7 Etapas, Informes A-J, Ciclo 8 Pasos, Radar OSINT y Calidad 11 Cat.
+    await page.goto(`${BASE_URL}/#/atlas`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-at-coverage');
+    await page.waitForSelector('#e10-at-nexus-cases');
+    const covTxt = await page.locator('#e10-at-coverage').innerText();
+    const nxCasesTxt = await page.locator('#e10-at-nexus-cases').innerText();
+    assert.ok(/completitud estructural/i.test(covTxt) && /1\.\s*territorio/i.test(covTxt), 'Debe mostrar radar de cobertura 7D y completitud vs cantidad');
+    assert.ok(/8\/8\s*verificados/i.test(nxCasesTxt) && /8\/8\s*aprobados/i.test(nxCasesTxt), 'Debe aprobar 8/8 casos de utilidad real Nexus');
+
+    await page.locator('button[data-at-tab="actores"]').click();
+    await page.waitForSelector('#at-act-q');
+    await page.fill('#at-act-q', 'ProYungas');
+    await page.dispatchEvent('#at-act-q', 'change');
+    await page.waitForTimeout(250);
+    await page.waitForSelector('#at-act-detail');
+    const deepTxt = await page.locator('#at-act-detail').innerText();
+    assert.ok(/completitud de ficha/i.test(deepTxt) && /informaci[oó]n faltante/i.test(deepTxt) && /hom[oó]nimos \/ filiales no fusionados/i.test(deepTxt), 'Ficha de actor debe incluir completitud, faltantes y homónimos no fusionados');
+
+    await page.locator('button[data-at-tab="financiamiento"]').click();
+    await page.waitForSelector('#e10-at-finaudit');
+    const finAuditTxt = await page.locator('#e10-at-finaudit').innerText();
+    assert.ok(/auditor[ií]a financiera de 7 etapas/i.test(finAuditTxt) && /desembolso/i.test(finAuditTxt), 'Financiamiento debe mostrar auditoría de 7 etapas sin mezcla de monedas');
+
+    await page.goto(`${BASE_URL}/#/informes`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#inf-kind');
+    await page.selectOption('#inf-kind', 'atlas_aj');
+    await page.waitForSelector('#e10-informe-atlas-aj');
+    const ajTxt = await page.locator('#e10-informe-atlas-aj').innerText();
+    assert.ok(/2\.\s*resumen ejecutivo/i.test(ajTxt) && /12\.\s*anexo de fuentes verificadas/i.test(ajTxt), 'Informes A-J deben renderizar las 12 secciones y exportación Markdown');
+
+    await page.goto(`${BASE_URL}/#/casos`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-nexus-inv-panel');
+    await page.fill('#nx-inv-q', 'Minería');
+    await page.locator('#nx-inv-run').click();
+    await page.waitForSelector('#nx-inv-repeat');
+    await page.locator('#nx-inv-repeat').click();
+    await page.waitForTimeout(250);
+    const nxInvTxt = await page.locator('#e10-nexus-inv-panel').innerText();
+    assert.ok(/corridas preservadas:\s*2/i.test(nxInvTxt) && /entregable estructurado nexus/i.test(nxInvTxt), 'Investigación Nexus debe ejecutar 8 pasos y preservar corridas previas');
+
+    await page.goto(`${BASE_URL}/#/radar`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-rad-osint-ciclo');
+    const radCicloTxt = await page.locator('#e10-rad-osint-ciclo').innerText();
+    assert.ok(/ciclo de actualizaci[oó]n osint/i.test(radCicloTxt) && /recapturas sin cambio real/i.test(radCicloTxt), 'Radar debe mostrar alertas verificables y recapturas SHA-256');
+
+    await page.goto(`${BASE_URL}/#/calidad`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-calidad-11cat');
+    const cal11Txt = await page.locator('#e10-calidad-11cat').innerText();
+    assert.ok(/11 categor[ií]as/i.test(cal11Txt) && /nunca se eliminan registros/i.test(cal11Txt), 'Calidad debe mostrar panel priorizado de 11 categorías sin borrar registros');
+    recordStep('Jornada J. Consolidación Operativa Macro-07 (Cobertura 7D, 17D, 7 etapas, Informes A-J, 8 pasos y Calidad 11 cat.)', true, 'Flujo operativo completo de Nexus verificado en navegador');
+
+    // Jornada K — Macro-08: Motor de Inteligencia Estadística (#/estadisticas), 24 campos, Comparador + Export, Mapa Estadístico, Radar, Calidad e Informes A-J
+    await page.goto(`${BASE_URL}/#/estadisticas`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#est-nl-q');
+    await page.fill('#est-nl-q', '¿Cuál es el Producto Bruto Geográfico de Salta?');
+    await page.locator('#est-nl-go').click();
+    await page.waitForTimeout(200);
+    const pbgAns = await page.locator('#e10-est-answer').innerText();
+    assert.ok(/dato_no_disponible_con_proxies/i.test(pbgAns) && /no inventa ni estima un PBG/i.test(pbgAns), 'Consulta PBG en navegador debe declarar brecha honestamente y mostrar proxies');
+
+    // Expandir ficha universal de 24 campos
+    await page.locator('#e10-est-answer button[data-est-card]').first().click();
+    await page.waitForSelector('#e10-est-card24');
+    const card24Txt = await page.locator('#e10-est-card24').innerText();
+    assert.ok(/1\. ID:/i.test(card24Txt) && /24\. Hist\. valores:/i.test(card24Txt), 'Ficha universal debe mostrar los 24 campos en navegador');
+
+    // Comparador multiterritorial + exportación CSV/MD
+    await page.locator('button[data-est-tab="comparador"]').click();
+    await page.waitForSelector('#est-cmp-csv');
+    const cmpEstTxt = await page.locator('#e10-est-subview').innerText();
+    assert.ok(/Salta/i.test(cmpEstTxt) && /Tucuman/i.test(cmpEstTxt), 'Comparador debe mostrar Salta vs Tucumán');
+    const dlCmpCsvPromise = page.waitForEvent('download');
+    await page.locator('#est-cmp-csv').click();
+    const dlCmpCsv = await dlCmpCsvPromise;
+    assert.match(dlCmpCsv.suggestedFilename(), /^comparador-newar-.*\.csv$/);
+
+    // Mapa estadístico (7 capas) dentro de #/estadisticas y #/mapa
+    await page.locator('button[data-est-tab="mapa"]').click();
+    await page.waitForSelector('#est-map-layer');
+    await page.selectOption('#est-map-layer', 'agua_red');
+    await page.waitForTimeout(150);
+    const mapEstTxt = await page.locator('#e10-est-subview').innerText();
+    assert.ok(/Capital/i.test(mapEstTxt) && /Georef AR/i.test(mapEstTxt), 'Mapa estadístico debe listar departamentos y citar Georef AR');
+
+    // Responsivo móvil (375px) sin desbordamiento horizontal en #/estadisticas
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.waitForTimeout(150);
+    const overflowMob = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    assert.ok(overflowMob <= 2, `Desbordamiento horizontal móvil excesivo en #/estadisticas: ${overflowMob}px`);
+    await page.setViewportSize({ width: 1366, height: 900 });
+
+    // Cruces en #/mapa, #/radar, #/calidad y #/informes (estadistico_aj + .md)
+    await page.goto(`${BASE_URL}/#/mapa`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('button[data-geo-layer="estadistica"]');
+    await page.locator('button[data-geo-layer="estadistica"]').click();
+    await page.waitForSelector('#e10-mapa-stat-sel');
+
+    await page.goto(`${BASE_URL}/#/radar`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-rad-estadistico');
+
+    await page.goto(`${BASE_URL}/#/calidad`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-calidad-estadistica');
+
+    await page.goto(`${BASE_URL}/#/informes/estadistico_aj:A`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#e10-informe-estadistico-aj');
+    const dlStatMdPromise = page.waitForEvent('download');
+    await page.locator('#inf-dl-md').click();
+    const dlStatMd = await dlStatMdPromise;
+    assert.equal(dlStatMd.suggestedFilename(), 'informe-estadistico-modelo-A.md');
+    recordStep('Jornada K. Motor Estadístico Macro-08 (NL <20ms, 24 campos, Comparador CSV, Mapa 7 capas, Radar, Calidad, Informes A-J y móvil 375px)', true, 'Flujo estadístico E2E completo verificado en escritorio y móvil');
+
+    // Jornada L — Espacio de Trabajo Institucional Macro-09 (#/workspace, 6 flujos, 8 casos Nexus, CSV en informes y 375px móvil)
+    await page.setViewportSize({ width: 1366, height: 900 });
+    await page.goto(`${BASE_URL}/#/workspace`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('.ws-head');
+    await page.waitForSelector('button[data-ws-role="legislador"]');
+    await page.locator('button[data-ws-role="legislador"]').click();
+    await page.waitForSelector('button[data-ws-flow="sector"]');
+    await page.locator('button[data-ws-flow="sector"]').click();
+    await page.fill('#ws-flow-target', 'Industria');
+    await page.locator('#ws-run-flow').click();
+    await page.waitForSelector('#ws-flow-output');
+    const wsOutText = await page.locator('#ws-flow-output').innerText();
+    assert.match(wsOutText, /Industria/i);
+    assert.match(wsOutText, /censo industrial|parques industriales/i);
+
+    const dlWsCsvPromise = page.waitForEvent('download');
+    await page.locator('#ws-dl-csv').click();
+    const dlWsCsv = await dlWsCsvPromise;
+    assert.equal(dlWsCsv.suggestedFilename(), 'flujo-sector.csv');
+
+    await page.locator('button[data-ws-tab="nexus8"]').click();
+    await page.waitForSelector('#ws-nexus8-panel');
+    const nxText = await page.locator('#ws-nexus8-panel').innerText();
+    assert.match(nxText, /8\/8 aprobados/);
+
+    // Perfil NEWAR Institutional + descarga CSV en #/informes
+    await page.goto(`${BASE_URL}/#/informes/estadistico_aj:A`, { waitUntil: 'networkidle' });
+    await page.selectOption('#inf-perfil', 'NEWAR Institutional');
+    await page.waitForSelector('#inf-dl-csv');
+    const dlInfCsvPromise = page.waitForEvent('download');
+    await page.locator('#inf-dl-csv').click();
+    const dlInfCsv = await dlInfCsvPromise;
+    assert.equal(dlInfCsv.suggestedFilename(), 'informe-estadistico-A.csv');
+
+    // Responsive 375px en #/workspace sin overflow horizontal
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto(`${BASE_URL}/#/workspace`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('.ws-head');
+    const wsMobOverflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 2);
+    assert.equal(wsMobOverflow, false, 'El workspace móvil 375px no debe desbordar horizontalmente');
+    await page.setViewportSize({ width: 1366, height: 900 });
+    recordStep('Jornada L. Espacio de Trabajo Institucional Macro-09 (5 perfiles, flujos, 8 casos Nexus, CSV y móvil 375px)', true, 'Espacio de trabajo completo verificado en escritorio y móvil');
+
     // Verificación final de cero errores
     assert.equal(consoleErrors.length, 0, `Errores de consola: ${consoleErrors.join('; ')}`);
     assert.equal(pageErrors.length, 0, `Excepciones de página: ${pageErrors.join('; ')}`);

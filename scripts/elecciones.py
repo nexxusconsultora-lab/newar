@@ -152,6 +152,11 @@ class SinAdaptador(Exception):
     pass
 
 
+class SinTokenOpcional(ValueError):
+    """La API oficial exige un token opcional no configurado; permite modo degradado."""
+    pass
+
+
 def adaptador_json_normalizado(fuente, e):
     url = fuente.get("datos_url") or ""
     if not url.startswith("https://"):
@@ -180,6 +185,8 @@ def _dine_pedir(params, token):
         raise PermissionError("el robots.txt de resultados.mininterior.gob.ar no permite leer esa dirección; no se accede")
     st, _, body = http_get(url, headers={"Authorization": "Bearer " + token} if token else None)
     if st in (401, 403):
+        if not token:
+            raise SinTokenOpcional(f"HTTP {st}: {MSJ_TOKEN}")
         raise ValueError(f"HTTP {st}: {MSJ_TOKEN}")
     if st != 200:
         raise ValueError(f"la API respondió HTTP {st}")
@@ -535,6 +542,20 @@ def _pasada():
         except SinAdaptador as x:
             log(f"  Sin lector: {x}.")
             continue
+        except SinTokenOpcional as x:
+            fr_alt = e.get("fuente_resultados") or {}
+            if str(fr_alt.get("datos_url") or "").startswith("https://"):
+                try:
+                    log(f"  Modo degradado (sin DINE_TOKEN): usando alternativa pública sin autenticación ({fr_alt['datos_url']}).")
+                    crudo = adaptador_json_normalizado(fr_alt, e)
+                except Exception as x2:
+                    log(f"  ERROR en alternativa sin autenticación: {type(x2).__name__}: {x2}")
+                    r["rc"] = 1
+                    r["error"] = f"{type(x2).__name__}: {x2}"
+                    continue
+            else:
+                log(f"  Modo degradado (sin DINE_TOKEN): {x}. Se conservan los datos locales sin interrumpir NEWAR.")
+                continue
         except Exception as x:
             log(f"  ERROR al pedir los datos: {type(x).__name__}: {x}")
             r["rc"] = 1

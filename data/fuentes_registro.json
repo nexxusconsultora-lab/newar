@@ -1,7 +1,7 @@
 {
   "version": "1.4.0",
   "etapa": "Etapa 7/10 — Fuentes Nacionales (+ ampliación operativa P1: Salta CKAN, BCRA, INDEC API, RNS, CNE)",
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-15",
   "nota": "Catálogo maestro centralizado, no destructivo y ampliable de fuentes y recursos de NEWAR. Actualizado en Etapa 5/10 con verificación técnica en vivo (HTTP/TLS/DNS/robots.txt) y ampliación provincial/municipal de Salta (60 municipios en 23 departamentos). No reemplaza los archivos operativos heredados ni altera el modelo epistemológico.",
   "criterios_confiabilidad": {
     "A": "Fuente primaria oficial normativa o registral (boletines oficiales, leyes, decretos, acordadas, fallos, actas de escrutinio definitivo, nóminas oficiales de cámaras y organismos).",
@@ -7225,6 +7225,1260 @@
       "fecha_alta": "2026-12-11",
       "fecha_ultima_revision": "2026-12-11",
       "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-CON-ROR",
+      "nombre_oficial": "ROR v2 — Universidades, Centros de Investigación, Organismos y ONGs (AR/Salta)",
+      "organismo_responsable": "Research Organization Registry (ROR)",
+      "jurisdiccion": "Internacional / Argentina / Salta",
+      "categoria_tematica": "Conocimiento / Sociedad Civil / Instituciones",
+      "url_original": "https://api.ror.org/v2/organizations?filter=country.country_code:AR",
+      "contenido": "ROR v2 — Universidades, Centros de Investigación, Organismos y ONGs (AR/Salta) · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC0 1.0 Public Domain (sin restricciones)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Licencia verificada: CC0 1.0 Public Domain (sin restricciones). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://api.ror.org/v2/organizations?filter=country.country_code:AR"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://api.ror.org/v2/organizations?filter=country.country_code:AR",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina / Salta",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-EMP-GLEIF",
+      "nombre_oficial": "GLEIF — Registro Global de Entidades Legales (LEI Argentina y Fondos)",
+      "organismo_responsable": "Global Legal Entity Identifier Foundation (GLEIF)",
+      "jurisdiccion": "Internacional / Argentina",
+      "categoria_tematica": "Empresas / Finanzas / Cámaras",
+      "url_original": "https://api.gleif.org/api/v1/lei-records?filter[entity.legalAddress.country]=AR",
+      "contenido": "GLEIF — Registro Global de Entidades Legales (LEI Argentina y Fondos) · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC0 1.0 Public Domain (datos LEI abiertos)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Licencia verificada: CC0 1.0 Public Domain (datos LEI abiertos). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://api.gleif.org/api/v1/lei-records?filter[entity.legalAddress.country]=AR"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://api.gleif.org/api/v1/lei-records?filter[entity.legalAddress.country]=AR",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-ORG-BM-PROC",
+      "nombre_oficial": "Banco Mundial — Procurement Notices & Contract Awards (Argentina)",
+      "organismo_responsable": "Grupo Banco Mundial",
+      "jurisdiccion": "Internacional / Argentina",
+      "categoria_tematica": "Convocatorias / Licitaciones Internacionales",
+      "url_original": "https://search.worldbank.org/api/v2/procnotices?format=json&countrycode_exact=AR",
+      "contenido": "Banco Mundial — Procurement Notices & Contract Awards (Argentina) · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0 (Banco Mundial Open Data)",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "Licencia verificada: CC BY 4.0 (Banco Mundial Open Data). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://search.worldbank.org/api/v2/procnotices?format=json&countrycode_exact=AR"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://search.worldbank.org/api/v2/procnotices?format=json&countrycode_exact=AR",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-ORG-BID-DATA",
+      "nombre_oficial": "Banco Interamericano de Desarrollo (BID) — Proyectos y Adjudicaciones CKAN",
+      "organismo_responsable": "Banco Interamericano de Desarrollo (BID / IDB)",
+      "jurisdiccion": "Internacional / Latinoamérica / Argentina / Salta",
+      "categoria_tematica": "Financiamiento multilateral / Adjudicatarios",
+      "url_original": "https://data.iadb.org/dataset/idb-projects-dataset",
+      "contenido": "Banco Interamericano de Desarrollo (BID) — Proyectos y Adjudicaciones CKAN · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "Licencia verificada: CC BY 4.0 (Creative Commons Attribution 4.0 International). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://data.iadb.org/dataset/idb-projects-dataset"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://data.iadb.org/dataset/idb-projects-dataset",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Latinoamérica / Argentina / Salta",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-COOP-IATI",
+      "nombre_oficial": "IATI Open Data (d-portal) — Cooperación Internacional y ONGs en Argentina/Salta",
+      "organismo_responsable": "International Aid Transparency Initiative (IATI) / d-portal",
+      "jurisdiccion": "Internacional / Argentina / Salta",
+      "categoria_tematica": "Financiamiento / Cooperación / ONGs",
+      "url_original": "https://d-portal.org/q?from=act&country_code=AR",
+      "contenido": "IATI Open Data (d-portal) — Cooperación Internacional y ONGs en Argentina/Salta · Uso comercial: no_determinado.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "Licencias heterogéneas según publicador IATI (algunos CC BY, otros no especificados)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Licencia verificada: Licencias heterogéneas según publicador IATI (algunos CC BY, otros no especificados). Uso comercial: no_determinado.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://d-portal.org/q?from=act&country_code=AR"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://d-portal.org/q?from=act&country_code=AR",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina / Salta",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-FIN-GRANTSGOV",
+      "nombre_oficial": "Grants.gov — API Pública de Convocatorias y Subvenciones (Search2)",
+      "organismo_responsable": "U.S. Department of Health and Human Services / Grants.gov",
+      "jurisdiccion": "Internacional / EE.UU.",
+      "categoria_tematica": "Convocatorias / Subvenciones",
+      "url_original": "https://api.grants.gov/v1/api/search2",
+      "contenido": "Grants.gov — API Pública de Convocatorias y Subvenciones (Search2) · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "Dominio Público Federal EE.UU. (17 U.S.C. § 105)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Licencia verificada: Dominio Público Federal EE.UU. (17 U.S.C. § 105). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://api.grants.gov/v1/api/search2"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://api.grants.gov/v1/api/search2",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / EE.UU.",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-EST-WB-WDI",
+      "nombre_oficial": "Banco Mundial — World Development Indicators API v2 (ARG + LatAm + Mundo)",
+      "organismo_responsable": "Grupo Banco Mundial",
+      "jurisdiccion": "Internacional / Argentina / América Latina",
+      "categoria_tematica": "Estadísticas Globales / Macro / Sectores",
+      "url_original": "https://api.worldbank.org/v2/country/ARG/indicator/NY.GDP.MKTP.CD?format=json",
+      "contenido": "Banco Mundial — World Development Indicators API v2 (ARG + LatAm + Mundo) · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0 (Banco Mundial Open Data)",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "Licencia verificada: CC BY 4.0 (Banco Mundial Open Data). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://api.worldbank.org/v2/country/ARG/indicator/NY.GDP.MKTP.CD?format=json"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://api.worldbank.org/v2/country/ARG/indicator/NY.GDP.MKTP.CD?format=json",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina / América Latina",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-EST-UN-SDG",
+      "nombre_oficial": "Naciones Unidas — SDG Indicators API v1 (Argentina)",
+      "organismo_responsable": "United Nations Statistics Division (UNSD)",
+      "jurisdiccion": "Internacional / Argentina",
+      "categoria_tematica": "Estadísticas Globales / ODS",
+      "url_original": "https://unstats.un.org/SDGAPI/v1/sdg/GeoArea/List",
+      "contenido": "Naciones Unidas — SDG Indicators API v1 (Argentina) · Uso comercial: no_determinado.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "UN Terms of Use (atribución requerida; uso comercial no determinado uniforme)",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "Licencia verificada: UN Terms of Use (atribución requerida; uso comercial no determinado uniforme). Uso comercial: no_determinado.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://unstats.un.org/SDGAPI/v1/sdg/GeoArea/List"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://unstats.un.org/SDGAPI/v1/sdg/GeoArea/List",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-SOJA",
+      "nombre_oficial": "Producción de soja en Salta por campaña (1969-2025)",
+      "organismo_responsable": "Dirección General de Estadísticas y Censo / Datos Públicos de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Agroindustria / Producción Sectorial",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/e86a6048-b165-46a7-9c11-50d48ec271be/resource/c7f273ed-1b38-4df5-8bc6-29322c3ee370/download/08_produccion_soja_campanas_salta_1969_2025.csv",
+      "contenido": "Producción de soja en Salta por campaña (1969-2025) · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0 (Portal Datos Públicos de Salta)",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "Licencia verificada: CC BY 4.0 (Portal Datos Públicos de Salta). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/e86a6048-b165-46a7-9c11-50d48ec271be/resource/c7f273ed-1b38-4df5-8bc6-29322c3ee370/download/08_produccion_soja_campanas_salta_1969_2025.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/e86a6048-b165-46a7-9c11-50d48ec271be/resource/c7f273ed-1b38-4df5-8bc6-29322c3ee370/download/08_produccion_soja_campanas_salta_1969_2025.csv",
+      "idioma": "es/en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-AZUCAR",
+      "nombre_oficial": "Producción de azúcar y alcohol por ingenios en Salta (1990-2024)",
+      "organismo_responsable": "Dirección General de Estadísticas y Censo / Datos Públicos de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Agroindustria / Producción Sectorial",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/c4155df7-01bc-4365-9b71-1fccec55bb1a/resource/714e5570-516e-447a-ba59-6ddfe33eb69a/download/05_produccion_azucar_alcohol_ingenios_salta_1990_2024.csv",
+      "contenido": "Producción de azúcar y alcohol por ingenios en Salta (1990-2024) · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0 (Portal Datos Públicos de Salta)",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "Licencia verificada: CC BY 4.0 (Portal Datos Públicos de Salta). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/c4155df7-01bc-4365-9b71-1fccec55bb1a/resource/714e5570-516e-447a-ba59-6ddfe33eb69a/download/05_produccion_azucar_alcohol_ingenios_salta_1990_2024.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/c4155df7-01bc-4365-9b71-1fccec55bb1a/resource/714e5570-516e-447a-ba59-6ddfe33eb69a/download/05_produccion_azucar_alcohol_ingenios_salta_1990_2024.csv",
+      "idioma": "es/en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "NAC-OSC-CENOC",
+      "nombre_oficial": "CENOC — Centro Nacional de Organizaciones de la Comunidad",
+      "organismo_responsable": "Ministerio de Capital Humano / República Argentina",
+      "jurisdiccion": "Nacional (Argentina)",
+      "categoria_tematica": "Sociedad Civil / ONGs",
+      "url_original": "https://www.argentina.gob.ar/desarrollosocial/cenoc",
+      "contenido": "CENOC — Centro Nacional de Organizaciones de la Comunidad · Uso comercial: no_determinado.",
+      "formato": [
+        "html"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "bloqueada_403",
+      "condiciones_licencia": "Portal oficial AR (sin dataset descargable abierto verificado)",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "HTTP 403 Forbidden en consulta automatizada; conservada como referencia institucional manual",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "html_estatico",
+      "endpoints": [],
+      "autenticacion": "ninguna",
+      "respeta_robots": "verificado_restringido",
+      "url_canonica": "https://argentina.gob.ar/desarrollosocial/cenoc",
+      "idioma": "es/en",
+      "alcance_geografico": "Nacional (Argentina)",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "no_disponible",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-CON-OPENALEX",
+      "nombre_oficial": "OpenAlex — Instituciones y Financiadores Científicos Globales",
+      "organismo_responsable": "OurResearch (OpenAlex)",
+      "jurisdiccion": "Internacional / Argentina",
+      "categoria_tematica": "Conocimiento / Financiamiento científico",
+      "url_original": "https://api.openalex.org/institutions?filter=country_code:AR",
+      "contenido": "OpenAlex — Instituciones y Financiadores Científicos Globales · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "degradada",
+      "condiciones_licencia": "CC0 1.0 Public Domain (requiere API key gratuita por cuota IP compartida)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "HTTP 429 Too Many Requests en entorno sin clave gratuita dedicada; reemplazada operativamente por ROR v2",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://api.openalex.org/institutions?filter=country_code:AR"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://api.openalex.org/institutions?filter=country_code:AR",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "no_disponible",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-EST-OCDE",
+      "nombre_oficial": "OCDE / OECD — SDMX Data API",
+      "organismo_responsable": "Organización para la Cooperación y el Desarrollo Económicos",
+      "jurisdiccion": "Internacional / Países miembros y asociados",
+      "categoria_tematica": "Estadísticas Globales",
+      "url_original": "https://sdmx.oecd.org/public/rest/",
+      "contenido": "OCDE / OECD — SDMX Data API · Uso comercial: no_determinado.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "bloqueada_403",
+      "condiciones_licencia": "OECD Terms and Conditions (uso sujeto a atribución y condiciones específicas por dataset)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "HTTP 403 Forbidden en endpoint SDMX durante verificación de red",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://sdmx.oecd.org/public/rest/"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://sdmx.oecd.org/public/rest/",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Países miembros y asociados",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "no_disponible",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-EST-CEPAL",
+      "nombre_oficial": "CEPALSTAT — Portal Estadístico de América Latina y el Caribe",
+      "organismo_responsable": "CEPAL / Naciones Unidas",
+      "jurisdiccion": "Latinoamérica / Argentina",
+      "categoria_tematica": "Estadísticas Regionales",
+      "url_original": "https://statistics.cepal.org/portal/cepalstat/",
+      "contenido": "CEPALSTAT — Portal Estadístico de América Latina y el Caribe · Uso comercial: no_determinado.",
+      "formato": [
+        "html"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "degradada",
+      "condiciones_licencia": "Términos ONU/CEPAL (uso no comercial / atribución según serie)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "HTTP 404 en endpoint API consultado; se mantiene enlace web oficial",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "html_estatico",
+      "endpoints": [],
+      "autenticacion": "ninguna",
+      "respeta_robots": "verificado_permitido",
+      "url_canonica": "https://statistics.cepal.org/portal/cepalstat/",
+      "idioma": "es/en",
+      "alcance_geografico": "Latinoamérica / Argentina",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "no_disponible",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "NAC-CON-AGENCIA",
+      "nombre_oficial": "Agencia Nacional de Promoción de la Investigación, el Desarrollo Tecnológico y la Innovación (FONCyT)",
+      "organismo_responsable": "Agencia I+D+i (Argentina)",
+      "jurisdiccion": "Nacional (Argentina)",
+      "categoria_tematica": "Ciencia / Financiamiento / Convocatorias",
+      "url_original": "https://www.argentina.gob.ar/ciencia/agencia/fondo-para-la-investigacion-cientifica-y-tecnologica-foncyt",
+      "contenido": "Agencia Nacional de Promoción de la Investigación, el Desarrollo Tecnológico y la Innovación (FONCyT) · Uso comercial: no_determinado.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-13",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "Portal oficial Gobierno Nacional AR",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "Accesible HTTP 200 HTML; sin API estructurada de convocatorias abiertas",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://www.argentina.gob.ar/ciencia/agencia/fondo-para-la-investigacion-cientifica-y-tecnologica-foncyt"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://argentina.gob.ar/ciencia/agencia/fondo-para-la-investigacion-cientifica-y-tecnologica-foncyt",
+      "idioma": "es/en",
+      "alcance_geografico": "Nacional (Argentina)",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "parcialmente_verificada",
+      "fecha_alta": "2026-12-13",
+      "fecha_ultima_revision": "2026-12-13",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-CON-CROSSREF",
+      "nombre_oficial": "Crossref Open Funder Registry API (Argentina y América Latina)",
+      "organismo_responsable": "Crossref (Open Funder Registry)",
+      "jurisdiccion": "Internacional / Argentina / América Latina",
+      "categoria_tematica": "Financiamiento Científico / Fundaciones / Universidades",
+      "url_original": "https://api.crossref.org/funders?filter=location:Argentina&rows=60",
+      "contenido": "Crossref Open Funder Registry API (Argentina y América Latina) · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-14",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC0 1.0 Public Domain (Open Funder Registry)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Licencia verificada: CC0 1.0 Public Domain (Open Funder Registry). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://api.crossref.org/funders?filter=location:Argentina&rows=60"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://api.crossref.org/funders?filter=location:Argentina&rows=60",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina / América Latina",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-14",
+      "fecha_ultima_revision": "2026-12-14",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-WD-SPARQL",
+      "nombre_oficial": "Wikidata SPARQL — Fundaciones, Cámaras, Hospitales y Organizaciones (Salta + Argentina)",
+      "organismo_responsable": "Wikimedia Foundation / Wikidata",
+      "jurisdiccion": "Internacional / Argentina / Salta",
+      "categoria_tematica": "Sociedad Civil / Cámaras / Instituciones / Salud",
+      "url_original": "https://query.wikidata.org/sparql",
+      "contenido": "Wikidata SPARQL — Fundaciones, Cámaras, Hospitales y Organizaciones (Salta + Argentina) · Uso comercial: permitido.",
+      "formato": [
+        "html"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-14",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC0 1.0 Public Domain (Wikidata estructurado)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Licencia verificada: CC0 1.0 Public Domain (Wikidata estructurado). Uso comercial: permitido.",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "html_estatico",
+      "endpoints": [],
+      "autenticacion": "ninguna",
+      "respeta_robots": "verificado_permitido",
+      "url_canonica": "https://query.wikidata.org/sparql",
+      "idioma": "es/en",
+      "alcance_geografico": "Internacional / Argentina / Salta",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-14",
+      "fecha_ultima_revision": "2026-12-14",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "NAC-DATOS-CKAN",
+      "nombre_oficial": "Portal Datos Argentina — API de paquetes CKAN",
+      "organismo_responsable": "Jefatura de Gabinete / República Argentina",
+      "jurisdiccion": "Nacional (Argentina)",
+      "categoria_tematica": "Catálogos de Datos Abiertos",
+      "url_original": "https://datos.gob.ar/api/3/action/package_search",
+      "contenido": "Portal Datos Argentina — API de paquetes CKAN · Uso comercial: permitido.",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Continua / según organismo",
+      "ultima_verificacion": "2026-12-14",
+      "disponibilidad": "degradada",
+      "condiciones_licencia": "CC BY 4.0 (cuando el endpoint responde)",
+      "confiabilidad_documental": "A",
+      "observaciones_limitaciones": "HTTP 500 Internal Server Error en endpoint CKAN package_search",
+      "modulo_destino": [
+        "atlas_osint",
+        "calidad",
+        "investigacion"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datos.gob.ar/api/3/action/package_search"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "url_canonica": "https://datos.gob.ar/api/3/action/package_search",
+      "idioma": "es/en",
+      "alcance_geografico": "Nacional (Argentina)",
+      "temas": [
+        "osint",
+        "actores",
+        "financiamiento",
+        "estadisticas"
+      ],
+      "estado_verificacion": "no_disponible",
+      "fecha_alta": "2026-12-14",
+      "fecha_ultima_revision": "2026-12-14",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-DGE-API",
+      "nombre_oficial": "Dirección General de Estadísticas y Censo de Salta (API v1)",
+      "organismo_responsable": "Dirección General de Estadísticas y Censo — Gobierno de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Estadísticas Oficiales Provinciales",
+      "url_original": "https://estadisticas.salta.gob.ar/series-economicas",
+      "url_canonica": "https://estadisticas.salta.gob.ar/series-economicas",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (API REST JSON pública sin API key).",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "Acceso público oficial Gobierno de Salta",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: Acceso público oficial Gobierno de Salta; uso comercial: no_determinado.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://api.estadisticas.salta.gob.ar/api/v1/indicators"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "dge_salta_api_v1"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-EXPO-RUBROS",
+      "nombre_oficial": "Exportaciones de origen salteño por grandes rubros (2015-2025)",
+      "organismo_responsable": "Dirección General de Estadísticas y Censo de Salta / INDEC",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Economía / Estadísticas CKAN Salta",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/exportaciones-origen-salteno-grandes-rubros-2015-2025",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/exportaciones-origen-salteno-grandes-rubros-2015-2025",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (CSV directo público (respetando robots.txt, sin /api/)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/82ac3c6a-8c9a-47dd-aaf3-4110acb63183/resource/62fd863a-b82a-4260-b237-20c751d8f404/download/07_exportaciones_salta_grandes_rubros_2015_2025.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "exportaciones_origen_rubros"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-EXPO-PAISES",
+      "nombre_oficial": "Exportaciones de origen salteño por país de destino (2020-2025)",
+      "organismo_responsable": "Dirección General de Estadísticas y Censo de Salta / INDEC",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Economía / Estadísticas CKAN Salta",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/exportaciones-origen-salteno-pais-destino-2020-2025",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/exportaciones-origen-salteno-pais-destino-2020-2025",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (CSV directo público (respetando robots.txt, sin /api/)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/5d5f817c-449b-4b1a-9cd8-e7e62f732868/resource/a6d36b67-61d6-435d-a051-40961a2a1879/download/08_exportaciones_salta_pais_destino_2020_2025.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "exportaciones_origen_paises"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-COMBUSTIBLES",
+      "nombre_oficial": "Venta mensual de combustibles y derivados en Salta (2017-2026)",
+      "organismo_responsable": "Secretaría de Energía / Datos Públicos de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Economía / Estadísticas CKAN Salta",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/venta-mensual-combustibles-derivados-salta-2017-2026",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/venta-mensual-combustibles-derivados-salta-2017-2026",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (CSV directo público (respetando robots.txt, sin /api/)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/9af06b47-9626-4dd4-a69d-8f9750646ed5/resource/91f0c058-bd23-46e5-aa94-ee8bd3263370/download/01_venta_mensual_combustibles_salta_2017_2026.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "venta_combustibles"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-PATENTES",
+      "nombre_oficial": "Patentamiento y transferencias de vehículos en Salta (2014-2026)",
+      "organismo_responsable": "DNRPA / Datos Públicos de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Economía / Estadísticas CKAN Salta",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/patentamiento-transferencias-vehiculos-mensual-salta-2014-2026",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/patentamiento-transferencias-vehiculos-mensual-salta-2014-2026",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (CSV directo público (respetando robots.txt, sin /api/)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/857b8020-ee8f-40d2-865f-e3c5eeeae20a/resource/7221534c-dcd5-42a7-b09b-6e535aa319c0/download/06_patentamiento_transferencias_vehiculos_salta_2014_2026.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "patentamiento_vehiculos"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-SUPER",
+      "nombre_oficial": "Supermercados en Salta: bocas, m2 y operaciones (2017-2025)",
+      "organismo_responsable": "INDEC / Datos Públicos de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Economía / Estadísticas CKAN Salta",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/supermercados-bocas-m2-operaciones-mensual-salta-2017-2025",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/supermercados-bocas-m2-operaciones-mensual-salta-2017-2025",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (CSV directo público (respetando robots.txt, sin /api/)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/172e1278-17f6-4580-8731-5d2d4d5c0704/resource/c4998b23-a1fb-48a8-a0bf-271740c439f0/download/12_supermercados_bocas_m2_operaciones_salta_2017_2025.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "supermercados_salta"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-TURISMO",
+      "nombre_oficial": "Arribos turísticos mensuales alojados en Salta (2017-2025)",
+      "organismo_responsable": "Ministerio de Turismo / Datos Públicos de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Economía / Estadísticas CKAN Salta",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/arribos-turisticos-mensuales-turistas-alojados-salta-2017-2025",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/arribos-turisticos-mensuales-turistas-alojados-salta-2017-2025",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (CSV directo público (respetando robots.txt, sin /api/)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/0265406d-299c-4624-9040-7fa4e1df6ed6/resource/63ae7098-2d58-46b1-921a-1d0d6f4627fb/download/03_arribos_turisticos_mensuales_salta_2017_2025.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "arribos_turisticos"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-MIN-SUST",
+      "nombre_oficial": "Producción minera según sustancias en Salta (2016-2025)",
+      "organismo_responsable": "Secretaría de Minería / Datos Públicos de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Economía / Estadísticas CKAN Salta",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/produccion-minera-segun-sustancias-salta-2016-2025",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (CSV directo público (respetando robots.txt, sin /api/)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/c63ef0b4-1428-415a-889a-63d64708a220/resource/1c62b43b-84a3-40b2-93a0-a982cb65f121/download/03_produccion_minera_sustancias_salta_2016_2025.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "produccion_minera_sustancias"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "SAL-CKAN-EDU-EST",
+      "nombre_oficial": "Estructura del sistema educativo por nivel y sector en Salta (2025-2026)",
+      "organismo_responsable": "Ministerio de Educación / Datos Públicos de Salta",
+      "jurisdiccion": "Provincia de Salta",
+      "categoria_tematica": "Economía / Estadísticas CKAN Salta",
+      "url_original": "https://datospublicos.salta.gob.ar/dataset/estructura-sistema-educativo-nivel-sector-salta-2025-2026",
+      "url_canonica": "https://datospublicos.salta.gob.ar/dataset/estructura-sistema-educativo-nivel-sector-salta-2025-2026",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (CSV directo público (respetando robots.txt, sin /api/)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://datospublicos.salta.gob.ar/dataset/e08984ca-fa4f-45a1-b370-e797f178891b/resource/fed25e89-6d86-4502-906c-4aea45ad339c/download/05_estructura_educativa_nivel_sector_2025_2026.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Provincia de Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "estructura_educativa"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "NAC-EST-DATOSGOB-EXP",
+      "nombre_oficial": "Datos Argentina — Series Nacionales, EMAE, RIPTE, EPH y Exportaciones Salta",
+      "organismo_responsable": "Datos Argentina / INDEC / Ministerio de Economía",
+      "jurisdiccion": "Nacional / Salta",
+      "categoria_tematica": "Estadísticas Macro, Laborales y Comercio",
+      "url_original": "https://apis.datos.gob.ar/series/api/",
+      "url_canonica": "https://apis.datos.gob.ar/series/api/",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (API REST JSON pública + distribución CSV oficial SSPM).",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://apis.datos.gob.ar/series/api/"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "es",
+      "alcance_geografico": "Nacional / Salta",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "datosgob_series_ampliadas"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-EST-ILOSTAT",
+      "nombre_oficial": "OIT / ILOSTAT — Tasa de desempleo comparada (ARG y Sudamérica)",
+      "organismo_responsable": "Organización Internacional del Trabajo (OIT)",
+      "jurisdiccion": "Internacional / Sudamérica",
+      "categoria_tematica": "Trabajo y Empleo Comparado",
+      "url_original": "https://ilostat.ilo.org/data/",
+      "url_canonica": "https://ilostat.ilo.org/data/",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (API CSV pública OIT (rplumber.ilo.org)).",
+      "formato": [
+        "csv"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "ILO Open Data (CC BY 4.0)",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: ILO Open Data (CC BY 4.0); uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_A&ref_area=ARG+BRA+CHL+URY+PRY+BOL&timefrom=2018&sex=SEX_T&classif1=AGE_YTHADULT_YGE15&type=label&format=.csv"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Internacional / Sudamérica",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "ilostat_desempleo_comparado"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
+    },
+    {
+      "fuente_id": "INT-EST-WB-CYT",
+      "nombre_oficial": "Banco Mundial WDI — Industria manufacturera e I+D comparada",
+      "organismo_responsable": "Grupo Banco Mundial",
+      "jurisdiccion": "Internacional / Argentina / LatAm",
+      "categoria_tematica": "Ciencia, Tecnología e Industria",
+      "url_original": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+      "url_canonica": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+      "contenido": "Fuente estadística oficial integrada en Macro-08 (API REST JSON pública).",
+      "formato": [
+        "json"
+      ],
+      "frecuencia_actualizacion": "Periódica / Semanal en GitHub Actions",
+      "ultima_verificacion": "2026-12-15",
+      "disponibilidad": "disponible",
+      "condiciones_licencia": "CC BY 4.0",
+      "confiabilidad_documental": "B",
+      "observaciones_limitaciones": "Integrada con política de costo $0. Licencia declarada: CC BY 4.0; uso comercial: permitido.",
+      "modulo_destino": [
+        "estadisticas",
+        "comparador",
+        "informes",
+        "atlas"
+      ],
+      "tipo_acceso": "api_rest",
+      "endpoints": [
+        "https://api.worldbank.org/v2/country/ARG;CHL;BRA;URY;WLD/indicator/GB.XPD.RSDV.GD.ZS?format=json"
+      ],
+      "autenticacion": "ninguna",
+      "respeta_robots": "no_aplica_api",
+      "idioma": "en",
+      "alcance_geografico": "Internacional / Argentina / LatAm",
+      "temas": [
+        "estadisticas_oficiales",
+        "economia_y_territorio",
+        "worldbank_cyt_industria"
+      ],
+      "estado_verificacion": "verificada",
+      "fecha_alta": "2026-12-15",
+      "fecha_ultima_revision": "2026-12-15",
+      "origen_registro": "descubrimiento_nuevo"
     }
   ],
   "recursos": [
@@ -11439,6 +12693,227 @@
       "estado_verificacion": "verificada",
       "ultima_verificacion": "2026-12-11",
       "observaciones": "Usar exclusivamente como referencia histórica pre-noviembre 2018."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-ORG-UE",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Catálogo de organismos y unidades ejecutoras de Salta",
+      "url": "https://datospublicos.salta.gob.ar/dataset/008ae3e9-0045-45e1-98c0-08c189db329a/resource/ff4ea1ae-2f62-48a6-84a2-29a4a5761a36/download/04_catalogo_organismos_y_unidades_ejecutoras.csv",
+      "tipo_recurso": "datos_abiertos",
+      "contenido": "Catálogo de organismos y unidades ejecutoras de Salta integrado (118 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=118 · categoria=Institucional / Compras públicas."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-MUN-LEY",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Municipios de Salta y normativa de creación",
+      "url": "https://datospublicos.salta.gob.ar/dataset/01116b12-5a1a-44b5-8251-65d20ef99067/resource/a1251727-5422-41f4-a45f-d023fec82a16/download/06_municipios_creacion_legal_salta.csv",
+      "tipo_recurso": "normativa",
+      "contenido": "Municipios de Salta y normativa de creación integrado (60 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=60 · categoria=Territorial / Normativa."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-PARQUES",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Parques industriales provinciales y empresas radicadas",
+      "url": "https://datospublicos.salta.gob.ar/dataset/813fccd0-1d07-4629-8ad9-7c967e3241e3/resource/75203023-4a30-4481-abca-368c3229b031/download/21_parques_industriales_empresas.csv",
+      "tipo_recurso": "datos_abiertos",
+      "contenido": "Parques industriales provinciales y empresas radicadas integrado (189 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=189 · categoria=Economía / Empresas."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-EST-COMP",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Estadísticas de contrataciones por organismo y jurisdicción",
+      "url": "https://datospublicos.salta.gob.ar/dataset/5817e2ec-ee7c-4da2-a74b-2c4e10a16531/resource/8f1b18ab-4e6c-4449-9de5-4ce876471276/download/08_estadisticas_contrataciones_por_organismo_y_jurisdiccion.csv",
+      "tipo_recurso": "contrataciones",
+      "contenido": "Estadísticas de contrataciones por organismo y jurisdicción integrado (56 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=56 · categoria=Contrataciones / Economía."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-REL-RUBROS",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Relacional procedimientos y rubros de contratación",
+      "url": "https://datospublicos.salta.gob.ar/dataset/d8b21e5f-d2c2-48be-b181-6e68517495b7/resource/8b247045-370a-48de-9938-25aaff5d70e6/download/07_relacional_procedimientos_por_rubro.csv",
+      "tipo_recurso": "contrataciones",
+      "contenido": "Relacional procedimientos y rubros de contratación integrado (4065 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=4065 · categoria=Contrataciones / Rubros."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-EXP-MIN",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Exportaciones mineras de Salta por grupo y rubro (2019-2026)",
+      "url": "https://datospublicos.salta.gob.ar/dataset/440e895c-48fe-4ccf-9ac5-16db35c03520/resource/bcc1e4e7-29df-4f2e-8bc9-cf243204320c/download/05_exportaciones_mineras_rubro_salta_2019_2026.csv",
+      "tipo_recurso": "datos_abiertos",
+      "contenido": "Exportaciones mineras de Salta por grupo y rubro (2019-2026) integrado (120 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=120 · categoria=Economía / Minería."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-PRESTAMOS",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Préstamos bancarios por departamento de Salta (BCRA 2025)",
+      "url": "https://datospublicos.salta.gob.ar/dataset/faaefac5-e437-4370-b87e-4226f44b9d9a/resource/643ce5c7-e13d-4215-8ab7-86da430b2556/download/11_prestamos_bancarios_departamento_salta_2025.csv",
+      "tipo_recurso": "datos_abiertos",
+      "contenido": "Préstamos bancarios por departamento de Salta (BCRA 2025) integrado (6 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=6 · categoria=Economía / Finanzas territoriales."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-ENERGIA",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Energía eléctrica mensual por tipo de central en Salta (2022-2026)",
+      "url": "https://datospublicos.salta.gob.ar/dataset/fd0374aa-e494-485c-b6fb-0d4c35aeffc9/resource/d4075410-2ab6-47ed-825a-99428d3c8441/download/02_energia_mensual_centrales_salta_2022_2026.csv",
+      "tipo_recurso": "datos_abiertos",
+      "contenido": "Energía eléctrica mensual por tipo de central en Salta (2022-2026) integrado (539 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=539 · categoria=Energía / Infraestructura."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-IPC-NOA",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "IPC Región Noroeste por divisiones de canasta (2017-2025)",
+      "url": "https://datospublicos.salta.gob.ar/dataset/55258ee4-d82c-43b0-a717-ca2b9820282b/resource/d9294736-f71f-43f9-ba31-a88dd1e95c00/download/10_ipc_noa_divisiones_indice_2017_2025.csv",
+      "tipo_recurso": "datos_abiertos",
+      "contenido": "IPC Región Noroeste por divisiones de canasta (2017-2025) integrado (0 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "pendiente",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=identificada · registros=0 · categoria=Economía / Precios."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-AGUA-LOC",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Conexiones de agua corriente y cloacas por localidad de Salta (2025)",
+      "url": "https://datospublicos.salta.gob.ar/dataset/88eedd94-f8f3-41fe-93ab-916ecf993970/resource/927dbb67-7456-4706-b528-b7b32f5ae364/download/01_conexiones_agua_cloacas_localidad_salta_2025.csv",
+      "tipo_recurso": "datos_abiertos",
+      "contenido": "Conexiones de agua corriente y cloacas por localidad de Salta (2025) integrado (92 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=92 · categoria=Servicios públicos / Territorio."
+    },
+    {
+      "recurso_id": "REC-SAL-CKAN-SUP-DEPTO",
+      "fuente_id": "SAL-DA-PORTAL",
+      "nombre": "Superficie departamental de la Provincia de Salta",
+      "url": "https://datospublicos.salta.gob.ar/dataset/fcd2f403-206f-4eee-b022-08d9ccb3cd0a/resource/379e7ca2-0a00-4a38-bac5-0c7049598230/download/01_superficie_departamental_salta.csv",
+      "tipo_recurso": "datos_abiertos",
+      "contenido": "Superficie departamental de la Provincia de Salta integrado (23 registros) en plataforma NEWAR.",
+      "metodo_acceso": "descarga",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=23 · categoria=Territorial / Cartografía."
+    },
+    {
+      "recurso_id": "REC-NAC-GEOREF-DEPARTAMENTOS",
+      "fuente_id": "NAC-EST-DATOSGOB",
+      "nombre": "Georef AR — departamentos de Salta",
+      "url": "https://apis.datos.gob.ar/georef/api/departamentos?provincia=66&campos=id,nombre,centroide&max=50",
+      "tipo_recurso": "api",
+      "contenido": "Georef AR — departamentos de Salta integrado (23 registros) en plataforma NEWAR.",
+      "metodo_acceso": "api_rest",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=23 · categoria=Geoespacial / Límites oficiales."
+    },
+    {
+      "recurso_id": "REC-NAC-GEOREF-MUNICIPIOS",
+      "fuente_id": "NAC-EST-DATOSGOB",
+      "nombre": "Georef AR — municipios de Salta",
+      "url": "https://apis.datos.gob.ar/georef/api/municipios?provincia=66&campos=id,nombre,centroide&max=100",
+      "tipo_recurso": "api",
+      "contenido": "Georef AR — municipios de Salta integrado (60 registros) en plataforma NEWAR.",
+      "metodo_acceso": "api_rest",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=60 · categoria=Geoespacial / Límites oficiales."
+    },
+    {
+      "recurso_id": "REC-NAC-GEOREF-LOCALIDADES",
+      "fuente_id": "NAC-EST-DATOSGOB",
+      "nombre": "Georef AR — localidades de Salta",
+      "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=66&campos=id,nombre,departamento,municipio,centroide&max=500",
+      "tipo_recurso": "api",
+      "contenido": "Georef AR — localidades de Salta integrado (131 registros) en plataforma NEWAR.",
+      "metodo_acceso": "api_rest",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=131 · categoria=Geoespacial / Límites oficiales."
+    },
+    {
+      "recurso_id": "REC-NAC-SERIES-168-1",
+      "fuente_id": "NAC-EST-DATOSGOB",
+      "nombre": "Tipo de cambio mayorista BNA / BCRA ($/USD, frecuencia diaria)",
+      "url": "https://apis.datos.gob.ar/series/api/series/?ids=168.1_T_CAMBIOR_D_0_0_26&last=12",
+      "tipo_recurso": "api",
+      "contenido": "Tipo de cambio mayorista BNA / BCRA ($/USD, frecuencia diaria) integrado (12 registros) en plataforma NEWAR.",
+      "metodo_acceso": "api_rest",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=12 · categoria=Economía / Series temporales oficiales."
+    },
+    {
+      "recurso_id": "REC-NAC-SERIES-148-3",
+      "fuente_id": "NAC-EST-DATOSGOB",
+      "nombre": "IPC Región NOA Nivel General (INDEC, Dic 2016=100)",
+      "url": "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNOA_DICI_M_21&last=12",
+      "tipo_recurso": "api",
+      "contenido": "IPC Región NOA Nivel General (INDEC, Dic 2016=100) integrado (12 registros) en plataforma NEWAR.",
+      "metodo_acceso": "api_rest",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "verificada",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=actualizacion_verificada · registros=12 · categoria=Economía / Series temporales oficiales."
+    },
+    {
+      "recurso_id": "REC-NAC-SERIES-116-3",
+      "fuente_id": "NAC-EST-DATOSGOB",
+      "nombre": "Estimador Mensual de Actividad Económica (EMAE base 2004)",
+      "url": "https://apis.datos.gob.ar/series/api/series/?ids=116.3_TCR_0_T_33&last=12",
+      "tipo_recurso": "api",
+      "contenido": "Estimador Mensual de Actividad Económica (EMAE base 2004) integrado (0 registros) en plataforma NEWAR.",
+      "metodo_acceso": "api_rest",
+      "frecuencia_actualizacion": "Periódica oficial",
+      "estado_verificacion": "pendiente",
+      "ultima_verificacion": "2026-12-13",
+      "observaciones": "Macro-Prompt 05 · estado_ciclo=identificada · registros=0 · categoria=Economía / Series temporales oficiales."
     }
   ],
   "cobertura_municipal_salta": {
@@ -15762,5 +17237,6 @@
       "accion_recomendada": "No eludir WAF ni certificados; priorizar portales alternativos verificados (argentina.gob.ar/anses, argentina.gob.ar/enre, argentina.gob.ar/smn, argentina.gob.ar/onc, datos.jus.gob.ar).",
       "conserva_historico": true
     }
-  ]
+  ],
+  "nota_expansion_macro05": "Expansión aditiva no destructiva: 17 recurso(s) oficial(es) nuevo(s) registrado(s) bajo esquema maestro."
 }

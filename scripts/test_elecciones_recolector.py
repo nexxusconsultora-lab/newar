@@ -289,6 +289,41 @@ class Dine(unittest.TestCase):
         self.assertEqual(len(self.urls), 24 + 12)
         self.assertIn("anioEleccion=2023", self.urls[0])
 
+    def test_modo_degradado_sin_token_no_falla_ni_bloquea(self):
+        os.environ.pop("DINE_TOKEN", None)
+        tmp = tempfile.mkdtemp()
+        os.makedirs(os.path.join(tmp, "data"))
+        cfg = os.path.join(tmp, "data", "elecciones.json")
+        with open(cfg, "w", encoding="utf-8") as f:
+            json.dump({"elecciones": [dict(ELE, fuente_resultados=FUENTE_DINE)]}, f)
+        os.environ["NEWAR_AHORA"] = "2027-10-24T22:05:00-03:00"
+        try:
+            with mock.patch.object(R, "RAIZ", tmp), mock.patch.object(R, "CFG", cfg), self.falso(status=401):
+                self.assertEqual(R.recolectar(), 0)
+            self.assertFalse(os.path.exists(os.path.join(tmp, "data", "elecciones_resultados.json")))
+        finally:
+            os.environ.pop("NEWAR_AHORA", None)
+
+    def test_modo_degradado_usa_alternativa_publica_sin_token(self):
+        os.environ.pop("DINE_TOKEN", None)
+        tmp = tempfile.mkdtemp()
+        os.makedirs(os.path.join(tmp, "data"))
+        cfg = os.path.join(tmp, "data", "elecciones.json")
+        fuente_con_alt = dict(FUENTE_DINE, datos_url="https://ejemplo.test/elecciones_publico.json")
+        with open(cfg, "w", encoding="utf-8") as f:
+            json.dump({"elecciones": [dict(ELE, fuente_resultados=fuente_con_alt)]}, f)
+        os.environ["NEWAR_AHORA"] = "2027-10-24T22:05:00-03:00"
+        try:
+            with mock.patch.object(R, "RAIZ", tmp), mock.patch.object(R, "CFG", cfg), \
+                    self.falso(status=401), \
+                    mock.patch.object(R, "adaptador_json_normalizado", return_value=dato()) as alt:
+                self.assertEqual(R.recolectar(), 0)
+            self.assertEqual(alt.call_count, 1)
+            with open(os.path.join(tmp, "data", "elecciones_resultados.json"), encoding="utf-8") as f:
+                self.assertEqual(json.load(f)["mesas"]["escrutadas"], 500)
+        finally:
+            os.environ.pop("NEWAR_AHORA", None)
+
 
 # ---- precisión en tiempo real: controles, historial, ciclo continuo y subida a Git ----
 class Reloj:

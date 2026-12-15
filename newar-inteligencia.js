@@ -6,7 +6,7 @@
 if(typeof V==='undefined'||typeof TABS==='undefined')return;
 const CK='newar_cifras_v1',VK='newar_int_vis_v1',DAY=864e5;
 let D=null,NW=null,LOAD=null,_c=null,_g=null,_e=null;
-const ST={v:'panel',q:'',kind:'',tipo:'',pais:'',ind:'',ei:'',tol:1,win:180,sel:'',capa:{coincide:1,contradice:1,cita:1,tipo:0},k:'contradice',n:40,ia:'riesgos',msg:'',para:'',invQ:'Gustavo Sáenz',invRes:null,invBusy:false,evalRes:null};
+const ST={v:'panel',q:'',kind:'',tipo:'',pais:'',ind:'',ei:'',tol:1,win:180,sel:'',capa:{coincide:1,contradice:1,cita:1,tipo:0},k:'contradice',n:40,ia:'riesgos',msg:'',para:'',invQ:'Gustavo Sáenz',invRes:null,invBusy:false,evalRes:null,agentId:'investigador',agentRes:null,agentEvalRes:null,atlasEvalRes:null};
 const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const f1=(v,d=2)=>typeof v==='number'&&isFinite(v)?v.toLocaleString('es-AR',{maximumFractionDigits:d}):'s/d';
 const num=(v,u)=>typeof v==='number'?f1(v)+(u==='%'?' %':u?' '+u:''):'s/d';
@@ -287,7 +287,7 @@ function buildInvDatasets(){
 
 function asegurarDatosInvestigacion(){
  if(typeof need!=='function')return Promise.resolve();
- const want=['fidx','tdoc','of','ofa','odd','ev','elec','elres','elnot','sck','obr','bcra','ind','dos','jud','aut','cur','con','conw','en','news','pod','ofst','nomst','autst','oddst','conc26','cnx'].filter(k=>typeof SRC==='undefined'||!!SRC[k]);
+ const want=['fidx','tdoc','of','ofa','odd','ev','elec','elres','elnot','sck','sckexp','geoSal','serNac','fciclo','atlasOs','obr','bcra','ind','dos','jud','aut','cur','con','conw','en','news','pod','ofst','nomst','autst','oddst','conc26','cnx'].filter(k=>typeof SRC==='undefined'||!!SRC[k]);
  return need(...want).catch(()=>0);
 }
 
@@ -298,11 +298,39 @@ function runInvestigarNow(qText){
  paint();
  asegurarDatosInvestigacion().then(()=>{
   ST.invBusy=false;
+  const ds=buildInvDatasets();
+  const tr=(window.NewarTrazabilidad&&window.NewarTrazabilidad.getTrace)?window.NewarTrazabilidad.getTrace():(CORE?CORE.buildTraceIndex(ds.trazabilidad,ds.fuentesIndex):{});
   if(CORE&&typeof CORE.runInvestigativeQuery==='function'){
-   const ds=buildInvDatasets();
-   const tr=(window.NewarTrazabilidad&&window.NewarTrazabilidad.getTrace)?window.NewarTrazabilidad.getTrace():CORE.buildTraceIndex(ds.trazabilidad,ds.fuentesIndex);
    ST.invRes=CORE.runInvestigativeQuery(ST.invQ,ds,tr);
   }
+  const ONTO=window.NewarOntologia;
+  if(ONTO&&typeof ONTO.runSpecializedAgent==='function'){
+   const ontoG=(window.NewarEtapa10&&typeof window.NewarEtapa10.getOntology==='function')?window.NewarEtapa10.getOntology():ONTO.buildOntology(ds,tr);
+   ST.agentRes=ONTO.runSpecializedAgent(ST.agentId||'investigador',ST.invQ,{datasets:ds,traceIndex:tr,ontology:ontoG});
+  }
+  paint();
+ });
+}
+
+function runAgentNow(){
+ const agSel=document.getElementById('inv-agent');
+ if(agSel)ST.agentId=agSel.value||'investigador';
+ const inp=document.getElementById('inv-q');
+ if(inp)ST.invQ=inp.value;
+ runInvestigarNow(ST.invQ);
+}
+
+function runAgentSuiteNow(){
+ const ONTO=window.NewarOntologia,CORE=window.NewarConsultaCore;
+ if(!ONTO||typeof ONTO.runAgentEvaluationSuite!=='function')return;
+ ST.invBusy=true;paint();
+ asegurarDatosInvestigacion().then(()=>{
+  ST.invBusy=false;
+  const ds=buildInvDatasets();
+  const tr=(window.NewarTrazabilidad&&window.NewarTrazabilidad.getTrace)?window.NewarTrazabilidad.getTrace():(CORE?CORE.buildTraceIndex(ds.trazabilidad,ds.fuentesIndex):{});
+  const ontoG=(window.NewarEtapa10&&typeof window.NewarEtapa10.getOntology==='function')?window.NewarEtapa10.getOntology():ONTO.buildOntology(ds,tr);
+  ST.agentEvalRes=ONTO.runAgentEvaluationSuite(ontoG,ds,tr);
+  ST.atlasEvalRes=(typeof ONTO.runAtlasAgentEvaluationSuite==='function')?ONTO.runAtlasAgentEvaluationSuite(ontoG,ds,tr):null;
   paint();
  });
 }
@@ -324,10 +352,13 @@ function runEvalNow(){
 
 function vInvestigar(){
  const ej=['Gustavo Sáenz','¿Qué novedades aparecieron en mis investigaciones?','¿Qué fuentes dejaron de actualizarse?','¿Qué dossiers podrían necesitar actualización?','Presupuesto 2027 Senado proyecto expediente','cambios gabinete nacional justicia','Ministerio de Salud Pública contrataciones CKAN','elecciones Salta 2027 candidatos resultados','Adjudicación Simple','Rosario de la Frontera'];
+ const ONTO=window.NewarOntologia;
+ const agProfs=(ONTO&&Array.isArray(ONTO.AGENT_PROFILES))?ONTO.AGENT_PROFILES:[];
+ const agBar=agProfs.length?`<div class="ctl" style="margin-top:.45rem;border-top:1px solid var(--line);padding-top:.45rem"><label class="meta">Agente especializado: <select id="inv-agent" aria-label="Perfil de agente especializado">${agProfs.map(a=>`<option value="${esc(a.id)}"${(ST.agentId||'investigador')===a.id?' selected':''}>${esc(a.label)}</option>`).join('')}</select></label><button type="button" class="nxb" data-i="invag:1">▶ Ejecutar agente ontológico</button><button type="button" class="nxb" data-i="invev:1">✓ Suite Eval Agentes (6 pruebas)</button></div>`:'';
  const top=`<div class="nxbx"><h3 class="sh" style="margin-top:0">Asistente de Investigación Profesional sobre fuentes reales de NEWAR</h3>
   <p class="note">Cruza en forma transversal personas, organismos públicos, empresas/consultoras, contrataciones, órdenes del día, elecciones, justicia, seguimientos activos, estado de recolectores y trazabilidad documental. Distingue <b>relación documentada</b> vs. <b>coincidencia textual</b>, separa hechos de inferencias y muestra contradicciones sin ocultarlas.</p>
   <div class="ctl"><input type="search" id="inv-q" value="${esc(ST.invQ)}" placeholder="Persona, expediente, organismo, novedad, fuente desactualizada o dossier…" aria-label="Consulta de investigación" style="flex:1;min-width:16rem"><button type="button" class="on" data-i="invgo:1">Investigar con fuentes</button></div>
-  <div class="ctl"><span class="meta">Ejemplos:</span> ${ej.map(x=>`<button type="button" class="nxb" data-i="invex:${esc(x)}">${esc(x)}</button>`).join('')}</div></div>`;
+  <div class="ctl"><span class="meta">Ejemplos:</span> ${ej.map(x=>`<button type="button" class="nxb" data-i="invex:${esc(x)}">${esc(x)}</button>`).join('')}</div>${agBar}</div>`;
  if(ST.invBusy)return top+'<p class="empty" role="status">Cruzando índices documentales, declaraciones, organizaciones, elecciones, contrataciones y territorio…</p>';
  if(!ST.invRes){setTimeout(()=>{if(ST.v==='investigar'&&!ST.invRes&&!ST.invBusy)runInvestigarNow(ST.invQ)},0);return top+'<p class="note" role="status">Preparando investigación transversal con citas…</p>'}
  const r=ST.invRes;
@@ -373,7 +404,10 @@ function vInvestigar(){
    <div class="nxbx"><h3 class="sh" style="margin-top:0">7. Cronología extraída (${cronEx.length})</h3>${cronEx.length?cronEx.slice(0,15).map(c=>`<div class="row2"><div><div class="meta"><b>Hecho:</b> ${esc(c.fecha_hecho||'s/f')} · <b>Pub.:</b> ${esc(c.fecha_publicacion||'s/f')} · <span class="tag">${esc(c.categoria||'hito')}</span></div><div>${esc(c.descripcion)}</div><div class="meta">${esc(c.fuente||'')}${c.url?` · <a href="${esc(safe(c.url))}" target="_blank" rel="noopener noreferrer">↗</a>`:''}</div></div></div>`).join(''):'<p class="note">Sin hitos fechados suficientes para armar cronología.</p>'}</div>
    <div class="nxbx"><h3 class="sh" style="margin-top:0">8. Líneas sugeridas y búsquedas relacionadas</h3>${linInv.length?'<ul>'+linInv.map(l=>`<li class="meta">${esc(l)}</li>`).join('')+'</ul>':''}${busRel.length?`<div class="ctl" style="margin-top:.5rem"><span class="meta">Seguir investigando:</span> ${busRel.map(b=>`<button type="button" class="nxb" data-i="invex:${esc(b)}">${esc(b)}</button>`).join('')}</div>`:'<p class="note">Sin búsquedas relacionadas sugeridas.</p>'}</div>
   </div>
-  <div class="nxbx"><h3 class="sh" style="margin-top:0">9. Fuentes citadas (${r.fuentes_citadas.length})</h3>${secFu}</div>`;
+  <div class="nxbx"><h3 class="sh" style="margin-top:0">9. Fuentes citadas (${r.fuentes_citadas.length})</h3>${secFu}</div>
+  ${ST.agentRes?`<div class="nxbx" style="border-color:var(--indigo)"><div class="ctl" style="justify-content:space-between"><h3 class="sh" style="margin:0">Agente Ontológico Activo: ${esc(ST.agentRes.agente.label)} <span class="tag ind">${esc(ST.agentRes.estado_epistemico)}</span></h3><span class="meta">${ST.agentRes.relaciones_recorridas.length} relaciones · ${ST.agentRes.citas_verificables.length} citas</span></div><p class="note">${esc(ST.agentRes.advertencia_metodologica)}</p>${ST.agentRes.relaciones_recorridas.length?`<div style="margin:.4rem 0"><b>Relaciones recorridas en la ontología:</b>${ST.agentRes.relaciones_recorridas.slice(0,8).map(rl=>`<div class="row2"><span><span class="tag">${esc(rl.relacion)}</span> <b>${esc(rl.origen)}</b> → <b>${esc(rl.destino)}</b> <span class="tag ${rl.estado_epistemico==='solo_mencion'?'warnc':'vigente'}">${esc(rl.estado_epistemico)}</span></span><span class="meta">${esc(rl.fuente)}</span></div>`).join('')}</div>`:''}${ST.agentRes.hipotesis_sugeridas.length?`<div class="meta" style="margin:.35rem 0"><b>Hipótesis / líneas sugeridas:</b> ${ST.agentRes.hipotesis_sugeridas.map(esc).join(' · ')}</div>`:''}</div>`:''}
+  ${ST.agentEvalRes?`<div class="nxbx" style="border-color:var(--pos)"><h3 class="sh" style="margin-top:0">Suite de Evaluación de Agentes (${ST.agentEvalRes.aprobados}/${ST.agentEvalRes.total} aprobadas · ${ST.agentEvalRes.porcentaje}%)</h3>${ST.agentEvalRes.pruebas.map(pr=>`<div class="row2"><span><span class="tag ${pr.ok?'vigente':'negativo'}">${pr.ok?'PASS':'FAIL'}</span> <b>${esc(pr.criterio)}</b></span><span class="meta">${esc(pr.detalle)}</span></div>`).join('')}</div>`:''}
+  ${ST.atlasEvalRes?`<div class="nxbx" style="border-color:var(--indigo)"><h3 class="sh" style="margin-top:0">Suite OSINT Atlas Global (${ST.atlasEvalRes.aprobados}/${ST.atlasEvalRes.total} aprobadas · ${ST.atlasEvalRes.porcentaje}%)</h3>${ST.atlasEvalRes.pruebas.map(pr=>`<div class="row2"><span><span class="tag ${pr.ok?'vigente':'negativo'}">${pr.ok?'PASS':'FAIL'}</span> <b>${esc(pr.criterio)}</b></span><span class="meta">${esc(pr.detalle)}</span></div>`).join('')}</div>`:''}`;
 }
 
 function vEval(){
@@ -443,6 +477,8 @@ function accion(a,v,e){const go=()=>{paint();window.scrollTo(0,0)};
   break;
  }
  case'evrun':runEvalNow();break;
+ case'invag':runAgentNow();break;
+ case'invev':runAgentSuiteNow();break;
  case'tol':ST.tol=+v;reset();paint();break;
  case'ficha':ST.sel=v;ST.v='fuentes';go();break;
  case'enred':ST.sel=v;ST.v='red';go();break;

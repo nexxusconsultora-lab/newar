@@ -80,14 +80,44 @@
 .e10-dos-card{background:var(--raised);border:1px solid var(--line);padding:.85rem 1rem;border-radius:2px}
 .e10-dos-card h4{margin:0 0 .45rem;font-size:.98rem}
 .e10-dos-list{max-height:18rem;overflow-y:auto;margin:.4rem 0}
+.e10-est-hub{background:var(--raised);border:1px solid var(--ink);padding:1rem 1.15rem;margin:.65rem 0 1.25rem;border-radius:2px}
+.e10-est-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:.6rem;margin:.65rem 0}
+.e10-est-kpi{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;border-radius:2px}
+.e10-est-kpi b{display:block;font-size:1.3rem;font-variant-numeric:tabular-nums;line-height:1.2}
+.e10-est-kpi span{font-size:.76rem;color:var(--soft)}
+.e10-est-answer{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--indigo);padding:.8rem .95rem;margin:.7rem 0;border-radius:2px}
+.e10-est-answer.gap{border-left-color:var(--clay)}
+.e10-est-meta{font-size:.78rem;color:var(--soft);font-variant-numeric:tabular-nums;margin:.25rem 0}
+.e10-est-num{font-variant-numeric:tabular-nums;font-weight:700}
+.e10-est-bar-row{display:grid;grid-template-columns:minmax(7.5rem,14rem) 1fr auto;gap:.5rem;align-items:center;padding:.25rem 0;font-size:.82rem}
+.e10-est-bar-track{height:.72rem;background:var(--paper);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.e10-est-bar-fill{height:100%;background:var(--indigo);display:block}
+.e10-est-card24{background:var(--paper);border:1px solid var(--ink);padding:.85rem 1rem;margin:.65rem 0;border-radius:2px}
+.e10-est-grid24{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.45rem .8rem;margin:.55rem 0;font-size:.8rem}
+.e10-est-legacy{margin-top:1.1rem;border-top:2px solid var(--line);padding-top:.85rem}
+.ws-shell{display:block;margin:.5rem 0 1.4rem}
+.ws-head{background:var(--raised);border:1px solid var(--ink);padding:1rem 1.15rem;border-radius:2px;margin-bottom:.85rem}
+.ws-role-strip{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}
+.ws-role-btn{font:inherit;font-size:.8rem;padding:.34rem .72rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;border-radius:2px;white-space:nowrap}
+.ws-role-btn:hover{border-color:var(--indigo)}
+.ws-role-btn.on{background:var(--indigo);color:var(--onind);border-color:var(--indigo);font-weight:600}
+.ws-kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.55rem;margin:.65rem 0}
+.ws-kpi{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;border-radius:2px}
+.ws-kpi b{display:block;font-size:1.25rem;font-variant-numeric:tabular-nums;line-height:1.2}
+.ws-kpi span{font-size:.75rem;color:var(--soft)}
+.ws-workbench{background:var(--raised);border:1px solid var(--line);padding:1rem 1.1rem;border-radius:2px;margin:.75rem 0}
+.ws-flow-out{background:var(--paper);border:1px solid var(--ink);padding:.95rem 1.05rem;margin-top:.75rem;border-radius:2px}
+.ws-meta-sep{font-size:.78rem;color:var(--soft);font-variant-numeric:tabular-nums}
+.ws-table-num{font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:640px){
-  .e10-doc-box{padding:.8rem .85rem}
+  .e10-doc-box,.e10-est-hub,.ws-head,.ws-workbench,.ws-flow-out{padding:.8rem .85rem}
   .e10-tl{padding-left:.75rem}
   .e10-tl-it::before{left:-1.12rem}
+  .e10-est-bar-row{grid-template-columns:1fr;gap:.2rem}
 }
 @media print{
-  .e10-btn,.e10-chip-row,.e10-subnav,.e10-doc-tb,#e10-onboarding{display:none!important}
-  .e10-doc-box,.e10-dos-card{border-color:#000!important;box-shadow:none!important}
+  .e10-btn,.e10-chip-row,.e10-subnav,.e10-doc-tb,#e10-onboarding,.ws-role-strip{display:none!important}
+  .e10-doc-box,.e10-dos-card,.e10-est-hub,.ws-head,.ws-flow-out{border-color:#000!important;box-shadow:none!important}
   .e10-dos-list{max-height:none!important;overflow:visible!important}
 }
 `;
@@ -100,32 +130,45 @@
     if (!SRC.conc26) SRC.conc26 = ['concejales_cdsalta_2026', null, true];
     if (!SRC.cnx) SRC.cnx = ['conexiones', null, true];
     if (!SRC.elres) SRC.elres = ['elecciones_resultados', null, true];
+    if (!SRC.sckexp) SRC.sckexp = ['salta_expansion_ckan', null, true];
+    if (!SRC.geoSal) SRC.geoSal = ['georef_salta', null, true];
+    if (!SRC.serNac) SRC.serNac = ['series_nacionales', null, true];
+    if (!SRC.fciclo) SRC.fciclo = ['fuentes_estado_ciclo', null, true];
+    if (!SRC.atlasOs) SRC.atlasOs = ['atlas_osint', null, true];
+    if (!SRC.mac) SRC.mac = ['macro_mundo', null, true];
+    if (!SRC.osintCiclo) SRC.osintCiclo = ['osint_ciclo_actualizacion', null, true];
+    if (!SRC.osintHist) SRC.osintHist = ['osint_snapshots_hist', null, true];
+    if (!SRC.estInt) SRC.estInt = ['estadisticas_inteligencia', null, true];
+    if (!SRC.estHist) SRC.estHist = ['estadisticas_snapshots_hist', null, true];
   }
   if (typeof NEEDS !== 'undefined') {
-    NEEDS.licitaciones = ['fidx', 'tdoc', 'of', 'ofa', 'sck', 'obr', 'con', 'conw', 'en'];
+    NEEDS.licitaciones = ['fidx', 'tdoc', 'of', 'ofa', 'sck', 'sckexp', 'obr', 'con', 'conw', 'en'];
     NEEDS.licitacion = NEEDS.licitaciones;
-    NEEDS.organizaciones = ['fidx', 'tdoc', 'of', 'ofa', 'con', 'conw', 'en', 'bcra', 'sck', 'obr'];
+    NEEDS.organizaciones = ['fidx', 'tdoc', 'of', 'ofa', 'con', 'conw', 'en', 'bcra', 'sck', 'sckexp', 'obr', 'atlasOs'];
     NEEDS.organizacion = NEEDS.organizaciones;
-    NEEDS.comparar = ['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'ev', 'elec', 'elres', 'con', 'conw', 'en', 'pod', 'aut', 'sck', 'obr'];
+    NEEDS.atlas = ['atlasOs', 'osintCiclo', 'osintHist', 'mac', 'sckexp', 'fciclo', 'geoSal', 'serNac', 'estInt', 'estHist', 'cen', 'pais', 'obr', 'con', 'conw', 'of', 'ofa', 'odd', 'fidx', 'tdoc'];
+    NEEDS.comparar = ['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'ev', 'elec', 'elres', 'con', 'conw', 'en', 'pod', 'aut', 'sck', 'sckexp', 'serNac', 'estInt', 'cen', 'pais', 'geoSal', 'obr'];
     NEEDS.documento = ['fidx', 'tdoc', 'of', 'ofa', 'odd'];
-    NEEDS.instituciones = ['cur', 'fidx', 'tdoc', 'of', 'ofa', 'jud', 'aut', 'pod', 'nomst', 'conc26'];
-    NEEDS.radar = ['of', 'ofa', 'odd', 'ev', 'elec', 'elnot', 'ofst', 'nomst', 'autst', 'pod', 'oddst'];
-    NEEDS.grafo = ['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'ev', 'elec', 'elnot', 'jud', 'aut', 'sck', 'obr', 'con', 'conw', 'en', 'cnx'];
+    NEEDS.instituciones = ['cur', 'fidx', 'tdoc', 'of', 'ofa', 'jud', 'aut', 'pod', 'nomst', 'conc26', 'sckexp'];
+    NEEDS.radar = ['of', 'ofa', 'odd', 'ev', 'elec', 'elnot', 'ofst', 'nomst', 'autst', 'pod', 'oddst', 'fciclo', 'atlasOs', 'osintCiclo', 'osintHist', 'estInt', 'estHist', 'sckexp', 'conw'];
+    NEEDS.grafo = ['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'ev', 'elec', 'elnot', 'jud', 'aut', 'sck', 'sckexp', 'geoSal', 'obr', 'con', 'conw', 'en', 'cnx', 'atlasOs'];
     NEEDS.sesiones = Array.from(new Set((NEEDS.sesiones || []).concat(['odd', 'oddst', 'fidx', 'tdoc'])));
     NEEDS.ejecutivo = Array.from(new Set((NEEDS.ejecutivo || []).concat(['cur', 'pod', 'nomst', 'fidx'])));
     NEEDS.legislativo = Array.from(new Set((NEEDS.legislativo || []).concat(['cur', 'aut', 'autst', 'pod', 'conc26', 'nomst', 'odd'])));
     NEEDS.judicial = Array.from(new Set((NEEDS.judicial || []).concat(['jud', 'aut', 'pod', 'nomst'])));
     NEEDS.elecciones = Array.from(new Set((NEEDS.elecciones || []).concat(['elec', 'elres', 'elnot', 'obr'])));
-    NEEDS.buscar = Array.from(new Set((NEEDS.buscar || []).concat(['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'ev', 'jud', 'aut', 'elec', 'elnot', 'con', 'conw', 'en', 'sck', 'obr', 'bcra', 'ind', 'news'])));
+    NEEDS.buscar = Array.from(new Set((NEEDS.buscar || []).concat(['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'ev', 'jud', 'aut', 'elec', 'elnot', 'con', 'conw', 'en', 'sck', 'sckexp', 'geoSal', 'obr', 'bcra', 'ind', 'news', 'atlasOs', 'estInt'])));
     NEEDS.persona = Array.from(new Set((NEEDS.persona || []).concat(['ofa', 'odd', 'ev', 'jud', 'aut', 'elec', 'elnot', 'fidx', 'tdoc', 'sck', 'obr', 'cnx'])));
-    NEEDS.inicio = Array.from(new Set((NEEDS.inicio || []).concat(['dos', 'ofa', 'odd', 'elec', 'elres', 'elnot', 'tdoc', 'fidx', 'pod', 'nomst', 'ofst', 'autst', 'oddst', 'sck', 'obr', 'bcra'])));
-    NEEDS.mapa = Array.from(new Set((NEEDS.mapa || []).concat(['of', 'ofa', 'elec', 'jud', 'obr', 'sck', 'fidx'])));
+    NEEDS.inicio = Array.from(new Set((NEEDS.inicio || []).concat(['dos', 'ofa', 'odd', 'elec', 'elres', 'elnot', 'tdoc', 'fidx', 'pod', 'nomst', 'ofst', 'autst', 'oddst', 'sck', 'sckexp', 'geoSal', 'serNac', 'estInt', 'fciclo', 'obr', 'bcra', 'atlasOs', 'osintCiclo', 'mac'])));
+    NEEDS.mapa = Array.from(new Set((NEEDS.mapa || []).concat(['of', 'ofa', 'elec', 'jud', 'obr', 'sck', 'sckexp', 'geoSal', 'fidx', 'cen', 'estInt'])));
     NEEDS.trazabilidad = Array.from(new Set((NEEDS.trazabilidad || []).concat(['ofa'])));
     NEEDS.oficiales = Array.from(new Set((NEEDS.oficiales || []).concat(['ofa'])));
-    NEEDS.calidad = Array.from(new Set((NEEDS.calidad || []).concat(['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'pod', 'aut', 'nomst', 'ofst', 'autst', 'oddst', 'ind'])));
-    NEEDS.casos = Array.from(new Set((NEEDS.casos || []).concat(['of', 'ofa', 'odd', 'ev', 'con', 'conw', 'elec', 'elres', 'fidx', 'tdoc', 'sck', 'obr', 'pod', 'aut', 'jud'])));
-    NEEDS.informes = ['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'ev', 'elec', 'elres', 'elnot', 'jud', 'aut', 'pod', 'nomst', 'ofst', 'autst', 'oddst', 'conc26', 'sck', 'obr', 'con', 'conw', 'en', 'news', 'bcra', 'ind', 'dos'];
+    NEEDS.calidad = Array.from(new Set((NEEDS.calidad || []).concat(['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'pod', 'aut', 'nomst', 'ofst', 'autst', 'oddst', 'ind', 'cen', 'pais', 'sckexp', 'geoSal', 'serNac', 'estInt', 'estHist', 'fciclo', 'atlasOs', 'osintCiclo', 'osintHist'])));
+    NEEDS.casos = Array.from(new Set((NEEDS.casos || []).concat(['of', 'ofa', 'odd', 'ev', 'con', 'conw', 'elec', 'elres', 'fidx', 'tdoc', 'sck', 'sckexp', 'obr', 'pod', 'aut', 'jud', 'atlasOs', 'osintCiclo', 'osintHist', 'fciclo', 'mac', 'estInt'])));
+    NEEDS.informes = ['cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'ev', 'elec', 'elres', 'elnot', 'jud', 'aut', 'pod', 'nomst', 'ofst', 'autst', 'oddst', 'conc26', 'sck', 'sckexp', 'geoSal', 'serNac', 'estInt', 'estHist', 'cen', 'pais', 'fciclo', 'obr', 'con', 'conw', 'en', 'news', 'bcra', 'ind', 'dos', 'atlasOs', 'osintCiclo', 'osintHist', 'mac'];
+    NEEDS.estadisticas = Array.from(new Set((NEEDS.estadisticas || []).concat(['news', 'bcra', 'ind', 'estInt', 'estHist', 'cen', 'pais', 'serNac', 'mac', 'sckexp', 'geoSal', 'obr', 'atlasOs', 'fciclo'])));
     NEEDS.seguimientos = NEEDS.informes.slice();
+    NEEDS.workspace = NEEDS.informes.slice();
   }
 
   /* ---------- Pestañas de navegación ---------- */
@@ -139,18 +182,55 @@
       if (g && !g[1].includes(id)) g[1].push(id);
     } catch (_) {}
   };
-  addTab('radar', 'Radar cambios', 'Panorama', 'inicio');
+  addTab('workspace', 'Espacio de trabajo', 'Panorama', 'inicio');
+  addTab('radar', 'Radar cambios', 'Panorama', 'workspace');
   addTab('instituciones', 'Instituciones', 'Personas y poder', 'ejecutivo');
   addTab('grafo', 'Grafo relacional', 'Personas y poder', 'red');
   addTab('licitaciones', 'Licitaciones', 'Buscar y seguir', 'oficiales');
   addTab('organizaciones', 'Organizaciones', 'Buscar y seguir', 'licitaciones');
+  addTab('atlas', 'Atlas OSINT', 'Buscar y seguir', 'organizaciones');
   addTab('comparar', 'Comparar', 'Personas y poder', 'verificar');
   addTab('documento', 'Documentos', 'Trabajo', 'oficiales');
   addTab('seguimientos', 'Seguimientos', 'Trabajo', 'casos');
   addTab('informes', 'Informes', 'Trabajo', 'seguimientos');
 
   /* ---------- Cachés en memoria (recalculadas solo si cambian los datos fuente) ---------- */
-  const CACHE = { proc: null, procK: '', org: null, orgK: '', doc: null, docK: '' };
+  const ONTO = () => (typeof window !== 'undefined' && window.NewarOntologia) ? window.NewarOntologia : null;
+  const ATLAS = () => (typeof window !== 'undefined' && window.NewarAtlas) ? window.NewarAtlas : null;
+  const ESTAT = () => (typeof window !== 'undefined' && window.NewarEstadisticasCore) ? window.NewarEstadisticasCore : null;
+  const WORKSPACE = () => (typeof window !== 'undefined' && window.NewarWorkspaceCore) ? window.NewarWorkspaceCore : null;
+  const CACHE = { proc: null, procK: '', org: null, orgK: '', doc: null, docK: '', onto: null, ontoK: '', atlas: null, atlasK: '', stat: null, statK: '' };
+  const ER_KEY = 'newar_entity_res_v1';
+  const OPS_KEY = 'newar_ops_log_v1';
+
+  const loadEntityResolutions = () => {
+    try {
+      const r = JSON.parse(localStorage.getItem(ER_KEY) || '{}');
+      return {
+        approvedMerges: Array.isArray(r.approvedMerges) ? r.approvedMerges : [],
+        rejectedPairs: Array.isArray(r.rejectedPairs) ? r.rejectedPairs : [],
+        decisions: Array.isArray(r.decisions) ? r.decisions : []
+      };
+    } catch (_) {
+      return { approvedMerges: [], rejectedPairs: [], decisions: [] };
+    }
+  };
+  const saveEntityResolutions = st => {
+    CACHE.onto = null;
+    CACHE.ontoK = '';
+    return safeSetStorage(ER_KEY, JSON.stringify(st || { approvedMerges: [], rejectedPairs: [], decisions: [] }));
+  };
+  const loadOpsLog = () => {
+    try {
+      const a = JSON.parse(localStorage.getItem(OPS_KEY) || '[]');
+      return Array.isArray(a) ? a : [];
+    } catch (_) { return []; }
+  };
+  const appendOpsLog = entry => {
+    const arr = loadOpsLog();
+    arr.unshift(Object.assign({ at: new Date().toISOString() }, entry || {}));
+    return safeSetStorage(OPS_KEY, JSON.stringify(arr.slice(0, 40)));
+  };
 
   const getTrace = () => (window.NewarTrazabilidad && typeof window.NewarTrazabilidad.getTrace === 'function')
     ? window.NewarTrazabilidad.getTrace()
@@ -369,6 +449,10 @@
     concejales2026: S.conc26,
     conexiones: S.cnx,
     saltaCkan: S.sck,
+    saltaExpansion: S.sckexp,
+    georefSalta: S.geoSal,
+    seriesNacionales: S.serNac,
+    fuentesEstadoCiclo: S.fciclo,
     obrasSalta: S.obr,
     bcraOficial: S.bcra,
     indecSalta: S.ind,
@@ -376,10 +460,146 @@
     consultorasNews: S.conw,
     encuestas: S.en,
     noticias: S.news || [],
+    atlasOsint: S.atlasOs,
+    osintCiclo: S.osintCiclo,
+    osintHist: S.osintHist,
+    estadisticasInteligencia: S.estInt,
+    estadisticasHist: S.estHist,
+    censoSalta: S.cen,
+    provinciasAr: S.pais,
+    macroMundo: S.mac,
     documentCatalog: getDocCat(),
     procurementIndex: getProc(),
     organizationsIndex: getOrgs()
   });
+
+  const getOntology = () => {
+    const oMod = ONTO();
+    if (!oMod || typeof oMod.buildOntology !== 'function') return null;
+    const res = loadEntityResolutions();
+    const ds = buildCoreDatasets();
+    const k = [
+      (ds.personas || []).length,
+      ds.saltaExpansion ? (ds.saltaExpansion.organismos_ue || []).length : 0,
+      ds.georefSalta ? (ds.georefSalta.departamentos || []).length : 0,
+      ds.atlasOsint && ds.atlasOsint.actores ? ds.atlasOsint.actores.length : 0,
+      res.approvedMerges.length,
+      res.decisions.length
+    ].join(':');
+    if (CACHE.onto && CACHE.ontoK === k) return CACHE.onto;
+    CACHE.ontoK = k;
+    CACHE.onto = oMod.buildOntology(ds, getTrace(), res);
+    return CACHE.onto;
+  };
+
+  const ATLAS_DISC_KEY = 'newar_atlas_disc_rev_v1';
+  const loadAtlasDiscRev = () => {
+    try {
+      const m = JSON.parse(localStorage.getItem(ATLAS_DISC_KEY) || '{}');
+      return (m && typeof m === 'object' && !Array.isArray(m)) ? m : {};
+    } catch (_) { return {}; }
+  };
+  const saveAtlasDiscRev = m => {
+    CACHE.atlas = null;
+    CACHE.atlasK = '';
+    return safeSetStorage(ATLAS_DISC_KEY, JSON.stringify(m || {}));
+  };
+
+  const getAtlasBundle = () => {
+    const aMod = ATLAS();
+    if (!aMod) return null;
+    const ds = buildCoreDatasets();
+    const rev = loadAtlasDiscRev();
+    const k = [
+      ds.atlasOsint && ds.atlasOsint.actores ? ds.atlasOsint.actores.length : 0,
+      ds.oficiales ? ds.oficiales.length : 0,
+      ds.oficialesArchivo ? ds.oficialesArchivo.length : 0,
+      ds.sesiones ? ds.sesiones.length : 0,
+      ds.consultorasNews && ds.consultorasNews.items ? ds.consultorasNews.items.length : 0,
+      ds.obrasSalta && ds.obrasSalta.obras ? ds.obrasSalta.obras.length : 0,
+      ds.fuentesEstadoCiclo && ds.fuentesEstadoCiclo.fuentes ? ds.fuentesEstadoCiclo.fuentes.length : 0,
+      ds.saltaExpansion && ds.saltaExpansion.empresas_parques ? ds.saltaExpansion.empresas_parques.length : 0,
+      ds.macroMundo && ds.macroMundo.indicadores ? Object.keys(ds.macroMundo.indicadores).length : 0,
+      ds.osintCiclo && ds.osintCiclo.ejecutado_at ? ds.osintCiclo.ejecutado_at : '',
+      ds.osintHist && ds.osintHist.actualizado_at ? ds.osintHist.actualizado_at : '',
+      Object.keys(rev).length
+    ].join(':');
+    if (CACHE.atlas && CACHE.atlasK === k) return CACHE.atlas;
+    const actorsAtlas = aMod.buildGlobalActorsAtlas(ds);
+    const financingAtlas = aMod.buildFinancingAtlas(ds);
+    const oppRadar = aMod.buildOpportunitiesRadar(ds);
+    const statsAtlas = aMod.buildGlobalStatisticsAtlas(ds);
+    const unknownDiscovery = aMod.discoverUnknownActors(ds, actorsAtlas, rev);
+    const sectoralIntel = aMod.buildSectoralIntelligence(ds, actorsAtlas, financingAtlas, oppRadar, statsAtlas);
+    const emergingRadar = aMod.detectEmergingActorsRadar(ds, actorsAtlas, unknownDiscovery);
+    const erAtlas = aMod.auditAtlasEntityResolution(actorsAtlas);
+    const casesEval = aMod.runRequiredValidationCases({
+      datasets: ds,
+      actorsAtlas,
+      unknownDiscovery,
+      financingAtlas,
+      oppRadar,
+      statsAtlas,
+      sectoralIntel
+    });
+    const coverageRadar = typeof aMod.buildCoverageAndGapsRadar === 'function'
+      ? aMod.buildCoverageAndGapsRadar({ datasets: ds, actorsAtlas, financingAtlas, oppRadar, statsAtlas, sectoralIntel })
+      : null;
+    const finAudit = typeof aMod.auditFinancingTraceability === 'function'
+      ? aMod.auditFinancingTraceability({ datasets: ds, financingAtlas })
+      : null;
+    const changeAlerts = typeof aMod.buildUnifiedChangeAlerts === 'function'
+      ? aMod.buildUnifiedChangeAlerts({ datasets: ds, oppRadar })
+      : null;
+    const quality11 = typeof aMod.buildComprehensiveQualityAudit === 'function'
+      ? aMod.buildComprehensiveQualityAudit({ datasets: ds, actorsAtlas, financingAtlas, oppRadar, resolutionAudit: erAtlas, finAudit, unknownDiscovery })
+      : null;
+    const nexusCases = typeof aMod.runNexusUtilityCases === 'function'
+      ? aMod.runNexusUtilityCases({ datasets: ds, actorsAtlas, financingAtlas, oppRadar, statsAtlas, sectoralIntel })
+      : null;
+    CACHE.atlasK = k;
+    CACHE.atlas = {
+      datasets: ds,
+      actorsAtlas,
+      financingAtlas,
+      oppRadar,
+      statsAtlas,
+      unknownDiscovery,
+      sectoralIntel,
+      emergingRadar,
+      erAtlas,
+      casesEval,
+      coverageRadar,
+      finAudit,
+      changeAlerts,
+      quality11,
+      nexusCases
+    };
+    return CACHE.atlas;
+  };
+
+  const getStatIndex = () => {
+    const sMod = ESTAT();
+    if (!sMod || typeof sMod.buildStatisticalIndex !== 'function') return null;
+    const ds = buildCoreDatasets();
+    const k = [
+      ds.estadisticasInteligencia && ds.estadisticasInteligencia.indicadores ? ds.estadisticasInteligencia.indicadores.length : 0,
+      ds.estadisticasInteligencia && ds.estadisticasInteligencia.generado_at ? ds.estadisticasInteligencia.generado_at : '',
+      ds.estadisticasHist && ds.estadisticasHist.actualizado_at ? ds.estadisticasHist.actualizado_at : '',
+      ds.indecSalta && ds.indecSalta.indicadores ? ds.indecSalta.indicadores.length : 0,
+      ds.seriesNacionales && ds.seriesNacionales.series ? Object.keys(ds.seriesNacionales.series).length : 0,
+      ds.bcraOficial && ds.bcraOficial.variables ? ds.bcraOficial.variables.length : 0,
+      ds.censoSalta && ds.censoSalta.deptos ? Object.keys(ds.censoSalta.deptos).length : 0,
+      ds.provinciasAr && ds.provinciasAr.provincias ? Object.keys(ds.provinciasAr.provincias).length : 0,
+      ds.saltaExpansion && ds.saltaExpansion.empresas_parques ? ds.saltaExpansion.empresas_parques.length : 0,
+      ds.obrasSalta && ds.obrasSalta.obras ? ds.obrasSalta.obras.length : 0,
+      ds.macroMundo && ds.macroMundo.indicadores ? Object.keys(ds.macroMundo.indicadores).length : 0
+    ].join(':');
+    if (CACHE.stat && CACHE.statK === k) return CACHE.stat;
+    CACHE.statK = k;
+    CACHE.stat = sMod.buildStatisticalIndex(ds);
+    return CACHE.stat;
+  };
 
   const addDosBtn = (kind, payloadObj, label) => {
     const raw = encodeURIComponent(JSON.stringify(payloadObj || {}));
@@ -1379,6 +1599,16 @@
     let tableHtml = '';
     if (CMP_ST.kind === 'temporal') {
       const cmpPer = CORE.comparePeriods(CMP_ST.tDim, { q: CMP_ST.tQ, fechaCorte: CMP_ST.tCorte }, ds, tr);
+      const oMod = ONTO();
+      const ontoG = getOntology();
+      const p1a = CMP_ST.p1a || '2026-01-01';
+      const p1b = CMP_ST.p1b || '2026-11-30';
+      const p2a = CMP_ST.p2a || '2026-12-01';
+      const p2b = CMP_ST.p2b || '2026-12-31';
+      const ontoTemp = (oMod && ontoG && typeof oMod.compareTemporalDimension === 'function')
+        ? oMod.compareTemporalDimension(ontoG, ds, { modo: 'dos_periodos', desdeA: p1a, hastaA: p1b, desdeB: p2a, hastaB: p2b })
+        : null;
+      const nacSeries = (ds.seriesNacionales && Array.isArray(ds.seriesNacionales.series)) ? ds.seriesNacionales.series : [];
       tableHtml = `<div class="e10-card" style="margin:.75rem 0">
         <div class="traz-ficha-head">
           <h3 class="sh" style="margin:0">${hEsc(cmpPer.titulo)}</h3>
@@ -1390,6 +1620,25 @@
           <div class="box"><b>${cmpPer.que_permanecio_igual.length}</b><span>Elementos estables o preservados</span></div>
           <div class="box"><b>${cmpPer.que_falta.length}</b><span>Brechas o datos faltantes</span></div>
         </div>
+        ${ontoTemp ? `<div class="e10-card" style="margin:.6rem 0;border-color:var(--indigo)">
+          <h4 style="margin:0 0 .4rem">Comparación temporal entre dos ventanas (Publicación vs. Detección NEWAR)</h4>
+          <div class="ctl" style="margin-bottom:.4rem">
+            <label class="meta">Período A <input type="date" id="cmp-p1a" value="${hEsc(p1a)}"> → <input type="date" id="cmp-p1b" value="${hEsc(p1b)}"></label>
+            <label class="meta">Período B <input type="date" id="cmp-p2a" value="${hEsc(p2a)}"> → <input type="date" id="cmp-p2b" value="${hEsc(p2b)}"></label>
+            <button type="button" id="cmp-win-go" class="e10-btn on">Comparar ventanas</button>
+          </div>
+          <div class="boxes">
+            <div class="box"><b>${ontoTemp.comparacion.periodoA.actos_oficiales} vs ${ontoTemp.comparacion.periodoB.actos_oficiales}</b><span>Actos por fecha publicación (Δ ${ontoTemp.comparacion.delta_actos})</span></div>
+            <div class="box"><b>${ontoTemp.comparacion.periodoA.actos_detectados} vs ${ontoTemp.comparacion.periodoB.actos_detectados}</b><span>Actos por fecha detección (Δ ${ontoTemp.comparacion.delta_detectados})</span></div>
+            <div class="box"><b>${ontoTemp.comparacion.periodoA.contrataciones_boletin} vs ${ontoTemp.comparacion.periodoB.contrataciones_boletin}</b><span>Contrataciones Boletín (Δ ${ontoTemp.comparacion.delta_contrataciones})</span></div>
+          </div>
+          ${ontoTemp.cambios_reales_documentados.map(c => `<div class="meta">• ${hEsc(c)}</div>`).join('')}
+          ${ontoTemp.diferencias_cobertura_o_formato.map(f => `<div class="meta"><i>⚠ ${hEsc(f)}</i></div>`).join('')}
+        </div>` : ''}
+        ${nacSeries.length ? `<div class="e10-card" style="margin:.55rem 0">
+          <h4 style="margin:0 0 .35rem">Series oficiales INDEC / BCRA (API Series de Tiempo AR)</h4>
+          <div class="e10-dos-grid">${nacSeries.map(s => `<div class="row2"><div><b>${hEsc(s.titulo || s.label || s.id)}</b><div class="meta">Último punto: ${hEsc(fmtFecha(s.ultima_fecha))} · Valor: <b>${hEsc(String(s.ultimo_valor))}</b> · ${(s.observaciones || s.observaciones_recientes || []).length} obs.</div></div><span class="tag">${hEsc(s.id)}</span></div>`).join('')}</div>
+        </div>` : ''}
         <h4 class="sh">¿Qué cambió y cuándo se produjo? (${cmpPer.que_cambio.length})</h4>
         ${cmpPer.que_cambio.length ? cmpPer.que_cambio.slice(0, 35).map(c => `<div class="row2"><div>
           <div class="nm"><a href="${hEsc(c.href || '#/comparar')}">${hEsc(c.entidad)}</a></div>
@@ -1481,6 +1730,17 @@
       }
       const tdSel = Q('#cmp-tdim');
       if (tdSel) tdSel.addEventListener('change', () => { CMP_ST.tDim = tdSel.value; route(); });
+      const winGo = Q('#cmp-win-go');
+      if (winGo) {
+        winGo.addEventListener('click', () => {
+          const x1 = Q('#cmp-p1a'), x2 = Q('#cmp-p1b'), x3 = Q('#cmp-p2a'), x4 = Q('#cmp-p2b');
+          if (x1) CMP_ST.p1a = x1.value;
+          if (x2) CMP_ST.p1b = x2.value;
+          if (x3) CMP_ST.p2a = x3.value;
+          if (x4) CMP_ST.p2b = x4.value;
+          route();
+        });
+      }
       if (goBtn) {
         goBtn.addEventListener('click', () => {
           if (CMP_ST.kind === 'temporal') {
@@ -1908,16 +2168,117 @@
     return panel + html;
   };
 
-  /* ---------- 7) MAPA TERRITORIAL: ENLACES MUNICIPALES REALES (autoridades, licitaciones, docs) ---------- */
+  /* ---------- 7) MAPA TERRITORIAL Y CAPAS GEOESPACIALES INTEGRADOS (#/mapa) ---------- */
+  const MAP_LAYER_ST = { activeLayer: 'todas' };
   const origMapa2 = V.mapa;
   V.mapa = function (id, id2) {
-    const html = origMapa2.apply(this, arguments);
+    let html = origMapa2.apply(this, arguments);
     const sel = typeof MAPA !== 'undefined' ? MAPA.sel : '';
-    if (!sel) return html;
+
+    const paintGeoLayers = () => {
+      const box = Q('#e10-mapa-capas');
+      if (!box) return;
+      const oMod = ONTO();
+      const ds = buildCoreDatasets();
+      const geoL = (oMod && typeof oMod.buildGeospatialLayers === 'function') ? oMod.buildGeospatialLayers(ds) : null;
+      if (!geoL) { box.innerHTML = ''; return; }
+      const deptos = Object.values(geoL.departamentos || {});
+      const actL = MAP_LAYER_ST.activeLayer || 'todas';
+
+      // Proyección equirectangular simple de los 23 centroides Georef de Salta
+      const validPts = deptos.filter(d => d.lat != null && d.lon != null);
+      let svgMap = '';
+      if (validPts.length) {
+        const lons = validPts.map(d => d.lon), lats = validPts.map(d => d.lat);
+        const minLo = Math.min.apply(null, lons) - 0.3, maxLo = Math.max.apply(null, lons) + 0.3;
+        const minLa = Math.min.apply(null, lats) - 0.3, maxLa = Math.max.apply(null, lats) + 0.3;
+        const w = 520, h = 280;
+        const px = lo => ((lo - minLo) / ((maxLo - minLo) || 1)) * (w - 40) + 20;
+        const py = la => h - (((la - minLa) / ((maxLa - minLa) || 1)) * (h - 40) + 20);
+        const selFold = sel ? CORE.foldTxt((typeof MAPA_POS !== 'undefined' && MAPA_POS[sel]) ? MAPA_POS[sel][2] : sel) : '';
+        const circles = validPts.map(d => {
+          const cx = px(d.lon), cy = py(d.lat);
+          const isSel = selFold && CORE.foldTxt(d.nombre).includes(selFold);
+          const obN = d.obras ? Number(d.obras.total_obras || 0) : 0;
+          const r = Math.min(18, Math.max(5, actL === 'obras' ? (4 + Math.sqrt(obN) * 0.5) : (actL === 'prestamos' && d.prestamos_bcra ? 11 : 7)));
+          const col = isSel ? 'var(--clay)' : (actL === 'prestamos' && d.prestamos_bcra ? 'var(--pos)' : (d.agua_localidades.length ? 'var(--indigo)' : 'var(--soft)'));
+          return `<g data-geo-depto="${hEsc(d.nombre)}">
+            <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(1)}" fill="${col}" stroke="var(--ink)" stroke-width="${isSel ? 2.2 : 1}" opacity="0.86"><title>${hEsc(d.nombre)}: ${d.municipios.length} munis · ${obN} obras · ${d.agua_localidades.length} loc. agua/cloacas</title></circle>
+            <text x="${cx.toFixed(1)}" y="${(cy - r - 3).toFixed(1)}" text-anchor="middle" font-size="9.5" fill="var(--ink)">${hEsc(d.nombre.slice(0, 14))}</text>
+          </g>`;
+        }).join('');
+        svgMap = `<div class="e10-graph-wrap" style="margin:.55rem 0"><svg viewBox="0 0 ${w} ${h}" class="e10-graph-svg" style="max-height:290px" role="img" aria-label="Centroides Georef AR de los 23 departamentos de Salta">${circles}</svg></div>`;
+      }
+
+      const selFold = sel ? CORE.foldTxt((typeof MAPA_POS !== 'undefined' && MAPA_POS[sel]) ? MAPA_POS[sel][2] : sel) : '';
+      const selDep = selFold ? deptos.find(d => CORE.foldTxt(d.nombre) === selFold || CORE.foldTxt(d.nombre).includes(selFold)) : null;
+
+      const sMod = ESTAT();
+      const statIdx = sMod ? getStatIndex() : null;
+      const statLayers = (sMod && statIdx) ? sMod.buildStatisticalMapLayers(statIdx, MAP_LAYER_ST.statLayer || 'poblacion') : null;
+      const isStatLayer = MAP_LAYER_ST.activeLayer === 'estadistica';
+
+      box.innerHTML = `<section class="e10-card" style="margin:.8rem 0" aria-label="Capas geoespaciales verificadas de Salta">
+        <div class="traz-ficha-head">
+          <h3 class="sh" style="margin:0">Inteligencia Geoespacial por Capas (${deptos.length} departamentos · ${geoL.municipios.length} municipios · ${geoL.localidades.length} localidades Georef)</h3>
+          <div class="e10-chip-row">
+            <button type="button" class="e10-btn${actL === 'todas' ? ' on' : ''}" data-geo-layer="todas">Todas las capas</button>
+            <button type="button" class="e10-btn${actL === 'georef' ? ' on' : ''}" data-geo-layer="georef">Georef IGN</button>
+            <button type="button" class="e10-btn${actL === 'obras' ? ' on' : ''}" data-geo-layer="obras">Obras públicas</button>
+            <button type="button" class="e10-btn${actL === 'prestamos' ? ' on' : ''}" data-geo-layer="prestamos">Préstamos BCRA</button>
+            <button type="button" class="e10-btn${actL === 'agua' ? ' on' : ''}" data-geo-layer="agua">Agua y cloacas</button>
+            ${statLayers ? `<button type="button" class="e10-btn${isStatLayer ? ' on' : ''}" data-geo-layer="estadistica">Capas estadísticas (7)</button>` : ''}
+          </div>
+        </div>
+        <div class="e10-est-meta">${geoL.fuentes_capas.map(fc => `<b>${hEsc(fc.label)}:</b> ${fc.registros} reg. (${hEsc(fc.fuente)}${fc.fecha ? ' · ' + hEsc(fmtFecha(fc.fecha)) : ''})`).join(' · ')}</div>
+        ${svgMap}
+        ${(isStatLayer && statLayers) ? `<div class="e10-card" style="margin:.6rem 0;border-color:var(--indigo)">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Capas Estadísticas Departamentales — ${hEsc(statLayers.capa.label)} (${hEsc(statLayers.capa.unidad)})</h4>
+            <select id="e10-mapa-stat-sel" aria-label="Capa estadística territorial">
+              ${statLayers.catalogo_capas.map(c => `<option value="${hEsc(c.id)}"${c.id === statLayers.capa.id ? ' selected' : ''}>${hEsc(c.label)} (${hEsc(c.unidad)})</option>`).join('')}
+            </select>
+          </div>
+          <p class="note">${hEsc(statLayers.aviso_coordenadas)} · <a href="#/estadisticas">Abrir comparador completo en #/estadisticas →</a></p>
+          <div class="e10-dos-grid">${statLayers.departamentos.slice(0, 12).map((dp, idxR) => `<div class="row2"><span><b>#${idxR + 1} ${hEsc(dp.nombre)}</b></span><span class="e10-est-num">${dp.valor_capa != null ? hEsc(sMod.fmtNum(dp.valor_capa)) + ' ' + hEsc(statLayers.capa.unidad) : 'Sin desglose'}</span></div>`).join('')}</div>
+        </div>` : ''}
+        ${selDep ? `<div class="e10-card" style="margin:.5rem 0">
+          <h4>Capa departamental: ${hEsc(selDep.nombre)} <span class="meta">(ID INDEC ${hEsc(selDep.id)} · ${selDep.superficie_km2 ? selDep.superficie_km2.toLocaleString('es-AR') + ' km²' : 'sup. s/d'})</span></h4>
+          <p class="meta"><b>Coordenadas Georef:</b> ${selDep.lat}, ${selDep.lon} · <b>Municipios con normativa (${selDep.normativa_municipios.length}):</b> ${selDep.normativa_municipios.map(n => hEsc(n.municipio) + ' (' + hEsc(n.norma) + ')').join(' · ') || 'Sin registro'}</p>
+          ${selDep.prestamos_bcra ? `<p class="meta"><b>Préstamos BCRA (${hEsc(fmtFecha(selDep.prestamos_bcra.fecha_corte))}):</b> Total $${Number(selDep.prestamos_bcra.total_miles_ars || 0).toLocaleString('es-AR')} mil ARS (Sector privado MN $${Number(selDep.prestamos_bcra.privado_mn_miles_ars || 0).toLocaleString('es-AR')} mil).</p>` : '<p class="meta">Sin desglose departamental específico en corte BCRA resumido (agrupado en Resto o pendiente de desagregación).</p>'}
+          ${selDep.agua_localidades.length ? `<div class="meta"><b>Agua corriente y cloacas (${selDep.agua_localidades.length} loc., Dic 2025):</b> ${selDep.agua_localidades.slice(0, 6).map(a => `${hEsc(a.localidad)}: ${a.total_agua ?? 's/d'} agua / ${a.total_cloaca ?? 's/d'} cloacas`).join(' · ')}</div>` : ''}
+        </div>` : `<div class="e10-dos-grid">${deptos.filter(d => d.prestamos_bcra || d.agua_localidades.length || d.superficie_km2).slice(0, 9).map(d => `<div class="row2"><div><b>${hEsc(d.nombre)}</b><div class="meta">${d.superficie_km2 ? d.superficie_km2.toLocaleString('es-AR') + ' km² · ' : ''}${d.municipios.length} munis · ${d.agua_localidades.length} loc. agua${d.prestamos_bcra ? ' · BCRA $' + Number(d.prestamos_bcra.total_miles_ars || 0).toLocaleString('es-AR') + ' mil' : ''}</div></div></div>`).join('')}</div>`}
+      </section>`;
+
+      QA('[data-geo-layer]').forEach(btn => btn.addEventListener('click', () => {
+        MAP_LAYER_ST.activeLayer = btn.dataset.geoLayer;
+        paintGeoLayers();
+      }));
+      const stSel = Q('#e10-mapa-stat-sel');
+      if (stSel) stSel.addEventListener('change', () => {
+        MAP_LAYER_ST.statLayer = stSel.value;
+        MAP_LAYER_ST.activeLayer = 'estadistica';
+        paintGeoLayers();
+      });
+    };
+
+    setTimeout(() => {
+      need('sckexp', 'geoSal', 'obr', 'cen', 'estInt').then(paintGeoLayers).catch(paintGeoLayers);
+    }, 0);
+
+    const geoMount = '<div id="e10-mapa-capas"><p class="note" role="status">Cargando capas geoespaciales Georef, obras, BCRA y servicios…</p></div>';
+
+    if (!sel) {
+      const anchor = '<details class="fsrc">';
+      return html.includes(anchor) ? html.replace(anchor, geoMount + anchor) : (html + geoMount);
+    }
 
     const munis = window.NewarTrazabilidad ? window.NewarTrazabilidad.getMunis() : CORE.groupMunicipalitiesByDepto(S.fidx);
     const list = munis.byDepto[CORE.normDeptoKey(sel)] || [];
-    if (!list.length) return html;
+    if (!list.length) {
+      const anchor = '<details class="fsrc">';
+      return html.includes(anchor) ? html.replace(anchor, geoMount + anchor) : (html + geoMount);
+    }
 
     const proc = getProc();
     const deptoFold = CORE.foldTxt((typeof MAPA_POS !== 'undefined' && MAPA_POS[sel]) ? MAPA_POS[sel][2] : sel);
@@ -1961,7 +2322,7 @@
       ${matchedPers.length ? `<p class="meta"><b>Autoridades vinculadas al departamento (${matchedPers.length}):</b> ${matchedPers.map(p => `<a href="#/persona/${encodeURIComponent(p.id)}">${hEsc(p.nombre)}</a> (${hEsc(p.cargo)})`).join(' · ')}</p>` : '<p class="meta">Sin autoridades departamentales asociadas en la nómina cargada.</p>'}
       ${deptQuotes.length ? `<div class="meta" style="margin:.4rem 0"><b>Actividad reciente de representantes del departamento:</b>${deptQuotes.slice(0, 4).map(dq => `<div class="meta">· <a href="#/persona/${encodeURIComponent(dq.id)}">${hEsc(dq.nombre)}</a>: ${dq.quote ? `«${hEsc(dq.quote)}» (` + hEsc(dq.titulo) + ')' : hEsc(dq.titulo)} ${dq.fecha ? '· ' + hEsc(fmtFecha(dq.fecha)) : ''}</div>`).join('')}</div>` : ''}
       ${extraMuniBlocks}
-    </section>`;
+    </section>` + geoMount;
 
     const anchor = '<details class="fsrc">';
     if (html.includes(anchor)) return html.replace(anchor, extra + anchor);
@@ -1977,6 +2338,10 @@
     target: '',
     desde: '',
     hasta: '',
+    atlasSector: 'Minería y Recursos Críticos',
+    atlasTerr: 'Salta',
+    atlasQ: '',
+    statQ: '',
     escenarioRaw: JSON.stringify({
       nombre: 'Escenario ejemplo (no predictivo)',
       bancas: 30,
@@ -1991,14 +2356,15 @@
     }, null, 2)
   };
 
+  const VALID_PERFILES_USO = ['NEWAR Ciudadano', 'NEWAR Professional', 'NEWAR Institutional', 'NEWAR Enterprise'];
   const getPerfilUso = () => {
     try {
       const v = localStorage.getItem(DOS_PROFILE_KEY);
-      return ['NEWAR Ciudadano', 'NEWAR Professional', 'NEWAR Enterprise'].includes(v) ? v : 'NEWAR Professional';
+      return VALID_PERFILES_USO.includes(v) ? v : 'NEWAR Professional';
     } catch (_) { return 'NEWAR Professional'; }
   };
   const setPerfilUso = val => {
-    if (!['NEWAR Ciudadano', 'NEWAR Professional', 'NEWAR Enterprise'].includes(val)) return getPerfilUso();
+    if (!VALID_PERFILES_USO.includes(val)) return getPerfilUso();
     try { localStorage.setItem(DOS_PROFILE_KEY, val); } catch (_) {}
     return val;
   };
@@ -2723,9 +3089,69 @@
       }
 
       draw();
+
+      // Panel de Investigación Reproducible Nexus (8 pasos: Pregunta -> Informe + Repetición tras OSINT)
+      const nxRoot = Q('#e10-nexus-inv-panel');
+      const NX_KEY = 'newar_nexus_inv_v1';
+      if (nxRoot && ATLAS() && typeof ATLAS().createInvestigationCycle === 'function') {
+        const loadNx = () => {
+          try {
+            const arr = JSON.parse(localStorage.getItem(NX_KEY) || '[]');
+            return Array.isArray(arr) ? arr : [];
+          } catch (_) { return []; }
+        };
+        const saveNx = arr => safeSetStorage(NX_KEY, JSON.stringify((arr || []).slice(0, 12)));
+        let nxList = loadNx();
+        const ab = getAtlasBundle();
+        if (!nxList.length && ab) {
+          nxList = [ATLAS().createInvestigationCycle({ titulo: 'Minería y recursos críticos en Salta', pregunta: 'Minería' }, ab)];
+          saveNx(nxList);
+        }
+        const drawNx = () => {
+          const curNx = nxList[0] || null;
+          nxRoot.innerHTML = `<div class="e10-dos-card" style="margin:.75rem 0;border-color:var(--indigo)">
+            <div class="traz-ficha-head">
+              <div>
+                <h3 class="sh" style="margin:0">Investigación Reproducible Nexus (8 Pasos: Pregunta → Fuentes → Análisis → Informe)</h3>
+                <small class="meta">Conserva conclusiones previas en <code>newar_nexus_inv_v1</code> y compara deltas tras cada actualización OSINT.</small>
+              </div>
+              <div class="e10-chip-row">
+                ${curNx ? '<button type="button" class="e10-btn" id="nx-inv-repeat">↻ Repetir y comparar novedades</button>' : ''}
+                <a class="e10-btn" href="#/informes/atlas_aj:J">📄 Abrir Informes A–J →</a>
+              </div>
+            </div>
+            <div class="ctl" style="margin-top:.45rem">
+              <input type="text" id="nx-inv-q" placeholder="Ej: Minería, ProYungas, Energía, Agua, Salta…" value="${hEsc(curNx ? curNx.pregunta : 'Minería')}" style="flex:1;min-width:14rem">
+              <button type="button" class="e10-btn on" id="nx-inv-run">+ Ejecutar ciclo de 8 pasos</button>
+            </div>
+            ${curNx ? `<div class="meta" style="margin:.35rem 0"><b>${hEsc(curNx.titulo)}</b> · Corridas preservadas: <b>${(curNx.conclusiones_previas || []).length}</b> · Última ejecución: ${hEsc(curNx.ultima_actualizacion)}${curNx.ultima_comparacion ? ` · <span class="tag ${curNx.ultima_comparacion.cambio_detectado ? 'warnc' : 'vigente'}">${curNx.ultima_comparacion.cambio_detectado ? 'Cambios detectados respecto a corrida previa' : 'Sin cambios desde corrida previa (conclusiones preservadas)'}</span>` : ''}</div>
+            <div class="e10-grid" style="margin-top:.45rem">
+              ${(curNx.pasos_8 || []).map(p => `<div class="e10-card"><div class="meta"><span class="tag ind">Paso ${p.paso}</span> <b>${hEsc(p.clave)}</b></div><h4 style="margin:.25rem 0">${hEsc(p.titulo)}</h4><p class="meta" style="margin:0">${hEsc(p.resumen)}</p></div>`).join('')}
+            </div>` : ''}
+          </div>`;
+          const runBtn = Q('#nx-inv-run');
+          const repBtn = Q('#nx-inv-repeat');
+          if (runBtn) runBtn.addEventListener('click', () => {
+            const qVal = (Q('#nx-inv-q') && Q('#nx-inv-q').value || 'Minería').trim();
+            const inv = ATLAS().createInvestigationCycle({ titulo: 'Investigación Nexus: ' + qVal, pregunta: qVal }, getAtlasBundle());
+            nxList.unshift(inv);
+            nxList = nxList.slice(0, 10);
+            saveNx(nxList);
+            drawNx();
+          });
+          if (repBtn) repBtn.addEventListener('click', () => {
+            if (!nxList.length) return;
+            nxList[0] = ATLAS().repeatInvestigationCycle(nxList[0], getAtlasBundle());
+            saveNx(nxList);
+            drawNx();
+          });
+        };
+        drawNx();
+      }
     }, 0);
 
-    const block = `<section id="e10-dossiers-pro" class="traz-sec" aria-label="Dossiers de Investigación Profesional"></section>
+    const block = `<section id="e10-nexus-inv-panel" class="traz-sec" aria-label="Ciclo Reproducible Nexus de 8 pasos"></section>
+      <section id="e10-dossiers-pro" class="traz-sec" aria-label="Dossiers de Investigación Profesional"></section>
       <div class="traz-ficha-head" style="margin-top:.75rem">
         <h3 class="sh" style="margin:0">Seguimientos estratégicos activos (${follows.filter(f => f.estado !== 'archivado').length})</h3>
         <div class="e10-chip-row"><a class="e10-btn on" href="#/seguimientos">Abrir Centro de Seguimiento Estratégico →</a><a class="e10-btn" href="#/seguimientos#seg-portabilidad">⭳ Respaldo y Portabilidad</a></div>
@@ -2744,6 +3170,18 @@
   };
 
   /* ---------- 8A-BIS) CENTRO DE SEGUIMIENTO ESTRATÉGICO Y PORTABILIDAD (#/seguimientos) ---------- */
+  const SEG_PREFS_KEY = 'newar_seg_prefs_v1';
+  const loadSegPrefs = () => {
+    try {
+      const o = JSON.parse(localStorage.getItem(SEG_PREFS_KEY) || '{}');
+      return (o && typeof o === 'object') ? o : {};
+    } catch (_) { return {}; }
+  };
+  const saveSegPref = (id, freq, srcFocus) => {
+    const map = loadSegPrefs();
+    map[id] = { frecuencia: freq || 'semanal', fuente_foco: srcFocus || 'todas' };
+    safeSetStorage(SEG_PREFS_KEY, JSON.stringify(map));
+  };
   const SEG_ST = { filterEstado: 'activo', filterTipo: '', activeId: '', portMsg: '', portErr: '' };
   const FOLLOW_TYPE_LABELS = {
     persona: 'Persona pública',
@@ -2793,6 +3231,8 @@
         root._curEval = evCur;
         root._currGlobalSnap = currGlobalSnap;
 
+        const segPrefs = loadSegPrefs();
+        const curPref = cur ? (segPrefs[cur.id] || { frecuencia: 'semanal', fuente_foco: 'todas' }) : { frecuencia: 'semanal', fuente_foco: 'todas' };
         const detailHtml = cur ? `<div class="e10-dos-card" style="margin-top:.75rem">
           <div class="traz-ficha-head">
             <div>
@@ -2802,7 +3242,7 @@
                 <code>${hEsc(cur.id)}</code>
               </div>
               <h3 class="sh" style="margin:.3rem 0">${hEsc(cur.nombre)}</h3>
-              <div class="meta"><b>Creado:</b> ${hEsc(fmtFecha(cur.fecha_creacion))} · <b>Última revisión:</b> ${hEsc(fmtFecha(cur.ultima_revision))} · <b>Última act. datos:</b> ${hEsc(fmtFecha(cur.ultima_actualizacion_disponible) || 'Al crear')}</div>
+              <div class="meta"><b>Creado:</b> ${hEsc(fmtFecha(cur.fecha_creacion))} · <b>Última revisión:</b> ${hEsc(fmtFecha(cur.ultima_revision))} · <b>Última act. datos:</b> ${hEsc(fmtFecha(cur.ultima_actualizacion_disponible) || 'Al crear')} · <b>Revisión sugerida:</b> ${hEsc(curPref.frecuencia)} · <b>Fuente foco:</b> ${hEsc(curPref.fuente_foco)}</div>
             </div>
             <div class="e10-chip-row">
               <button type="button" class="e10-btn on" data-seg-act="checkpoint">✓ Registrar punto de control</button>
@@ -2894,6 +3334,23 @@
               </label>
               <label class="meta"><b>Entidades relacionadas (separadas por coma)</b>
                 <input type="text" id="seg-new-ents" placeholder="Ej. Salud Pública, IPS, Presupuesto 2027" style="width:100%;margin-top:.2rem">
+              </label>
+            </div>
+            <div class="e10-dos-grid" style="margin-top:.4rem">
+              <label class="meta"><b>Cadencia de revisión del analista (manual/post-corrida)</b>
+                <select id="seg-new-freq" style="width:100%;margin-top:.2rem">
+                  <option value="semanal">Semanal (al revisar snapshot)</option>
+                  <option value="post_jornada">Tras actualización de recolectores</option>
+                  <option value="manual">Bajo demanda (manual)</option>
+                </select>
+              </label>
+              <label class="meta"><b>Fuentes prioritarias a vigilar</b>
+                <select id="seg-new-src" style="width:100%;margin-top:.2rem">
+                  <option value="todas">Todas las fuentes NEWAR</option>
+                  <option value="boletin_y_compras">Boletín Oficial y Compras CKAN</option>
+                  <option value="legislatura">Órdenes del Día y Legislatura</option>
+                  <option value="estadisticas_y_atlas">Motor Estadístico y Atlas OSINT</option>
+                </select>
               </label>
             </div>
             <div class="ctl" style="margin-top:.45rem">
@@ -3006,6 +3463,8 @@
             const ents = (((Q('#seg-new-ents') || {}).value || '').split(',').map(x => x.trim()).filter(Boolean));
             const dosId = (Q('#seg-new-dos') || {}).value || '';
             const obs = ((Q('#seg-new-obs') || {}).value || '').trim();
+            const freq = (Q('#seg-new-freq') || {}).value || 'semanal';
+            const srcF = (Q('#seg-new-src') || {}).value || 'todas';
             const rawF = CORE.normalizeStrategicFollow({
               tipo,
               nombre: nom,
@@ -3017,6 +3476,7 @@
               href: '#/seguimientos'
             });
             const withChk = CORE.recordFollowCheckpoint(rawF, ds, tr, dosList, 'Creación y línea base inicial');
+            saveSegPref(withChk.id, freq, srcF);
             list.unshift(withChk);
             SEG_ST.activeId = withChk.id;
             SEG_ST.filterEstado = 'activo';
@@ -3119,13 +3579,13 @@
       <div id="e10-seg-root"><p class="note" role="status">Cargando centro de seguimiento estratégico…</p></div>`;
   };
 
-  /* ---------- 8B) GENERADOR DE INFORMES PROFESIONALES A–E + DOSSIER + BRIEFING (#/informes) ---------- */
+  /* ---------- 8B) GENERADOR DE INFORMES PROFESIONALES A–E + A–J ATLAS + DOSSIER + BRIEFING (#/informes) ---------- */
   V.informes = spec => {
     if (spec && spec.includes(':')) {
       const col = spec.indexOf(':');
       const k = spec.slice(0, col);
       const t = decodeURIComponent(spec.slice(col + 1));
-      if (['institucional', 'persona', 'legislativo', 'economico', 'electoral', 'dossier', 'briefing'].includes(k)) {
+      if (['institucional', 'persona', 'legislativo', 'economico', 'electoral', 'dossier', 'briefing', 'atlas_aj', 'estadistico_aj'].includes(k)) {
         INFORMES_ST.kind = k;
         INFORMES_ST.target = t;
       }
@@ -3137,8 +3597,18 @@
     const allFollows = getAllFollows();
     const instList = CORE.buildInstitutionalIntelligence(ds, tr).organismos || [];
     const eco = CORE.buildEconomicIntelligence(ds);
+    const aMod = ATLAS();
+    const ab = aMod ? getAtlasBundle() : null;
+    const sMod = ESTAT();
+    const statIdx = sMod ? getStatIndex() : null;
 
     const targetChoices = () => {
+      if (INFORMES_ST.kind === 'estadistico_aj') {
+        return (sMod && Array.isArray(sMod.STATISTICAL_REPORT_MODELS_AJ) ? sMod.STATISTICAL_REPORT_MODELS_AJ : []).map(m => ({ id: m.codigo, label: 'Modelo ' + m.codigo + ' · ' + m.nombre }));
+      }
+      if (INFORMES_ST.kind === 'atlas_aj') {
+        return (aMod && Array.isArray(aMod.REPORT_MODELS_AJ) ? aMod.REPORT_MODELS_AJ : []).map(m => ({ id: m.codigo, label: 'Modelo ' + m.codigo + ' · ' + m.nombre }));
+      }
       if (INFORMES_ST.kind === 'briefing') {
         return [{ id: 'general', label: 'Briefing Ejecutivo General (todos los seguimientos y dossiers)' }]
           .concat(allFollows.map(f => ({ id: 'follow:' + f.id, label: 'Seguimiento: ' + f.nombre + ' (' + f.tipo + ')' })))
@@ -3153,7 +3623,9 @@
     };
 
     const choices = targetChoices();
-    if (INFORMES_ST.kind === 'dossier' && !dosList.some(d => d.id === INFORMES_ST.target) && dosList.length) {
+    if ((INFORMES_ST.kind === 'atlas_aj' || INFORMES_ST.kind === 'estadistico_aj') && !choices.some(c => c.id === INFORMES_ST.target) && choices.length) {
+      INFORMES_ST.target = choices[0].id;
+    } else if (INFORMES_ST.kind === 'dossier' && !dosList.some(d => d.id === INFORMES_ST.target) && dosList.length) {
       INFORMES_ST.target = dosList[0].id;
     } else if (INFORMES_ST.kind === 'briefing' && !choices.some(c => c.id === INFORMES_ST.target)) {
       INFORMES_ST.target = 'general';
@@ -3172,8 +3644,18 @@
     const perfilUso = getPerfilUso();
     let briefObj = null;
     let rep = null;
+    let atlasRep = null;
+    let estRep = null;
 
-    if (INFORMES_ST.kind === 'briefing') {
+    if (INFORMES_ST.kind === 'estadistico_aj' && sMod && statIdx && typeof sMod.generateStatisticalReport === 'function') {
+      estRep = sMod.generateStatisticalReport(INFORMES_ST.target || 'A', { query: INFORMES_ST.statQ }, statIdx, ds);
+    } else if (INFORMES_ST.kind === 'atlas_aj' && aMod && ab && typeof aMod.generateStrategicAtlasReport === 'function') {
+      atlasRep = aMod.generateStrategicAtlasReport(INFORMES_ST.target || 'J', {
+        sector: INFORMES_ST.atlasSector,
+        territorio: INFORMES_ST.atlasTerr,
+        query: INFORMES_ST.atlasQ
+      }, ab);
+    } else if (INFORMES_ST.kind === 'briefing') {
       const tStr = String(INFORMES_ST.target || 'general');
       const fId = tStr.startsWith('follow:') ? tStr.slice(7) : '';
       const dId = tStr.startsWith('dossier:') ? tStr.slice(8) : '';
@@ -3186,26 +3668,48 @@
 
     const perfilNotes = {
       'NEWAR Ciudadano': 'Lectura pública transparente: acceso abierto a hechos verificados, fuentes y límites sin complejidad técnica innecesaria.',
-      'NEWAR Professional': 'Investigación aplicada para consultores, periodistas, abogados y legisladores: incluye dossiers, trazabilidad y entregables A–E + briefings completos.',
-      'NEWAR Enterprise': 'Seguimiento institucional ampliado: auditoría cruzada de carteras de organismos, radar temático y anexos metodológicos completos.'
+      'NEWAR Professional': 'Investigación aplicada para consultores, periodistas, abogados y legisladores: incluye dossiers, trazabilidad y entregables A–E + A–J + briefings completos.',
+      'NEWAR Institutional': 'Uso institucional conceptual para municipios, legislaturas y organismos públicos: diagnósticos territoriales, gestión y trazabilidad (sin multiusuario real en esta etapa).',
+      'NEWAR Enterprise': 'Seguimiento sectorial e institucional ampliado: auditoría cruzada de carteras de organismos, radar temático y anexos metodológicos completos.'
     };
+    const wsMod = WORKSPACE();
 
     setTimeout(() => {
       const kEl = Q('#inf-kind'), tEl = Q('#inf-target'), pEl = Q('#inf-perfil'), eEl = Q('#inf-esc-json');
-      const d1El = Q('#inf-bf-d1'), d2El = Q('#inf-bf-d2');
-      const mdBtn = Q('#inf-dl-md'), jsBtn = Q('#inf-dl-json'), prBtn = Q('#inf-print'), svBtn = Q('#inf-save-dos');
+      const d1El = Q('#inf-bf-d1'), d2El = Q('#inf-bf-d2'), atSecEl = Q('#inf-atlas-sec'), atQEl = Q('#inf-atlas-q'), stQEl = Q('#inf-stat-q');
+      const mdBtn = Q('#inf-dl-md'), csvBtn = Q('#inf-dl-csv'), jsBtn = Q('#inf-dl-json'), prBtn = Q('#inf-print'), svBtn = Q('#inf-save-dos');
       if (kEl) kEl.addEventListener('change', () => { INFORMES_ST.kind = kEl.value; INFORMES_ST.target = ''; location.hash = '#/informes/' + encodeURIComponent(INFORMES_ST.kind) + ':'; route(); });
       if (tEl) tEl.addEventListener('change', () => { INFORMES_ST.target = tEl.value; location.hash = '#/informes/' + encodeURIComponent(INFORMES_ST.kind) + ':' + encodeURIComponent(INFORMES_ST.target); route(); });
       if (pEl) pEl.addEventListener('change', () => { setPerfilUso(pEl.value); route(); });
       if (eEl) eEl.addEventListener('change', () => { INFORMES_ST.escenarioRaw = eEl.value; route(); });
       if (d1El) d1El.addEventListener('change', () => { INFORMES_ST.desde = d1El.value; route(); });
       if (d2El) d2El.addEventListener('change', () => { INFORMES_ST.hasta = d2El.value; route(); });
+      if (atSecEl) atSecEl.addEventListener('change', () => { INFORMES_ST.atlasSector = atSecEl.value; route(); });
+      if (atQEl) atQEl.addEventListener('change', () => { INFORMES_ST.atlasQ = atQEl.value; route(); });
+      if (stQEl) stQEl.addEventListener('change', () => { INFORMES_ST.statQ = stQEl.value; route(); });
+      QA('[data-inf-model10]').forEach(b => b.addEventListener('click', () => {
+        INFORMES_ST.kind = b.dataset.infModel10 || 'institucional';
+        INFORMES_ST.target = b.dataset.infTarget10 || '';
+        location.hash = '#/informes/' + encodeURIComponent(INFORMES_ST.kind) + ':' + encodeURIComponent(INFORMES_ST.target);
+        route();
+      }));
       if (mdBtn) {
-        if (briefObj) mdBtn.addEventListener('click', () => dlBlob('briefing-estrategico-newar.md', CORE.briefingToMarkdown(briefObj), 'text/markdown;charset=utf-8'));
+        if (estRep && sMod && typeof sMod.statisticalReportToMarkdown === 'function') mdBtn.addEventListener('click', () => dlBlob(`informe-estadistico-modelo-${estRep.modelo}.md`, sMod.statisticalReportToMarkdown(estRep), 'text/markdown;charset=utf-8'));
+        else if (atlasRep && aMod && typeof aMod.strategicReportToMarkdown === 'function') mdBtn.addEventListener('click', () => dlBlob(`informe-nexus-modelo-${atlasRep.modelo}.md`, aMod.strategicReportToMarkdown(atlasRep), 'text/markdown;charset=utf-8'));
+        else if (briefObj) mdBtn.addEventListener('click', () => dlBlob('briefing-estrategico-newar.md', CORE.briefingToMarkdown(briefObj), 'text/markdown;charset=utf-8'));
         else if (rep) mdBtn.addEventListener('click', () => dlBlob(`informe-${INFORMES_ST.kind}.md`, CORE.reportToMarkdown(rep), 'text/markdown;charset=utf-8'));
       }
+      if (csvBtn && wsMod && typeof wsMod.reportToCSV === 'function') {
+        csvBtn.addEventListener('click', () => {
+          const csvTxt = wsMod.reportToCSV(INFORMES_ST.kind, { rep, briefObj, atlasRep, estRep });
+          const fname = estRep ? `informe-estadistico-${estRep.modelo}.csv` : (atlasRep ? `informe-nexus-${atlasRep.modelo}.csv` : `informe-${INFORMES_ST.kind}.csv`);
+          dlBlob(fname, csvTxt, 'text/csv;charset=utf-8');
+        });
+      }
       if (jsBtn) {
-        if (briefObj) jsBtn.addEventListener('click', () => dlBlob('briefing-estrategico-newar.json', JSON.stringify(briefObj, null, 2), 'application/json;charset=utf-8'));
+        if (estRep) jsBtn.addEventListener('click', () => dlBlob(`informe-estadistico-modelo-${estRep.modelo}.json`, JSON.stringify(estRep, null, 2), 'application/json;charset=utf-8'));
+        else if (atlasRep) jsBtn.addEventListener('click', () => dlBlob(`informe-nexus-modelo-${atlasRep.modelo}.json`, JSON.stringify(atlasRep, null, 2), 'application/json;charset=utf-8'));
+        else if (briefObj) jsBtn.addEventListener('click', () => dlBlob('briefing-estrategico-newar.json', JSON.stringify(briefObj, null, 2), 'application/json;charset=utf-8'));
         else if (rep) jsBtn.addEventListener('click', () => dlBlob(`informe-${INFORMES_ST.kind}.json`, JSON.stringify(rep, null, 2), 'application/json;charset=utf-8'));
       }
       if (prBtn) prBtn.addEventListener('click', () => window.print());
@@ -3228,7 +3732,92 @@
     }, 0);
 
     let previewHtml = '';
-    if (briefObj) {
+    if (estRep) {
+      previewHtml = `<article class="e10-doc-box" id="e10-informe-estadistico-aj">
+        <div style="border-bottom:2px solid var(--ink);padding-bottom:.65rem;margin-bottom:.75rem">
+          <div class="e10-est-meta">Informe Estadístico Nexus · Modelo ${hEsc(estRep.modelo)} · ${hEsc(perfilUso)} · Corte: ${hEsc(estRep.fecha_corte)} · ${hEsc(estRep.alcance)}</div>
+          <h2 class="sec" style="margin:.35rem 0">${hEsc(estRep.titulo)}</h2>
+          <p class="meta">${hEsc(estRep.resumen_ejecutivo)}</p>
+        </div>
+        <h3 class="sh">1. Hallazgos cuantitativos verificados (${(estRep.hallazgos_clave || []).length})</h3>
+        <ul>${(estRep.hallazgos_clave || []).map(h => `<li class="meta">${hEsc(h)}</li>`).join('') || '<li class="note">Sin indicadores cuantitativos disponibles en este subconjunto.</li>'}</ul>
+        <h3 class="sh">2. Cuadro estadístico trazable (${(estRep.indicadores_tabla || []).length} series)</h3>
+        <div class="e10-cmp-wrap"><table class="e10-cmp">
+          <thead><tr><th>Indicador</th><th>Valor</th><th>Período</th><th>Unidad</th><th>Cobertura</th><th>Naturaleza</th><th>Fuente</th></tr></thead>
+          <tbody>${(estRep.indicadores_tabla || []).map(i => `<tr>
+            <td><b>${hEsc(i.nombre)}</b></td>
+            <td class="e10-est-num">${hEsc(sMod.fmtNum(i.ultimo_valor))}</td>
+            <td>${hEsc(i.ultimo_periodo || 'N/D')}</td>
+            <td>${hEsc(i.unidad)}</td>
+            <td>${hEsc(i.cobertura_geografica)}</td>
+            <td><code>${hEsc(i.naturaleza_valor)}</code></td>
+            <td>${hEsc(i.fuente_oficial)}</td>
+          </tr>`).join('')}</tbody>
+        </table></div>
+        ${estRep.comparacion_incluida && (estRep.comparacion_incluida.filas || []).length ? `<h3 class="sh">3. Cuadro comparativo incluido: ${hEsc(estRep.comparacion_incluida.titulo || '')}</h3>
+        <p class="meta">${hEsc(estRep.comparacion_incluida.resumen || '')}</p>
+        <div class="e10-cmp-wrap"><table class="e10-cmp">
+          <thead><tr><th>Métrica / Período</th><th>Unidad</th><th>Entidad / Serie A</th><th>Valor A</th><th>Entidad / Serie B</th><th>Valor B</th><th>Diferencia</th></tr></thead>
+          <tbody>${(estRep.comparacion_incluida.filas || []).map(r => `<tr><td>${hEsc(r.metrica)}</td><td>${hEsc(r.unidad)}</td><td>${hEsc(r.entidadA)}</td><td class="e10-est-num">${hEsc(sMod.fmtNum(r.valorA))}</td><td>${hEsc(r.entidadB)}</td><td class="e10-est-num">${hEsc(sMod.fmtNum(r.valorB))}</td><td class="e10-est-num">${r.diferencia != null ? hEsc(sMod.fmtNum(r.diferencia)) : 'N/A'}</td></tr>`).join('')}</tbody>
+        </table></div>` : ''}
+        <div class="e10-dos-grid">
+          <div class="e10-dos-card">
+            <h4>4. Brechas declaradas honestamente (${(estRep.brechas_declaradas || []).length})</h4>
+            <ul>${(estRep.brechas_declaradas || []).map(b => `<li class="meta">${hEsc(b)}</li>`).join('') || '<li class="note">Sin brechas críticas en esta selección.</li>'}</ul>
+          </div>
+          <div class="e10-dos-card">
+            <h4>5. Discrepancias interinstitucionales (${(estRep.discrepancias_y_cautelas || []).length})</h4>
+            ${(estRep.discrepancias_y_cautelas || []).map(d => `<div class="meta" style="margin-bottom:.4rem"><b>${hEsc(d.tema)}:</b> ${hEsc(d.fuenteA)} vs ${hEsc(d.fuenteB)}. ${hEsc(d.explicacion)}</div>`).join('')}
+          </div>
+        </div>
+        <h3 class="sh">6. Fuentes consultadas, licencias y uso comercial (${(estRep.fuentes_consultadas || []).length})</h3>
+        <div class="e10-dos-list">${(estRep.fuentes_consultadas || []).map(f => `<div class="row2"><span><code>${hEsc(f.id)}</code> ${hEsc(f.nombre)}</span><span class="e10-est-meta">${hEsc(f.estado)} · ${hEsc(f.licencia)} · ${hEsc(f.uso_comercial)}</span></div>`).join('')}</div>
+      </article>`;
+    } else if (atlasRep && atlasRep.secciones_12) {
+      const s12 = atlasRep.secciones_12;
+      previewHtml = `<article class="e10-doc-box" id="e10-informe-atlas-aj">
+        <div style="border-bottom:2px solid var(--ink);padding-bottom:.65rem;margin-bottom:.75rem">
+          <div class="meta"><span class="tag ind">Informe Estratégico Nexus · Modelo ${hEsc(atlasRep.modelo)}</span> <span class="tag">${hEsc(perfilUso)}</span> · Fecha de corte: ${hEsc(atlasRep.fecha_corte)}</div>
+          <h2 class="sec" style="margin:.35rem 0">${hEsc(atlasRep.titulo)}</h2>
+          <p class="meta"><b>Objetivo:</b> ${hEsc(atlasRep.objetivo)} · <b>Alcance:</b> ${hEsc(atlasRep.alcance)}</p>
+        </div>
+        <h3 class="sh">2. Resumen ejecutivo y 3. Alcance / limitaciones</h3>
+        <p>${hEsc(s12['2_resumen_ejecutivo'])}</p>
+        <p class="note">${hEsc(s12['3_alcance_y_limitaciones'])}</p>
+        <h3 class="sh">4. Hallazgos verificados (${(s12['4_hallazgos_verificados'] || []).length})</h3>
+        <ul>${(s12['4_hallazgos_verificados'] || []).map(h => `<li class="meta">${hEsc(h)}</li>`).join('')}</ul>
+        <div class="e10-dos-grid">
+          <div class="e10-dos-card">
+            <h4>5. Actores clave (${(s12['5_actores_clave'] || []).length})</h4>
+            ${(s12['5_actores_clave'] || []).slice(0, 12).map(a => `<div class="row2"><span><b>${hEsc(a.nombre)}</b><br><small class="meta">${hEsc(a.categoria)} · ${hEsc(a.territorio)}</small></span>${a.url ? `<a href="${hUrl(a.url)}" target="_blank" rel="noopener noreferrer">↗</a>` : ''}</div>`).join('')}
+          </div>
+          <div class="e10-dos-card">
+            <h4>6. Financiamiento (sin mezclar monedas) y convocatorias</h4>
+            ${(s12['6_financiamiento_y_convocatorias'].subtotales_sin_mezcla || []).map(st => `<div class="meta">• ${hEsc(st)}</div>`).join('')}
+            <h4 style="margin-top:.55rem">Convocatorias abiertas destacadas</h4>
+            ${(s12['6_financiamiento_y_convocatorias'].convocatorias_abiertas_destacadas || []).slice(0, 6).map(o => `<div class="row2"><span>${hEsc(o.titulo)}<br><small class="meta">Cierre: ${hEsc(o.cierre)}</small></span>${o.url ? `<a href="${hUrl(o.url)}" target="_blank" rel="noopener noreferrer">bases ↗</a>` : ''}</div>`).join('') || '<p class="note">Sin convocatorias abiertas para ese criterio.</p>'}
+          </div>
+        </div>
+        <h3 class="sh">7. Indicadores estadísticos y 8. Relaciones del ecosistema</h3>
+        <p class="meta">${hEsc(s12['8_relaciones_y_ecosistema'])}</p>
+        <div class="e10-cmp-wrap"><table class="e10-cmp">
+          <thead><tr><th>Indicador</th><th>Valor / Año</th><th>Unidad</th><th>Naturaleza</th><th>Fuente</th></tr></thead>
+          <tbody>${(s12['7_indicadores_y_comparacion'] || []).map(i => `<tr><td>${hEsc(i.nombre)}</td><td><b>${i.ultimo_valor != null ? hEsc(String(i.ultimo_valor)) : 'N/D'}</b> (${hEsc(i.ultimo_anio)})</td><td>${hEsc(i.unidad)}</td><td>${hEsc(i.naturaleza)}</td><td>${hEsc(i.fuente)}</td></tr>`).join('')}</tbody>
+        </table></div>
+        <div class="e10-dos-grid">
+          <div class="e10-dos-card">
+            <h4>9. Brechas y fuentes no disponibles</h4>
+            ${(s12['9_brechas_y_fuentes_no_disponibles'] || []).map(b => `<div class="meta">• <b>[${hEsc(b.prioridad)}]</b> ${hEsc(b.area)}: ${hEsc(b.detalle)}</div>`).join('')}
+          </div>
+          <div class="e10-dos-card">
+            <h4>10. Riesgos metodológicos y 11. Recomendaciones</h4>
+            <ul>${(s12['10_riesgos_metodologicos'] || []).concat(s12['11_recomendaciones_operativas'] || []).map(r => `<li class="meta">${hEsc(r)}</li>`).join('')}</ul>
+          </div>
+        </div>
+        <h3 class="sh">12. Anexo de fuentes verificadas (${(s12['12_anexo_fuentes'] || []).length})</h3>
+        <div class="e10-dos-list">${(s12['12_anexo_fuentes'] || []).map(f => `<div class="row2"><span><code>${hEsc(f.fuente_id)}</code> ${hEsc(f.nombre)}</span><span class="meta">${f.registros} reg. · ${hEsc(f.uso_comercial)} · ${hEsc(f.actualizacion)}</span></div>`).join('')}</div>
+      </article>`;
+    } else if (briefObj) {
       const ep = briefObj.clasificacion_epistemica || {};
       previewHtml = `<article class="e10-doc-box">
         <div style="border-bottom:2px solid var(--ink);padding-bottom:.65rem;margin-bottom:.75rem">
@@ -3359,6 +3948,8 @@
           <option value="electoral"${INFORMES_ST.kind === 'electoral' ? ' selected' : ''}>E. Informe Electoral y Territorial</option>
           <option value="dossier"${INFORMES_ST.kind === 'dossier' ? ' selected' : ''}>F. Informe completo desde Dossier guardado</option>
           <option value="briefing"${INFORMES_ST.kind === 'briefing' ? ' selected' : ''}>G. Briefing Ejecutivo de Seguimiento y Novedades</option>
+          <option value="atlas_aj"${INFORMES_ST.kind === 'atlas_aj' ? ' selected' : ''}>H. Informes Estratégicos OSINT Nexus (10 Modelos A–J)</option>
+          <option value="estadistico_aj"${INFORMES_ST.kind === 'estadistico_aj' ? ' selected' : ''}>I. Informes Estadísticos y Territoriales (10 Modelos A–J)</option>
         </select>
         <select id="inf-target" aria-label="Entidad o ámbito del informe" style="flex:1;min-width:14rem">
           ${choices.map(c => `<option value="${hEsc(c.id)}"${INFORMES_ST.target === c.id ? ' selected' : ''}>${hEsc(c.label)}</option>`).join('')}
@@ -3366,14 +3957,25 @@
         <select id="inf-perfil" aria-label="Perfil de producto">
           <option value="NEWAR Ciudadano"${perfilUso === 'NEWAR Ciudadano' ? ' selected' : ''}>Perfil: NEWAR Ciudadano</option>
           <option value="NEWAR Professional"${perfilUso === 'NEWAR Professional' ? ' selected' : ''}>Perfil: NEWAR Professional</option>
+          <option value="NEWAR Institutional"${perfilUso === 'NEWAR Institutional' ? ' selected' : ''}>Perfil: NEWAR Institutional</option>
           <option value="NEWAR Enterprise"${perfilUso === 'NEWAR Enterprise' ? ' selected' : ''}>Perfil: NEWAR Enterprise</option>
         </select>
       </div>
+      ${wsMod && Array.isArray(wsMod.TEN_PRODUCT_REPORTS) ? `<div class="e10-chip-row" id="inf-models-10" aria-label="10 modelos de informes profesionales">
+        <span class="meta"><b>10 Modelos:</b></span>
+        ${wsMod.TEN_PRODUCT_REPORTS.map(m => `<button type="button" class="e10-btn${(INFORMES_ST.kind === m.mapKind && (!m.mapTarget || INFORMES_ST.target === m.mapTarget)) ? ' on' : ''}" data-inf-model10="${hEsc(m.mapKind)}" data-inf-target10="${hEsc(m.mapTarget)}" title="${hEsc(m.descripcion)}">${hEsc(m.nombre)}</button>`).join('')}
+      </div>` : ''}
+      ${INFORMES_ST.kind === 'estadistico_aj' ? `<div class="ctl"><input type="text" id="inf-stat-q" value="${hEsc(INFORMES_ST.statQ)}" placeholder="Filtro libre opcional (ej. litio, empleo, IPC, PBG, I+D)…" style="flex:1;min-width:14rem"></div>` : ''}
+      ${INFORMES_ST.kind === 'atlas_aj' ? `<div class="ctl">
+        <select id="inf-atlas-sec" aria-label="Sector objetivo">${(aMod && aMod.SECTOR_CATALOG ? aMod.SECTOR_CATALOG : []).map(sc => `<option value="${hEsc(sc)}"${INFORMES_ST.atlasSector === sc ? ' selected' : ''}>Sector: ${hEsc(sc)}</option>`).join('')}</select>
+        <input type="text" id="inf-atlas-q" value="${hEsc(INFORMES_ST.atlasQ)}" placeholder="Filtro libre opcional (ej. Energía, ProYungas, Salta)…" style="flex:1;min-width:12rem">
+      </div>` : ''}
       ${INFORMES_ST.kind === 'briefing' ? `<div class="ctl"><label class="meta">Desde <input type="date" id="inf-bf-d1" value="${hEsc(INFORMES_ST.desde)}"></label><label class="meta">Hasta <input type="date" id="inf-bf-d2" value="${hEsc(INFORMES_ST.hasta)}"></label></div>` : ''}
       <p class="note"><b>${hEsc(perfilUso)} (plataforma abierta integrada, sin suscripciones ni pagos):</b> ${hEsc(perfilNotes[perfilUso] || '')}</p>
       ${INFORMES_ST.kind === 'electoral' ? `<details style="margin:.5rem 0"><summary><b>Configurar escenario matemático D'Hondt opcional para Anexo (no es predicción)</b></summary><textarea id="inf-esc-json" rows="5" style="width:100%;font:.8rem monospace;margin-top:.35rem">${hEsc(INFORMES_ST.escenarioRaw)}</textarea></details>` : ''}
       <div class="e10-chip-row">
         <button type="button" class="e10-btn on" id="inf-dl-md">⭳ Descargar Markdown (.md)</button>
+        <button type="button" class="e10-btn" id="inf-dl-csv">⭳ Descargar CSV (.csv)</button>
         <button type="button" class="e10-btn" id="inf-dl-json">⭳ Descargar JSON</button>
         <button type="button" class="e10-btn" id="inf-print">🖨 Imprimir / PDF</button>
         ${(INFORMES_ST.kind !== 'dossier' && INFORMES_ST.kind !== 'briefing') ? '<button type="button" class="e10-btn" id="inf-save-dos">📁 Guardar este informe como Dossier</button>' : ''}
@@ -3385,7 +3987,7 @@
   const origInicio10 = V.inicio;
   V.inicio = function () {
     let html = origInicio10.apply(this, arguments);
-    const quickBar = `<a class="pill" href="#/seguimientos">Seguimientos estratégicos</a> <a class="pill" href="#/casos">Espacio de Dossiers</a> <a class="pill" href="#/informes">Informes profesionales</a> <a class="pill" href="#/inteligencia/investigar">Investigar con fuentes</a> <a class="pill" href="#/instituciones">Instituciones</a> <a class="pill" href="#/radar">Radar de cambios</a> <a class="pill" href="#/grafo">Grafo verificable</a> <a class="pill" href="#/licitaciones">Licitaciones</a> <a class="pill" href="#/organizaciones">Organizaciones y consultoras</a> <a class="pill" href="#/comparar/temporal:autoridades">Comparador temporal</a> <a class="pill" href="#/elecciones">Elecciones</a> <a class="pill" href="#/elecciones/escenarios">Escenarios D’Hondt</a> <a class="pill" href="#/judicial">Judicial</a> <a class="pill" href="#/documento">Visor documental</a> <a class="pill" href="#/trazabilidad">Trazabilidad</a> `;
+    const quickBar = `<a class="pill" href="#/workspace">Espacio de trabajo</a> <a class="pill" href="#/atlas">Atlas Global OSINT</a> <a class="pill" href="#/seguimientos">Seguimientos estratégicos</a> <a class="pill" href="#/casos">Espacio de Dossiers</a> <a class="pill" href="#/informes">Informes profesionales</a> <a class="pill" href="#/inteligencia/investigar">Investigar con fuentes</a> <a class="pill" href="#/instituciones">Instituciones</a> <a class="pill" href="#/radar">Radar de cambios</a> <a class="pill" href="#/grafo">Grafo verificable</a> <a class="pill" href="#/licitaciones">Licitaciones</a> <a class="pill" href="#/organizaciones">Organizaciones y consultoras</a> <a class="pill" href="#/comparar/temporal:autoridades">Comparador temporal</a> <a class="pill" href="#/elecciones">Elecciones</a> <a class="pill" href="#/elecciones/escenarios">Escenarios D’Hondt</a> <a class="pill" href="#/judicial">Judicial</a> <a class="pill" href="#/documento">Visor documental</a> <a class="pill" href="#/trazabilidad">Trazabilidad</a> `;
     const heroAnchor = '<a class="pill" href="#/ejecutivo">Poder Ejecutivo</a>';
     if (html.includes(heroAnchor)) {
       html = html.replace(heroAnchor, quickBar + heroAnchor);
@@ -3398,7 +4000,8 @@
           <span class="meta">Novedades al ingresar, indicadores reales trazables, investigaciones activas y radar temático · Perfil: <b>${hEsc(getPerfilUso())}</b></span>
         </div>
         <div class="e10-chip-row">
-          <a class="e10-btn on" href="#/seguimientos">🧭 Seguimientos</a>
+          <a class="e10-btn on" href="#/workspace">🏢 Espacio de trabajo</a>
+          <a class="e10-btn" href="#/seguimientos">🧭 Seguimientos</a>
           <a class="e10-btn" href="#/casos">+ Dossiers</a>
           <a class="e10-btn" href="#/informes/briefing:general">📄 Briefing de novedades</a>
           <button type="button" class="e10-btn" id="cmd-dl-bundle">⭳ Respaldo JSON</button>
@@ -3407,6 +4010,7 @@
       ${ONBOARDING_HTML}
       <div id="e10-cmd-nov"></div>
       <div id="e10-cmd-dash"></div>
+      <div id="e10-cmd-onto"></div>
       <div id="e10-cmd-radar"></div>
       <div id="e10-cmd-alerts"></div>
       <div id="e10-cmd-body"><p class="note" role="status">Cargando cruces del Centro de Comando…</p></div>
@@ -3542,6 +4146,78 @@
           <div class="meta">${hEsc(it.subtitulo)} · <i>${hEsc(it.por_que_importa)}</i>${it.url ? ` · <a href="${hUrl(it.url)}" target="_blank" rel="noopener noreferrer">fuente original ↗</a>` : ''}</div>
         </div>`).join('') || '<p class="empty">Ningún registro coincide con esa combinación de filtros.</p>'}`;
 
+      const ontoBox = Q('#e10-cmd-onto');
+      const oMod = ONTO();
+      if (ontoBox && oMod) {
+        const ontoG = getOntology();
+        const pb = oMod.buildOperationalPlaybooks(ontoG, ds, allFollows, allDossiers);
+        const opsLog = loadOpsLog();
+        ontoBox.innerHTML = `<div class="e10-card" style="margin:.55rem 0;border-color:var(--clay)">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Motor Ontológico Central, Agentes Especializados y Playbooks Operacionales</h4>
+            <span class="meta"><a href="#/grafo">Grafo Multi-Salto →</a> · <a href="#/calidad">Linaje y Entidades →</a> · <a href="#/inteligencia/investigar">Agentes IA →</a></span>
+          </div>
+          <div class="boxes" style="margin:.45rem 0">
+            <a class="box" href="#/grafo" style="text-decoration:none;color:inherit"><b>${ontoG.stats.total_entidades.toLocaleString('es-AR')}</b><span>Entidades en ontología</span></a>
+            <a class="box" href="#/grafo" style="text-decoration:none;color:inherit"><b>${ontoG.stats.total_relaciones.toLocaleString('es-AR')}</b><span>Relaciones tipificadas</span></a>
+            <a class="box" href="#/mapa" style="text-decoration:none;color:inherit"><b>${(ontoG.stats.por_tipo_entidad.territorio || 0)}</b><span>Capas territoriales Georef</span></a>
+            <a class="box" href="#/calidad" style="text-decoration:none;color:inherit"><b>${pb.total}</b><span>Playbooks sugeridos</span></a>
+          </div>
+          <div class="e10-chip-row" style="margin-bottom:.5rem">
+            <span class="meta"><b>Agentes especializados:</b></span>
+            ${oMod.AGENT_PROFILES.slice(0, 5).map(ag => `<a class="e10-btn" href="#/inteligencia/investigar">${hEsc(ag.label.replace('Agente ', ''))}</a>`).join('')}
+          </div>
+          <p class="note" style="margin:.2rem 0 .45rem">${hEsc(pb.regla_gobernanza)}</p>
+          ${pb.playbooks.map(p => `<div class="e10-dos-card" style="margin:.4rem 0;padding:.65rem .8rem">
+            <div class="traz-ficha-head">
+              <div><span class="tag ${p.prioridad === 'alta' ? 'negativo' : 'ind'}">${hEsc(p.prioridad.toUpperCase())}</span> <b>${hEsc(p.titulo)}</b></div>
+              <div class="e10-chip-row">
+                ${p.accion_sugerida && p.accion_sugerida.href ? `<a class="e10-btn" href="${hEsc(p.accion_sugerida.href)}">Abrir vista →</a>` : ''}
+                ${p.accion_sugerida && p.accion_sugerida.tipo === 'abrir_dossier' ? `<button type="button" class="e10-btn on" data-op-dossier="${hEsc(p.id)}">📁 Crear dossier sugerido</button>` : ''}
+                <button type="button" class="e10-btn" data-op-confirm="${hEsc(p.id)}">✓ Confirmar revisión</button>
+              </div>
+            </div>
+            <ul style="margin:.35rem 0 .1rem;padding-left:1.15rem">${p.pasos.map(s => `<li class="meta">${hEsc(s)}</li>`).join('')}</ul>
+          </div>`).join('')}
+          ${opsLog.length ? `<div class="meta" style="margin-top:.35rem"><b>Bitácora de decisiones analistas (${opsLog.length}):</b> ${opsLog.slice(0, 3).map(l => hEsc(l.accion) + ' (' + hEsc(fmtFecha(l.at)) + ')').join(' · ')}</div>` : ''}
+        </div>`;
+
+        const ab = getAtlasBundle();
+        if (ab) {
+          ontoBox.innerHTML += `<div class="e10-card" style="margin:.55rem 0;border-color:var(--indigo)">
+            <div class="traz-ficha-head">
+              <h4 style="margin:0">Atlas Global de Inteligencia OSINT: Actores, Financiamiento, Sectores y Estadísticas</h4>
+              <span class="meta"><a href="#/atlas/actores">Explorar actores →</a> · <a href="#/atlas/financiamiento">Financiamiento →</a> · <a href="#/atlas/convocatorias">Convocatorias →</a> · <a href="#/atlas/descubrimiento">Descubrimiento inverso →</a></span>
+            </div>
+            <div class="boxes" style="margin:.45rem 0">
+              <a class="box" href="#/atlas/actores" style="text-decoration:none;color:inherit"><b>${ab.actorsAtlas.stats.actores_nuevos_osint}</b><span>Actores OSINT nuevos (+${ab.actorsAtlas.stats.actores_preexistentes} prev.)</span></a>
+              <a class="box" href="#/atlas/financiamiento" style="text-decoration:none;color:inherit"><b>${ab.financingAtlas.resumen.total_registros}</b><span>Instrumentos financieros trazables</span></a>
+              <a class="box" href="#/atlas/convocatorias" style="text-decoration:none;color:inherit"><b>${ab.oppRadar.stats.abiertas}</b><span>Convocatorias abiertas verificadas</span></a>
+              <a class="box" href="#/atlas/sectores" style="text-decoration:none;color:inherit"><b>${ab.sectoralIntel.total_sectores}</b><span>Sectores estratégicos cruzados</span></a>
+            </div>
+            <p class="note" style="margin:0">Separación epistémica activa: ${ab.actorsAtlas.stats.actores_nuevos_osint} registros OSINT nuevos diferenciados de ${ab.actorsAtlas.stats.actores_preexistentes} preexistentes · ${ab.unknownDiscovery.nuevos_no_catalogados} candidatos pendientes de validación humana · ${ab.casesEval.aprobados}/${ab.casesEval.total} casos obligatorios validados.</p>
+          </div>`;
+        }
+
+        QA('[data-op-confirm]').forEach(btn => btn.addEventListener('click', () => {
+          const pid = btn.dataset.opConfirm;
+          const match = pb.playbooks.find(x => x.id === pid);
+          appendOpsLog({ accion: 'Revisión humana confirmada: ' + (match ? match.titulo.slice(0, 60) : pid), playbook_id: pid });
+          btn.textContent = '✓ Confirmada';
+          btn.classList.add('on');
+        }));
+        QA('[data-op-dossier]').forEach(btn => btn.addEventListener('click', () => {
+          const pid = btn.dataset.opDossier;
+          const match = pb.playbooks.find(x => x.id === pid);
+          if (match && match.accion_sugerida && match.accion_sugerida.payload) {
+            const d = upsertDossierFromSeed(match.accion_sugerida.payload);
+            appendOpsLog({ accion: 'Dossier creado desde playbook: ' + d.titulo, playbook_id: pid, dossier_id: d.id });
+            btn.textContent = '✓ Dossier abierto';
+            if (typeof toast === 'function') toast('Dossier «' + d.titulo + '» creado en Espacio de Dossiers.');
+          }
+        }));
+      }
+
       const wire = (sel, key) => {
         const el = Q(sel);
         if (el) el.addEventListener('change', () => { CC_ST[key] = el.value; paintCommandCenter(); });
@@ -3556,7 +4232,7 @@
     };
 
     setTimeout(() => {
-      need('dos', 'of', 'ofa', 'odd', 'elec', 'elres', 'elnot', 'tdoc', 'fidx', 'sck', 'obr', 'bcra', 'ev', 'pod', 'ofst', 'nomst', 'autst', 'oddst').then(paintCommandCenter).catch(paintCommandCenter);
+      need('dos', 'of', 'ofa', 'odd', 'elec', 'elres', 'elnot', 'tdoc', 'fidx', 'sck', 'sckexp', 'geoSal', 'serNac', 'fciclo', 'obr', 'bcra', 'ev', 'pod', 'ofst', 'nomst', 'autst', 'oddst', 'atlasOs', 'osintCiclo', 'osintHist', 'mac').then(paintCommandCenter).catch(paintCommandCenter);
     }, 0);
 
     return html;
@@ -3892,7 +4568,47 @@
         <label class="chk"><input type="checkbox" id="e10-rad-seg"${RAD_ST.soloSeguidos ? ' checked' : ''}> Solo mis entidades seguidas</label>
       </div>
       <p class="note" id="e10-rad-cnt" role="status"></p>
-      <div id="e10-rad-list"></div>`;
+      <div id="e10-rad-list"></div>
+      ${(() => {
+        const ab = getAtlasBundle();
+        if (!ab) return '';
+        const em = ab.emergingRadar;
+        const ca = ab.changeAlerts;
+        const caHtml = ca ? `<section class="traz-sec" id="e10-rad-osint-ciclo" aria-label="Alertas verificables de cambios en fuentes OSINT">
+          <div class="traz-ficha-head">
+            <h3 class="sh" style="margin:0">Ciclo de Actualización OSINT y Cambios Verificables (${ca.total_alertas} alertas)</h3>
+            <span class="tag ind">Recapturas sin cambio real: ${ca.recapturas_sin_cambio_real}</span>
+          </div>
+          <p class="note">${hEsc(ca.politica_monitoreo)} · Convocatorias abiertas vigentes: <b>${ca.convocatorias_abiertas_activas}</b>.</p>
+          ${(ca.alertas || []).map(al => `<div class="row2"><span><span class="tag ${al.prioridad === 'alta' ? 'vigente' : 'warnc'}">${hEsc(al.tipo.replace(/_/g, ' '))}</span> <b>${hEsc(al.titulo)}</b><br><small class="meta">${hEsc(al.detalle)}</small></span><span class="meta">${hEsc(al.fecha || '')}</span></div>`).join('') || '<p class="note">Sin cambios de contenido respecto al snapshot anterior.</p>'}
+        </section>` : '';
+        const emHtml = (em && em.senales && em.senales.length) ? `<section class="traz-sec" id="e10-rad-emergentes" aria-label="Radar de actores emergentes y cooperación multilateral">
+          <div class="traz-ficha-head">
+            <h3 class="sh" style="margin:0">Radar de Actores Emergentes, Financiamiento Multilateral y Sociedad Civil (${em.total_senales})</h3>
+            <a class="e10-btn" href="#/atlas/descubrimiento">Abrir cola de validación humana →</a>
+          </div>
+          <p class="note">${hEsc(em.regla_radar)}</p>
+          <div class="e10-dos-grid">
+            ${em.senales.slice(0, 12).map(s => `<div class="e10-card">
+              <div class="meta"><span class="tag ind">${hEsc(s.tipo_senal.replace(/_/g, ' '))}</span> <span class="tag">${hEsc(s.territorio)}</span></div>
+              <h4 style="margin:.25rem 0">${hEsc(s.actor)}</h4>
+              <p class="meta" style="margin:.15rem 0">${hEsc(s.sector)} · ${hEsc(s.evidencia)}</p>
+              <p class="note" style="margin:.2rem 0 0">${hEsc(s.advertencia_no_acusatoria)}${s.fuente_url ? ` · <a href="${hUrl(s.fuente_url)}" target="_blank" rel="noopener noreferrer">fuente ↗</a>` : ''}</p>
+            </div>`).join('')}
+          </div>
+        </section>` : '';
+        const stIdx = getStatIndex();
+        const stAl = (stIdx && ESTAT()) ? ESTAT().buildStatisticalAlerts(stIdx) : null;
+        const stAlHtml = stAl ? `<section class="traz-sec" id="e10-rad-estadistico" aria-label="Alertas estadísticas y de fuentes oficiales">
+          <div class="traz-ficha-head">
+            <h3 class="sh" style="margin:0">Alertas de Inteligencia Estadística y Revisión de Series (${stAl.total})</h3>
+            <a class="e10-btn" href="#/estadisticas">Abrir motor estadístico →</a>
+          </div>
+          <p class="note">${hEsc(stAl.politica_monitoreo)}</p>
+          ${(stAl.alertas || []).slice(0, 18).map(al => `<div class="row2"><span><span class="tag ${al.prioridad === 'alta' ? 'negativo' : 'warnc'}">${hEsc(al.tipo.replace(/_/g, ' '))}</span> <b>${hEsc(al.titulo)}</b><br><small class="meta">${hEsc(al.detalle)}</small></span><span class="meta">${hEsc(al.fecha || '')}</span></div>`).join('') || '<p class="note">Sin alertas estadísticas pendientes.</p>'}
+        </section>` : '';
+        return caHtml + emHtml + stAlHtml;
+      })()}`;
   };
 
   /* ---------- 13) GRAFO VERIFICABLE DE ENTIDADES Y RELACIONES (#/grafo y #/grafo/<tipo>:<id>) ---------- */
@@ -4016,6 +4732,71 @@
       }).join('') : '<div class="traz-empty">No hay aristas activas con los filtros de categoría seleccionados.</div>';
     };
 
+    const paintOntoGraphTools = () => {
+      const box = Q('#e10-grf-onto');
+      const oMod = ONTO();
+      if (!box || !oMod) return;
+      const ontoG = getOntology();
+      const seedKey = (GRF_ST.seedType === 'persona' ? 'per:' : (GRF_ST.seedType === 'licitacion' ? 'con:' : (GRF_ST.seedType === 'organismo' ? 'org:' : ''))) + GRF_ST.seedId;
+      const qRes = oMod.queryKnowledgeGraph(ontoG, {
+        seedId: ontoG.entities[seedKey] ? seedKey : '',
+        depth: GRF_ST.depth || 2,
+        maxNodes: 40
+      });
+      const entOpts = Object.values(ontoG.entities).slice(0, 140).map(e => ({ id: e.id, label: `[${e.tipo}] ${e.label.slice(0, 65)}` }));
+      const pathOrig = GRF_ST.pathSrc || (qRes.seed ? qRes.seed.id : (entOpts[0] && entOpts[0].id) || '');
+      const pathDest = GRF_ST.pathDst || ((qRes.nodes && qRes.nodes[1] && qRes.nodes[1].id) || (entOpts[1] && entOpts[1].id) || '');
+      const pathRes = (pathOrig && pathDest) ? oMod.findOntologyPaths(ontoG, pathOrig, pathDest, 4) : null;
+      const mets = qRes.metrics || { total_nodos: 0, total_aristas: 0, componentes_conectados: 0, concentracion_hhi: 0, top_nodos: [], explicacion_limites: '' };
+
+      box.innerHTML = `<section class="e10-card" style="margin:.9rem 0;border-color:var(--indigo)" aria-label="Inteligencia relacional multi-salto y métricas de red">
+        <div class="traz-ficha-head">
+          <h3 class="sh" style="margin:0">Knowledge Graph Multi-Salto, Caminos Verificables y Métricas Estructurales</h3>
+          <div class="e10-chip-row">
+            <label class="meta">Profundidad: <select id="e10-grf-depth"><option value="1"${(GRF_ST.depth || 2) === 1 ? ' selected' : ''}>1 salto</option><option value="2"${(GRF_ST.depth || 2) === 2 ? ' selected' : ''}>2 saltos</option><option value="3"${(GRF_ST.depth || 2) === 3 ? ' selected' : ''}>3 saltos</option></select></label>
+          </div>
+        </div>
+        <div class="boxes" style="margin:.45rem 0">
+          <div class="box"><b>${mets.total_nodos}</b><span>Nodos en subgrafo activo</span></div>
+          <div class="box"><b>${mets.total_aristas}</b><span>Relaciones ontológicas</span></div>
+          <div class="box"><b>${mets.componentes_conectados}</b><span>Componentes conectados</span></div>
+          <div class="box"><b>${mets.concentracion_hhi}</b><span>Índice HHI de grados</span></div>
+        </div>
+        <p class="note">${hEsc(mets.explicacion_limites)}</p>
+        <div class="e10-dos-grid">
+          <div class="e10-dos-card">
+            <h4>Centralidad estructural en el subgrafo (Brandes)</h4>
+            ${mets.top_nodos.slice(0, 6).map(tn => {
+              const en = ontoG.entities[tn.id];
+              return `<div class="row2"><span><span class="tag">${hEsc(en ? en.tipo : '')}</span> <b>${hEsc(en ? en.label : tn.id)}</b></span><span class="meta">Grado ${tn.grado} · Interm. ${tn.intermediacion}</span></div>`;
+            }).join('') || '<p class="note">Sin nodos conectados en el filtro actual.</p>'}
+          </div>
+          <div class="e10-dos-card">
+            <h4>Buscador de caminos entre entidades (hasta 4 saltos)</h4>
+            <div class="ctl" style="margin-bottom:.4rem">
+              <select id="e10-path-src" aria-label="Origen">${entOpts.map(o => `<option value="${hEsc(o.id)}"${o.id === pathOrig ? ' selected' : ''}>${hEsc(o.label)}</option>`).join('')}</select>
+              <select id="e10-path-dst" aria-label="Destino">${entOpts.map(o => `<option value="${hEsc(o.id)}"${o.id === pathDest ? ' selected' : ''}>${hEsc(o.label)}</option>`).join('')}</select>
+              <button type="button" id="e10-path-go" class="e10-btn on">Buscar camino</button>
+            </div>
+            ${pathRes && pathRes.caminos && pathRes.caminos.length ? pathRes.caminos.slice(0, 3).map(cam => `<div class="row2" style="display:block">
+              <div class="meta"><b>${cam.pasos} salto(s)</b> ${cam.tiene_solo_mencion ? '<span class="tag warnc">Incluye solo mención</span>' : '<span class="tag vigente">Relaciones documentadas/inferidas</span>'}</div>
+              <div class="meta">${cam.nodos.map(n => hEsc(n.label)).join(' → ')}</div>
+            </div>`).join('') : `<p class="meta">${hEsc((pathRes && pathRes.motivo) || 'Seleccioná origen y destino para calcular caminos verificables.')}</p>`}
+          </div>
+        </div>
+      </section>`;
+
+      const dSel = Q('#e10-grf-depth');
+      if (dSel) dSel.addEventListener('change', () => { GRF_ST.depth = Number(dSel.value) || 2; paintOntoGraphTools(); });
+      const pGo = Q('#e10-path-go');
+      if (pGo) pGo.addEventListener('click', () => {
+        const sEl = Q('#e10-path-src'), tEl = Q('#e10-path-dst');
+        if (sEl) GRF_ST.pathSrc = sEl.value;
+        if (tEl) GRF_ST.pathDst = tEl.value;
+        paintOntoGraphTools();
+      });
+    };
+
     setTimeout(() => {
       const tEl = Q('#e10-grf-type'), iEl = Q('#e10-grf-id'), svgEl = Q('#e10-grf-svg');
       if (tEl) tEl.addEventListener('change', () => { GRF_ST.seedType = tEl.value; GRF_ST.seedId = ''; location.hash = '#/grafo'; route(); });
@@ -4033,6 +4814,7 @@
         });
       }
       paintGraph();
+      paintOntoGraphTools();
     }, 0);
 
     return `<h2 class="sec">Grafo Verificable de Entidades y Relaciones</h2>
@@ -4060,21 +4842,38 @@
         <svg id="e10-grf-svg" class="e10-graph-svg" viewBox="0 0 760 440" role="img" aria-label="Diagrama relacional verificable"></svg>
       </div>
       <div id="e10-grf-det"></div>
+      <div id="e10-grf-onto"></div>
       <h3 class="sh">Aristas verificables registradas (${graph.edges.length})</h3>
       <div id="e10-grf-edges"></div>`;
   };
 
-  /* ---------- 14) AUDITORÍA DE CALIDAD Y COMPLETITUD DOCUMENTAL EN V.calidad ---------- */
+  /* ---------- 14) AUDITORÍA DE CALIDAD, LINAJE Y RESOLUCIÓN DE ENTIDADES EN V.calidad ---------- */
   const origCalidad10 = V.calidad;
   V.calidad = function () {
     const html = origCalidad10.apply(this, arguments);
     const paintCalidadAudit = () => {
       const el = Q('#e10-calidad-audit');
       if (!el || typeof CORE.auditDataQuality !== 'function') return;
-      const au = CORE.auditDataQuality(buildCoreDatasets(), getTrace());
+      const ds = buildCoreDatasets();
+      const tr = getTrace();
+      const au = CORE.auditDataQuality(ds, tr);
       const rh = au.resumen_hallazgos || {};
       const ic = au.indice_completitud_documental || {};
       const det = au.detalles || {};
+
+      const oMod = ONTO();
+      const ontoG = getOntology();
+      const pipe = (oMod && typeof oMod.runIntegrationPipeline === 'function') ? oMod.runIntegrationPipeline(ds, tr) : null;
+      const erRes = loadEntityResolutions();
+      const erQueue = (oMod && ontoG && typeof oMod.detectEntityResolutionCandidates === 'function')
+        ? oMod.detectEntityResolutionCandidates(ontoG, erRes.decisions)
+        : null;
+      const ciclo = (ds.fuentesEstadoCiclo && Array.isArray(ds.fuentesEstadoCiclo.fuentes)) ? ds.fuentesEstadoCiclo.fuentes : [];
+
+      const abCal = ATLAS() ? getAtlasBundle() : null;
+      const erAtlas = abCal ? abCal.erAtlas : null;
+      const q11 = abCal ? abCal.quality11 : null;
+
       el.innerHTML = `<section class="traz-sec" aria-label="Auditoría automática de calidad y brechas documentales">
         <h3 class="sh">Auditoría técnica de calidad, brechas y completitud documental</h3>
         <p class="note">${hEsc(au.nota_metodologica)}</p>
@@ -4092,6 +4891,57 @@
           <div class="box"><b>${rh.contradicciones_sin_resolver || 0} / ${rh.afirmaciones_rechazadas || 0}</b><span>Contradicciones / rechazadas</span></div>
           <div class="box"><b>${rh.documentos_bloqueados_o_ocr || 0}</b><span>Docs acceso bloqueado/OCR</span></div>
         </div>
+        ${pipe ? `<div class="e10-card" style="margin:.75rem 0;border-color:var(--indigo)">
+          <h4 style="margin:0 0 .4rem">Linaje de Datos e Integración (8 etapas · Data Lineage)</h4>
+          <p class="meta"><b>Cadena epistémica:</b> <code>${hEsc(pipe.epistemic_chain_spec)}</code> · <b>Documental:</b> <code>${hEsc(pipe.document_chain_spec)}</code></p>
+          <div class="boxes">${pipe.pipeline.map(st => `<div class="box"><b>${Number(st.count || 0).toLocaleString('es-AR')}</b><span>${hEsc(st.label)}</span></div>`).join('')}</div>
+          ${ciclo.length ? `<details style="margin-top:.45rem"><summary><b>Ciclo de vida de fuentes expandidas (${ciclo.filter(f => f.estado_ciclo === 'actualizacion_verificada').length}/${ciclo.length} con actualización verificada)</b></summary><div class="e10-dos-grid" style="margin-top:.4rem">${ciclo.map(f => `<div class="row2"><span><span class="tag ${f.estado_ciclo === 'actualizacion_verificada' ? 'vigente' : 'negativo'}">${hEsc(f.estado_ciclo)}</span> <b>${hEsc(f.fuente_id)}</b></span><span class="meta">${hEsc(f.error || f.tipo || '')}</span></div>`).join('')}</div></details>` : ''}
+        </div>` : ''}
+        ${erQueue ? `<div class="e10-card" style="margin:.75rem 0;border-color:var(--clay)">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Resolución de Entidades y Protección de Homónimos (${erQueue.total_candidatos} candidatos · ${erQueue.homonimos_protegidos} homónimos protegidos)</h4>
+            <span class="meta">Fusiones activas: <b>${erRes.approvedMerges.length}</b></span>
+          </div>
+          <p class="note">${hEsc(erQueue.regla_seguridad)}</p>
+          ${erQueue.candidatos.slice(0, 12).map(c => `<div class="row2">
+            <div>
+              <span class="tag ind">${hEsc(c.categoria)}</span> <span class="tag">${Math.round(c.score * 100)}% similitud</span>
+              <span class="tag ${c.recomendacion === 'homonimo_no_fusionar' ? 'negativo' : 'warnc'}">${hEsc(c.recomendacion.replace(/_/g, ' '))}</span>
+              <div><b>${hEsc(c.labelA)}</b> <span class="meta">(${hEsc(c.contextoA)})</span> ↔ <b>${hEsc(c.labelB)}</b> <span class="meta">(${hEsc(c.contextoB)})</span></div>
+              <div class="meta">Señales: ${hEsc(c.senales.join(', '))}${c.decision_analista ? ' · <b>Decisión actual:</b> ' + hEsc(c.decision_analista.estado) : ''}</div>
+            </div>
+            <div class="e10-chip-row">
+              ${c.recomendacion !== 'homonimo_no_fusionar' ? `<button type="button" class="e10-btn" data-er-merge="${hEsc(c.idA)}||${hEsc(c.idB)}">Unificar (reversible)</button>` : '<span class="tag negativo">Bloqueado: Homónimo</span>'}
+              <button type="button" class="e10-btn" data-er-reject="${hEsc(c.idA)}||${hEsc(c.idB)}">Son distintas</button>
+            </div>
+          </div>`).join('') || '<p class="note">Sin candidatos pendientes de revisión.</p>'}
+          ${erRes.approvedMerges.length ? `<div style="margin-top:.5rem"><b>Fusiones aplicadas (reversibles 100%):</b> ${erRes.approvedMerges.map(m => `<div class="row2"><span><code>${hEsc(m.canonicalId)}</code> ← <code>${hEsc(m.aliasId)}</code> (${hEsc(m.motivo)})</span><button type="button" class="e10-btn" data-er-revert="${hEsc(m.aliasId)}">↺ Revertir</button></div>`).join('')}</div>` : ''}
+        </div>` : ''}
+        ${erAtlas ? `<details class="e10-card" style="margin:.75rem 0">
+          <summary><b>Cruces Internacionales Bilingües y Filiales Atlas OSINT (${erAtlas.total_pares} pares candidatos · fusión automática prohibida)</b></summary>
+          <p class="note" style="margin:.4rem 0">${hEsc(erAtlas.regla)}</p>
+          ${(erAtlas.pares || []).slice(0, 12).map(p => `<div class="row2">
+            <div><span class="tag">${Math.round(p.similitud * 100)}%</span> <span class="tag negativo">Solo revisión humana</span><br><b>${hEsc(p.nombreA)}</b> <span class="meta">(${hEsc(p.fuenteA)} · ${hEsc(p.paisA)})</span> ↔ <b>${hEsc(p.nombreB)}</b> <span class="meta">(${hEsc(p.fuenteB)} · ${hEsc(p.paisB)})</span></div>
+            <span class="meta">${hEsc(p.recomendacion.replace(/_/g, ' '))}</span>
+          </div>`).join('') || '<p class="note">Sin pares bilingües detectados con similitud >= 55%.</p>'}
+        </details>` : ''}
+        ${q11 ? `<section class="e10-card" id="e10-calidad-11cat" style="margin:.75rem 0" aria-label="Panel priorizado de calidad en 11 categorías">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Panel Priorizado de Calidad y Confiabilidad (${q11.total_categorias} categorías · ${q11.prioridad_alta} prioridad alta)</h4>
+            <span class="tag vigente">Sin borrado de evidencia</span>
+          </div>
+          <p class="note">${hEsc(q11.regla_preservacion)}</p>
+          <div class="e10-cmp-wrap"><table class="e10-cmp">
+            <thead><tr><th>Prioridad</th><th>Categoría evaluada</th><th>Registros</th><th>Estado</th><th>Acción recomendada</th></tr></thead>
+            <tbody>${(q11.categorias || []).map(c => `<tr>
+              <td><span class="tag ${c.prioridad === 'alta' ? 'negativo' : (c.prioridad === 'media' ? 'warnc' : '')}">${hEsc(c.prioridad)}</span></td>
+              <td><b>${hEsc(c.categoria)}</b></td>
+              <td>${Number(c.afectados || 0).toLocaleString('es-AR')}</td>
+              <td><code>${hEsc(c.estado)}</code></td>
+              <td class="meta">${hEsc(c.accion)}</td>
+            </tr>`).join('')}</tbody>
+          </table></div>
+        </section>` : ''}
         <div class="e10-dos-grid">
           <div class="e10-dos-card">
             <h4>Fuentes con falla o sin actualización (${(det.fuentes_con_falla || []).length + (det.indec_no_actualizados || []).length})</h4>
@@ -4118,12 +4968,1523 @@
             </div>
           </div>
         </details>
+        ${(() => {
+          const sMod = ESTAT();
+          const stIdx = sMod ? getStatIndex() : null;
+          if (!sMod || !stIdx) return '';
+          const sq = sMod.auditStatisticalQuality(stIdx);
+          return `<div class="e10-card" id="e10-calidad-estadistica" style="margin:.75rem 0;border-color:var(--indigo)">
+            <div class="traz-ficha-head">
+              <h4 style="margin:0">Auditoría Estadística, Cobertura y Discrepancias (${sq.disponibles}/${sq.total_indicadores} series activas · ${sq.brechas_declaradas} brechas)</h4>
+              <a class="e10-btn" href="#/estadisticas">Ir a Calidad Estadística →</a>
+            </div>
+            <p class="note">${hEsc(sq.politica_unidades)}</p>
+            <div class="e10-est-meta"><b>Series nominales sin deflactar:</b> ${sq.series_nominales_count} · <b>Aglomerado urbano (EPH):</b> ${sq.aglomerado_urbano_count} · <b>Fuentes bloqueadas (404/403):</b> ${sq.fuentes_bloqueadas.length}</div>
+            ${sq.discrepancias.map(d => `<div class="row2"><span><b>${hEsc(d.tema)}</b><br><small class="meta">${hEsc(d.fuenteA)} vs ${hEsc(d.fuenteB)}${d.fuenteC ? ' · ' + hEsc(d.fuenteC) : ''} — ${hEsc(d.explicacion)}</small></span></div>`).join('')}
+          </div>`;
+        })()}
       </section>`;
+
+      QA('[data-er-merge]').forEach(btn => btn.addEventListener('click', () => {
+        const [idA, idB] = btn.dataset.erMerge.split('||');
+        const st = loadEntityResolutions();
+        if (!st.approvedMerges.some(m => m.aliasId === idB)) {
+          st.approvedMerges.push({ canonicalId: idA, aliasId: idB, motivo: 'Unificación manual verificada', fecha: new Date().toISOString() });
+        }
+        st.decisions.push({ idA, idB, estado: 'unificadas_manual', fecha: new Date().toISOString() });
+        saveEntityResolutions(st);
+        paintCalidadAudit();
+      }));
+      QA('[data-er-reject]').forEach(btn => btn.addEventListener('click', () => {
+        const [idA, idB] = btn.dataset.erReject.split('||');
+        const st = loadEntityResolutions();
+        st.rejectedPairs.push([idA, idB]);
+        st.decisions.push({ idA, idB, estado: 'distintas_confirmado', fecha: new Date().toISOString() });
+        saveEntityResolutions(st);
+        paintCalidadAudit();
+      }));
+      QA('[data-er-revert]').forEach(btn => btn.addEventListener('click', () => {
+        const alId = btn.dataset.erRevert;
+        const st = loadEntityResolutions();
+        st.approvedMerges = st.approvedMerges.filter(m => m.aliasId !== alId);
+        saveEntityResolutions(st);
+        paintCalidadAudit();
+      }));
     };
     setTimeout(() => {
-      need('cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'pod', 'aut', 'nomst', 'ofst', 'autst', 'oddst', 'ind').then(paintCalidadAudit).catch(paintCalidadAudit);
+      need('cur', 'fidx', 'tdoc', 'of', 'ofa', 'odd', 'pod', 'aut', 'nomst', 'ofst', 'autst', 'oddst', 'ind', 'sckexp', 'geoSal', 'serNac', 'fciclo', 'atlasOs', 'osintCiclo', 'osintHist').then(paintCalidadAudit).catch(paintCalidadAudit);
     }, 0);
     return html + '<div id="e10-calidad-audit"><p class="note" role="status">Ejecutando auditoría técnica de calidad y brechas…</p></div>';
+  };
+
+  /* ---------- 15) ATLAS GLOBAL DE INTELIGENCIA OSINT (#/atlas y #/atlas/<subvista>) ---------- */
+  const ATLAS_ST = {
+    tab: 'panoramica',
+    actQ: '',
+    actMacro: '',
+    actAlcance: '',
+    actSector: '',
+    actOrigen: '',
+    actUso: '',
+    selectedActorId: '',
+    revQ: 'Minería',
+    discSoloNuevos: true,
+    discRel: '',
+    finQ: '',
+    finEstado: '',
+    finFinanciador: '',
+    finSoloSalta: false,
+    oppQ: '',
+    oppSector: '',
+    oppMostrarCerradas: true,
+    secName: 'Minería y Recursos Críticos',
+    statQ: '',
+    statNivel: '',
+    fntEstado: ''
+  };
+  const ATLAS_TABS = [
+    ['panoramica', 'Panorámica y 8 casos'],
+    ['actores', 'Actores globales'],
+    ['descubrimiento', 'Descubrimiento e inversa'],
+    ['financiamiento', 'Financiamiento'],
+    ['convocatorias', 'Convocatorias'],
+    ['sectores', 'Sectores estratégicos'],
+    ['estadisticas', 'Estadísticas globales'],
+    ['fuentes', 'Fuentes y licencias']
+  ];
+
+  const usoTag = u => {
+    if (u === 'permitido') return '<span class="tag vigente">uso comercial: permitido</span>';
+    if (u === 'prohibido') return '<span class="tag negativo">uso comercial: prohibido</span>';
+    return '<span class="tag warnc">uso comercial: ' + hEsc(String(u || 'no_determinado').replace(/_/g, ' ')) + '</span>';
+  };
+
+  const renderAtlasView = (subSpec) => {
+    const ab = getAtlasBundle();
+    const aMod = ATLAS();
+    if (!ab || !aMod) {
+      return '<div class="traz-empty">No pudo inicializarse el motor <code>atlas_core.js</code> o faltan datasets OSINT.</div>';
+    }
+    const subParts = String(subSpec || '').split('?');
+    const cleanTab = subParts[0] || '';
+    if (cleanTab && ATLAS_TABS.some(t => t[0] === cleanTab)) ATLAS_ST.tab = cleanTab;
+    else ATLAS_ST.tab = 'panoramica';
+    if (subParts[1] && subParts[1].includes('q=')) {
+      try {
+        const qp = new URLSearchParams(subParts[1]).get('q');
+        if (qp) ATLAS_ST.revQ = qp;
+      } catch (_) {}
+    }
+
+    const { actorsAtlas, financingAtlas, oppRadar, statsAtlas, unknownDiscovery, sectoralIntel, casesEval, coverageRadar, finAudit, nexusCases } = ab;
+    const revMap = loadAtlasDiscRev();
+
+    let bodyHtml = '';
+    if (ATLAS_ST.tab === 'panoramica') {
+      const mCounts = actorsAtlas.stats.por_macro_categoria || {};
+      const osCic = (ab.datasets && ab.datasets.osintCiclo) || null;
+      const osRes = (osCic && osCic.resumen) || {};
+      const cvQ = (coverageRadar && coverageRadar.cantidad_vs_calidad) || {};
+      const cvMap = (coverageRadar && coverageRadar.mapas_7_dimensiones) || {};
+      const fres = cvMap.fecha_actualizacion || {};
+      bodyHtml = `<div class="boxes">
+          <div class="box"><b>${actorsAtlas.stats.total_integrado.toLocaleString('es-AR')}</b><span>Actores totales integrados</span></div>
+          <div class="box"><b>${actorsAtlas.stats.actores_nuevos_osint} / ${actorsAtlas.stats.actores_preexistentes}</b><span>Nuevos OSINT / preexistentes</span></div>
+          <div class="box"><b>${financingAtlas.resumen.total_registros}</b><span>Instrumentos financiamiento</span></div>
+          <div class="box"><b>${oppRadar.stats.abiertas} / ${oppRadar.stats.cerradas_o_vencidas}</b><span>Convocatorias abiertas / cerradas</span></div>
+          <div class="box"><b>${statsAtlas.total}</b><span>Series estadísticas globales + Salta</span></div>
+          <div class="box"><b>${unknownDiscovery.nuevos_no_catalogados}</b><span>Candidatos nuevos para revisar</span></div>
+        </div>
+        <div class="e10-dos-grid">
+          <div class="e10-dos-card">
+            <h4>Distribución de actores por macro-categoría (${actorsAtlas.stats.total_integrado})</h4>
+            ${Object.entries(mCounts).map(([k, v]) => `<div class="row2"><span><b>${hEsc((aMod.MACRO_LABELS && aMod.MACRO_LABELS[k]) || k)}</b></span><span class="meta">${Number(v).toLocaleString('es-AR')}</span></div>`).join('')}
+            <p class="note" style="margin-top:.45rem"><b>Regla de procedencia:</b> los ${actorsAtlas.stats.actores_nuevos_osint} actores incorporados por recolectores OSINT globales (ROR, GLEIF, IATI, BID, Banco Mundial, GlobalGiving, Datos Argentina, Crossref, Wikidata) se mantienen diferenciados de los ${actorsAtlas.stats.actores_preexistentes} ya catalogados previamente en Salta.</p>
+          </div>
+          <div class="e10-dos-card">
+            <h4>Reglas metodológicas, epistémicas y de costo cero ($0)</h4>
+            <ul style="margin:.25rem 0;padding-left:1.15rem">
+              <li class="meta"><b>Cadena epistémica obligatoria:</b> <code>Fuente → Observación → Evidencia → [Inferencia →] Afirmación → Decisión</code>.</li>
+              <li class="meta"><b>Financiamiento sin mezclas:</b> ${hEsc(financingAtlas.regla_financiera)}</li>
+              <li class="meta"><b>Convocatorias:</b> ${hEsc(oppRadar.regla_vigencia)}</li>
+              <li class="meta"><b>Licencias comerciales:</b> gratuidad de consulta ≠ permiso de uso comercial; cada fuente declara <code>uso_comercial</code>.</li>
+              <li class="meta"><b>Sin APIs pagas ni pagos:</b> arquitectura 100% abierta y verificable en disco local.</li>
+            </ul>
+          </div>
+        </div>
+        ${coverageRadar ? `<section class="e10-card" id="e10-at-coverage" aria-label="Radar de cobertura y brechas reales en 7 dimensiones">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Radar de Cobertura y Brechas en 7 Dimensiones (Cantidad vs Calidad)</h4>
+            <span class="tag ind">Completitud estructural: ${Number(cvQ.indice_completitud_actores_pct || 0)}%</span>
+          </div>
+          <p class="warn" style="margin:.45rem 0">${hEsc(cvQ.advertencia || '')}</p>
+          <div class="boxes">
+            <div class="box"><b>${Number(cvQ.fuentes_operativas || 0)} / ${Number((cvMap.fuente || []).length)}</b><span>Fuentes activas / mapeadas</span></div>
+            <div class="box"><b>${Number(cvQ.fuentes_bloqueadas_o_pendientes || 0)}</b><span>Fuentes bloqueadas / sin API</span></div>
+            <div class="box"><b>${Number(osRes.fuentes_con_cambio_contenido || 0)} / ${Number(osRes.fuentes_sin_cambio_recaptura || 0)}</b><span>Diffs SHA-256 / recapturas</span></div>
+            <div class="box"><b>${Number(fres.reciente_7d || 0)} / ${Number(fres.vigente_30d || 0)}</b><span>Actores ≤7d / ≤30d</span></div>
+          </div>
+          <div class="e10-dos-grid" style="margin-top:.55rem">
+            <div class="e10-dos-card">
+              <h4>1. Territorio · 2. Sector</h4>
+              ${(cvMap.territorio || []).map(t => `<div class="row2"><span><b>${hEsc(t.territorio)}</b> <span class="tag">${hEsc(t.calidad_cobertura)}</span></span><span class="meta">${Number(t.actores)} act. · ${Number(t.financiamientos)} fin. · ${Number(t.fuentes_distintas)} ftes.</span></div>`).join('')}
+              <details style="margin-top:.4rem"><summary class="meta">Ver mapa de 8 sectores (${(cvMap.sector || []).length})</summary>
+                ${(cvMap.sector || []).map(s => `<div class="row2"><span>${hEsc(s.sector)} <span class="tag">${hEsc(s.calidad_cobertura)}</span></span><span class="meta">${Number(s.actores)} act. · ${Number(s.convocatorias_abiertas)} abiertas</span></div>`).join('')}
+              </details>
+            </div>
+            <div class="e10-dos-card">
+              <h4>3. Categorías de actores · Brechas prioritarias</h4>
+              ${(cvMap.categoria_actor || []).map(mc => `<div class="row2"><span><b>${hEsc(mc.etiqueta)}</b> (${Number(mc.cantidad)})</span><span class="meta">web ${Number(mc.con_web_oficial_pct)}% · id ${Number(mc.con_identificador_ext_pct)}%</span></div>`).join('')}
+              ${(coverageRadar.brechas_prioritarias || []).slice(0, 3).map(b => `<div class="meta" style="margin-top:.3rem"><span class="tag ${b.prioridad === 'alta' ? 'negativo' : 'warnc'}">${hEsc(b.prioridad)}</span> <b>${hEsc(b.area)}:</b> ${hEsc(b.detalle)}</div>`).join('')}
+            </div>
+          </div>
+          ${osCic ? `<p class="note" style="margin:.45rem 0 0"><b>Último ciclo OSINT:</b> ${hEsc(String(osCic.ejecutado_at || '').slice(0, 19).replace('T', ' '))} · ${hEsc(osCic.cadencia_automatizada || 'Semanal ($0)')}.</p>` : ''}
+        </section>` : ''}
+        <section class="e10-card" aria-label="Evaluación real de los 8 casos obligatorios">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Validación de los 8 Casos Operativos Obligatorios (${casesEval.aprobados}/${casesEval.total} verificados)</h4>
+            <span class="tag ${casesEval.aprobados === casesEval.total ? 'vigente' : 'warnc'}">${casesEval.aprobados}/${casesEval.total} aprobados</span>
+          </div>
+          <div class="e10-dos-grid" style="margin-top:.55rem">
+            ${(casesEval.casos || []).map(cs => `<div class="row2">
+              <span><span class="tag ${cs.ok ? 'vigente' : 'negativo'}">${cs.ok ? 'OK' : 'FALLO'}</span> <b>${hEsc(cs.titulo)}</b><br><small class="meta">${hEsc(cs.evidencia)}</small></span>
+            </div>`).join('')}
+          </div>
+        </section>
+        ${nexusCases ? `<section class="e10-card" id="e10-at-nexus-cases" aria-label="Evaluación de los 8 casos reales de utilidad Nexus">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Validación de los 8 Casos de Utilidad Real Nexus (${nexusCases.aprobados}/${nexusCases.total} verificados)</h4>
+            <span class="tag ${nexusCases.aprobados === nexusCases.total ? 'vigente' : 'warnc'}">${nexusCases.aprobados}/${nexusCases.total} aprobados</span>
+          </div>
+          <div class="e10-dos-grid" style="margin-top:.55rem">
+            ${(nexusCases.casos || []).map(cs => `<div class="row2">
+              <span><span class="tag ${cs.ok ? 'vigente' : 'negativo'}">${cs.ok ? 'OK' : 'FALLO'}</span> <b>${hEsc(cs.titulo)}</b><br><small class="meta">${hEsc(cs.evidencia)}</small></span>
+            </div>`).join('')}
+          </div>
+        </section>` : ''}`;
+    } else if (ATLAS_ST.tab === 'actores') {
+      const flt = aMod.filterActors(actorsAtlas, {
+        texto: ATLAS_ST.actQ,
+        macro_categoria: ATLAS_ST.actMacro,
+        alcance: ATLAS_ST.actAlcance,
+        sector: ATLAS_ST.actSector,
+        origen_coleccion: ATLAS_ST.actOrigen,
+        uso_comercial: ATLAS_ST.actUso
+      });
+      const macros = Object.keys(actorsAtlas.stats.por_macro_categoria || {});
+      const alcances = Object.keys(actorsAtlas.stats.por_alcance || {});
+      const sectors = aMod.SECTOR_CATALOG || Object.keys(actorsAtlas.stats.por_sector || {});
+      const selActor = (ATLAS_ST.selectedActorId ? actorsAtlas.items.find(a => a.id === ATLAS_ST.selectedActorId) : null) || flt[0] || null;
+      const deep = selActor && typeof aMod.buildActorDeepProfile === 'function'
+        ? aMod.buildActorDeepProfile(selActor, Object.assign({}, ab, { ontology: getOntology() }))
+        : null;
+
+      bodyHtml = `<div class="ctl">
+          <input type="search" id="at-act-q" value="${hEsc(ATLAS_ST.actQ)}" placeholder="Nombre, sigla, ciudad, LEI, ROR, actividad…" aria-label="Buscar actor en el Atlas" style="flex:1;min-width:14rem">
+          <select id="at-act-mac" aria-label="Macro-categoría"><option value="">Todas las categorías</option>${macros.map(m => `<option value="${hEsc(m)}"${ATLAS_ST.actMacro === m ? ' selected' : ''}>${hEsc((aMod.MACRO_LABELS && aMod.MACRO_LABELS[m]) || m)}</option>`).join('')}</select>
+          <select id="at-act-alc" aria-label="Alcance"><option value="">Todos los alcances</option>${alcances.map(al => `<option value="${hEsc(al)}"${ATLAS_ST.actAlcance === al ? ' selected' : ''}>${hEsc(al)}</option>`).join('')}</select>
+          <select id="at-act-sec" aria-label="Sector"><option value="">Todos los sectores</option>${sectors.map(sc => `<option value="${hEsc(sc)}"${ATLAS_ST.actSector === sc ? ' selected' : ''}>${hEsc(sc)}</option>`).join('')}</select>
+          <select id="at-act-ori" aria-label="Procedencia de registro"><option value="">Nuevos + Preexistentes</option><option value="nuevo_atlas_m6"${ATLAS_ST.actOrigen === 'nuevo_atlas_m6' ? ' selected' : ''}>Solo nuevos OSINT (${actorsAtlas.stats.actores_nuevos_osint})</option><option value="preexistente"${ATLAS_ST.actOrigen === 'preexistente' ? ' selected' : ''}>Solo preexistentes (${actorsAtlas.stats.actores_preexistentes})</option></select>
+          <select id="at-act-uso" aria-label="Uso comercial"><option value="">Cualquier licencia</option><option value="permitido"${ATLAS_ST.actUso === 'permitido' ? ' selected' : ''}>Uso comercial permitido</option><option value="no_determinado"${ATLAS_ST.actUso === 'no_determinado' ? ' selected' : ''}>Uso comercial no determinado</option></select>
+        </div>
+        <p class="note" role="status"><b>${flt.length}</b> actor(es) coinciden de <b>${actorsAtlas.stats.total_integrado}</b> integrados (${actorsAtlas.stats.actores_nuevos_osint} nuevos OSINT + ${actorsAtlas.stats.actores_preexistentes} preexistentes).</p>
+        <div class="e10-dos-grid">
+          <div class="e10-dos-list" style="max-height:36rem">
+            ${flt.slice(0, 90).map(a => `<article class="e10-card" style="margin-bottom:.5rem${selActor && selActor.id === a.id ? ';border-color:var(--clay)' : ''}">
+              <div class="meta">
+                <span class="tag ${a.origen_coleccion === 'nuevo_atlas_m6' ? 'vigente' : ''}">${a.origen_coleccion === 'nuevo_atlas_m6' ? 'Nuevo OSINT' : 'Preexistente'}</span>
+                <span class="tag ind">${hEsc(a.alcance)}</span> ${usoTag(a.uso_comercial)}
+              </div>
+              <h4 style="margin:.3rem 0 .2rem">${hEsc(a.nombre)}</h4>
+              <div class="meta">${hEsc(a.tipo_actor)} · ${hEsc(a.sector)} · ${hEsc(a.provincia_region || a.pais)}</div>
+              <div class="e10-chip-row" style="margin-top:.35rem">
+                <button type="button" class="e10-btn${selActor && selActor.id === a.id ? ' on' : ''}" data-at-act-sel="${hEsc(a.id)}">Ver ficha completa</button>
+              </div>
+            </article>`).join('') || '<div class="traz-empty">Ningún actor coincide con esos filtros.</div>'}
+          </div>
+          <div>
+            ${selActor ? `<div class="traz-ficha" id="at-act-detail">
+              <div class="traz-ficha-head">
+                <div>
+                  <div class="meta">
+                    <span class="tag ${selActor.origen_coleccion === 'nuevo_atlas_m6' ? 'vigente' : ''}">${selActor.origen_coleccion === 'nuevo_atlas_m6' ? 'Nuevo registro OSINT' : 'Registro preexistente'}</span>
+                    ${usoTag(selActor.uso_comercial)}
+                    ${deep && deep.ok ? `<span class="tag ind">Completitud de ficha: ${Number(deep.calidad_ficha_pct)}%</span>` : ''}
+                  </div>
+                  <h3 style="margin:.3rem 0">${hEsc(selActor.nombre)}</h3>
+                </div>
+                <div class="e10-chip-row">
+                  ${followBtn('organizacion', selActor.id, selActor.nombre, '#/atlas/actores')}
+                  ${addDosBtn('entidad', { id: selActor.id, tipo: 'organizacion', label: selActor.nombre, href: '#/atlas/actores', nota: selActor.tipo_actor + ' · ' + selActor.fuente_nombre }, '📁 A dossier')}
+                  <a class="e10-btn" href="#/grafo/organismo:${encodeURIComponent(selActor.nombre)}">🕸️ Ver en grafo</a>
+                </div>
+              </div>
+              <dl class="traz-kv">
+                <div><dt>Macro-categoría / Tipo</dt><dd>${hEsc(selActor.macro_label || selActor.macro_categoria)} · ${hEsc(selActor.tipo_actor || 'No disponible')}</dd></div>
+                <div><dt>Sector y Presencia Territorial</dt><dd>${hEsc(selActor.sector || 'No disponible')} · ${hEsc((selActor.ciudad && selActor.ciudad !== 'No disponible' ? selActor.ciudad + ' · ' : '') + (selActor.provincia_region || '') + ' (' + (selActor.pais || 'No disponible') + ')')} · alcance ${hEsc(selActor.alcance || 'N/D')}</dd></div>
+                <div><dt>Identificador externo / CUIT</dt><dd>${selActor.identificador_externo ? hEsc((selActor.identificador_externo.sistema || '') + ': ' + (selActor.identificador_externo.codigo || 'No disponible')) : 'No disponible'} · Registro fiscal: ${hEsc(deep && deep.ok ? deep.identidad_completa.cuit_o_registro_fiscal : 'No disponible')}</dd></div>
+                <div><dt>Estado actividad y verificación</dt><dd>${hEsc(selActor.estado_actividad || 'No disponible')} · verificado ${hEsc(selActor.verificado_en || 's/f')}</dd></div>
+                <div><dt>Fuente primaria y licencia</dt><dd>${hEsc(selActor.fuente_nombre)} · <code>${hEsc(selActor.licencia || 'No determinada')}</code>${selActor.fuente_url ? ` · <a href="${hUrl(selActor.fuente_url)}" target="_blank" rel="noopener noreferrer">fuente ↗</a>` : ''}</dd></div>
+                <div><dt>Web oficial declarada</dt><dd>${CORE.safeUrl(selActor.web_oficial) ? `<a href="${hUrl(selActor.web_oficial)}" target="_blank" rel="noopener noreferrer">${hEsc(selActor.web_oficial)} ↗</a>` : 'No disponible en la fuente'}</dd></div>
+                <div><dt>Información faltante (declarada)</dt><dd>${deep && deep.ok && deep.informacion_faltante.length ? hEsc(deep.informacion_faltante.join(', ')) : (Array.isArray(selActor.campos_faltantes) && selActor.campos_faltantes.length ? hEsc(selActor.campos_faltantes.join(', ')) : 'Campos base completos')}</dd></div>
+              </dl>
+              ${deep && deep.ok ? `<div style="margin-top:.6rem">
+                <div class="row2"><span><b>Documentos y actos vinculados</b></span><span class="meta">${deep.actos_y_documentos.length}</span></div>
+                ${deep.actos_y_documentos.slice(0, 4).map(d => `<div class="meta">· ${hEsc(d.fecha)} — ${hEsc(d.titulo)} (${hEsc(d.fuente)})${d.url ? ` <a href="${hUrl(d.url)}" target="_blank" rel="noopener noreferrer">↗</a>` : ''}</div>`).join('')}
+                <div class="row2" style="margin-top:.35rem"><span><b>Financiamiento y programas (${deep.programas_y_financiamiento.length})</b> · <b>Contrataciones (${deep.contrataciones_o_adjudicaciones.length})</b></span><span class="meta">Relaciones ontológicas: ${deep.relaciones_ontologicas.length}</span></div>
+                ${deep.programas_y_financiamiento.slice(0, 4).map(f => `<div class="meta">· [${hEsc(f.rol_actor)}] ${hEsc(f.programa)} (${hEsc(f.estado_fondo)} · ${hEsc(f.moneda)})</div>`).join('')}
+                ${deep.contrataciones_o_adjudicaciones.slice(0, 3).map(ct => `<div class="meta">· [Contrato] ${hEsc(ct.detalle)} — ${hEsc(ct.monto)} (${hEsc(ct.origen)})</div>`).join('')}
+                <div class="row2" style="margin-top:.35rem"><span><b>Convocatorias relacionadas (${deep.convocatorias_relacionadas.length})</b></span><span class="meta">Directas vs referenciales</span></div>
+                ${deep.convocatorias_relacionadas.slice(0, 3).map(cv => `<div class="meta">· <span class="tag ${cv.vinculo === 'organismo_convocante_directo' ? 'vigente' : ''}">${hEsc(cv.vinculo.replace(/_/g, ' '))}</span> ${hEsc(cv.titulo)} (cierre: ${hEsc(cv.fecha_cierre || 's/d')})</div>`).join('')}
+                <div class="row2" style="margin-top:.35rem"><span><b>Homónimos / filiales NO fusionados</b></span><span class="meta">${deep.homonimos_y_filiales_no_fusionados.length}</span></div>
+                ${deep.homonimos_y_filiales_no_fusionados.slice(0, 3).map(hm => `<div class="meta">· ${hEsc(hm.nombre)} (${hEsc(hm.fuente)} · sim. ${Number(hm.similitud)}) — <em>fusión automática prohibida</em></div>`).join('')}
+                <div class="row2" style="margin-top:.35rem"><span><b>Historial de cambios detectados</b></span><span class="meta">${deep.historial_cambios_detectados.length} evento(s)</span></div>
+                ${deep.historial_cambios_detectados.slice(0, 3).map(h => `<div class="meta">· ${hEsc(String(h.fecha || '').slice(0, 10))} · campo <code>${hEsc(h.campo || 'cambio')}</code>: ${hEsc(String(h.anterior || ''))} → ${hEsc(String(h.nuevo || ''))}</div>`).join('') || '<div class="meta">Sin modificaciones registradas desde la captura base.</div>'}
+                <p class="warn" style="margin:.45rem 0 0">${hEsc(deep.advertencia_epistemica)}</p>
+              </div>` : ''}
+            </div>` : '<div class="traz-empty">Seleccioná un actor para inspeccionar su ficha verificable.</div>'}
+          </div>
+        </div>`;
+    } else if (ATLAS_ST.tab === 'descubrimiento') {
+      const revRes = aMod.runReverseDiscovery(ATLAS_ST.revQ, {
+        datasets: ab.datasets,
+        actorsAtlas,
+        financingAtlas,
+        oppRadar,
+        statsAtlas,
+        sectoralIntel
+      });
+      const cands = (unknownDiscovery.candidatos || []).filter(c => {
+        if (ATLAS_ST.discSoloNuevos && c.ya_existe_en_newar) return false;
+        if (ATLAS_ST.discRel && c.relacion_observada !== ATLAS_ST.discRel) return false;
+        return true;
+      });
+      bodyHtml = `<section class="e10-card" aria-label="Motor de Descubrimiento Inverso Multi-Dimensión">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Descubrimiento Inverso: Sector ↔ Organización ↔ Financiamiento ↔ Convocatoria ↔ Estadísticas</h4>
+            <span class="meta"><b>${revRes.total_conexiones}</b> conexiones verificables</span>
+          </div>
+          <div class="ctl">
+            <input type="search" id="at-rev-q" value="${hEsc(ATLAS_ST.revQ)}" placeholder="Ej: Minería, Litio, ProYungas, Salta, Salud, Agua…" aria-label="Consulta inversa" style="flex:1;min-width:14rem">
+            <button type="button" class="e10-btn" data-at-rev-pre="Minería">Minería</button>
+            <button type="button" class="e10-btn" data-at-rev-pre="ProYungas">ProYungas</button>
+            <button type="button" class="e10-btn" data-at-rev-pre="Energía">Energía</button>
+            <button type="button" class="e10-btn" data-at-rev-pre="Salta">Salta</button>
+          </div>
+          <p class="meta"><b>Dimensiones conectadas:</b> Sectores (${hEsc(revRes.dimensiones_conectadas.sectores.join(', ') || 'ninguno')}) · Financiadores (${hEsc(revRes.dimensiones_conectadas.financiadores.slice(0, 4).join(', ') || 'ninguno')}) · Territorios (${hEsc(revRes.dimensiones_conectadas.territorios.slice(0, 5).join(', ') || 'ninguno')})</p>
+          <div class="e10-dos-grid">
+            <div class="e10-dos-card">
+              <h4>Organizaciones (${revRes.organizaciones.length})</h4>
+              ${revRes.organizaciones.slice(0, 8).map(o => `<div class="row2"><span><b>${hEsc(o.nombre)}</b><br><small class="meta">${hEsc(o.tipo_actor)} · ${hEsc(o.provincia_region || o.pais)}</small></span><span class="tag">${hEsc(o.alcance)}</span></div>`).join('') || '<p class="note">Sin organizaciones conectadas.</p>'}
+            </div>
+            <div class="e10-dos-card">
+              <h4>Financiamiento y proyectos (${revRes.financiamientos_y_proyectos.length})</h4>
+              ${revRes.financiamientos_y_proyectos.slice(0, 8).map(f => `<div class="row2"><span><b>${hEsc(f.programa)}</b><br><small class="meta">${hEsc(f.financiador)} · ${hEsc(f.territorio)}</small></span><span class="tag ind">${hEsc(f.estado_fondo)}</span></div>`).join('') || '<p class="note">Sin financiamientos conectados.</p>'}
+            </div>
+            <div class="e10-dos-card">
+              <h4>Convocatorias (${revRes.convocatorias.length})</h4>
+              ${revRes.convocatorias.slice(0, 6).map(c => `<div class="row2"><span><b>${hEsc(c.titulo)}</b><br><small class="meta">${hEsc(c.organismo_convocante)}</small></span><span class="tag ${c.abierta ? 'vigente' : 'negativo'}">${c.abierta ? 'abierta' : 'cerrada'}</span></div>`).join('') || '<p class="note">Sin convocatorias directas.</p>'}
+            </div>
+            <div class="e10-dos-card">
+              <h4>Estadísticas relacionadas (${revRes.estadisticas.length})</h4>
+              ${revRes.estadisticas.slice(0, 6).map(s => `<div class="row2"><span><b>${hEsc(s.nombre)}</b><br><small class="meta">${hEsc(s.fuente)}</small></span><span class="meta">${hEsc(s.unidad)}</span></div>`).join('') || '<p class="note">Sin series vinculadas.</p>'}
+            </div>
+          </div>
+        </section>
+        <section class="e10-card" style="margin-top:.8rem" aria-label="Actores no catalogados descubiertos en documentos">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Actores Desconocidos Detectados en Documentos (${unknownDiscovery.nuevos_no_catalogados} nuevos · ${unknownDiscovery.ya_existentes_con_apariciones} ya catalogados)</h4>
+            <span class="meta">Con posible homónimo/variante: <b>${unknownDiscovery.con_posible_homonimo}</b></span>
+          </div>
+          <p class="warn">${hEsc(unknownDiscovery.regla_epistemica)}</p>
+          <div class="ctl">
+            <label class="chk"><input type="checkbox" id="at-disc-nuevos"${ATLAS_ST.discSoloNuevos ? ' checked' : ''}> Solo nuevos no catalogados en NEWAR</label>
+            <select id="at-disc-rel" aria-label="Tipo de relación observada"><option value="">Cualquier mención/vínculo</option><option value="vinculo_documentado"${ATLAS_ST.discRel === 'vinculo_documentado' ? ' selected' : ''}>Solo con vínculo documentado (contratación/proyecto)</option><option value="solo_mencion"${ATLAS_ST.discRel === 'solo_mencion' ? ' selected' : ''}>Solo mención documental</option></select>
+          </div>
+          ${cands.slice(0, 35).map(c => {
+            const stRev = revMap[c.id] || c.estado_revision;
+            return `<div class="row2">
+              <div>
+                <span class="tag ind">${hEsc(c.tipo_candidato)}</span>
+                <span class="tag ${c.relacion_observada === 'vinculo_documentado' ? 'vigente' : ''}">${hEsc(c.relacion_observada.replace(/_/g, ' '))}</span>
+                <span class="tag warnc">${hEsc(String(stRev).replace(/_/g, ' '))}</span>
+                ${c.posible_homonimo_o_variante ? `<span class="tag negativo">Posible variante de: ${hEsc(c.posible_homonimo_o_variante)}</span>` : ''}
+                <div style="margin:.2rem 0"><b>${hEsc(c.nombre_detectado)}</b> · <span class="meta">${hEsc(c.sector_estimado)} · ${c.apariciones.length} aparición(es)</span></div>
+                ${(c.apariciones || []).slice(0, 2).map(ap => `<div class="meta">Doc: ${hEsc(ap.titulo)} (${hEsc(ap.fuente)})${ap.url ? ` · <a href="${hUrl(ap.url)}" target="_blank" rel="noopener noreferrer">ver ↗</a>` : ''}</div>`).join('')}
+              </div>
+              <div class="e10-chip-row">
+                <button type="button" class="e10-btn${stRev === 'validado_para_incorporar' ? ' on' : ''}" data-at-rev="${hEsc(c.id)}:validado_para_incorporar">✓ Validar para ficha</button>
+                <button type="button" class="e10-btn" data-at-rev="${hEsc(c.id)}:descartado">✕ Descartar</button>
+              </div>
+            </div>`;
+          }).join('') || '<div class="traz-empty">No hay candidatos con ese filtro.</div>'}
+        </section>`;
+    } else if (ATLAS_ST.tab === 'financiamiento') {
+      const res = financingAtlas.resumen;
+      const finList = Object.keys(res.por_financiador || {});
+      const flt = financingAtlas.items.filter(f => {
+        if (ATLAS_ST.finEstado && f.estado_fondo !== ATLAS_ST.finEstado) return false;
+        if (ATLAS_ST.finFinanciador && f.financiador !== ATLAS_ST.finFinanciador) return false;
+        if (ATLAS_ST.finSoloSalta && !/salta/i.test(f.territorio)) return false;
+        if (ATLAS_ST.finQ) {
+          if (!CORE.matchTextScore(ATLAS_ST.finQ, f.programa + ' ' + f.financiador + ' ' + f.receptor + ' ' + f.territorio + ' ' + f.sector).matched) return false;
+        }
+        return true;
+      });
+      bodyHtml = `<p class="warn" role="note"><b>Regla financiera estricta:</b> ${hEsc(financingAtlas.regla_financiera)}</p>
+        <div class="boxes">
+          <div class="box"><b>${res.total_registros}</b><span>Instrumentos registrados (${res.proyectos_salta} en Salta)</span></div>
+          <div class="box"><b>USD ${(res.total_aprobado_bid_usd || 0).toLocaleString('es-AR')}</b><span>BID monto aprobado (no desembolsado)</span></div>
+          <div class="box"><b>USD ${(res.total_comprometido_bm_musd || 0).toLocaleString('es-AR')} M</b><span>Banco Mundial comprometido</span></div>
+          <div class="box"><b>USD ${(res.total_ejecutado_iati_usd || 0).toLocaleString('es-AR')}</b><span>IATI ejecutado (spend verificado)</span></div>
+          <div class="box"><b>ARS ${(res.total_presupuestado_obras_salta_ars || 0).toLocaleString('es-AR')}</b><span>Obras Salta presupuestado CKAN</span></div>
+        </div>
+        ${finAudit ? `<section class="e10-card" id="e10-at-finaudit" style="margin-bottom:.75rem" aria-label="Auditoría financiera en 7 etapas sin mezcla de monedas">
+          <div class="traz-ficha-head">
+            <h4 style="margin:0">Auditoría Financiera de 7 Etapas (sin mezcla de monedas)</h4>
+            <span class="meta">${finAudit.subtotales_aislados.length} subtotales aislados · ${finAudit.alertas_trazabilidad.length} alertas</span>
+          </div>
+          <div class="e10-chip-row" style="margin:.4rem 0">
+            <span class="tag">Anuncio: ${Number(finAudit.cobertura_etapas.anuncio || 0)}</span>
+            <span class="tag">Presupuesto: ${Number(finAudit.cobertura_etapas.presupuesto || 0)}</span>
+            <span class="tag ind">Aprobación: ${Number(finAudit.cobertura_etapas.aprobacion || 0)}</span>
+            <span class="tag ind">Compromiso: ${Number(finAudit.cobertura_etapas.compromiso || 0)}</span>
+            <span class="tag">Desembolso: ${Number(finAudit.cobertura_etapas.desembolso || 0)}</span>
+            <span class="tag vigente">Ejecución: ${Number(finAudit.cobertura_etapas.ejecucion || 0)}</span>
+            <span class="tag">Resultado reportado: ${Number(finAudit.cobertura_etapas.resultado_reportado || 0)}</span>
+          </div>
+          <div class="e10-dos-grid">
+            <div>
+              ${finAudit.subtotales_aislados.map(st => `<div class="row2"><span><b>${hEsc(st.moneda)} · ${hEsc(st.etapa)}</b></span><span class="meta">${Number(st.total).toLocaleString('es-AR')} (${Number(st.registros)} reg.)</span></div>`).join('')}
+            </div>
+            <div>
+              ${finAudit.alertas_trazabilidad.map(al => `<div class="row2"><span><span class="tag ${al.gravedad === 'alta' ? 'negativo' : 'warnc'}">${hEsc(al.tipo)}</span> ${hEsc(al.detalle)}</span></div>`).join('')}
+              <p class="note" style="margin:.35rem 0 0">${hEsc(finAudit.reglas_estrictas)}</p>
+            </div>
+          </div>
+        </section>` : ''}
+        <div class="ctl">
+          <input type="search" id="at-fin-q" value="${hEsc(ATLAS_ST.finQ)}" placeholder="Programa, código, receptor, financiador, territorio…" aria-label="Buscar financiamiento" style="flex:1;min-width:14rem">
+          <select id="at-fin-est" aria-label="Estado financiero"><option value="">Todos los estados financieros</option>${Object.keys(res.por_estado_fondo || {}).map(e => `<option value="${hEsc(e)}"${ATLAS_ST.finEstado === e ? ' selected' : ''}>${hEsc(e)} (${res.por_estado_fondo[e]})</option>`).join('')}</select>
+          <select id="at-fin-org" aria-label="Financiador"><option value="">Todos los financiadores</option>${finList.map(fn => `<option value="${hEsc(fn)}"${ATLAS_ST.finFinanciador === fn ? ' selected' : ''}>${hEsc(fn.slice(0, 48))}</option>`).join('')}</select>
+          <label class="chk"><input type="checkbox" id="at-fin-sal"${ATLAS_ST.finSoloSalta ? ' checked' : ''}> Solo con foco territorial Salta</label>
+        </div>
+        <p class="note">${flt.length} instrumento(s) mostrados.</p>
+        ${flt.slice(0, 60).map(f => `<article class="e10-card" style="margin-bottom:.6rem">
+          <div class="traz-ficha-head">
+            <div>
+              <div class="meta"><span class="tag ind">${hEsc(f.estado_fondo)}</span> <span class="tag">${hEsc(f.sector)}</span> ${usoTag(f.uso_comercial)}</div>
+              <h4 style="margin:.25rem 0">${hEsc(f.programa)}</h4>
+            </div>
+            <div class="e10-chip-row">
+              ${addDosBtn('entidad', { id: f.id, tipo: 'financiamiento', label: f.programa, href: '#/atlas/financiamiento', nota: f.financiador + ' · ' + f.estado_fondo }, '📁 A dossier')}
+              ${CORE.safeUrl(f.fuente_url) ? `<a class="e10-btn" href="${hUrl(f.fuente_url)}" target="_blank" rel="noopener noreferrer">Fuente ↗</a>` : ''}
+            </div>
+          </div>
+          <div class="meta"><b>Cadena financiera:</b> ${(f.cadena_financiera || []).map(c => `${hEsc(c.etapa)}: <b>${hEsc(c.valor)}</b>`).join(' → ')}</div>
+          <div class="meta" style="margin-top:.25rem">
+            Aprobado: <b>${typeof f.monto_aprobado === 'number' ? hEsc(f.moneda + ' ' + f.monto_aprobado.toLocaleString('es-AR')) : hEsc(String(f.monto_aprobado || 'No aplica / s/d'))}</b> ·
+            Comprometido: <b>${typeof f.monto_comprometido === 'number' ? hEsc(f.moneda + ' ' + f.monto_comprometido.toLocaleString('es-AR')) : hEsc(String(f.monto_comprometido || 'No aplica / s/d'))}</b> ·
+            Ejecutado: <b>${typeof f.monto_ejecutado === 'number' ? hEsc(f.moneda + ' ' + f.monto_ejecutado.toLocaleString('es-AR')) : hEsc(String(f.monto_ejecutado || 'No disponible'))}</b>
+          </div>
+        </article>`).join('') || '<div class="traz-empty">No hay financiamientos que coincidan con esos filtros.</div>'}`;
+    } else if (ATLAS_ST.tab === 'convocatorias') {
+      const sectors = Array.from(new Set(oppRadar.items.map(c => c.sector).filter(Boolean))).sort((a, b) => a.localeCompare(b, 'es'));
+      const matchOpp = c => {
+        if (ATLAS_ST.oppSector && c.sector !== ATLAS_ST.oppSector) return false;
+        if (ATLAS_ST.oppQ && !CORE.matchTextScore(ATLAS_ST.oppQ, c.titulo + ' ' + c.organismo_convocante + ' ' + c.sector + ' ' + c.pais).matched) return false;
+        return true;
+      };
+      const openList = oppRadar.abiertas.filter(matchOpp);
+      const closedList = oppRadar.cerradas_o_vencidas.filter(matchOpp);
+
+      bodyHtml = `<p class="warn" role="note"><b>Regla estricta de vigencia (fecha de corte ${hEsc(oppRadar.fecha_corte_radar)}):</b> ${hEsc(oppRadar.regla_vigencia)}</p>
+        <div class="boxes">
+          <div class="box"><b>${oppRadar.stats.abiertas}</b><span>Abiertas verificadas (${hEsc(oppRadar.fecha_corte_radar)})</span></div>
+          <div class="box"><b>${oppRadar.stats.cerradas_o_vencidas}</b><span>Cerradas / vencidas (separadas)</span></div>
+          <div class="box"><b>${oppRadar.stats.total}</b><span>Total indexadas en radar</span></div>
+        </div>
+        <div class="ctl">
+          <input type="search" id="at-opp-q" value="${hEsc(ATLAS_ST.oppQ)}" placeholder="Título, organismo convocante, tema, país…" aria-label="Buscar convocatorias" style="flex:1;min-width:14rem">
+          <select id="at-opp-sec" aria-label="Sector"><option value="">Todos los sectores</option>${sectors.map(sc => `<option value="${hEsc(sc)}"${ATLAS_ST.oppSector === sc ? ' selected' : ''}>${hEsc(sc)}</option>`).join('')}</select>
+          <label class="chk"><input type="checkbox" id="at-opp-cls"${ATLAS_ST.oppMostrarCerradas ? ' checked' : ''}> Mostrar historial de cerradas / vencidas</label>
+        </div>
+        <h3 class="sh">Convocatorias abiertas verificadas (${openList.length})</h3>
+        ${openList.map(c => `<article class="e10-card" style="margin-bottom:.55rem;border-left:3px solid var(--pos)">
+          <div class="traz-ficha-head">
+            <div>
+              <div class="meta"><span class="tag vigente">abierta</span> <span class="tag">${hEsc(c.sector)}</span> <span class="tag ind">${hEsc(c.jurisdiccion || c.pais)}</span> ${usoTag(c.uso_comercial)}</div>
+              <h4 style="margin:.25rem 0">${hEsc(c.titulo)}</h4>
+            </div>
+            <div class="e10-chip-row">
+              ${addDosBtn('entidad', { id: c.id, tipo: 'convocatoria', label: c.titulo, href: '#/atlas/convocatorias', nota: c.organismo_convocante + ' · cierre: ' + (c.fecha_cierre || 's/d') }, '📁 A dossier')}
+              ${CORE.safeUrl(c.fuente_url) ? `<a class="e10-btn on" href="${hUrl(c.fuente_url)}" target="_blank" rel="noopener noreferrer">Bases oficiales ↗</a>` : ''}
+            </div>
+          </div>
+          <div class="meta"><b>Convoca:</b> ${hEsc(c.organismo_convocante)} · <b>Cierre verificado:</b> ${hEsc(c.fecha_cierre || 'Ventana continua / sin fecha fija')} · <b>Elegibilidad declarada:</b> ${hEsc(c.elegibilidad || 'Verificar bases oficiales (no se presupone elegibilidad automática para Argentina/Salta)')}</div>
+        </article>`).join('') || '<div class="traz-empty">No hay convocatorias abiertas para ese filtro.</div>'}
+        ${ATLAS_ST.oppMostrarCerradas ? `<details style="margin-top:.8rem"><summary><b>Convocatorias cerradas o vencidas (${closedList.length} — nunca se muestran como abiertas)</b></summary>
+          <div style="margin-top:.5rem">
+            ${closedList.slice(0, 50).map(c => `<div class="row2"><span><span class="tag negativo">cerrada / vencida</span> <b>${hEsc(c.titulo)}</b><br><small class="meta">${hEsc(c.organismo_convocante)} · ${hEsc(c.sector)} · cierre: ${hEsc(c.fecha_cierre || 'sin dato')}</small></span>${CORE.safeUrl(c.fuente_url) ? `<a href="${hUrl(c.fuente_url)}" target="_blank" rel="noopener noreferrer">archivo ↗</a>` : ''}</div>`).join('')}
+          </div>
+        </details>` : ''}`;
+    } else if (ATLAS_ST.tab === 'sectores') {
+      const selSec = sectoralIntel.sectores.find(s => s.sector === ATLAS_ST.secName) || sectoralIntel.sectores[0];
+      bodyHtml = `<div class="ctl">
+          <select id="at-sec-sel" aria-label="Sector estratégico">${sectoralIntel.sectores.map(s => `<option value="${hEsc(s.sector)}"${selSec && selSec.sector === s.sector ? ' selected' : ''}>${hEsc(s.sector)} (${s.actores_count} act. · ${s.financiamientos_count} fin.)</option>`).join('')}</select>
+        </div>
+        ${selSec ? `<div class="traz-ficha">
+          <h3 style="margin:0 0 .4rem">${hEsc(selSec.sector)}</h3>
+          <div class="boxes">
+            <div class="box"><b>${selSec.actores_count}</b><span>Actores totales</span></div>
+            <div class="box"><b>${selSec.cobertura_territorial.salta} / ${selSec.cobertura_territorial.argentina} / ${selSec.cobertura_territorial.internacional}</b><span>Salta / Argentina / Intl.</span></div>
+            <div class="box"><b>${selSec.financiamientos_count}</b><span>Instrumentos financieros</span></div>
+            <div class="box"><b>${selSec.convocatorias_abiertas} / ${selSec.convocatorias_count}</b><span>Conv. abiertas / total</span></div>
+            <div class="box"><b>${selSec.estadisticas_count}</b><span>Series estadísticas</span></div>
+          </div>
+          ${(selSec.metricas_territoriales_extra || []).length ? `<p class="note"><b>Datos territoriales de Salta integrados:</b> ${hEsc(selSec.metricas_territoriales_extra.join(' · '))}</p>` : ''}
+          ${(selSec.brechas_datos || []).length ? `<p class="warn"><b>Brechas informadas honestamente:</b> ${hEsc(selSec.brechas_datos.join(' · '))}</p>` : ''}
+          <div class="e10-dos-grid">
+            <div class="e10-dos-card">
+              <h4>Actores clave (${selSec.actores_count})</h4>
+              ${selSec.actores_destacados.map(a => `<div class="row2"><span><b>${hEsc(a.nombre)}</b><br><small class="meta">${hEsc(a.tipo_actor)} · ${hEsc(a.provincia_region || a.pais)}</small></span><span class="tag">${hEsc(a.alcance)}</span></div>`).join('') || '<p class="note">Sin actores destacados.</p>'}
+            </div>
+            <div class="e10-dos-card">
+              <h4>Financiamiento y estadísticas (${selSec.financiamientos_count} + ${selSec.estadisticas_count})</h4>
+              ${selSec.financiamientos_destacados.slice(0, 6).map(f => `<div class="row2"><span><b>${hEsc(f.programa)}</b><br><small class="meta">${hEsc(f.financiador)}</small></span><span class="tag ind">${hEsc(f.estado_fondo)}</span></div>`).join('')}
+              ${selSec.estadisticas_destacadas.slice(0, 5).map(st => `<div class="row2"><span>${hEsc(st.nombre)}</span><span class="meta">${hEsc(st.fuente)}</span></div>`).join('')}
+            </div>
+          </div>
+        </div>` : ''}`;
+    } else if (ATLAS_ST.tab === 'estadisticas') {
+      const flt = statsAtlas.indicadores.filter(st => {
+        if (ATLAS_ST.statNivel && st.nivel !== ATLAS_ST.statNivel) return false;
+        if (ATLAS_ST.statQ && !CORE.matchTextScore(ATLAS_ST.statQ, st.nombre + ' ' + st.tema + ' ' + st.fuente + ' ' + st.codigo).matched) return false;
+        return true;
+      });
+      const fmtValP = (pMap, key) => {
+        const entry = pMap && pMap[key];
+        if (!entry || entry.ultimo_valor == null) return '<span class="meta">—</span>';
+        const v = typeof entry.ultimo_valor === 'number' ? Number(entry.ultimo_valor).toLocaleString('es-AR', { maximumFractionDigits: 2 }) : hEsc(String(entry.ultimo_valor));
+        return `<b>${v}</b> <small class="meta">(${hEsc(entry.ultimo_anio || '')})</small>`;
+      };
+      bodyHtml = `<div class="e10-card" style="margin-bottom:.65rem;border-color:var(--indigo)">
+          <div class="traz-ficha-head">
+            <div><b>Motor Integrado de Consulta Estadística Rápida (&lt; 20 ms)</b><div class="meta">102 series verificadas, comparador 24 provincias / 23 departamentos / países, mapa por capas e informes estadísticos A–J.</div></div>
+            <a class="e10-btn on" href="#/estadisticas">Abrir #/estadisticas →</a>
+          </div>
+        </div>
+        <p class="note">${hEsc(statsAtlas.regla_estadistica)}</p>
+        <div class="ctl">
+          <input type="search" id="at-st-q" value="${hEsc(ATLAS_ST.statQ)}" placeholder="PBI, minería, I+D, energía, pobreza, soja…" aria-label="Buscar indicador estadístico" style="flex:1;min-width:14rem">
+          <select id="at-st-niv" aria-label="Nivel territorial"><option value="">Global + Nacional + Salta</option><option value="global_y_pais"${ATLAS_ST.statNivel === 'global_y_pais' ? ' selected' : ''}>Comparado Internacional (ARG / LatAm / Mundo)</option><option value="nacional_y_noa"${ATLAS_ST.statNivel === 'nacional_y_noa' ? ' selected' : ''}>Nacional / NOA</option><option value="provincial_salta"${ATLAS_ST.statNivel === 'provincial_salta' ? ' selected' : ''}>Provincial Salta</option></select>
+        </div>
+        <div class="e10-cmp-wrap">
+          <table class="e10-cmp">
+            <thead><tr><th>Indicador</th><th>Naturaleza / Unidad</th><th>ARG / Salta</th><th>Chile / Brasil</th><th>Mundo (WLD)</th><th>Fuente y uso comercial</th></tr></thead>
+            <tbody>
+              ${flt.slice(0, 60).map(st => `<tr>
+                <td><b>${hEsc(st.nombre)}</b><br><small class="meta">${hEsc(st.tema || '')}</small></td>
+                <td><span class="tag">${hEsc(String(st.naturaleza || 'observado').replace(/_/g, ' '))}</span><br><small class="meta">${hEsc(st.unidad || 's/u')}</small></td>
+                <td>${st.paises && st.paises.SALTA ? fmtValP(st.paises, 'SALTA') : fmtValP(st.paises, 'ARG')}</td>
+                <td>${fmtValP(st.paises, 'CHL')} · ${fmtValP(st.paises, 'BRA')}</td>
+                <td>${fmtValP(st.paises, 'WLD')}</td>
+                <td>${hEsc(st.fuente)}<br>${usoTag(st.uso_comercial)}${CORE.safeUrl(st.fuente_url) ? ` <a href="${hUrl(st.fuente_url)}" target="_blank" rel="noopener noreferrer">↗</a>` : ''}</td>
+              </tr>`).join('') || '<tr><td colspan="6">Sin series estadísticas para ese filtro.</td></tr>'}
+            </tbody>
+          </table>
+        </div>`;
+    } else if (ATLAS_ST.tab === 'fuentes') {
+      const fList = (ab.datasets.fuentesEstadoCiclo && Array.isArray(ab.datasets.fuentesEstadoCiclo.fuentes)) ? ab.datasets.fuentesEstadoCiclo.fuentes : [];
+      const flt = fList.filter(f => !ATLAS_ST.fntEstado || f.estado_ciclo === ATLAS_ST.fntEstado);
+      const bloqueadas = fList.filter(f => f.estado_ciclo !== 'actualizacion_verificada');
+      const estados = Array.from(new Set(fList.map(f => f.estado_ciclo).filter(Boolean)));
+      bodyHtml = `<p class="warn"><b>Separación estricta gratuidad vs permiso comercial:</b> que un portal o API sea público y gratuito no autoriza automáticamente uso comercial ni redistribución. Cada fuente declara su licencia y estado verificado en el ciclo de 8 etapas.</p>
+        <div class="ctl">
+          <select id="at-fnt-est" aria-label="Estado del ciclo"><option value="">Todos los estados (${fList.length})</option>${estados.map(e => `<option value="${hEsc(e)}"${ATLAS_ST.fntEstado === e ? ' selected' : ''}>${hEsc(e)} (${fList.filter(x => x.estado_ciclo === e).length})</option>`).join('')}</select>
+        </div>
+        <div class="e10-cmp-wrap">
+          <table class="e10-cmp">
+            <thead><tr><th>Fuente</th><th>Estado ciclo</th><th>Tipo</th><th>Licencia</th><th>Uso comercial</th><th>Observación / error técnico</th></tr></thead>
+            <tbody>
+              ${flt.map(f => `<tr>
+                <td><b>${hEsc(f.fuente_id)}</b>${CORE.safeUrl(f.url) ? ` <a href="${hUrl(f.url)}" target="_blank" rel="noopener noreferrer">↗</a>` : ''}<br><small class="meta">${hEsc(f.nombre || '')}</small></td>
+                <td><span class="tag ${f.estado_ciclo === 'actualizacion_verificada' ? 'vigente' : 'negativo'}">${hEsc(f.estado_ciclo)}</span></td>
+                <td>${hEsc(f.tipo || 'No disponible')}</td>
+                <td><code>${hEsc(f.licencia || 'No determinada')}</code></td>
+                <td>${usoTag(f.uso_comercial)}</td>
+                <td class="meta">${hEsc(f.error || f.nota || 'Verificada en disco')}</td>
+              </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>
+        <div class="e10-dos-card" style="margin-top:.75rem">
+          <h4>Resumen honesto de fuentes bloqueadas o limitadas (${bloqueadas.length})</h4>
+          ${bloqueadas.map(b => `<div class="row2"><span><span class="tag negativo">${hEsc(b.estado_ciclo)}</span> <b>${hEsc(b.fuente_id)}</b></span><span class="meta">${hEsc(b.error || b.nota || 'Acceso restringido / HTML sin API')}</span></div>`).join('') || '<p class="note">Sin bloqueos declarados.</p>'}
+        </div>
+        ${(() => {
+          const osCic = ab.datasets && ab.datasets.osintCiclo;
+          const pendBacklog = (ab.datasets && ab.datasets.atlasOsint && ab.datasets.atlasOsint.fuentes_pendientes_investigacion) || [];
+          return `<div class="e10-dos-grid" style="margin-top:.75rem">
+            <div class="e10-dos-card">
+              <h4>Ciclo Continuo OSINT y Cadencia Automatizada ($0)</h4>
+              ${osCic ? `<p class="note">${hEsc(osCic.cadencia_automatizada || '')} · Última corrida: <b>${hEsc(String(osCic.ejecutado_at || '').slice(0, 19).replace('T', ' '))}</b> (${Number((osCic.resumen || {}).fuentes_con_cambio_contenido || 0)} diffs SHA-256 · ${Number((osCic.resumen || {}).fuentes_sin_cambio_recaptura || 0)} recapturas sin cambio).</p>` : '<p class="note">Sin corrida OSINT registrada.</p>'}
+            </div>
+            <div class="e10-dos-card">
+              <h4>Backlog de Fuentes Identificadas Pendientes (${pendBacklog.length})</h4>
+              ${pendBacklog.map(p => `<div class="row2"><span><b>${hEsc(p.nombre)}</b> <span class="tag warnc">${hEsc(p.tipo || 'fuente')}</span></span><span class="meta">${hEsc(p.motivo || p.proximo_paso || '')}</span></div>`).join('') || '<p class="note">Sin backlog pendiente.</p>'}
+            </div>
+          </div>`;
+        })()}`;
+    }
+
+    setTimeout(() => {
+      QA('[data-at-tab]').forEach(btn => btn.addEventListener('click', () => {
+        ATLAS_ST.tab = btn.dataset.atTab;
+        if (location.hash !== '#/atlas/' + ATLAS_ST.tab) location.hash = '#/atlas/' + ATLAS_ST.tab;
+        else if (typeof route === 'function') route();
+      }));
+      const bindVal = (sel, key, evt) => {
+        const el = Q(sel);
+        if (!el) return;
+        el.addEventListener(evt || 'change', () => {
+          ATLAS_ST[key] = el.type === 'checkbox' ? el.checked : el.value;
+          if (typeof route === 'function') route();
+        });
+      };
+      bindVal('#at-act-q', 'actQ', 'change');
+      bindVal('#at-act-mac', 'actMacro', 'change');
+      bindVal('#at-act-alc', 'actAlcance', 'change');
+      bindVal('#at-act-sec', 'actSector', 'change');
+      bindVal('#at-act-ori', 'actOrigen', 'change');
+      bindVal('#at-act-uso', 'actUso', 'change');
+      QA('[data-at-act-sel]').forEach(btn => btn.addEventListener('click', () => {
+        ATLAS_ST.selectedActorId = btn.dataset.atActSel;
+        if (typeof route === 'function') route();
+      }));
+      bindVal('#at-rev-q', 'revQ', 'change');
+      QA('[data-at-rev-pre]').forEach(btn => btn.addEventListener('click', () => {
+        ATLAS_ST.revQ = btn.dataset.atRevPre;
+        if (typeof route === 'function') route();
+      }));
+      bindVal('#at-disc-nuevos', 'discSoloNuevos', 'change');
+      bindVal('#at-disc-rel', 'discRel', 'change');
+      QA('[data-at-rev]').forEach(btn => btn.addEventListener('click', () => {
+        const [cid, st] = btn.dataset.atRev.split(':');
+        const m = loadAtlasDiscRev();
+        m[cid] = st;
+        saveAtlasDiscRev(m);
+        if (typeof route === 'function') route();
+      }));
+      bindVal('#at-fin-q', 'finQ', 'change');
+      bindVal('#at-fin-est', 'finEstado', 'change');
+      bindVal('#at-fin-org', 'finFinanciador', 'change');
+      bindVal('#at-fin-sal', 'finSoloSalta', 'change');
+      bindVal('#at-opp-q', 'oppQ', 'change');
+      bindVal('#at-opp-sec', 'oppSector', 'change');
+      bindVal('#at-opp-cls', 'oppMostrarCerradas', 'change');
+      bindVal('#at-sec-sel', 'secName', 'change');
+      bindVal('#at-st-q', 'statQ', 'change');
+      bindVal('#at-st-niv', 'statNivel', 'change');
+      bindVal('#at-fnt-est', 'fntEstado', 'change');
+    }, 0);
+
+    return `<h2 class="sec">Atlas Global de Inteligencia OSINT: Actores, Financiamiento, Sectores y Estadísticas</h2>
+      <p class="lede">Ecosistema integrado sobre fuentes abiertas reales (ROR, GLEIF, IATI, BID, Banco Mundial, GlobalGiving, FMI WEO, Datos Argentina y Salta CKAN) conectado con la ontología y los dossiers de NEWAR.</p>
+      <div class="e10-subnav" role="tablist" aria-label="Secciones del Atlas OSINT">
+        ${ATLAS_TABS.map(([id, label]) => `<button type="button" class="e10-btn${ATLAS_ST.tab === id ? ' on' : ''}" data-at-tab="${hEsc(id)}" role="tab" aria-selected="${ATLAS_ST.tab === id}">${hEsc(label)}</button>`).join('')}
+      </div>
+      <div id="e10-atlas-body">${bodyHtml}</div>`;
+  };
+  V.atlas = renderAtlasView;
+
+  /* ---------- 15) CENTRO DE INTELIGENCIA ESTADÍSTICA, ECONÓMICA Y TERRITORIAL (#/estadisticas) ---------- */
+  const EST_ST = {
+    tab: 'catalogo',
+    dim: '',
+    nat: '',
+    query: '¿Cómo está la economía de Salta?',
+    selectedId: '',
+    cmpModo: 'provincias',
+    cmpA: 'salta',
+    cmpB: 'tucuman',
+    cmpInd: 'dge:expo-totales-salta',
+    cmpPaisInd: 'wb_id_pib',
+    mapLayer: 'poblacion',
+    repModel: 'A',
+    repQuery: ''
+  };
+
+  const renderSparkSvg = serie => {
+    const pts = (Array.isArray(serie) ? serie : []).filter(p => p && typeof p.valor === 'number' && isFinite(p.valor)).slice(-24);
+    if (pts.length < 2) return '';
+    const w = 280, h = 64, pad = 6;
+    const vals = pts.map(p => p.valor);
+    const minV = Math.min.apply(null, vals);
+    const maxV = Math.max.apply(null, vals);
+    const span = (maxV - minV) || 1;
+    const coords = pts.map((p, i) => {
+      const x = pad + (i / (pts.length - 1)) * (w - pad * 2);
+      const y = h - pad - ((p.valor - minV) / span) * (h - pad * 2);
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    }).join(' ');
+    return `<svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:300px;height:64px;display:block;background:var(--raised);border:1px solid var(--line)" role="img" aria-label="Evolución histórica de la serie">
+      <polyline fill="none" stroke="var(--indigo)" stroke-width="2" points="${coords}" />
+    </svg>`;
+  };
+
+  const renderCard24Html = (card, sMod, idx, ds) => {
+    if (!card || !sMod) return '';
+    const onto = getOntology();
+    const ecoLinks = sMod.linkStatisticsToEcosystem(card, ds, onto);
+    const revs = Array.isArray(card.historial_revisiones) ? card.historial_revisiones : [];
+    const fields24 = [
+      ['1. ID', card.id],
+      ['2. Nombre', card.nombre],
+      ['3. Código', card.codigo],
+      ['4. Dimensión', card.dimension],
+      ['5. Categoría', card.categoria],
+      ['6. Subcategoría', card.subcategoria],
+      ['7. Definición', card.definicion],
+      ['8. Metodología', card.metodologia],
+      ['9. Fórmula', card.formula],
+      ['10. Unidad', card.unidad],
+      ['11. Período referencia', card.periodo_referencia],
+      ['12. Frecuencia', card.frecuencia],
+      ['13. Cobertura geográfica', card.cobertura_geografica],
+      ['14. Nivel agregación', card.nivel_agregacion],
+      ['15. Naturaleza valor', card.naturaleza_valor],
+      ['16. Fuente oficial', card.fuente_oficial],
+      ['17. Organismo productor', card.organismo_productor],
+      ['18. URL oficial', card.fuente_url || 'Sin URL directa'],
+      ['19. Licencia', card.licencia],
+      ['20. Uso comercial', card.uso_comercial],
+      ['21. Actualización fuente', card.fecha_actualizacion_fuente || 'No declarada'],
+      ['22. Extracción NEWAR', card.fecha_extraccion_newar || 'Corte actual'],
+      ['23. Confiabilidad', card.nivel_confianza_confiabilidad],
+      ['24. Hist. valores', (card.historial_valores || []).length + ' observación(es)']
+    ];
+
+    return `<article class="e10-est-card24" id="e10-est-card24" aria-label="Ficha universal de 24 campos">
+      <div class="traz-ficha-head">
+        <div>
+          <div class="e10-est-meta">Ficha Universal (24 campos) · Dimensión ${hEsc(card.dimension)} · <code>${hEsc(card.naturaleza_valor)}</code> · Confiabilidad ${hEsc(card.nivel_confianza_confiabilidad)}</div>
+          <h4 style="margin:.2rem 0">${hEsc(card.nombre)}</h4>
+        </div>
+        <div class="e10-chip-row">
+          ${addDosBtn('entidad', { id: card.id, tipo: 'estadistica', label: card.nombre, href: '#/estadisticas', nota: `${sMod.fmtNum(card.ultimo_valor)} ${card.unidad} (${card.ultimo_periodo}) · ${card.fuente_oficial}` }, '📁 A dossier')}
+          ${followBtn('estadistica', card.id, card.nombre, '#/estadisticas')}
+          ${card.fuente_url ? `<a class="e10-btn" href="${hUrl(card.fuente_url)}" target="_blank" rel="noopener noreferrer">Fuente ↗</a>` : ''}
+          <button type="button" class="e10-btn" id="est-close-card24">Cerrar</button>
+        </div>
+      </div>
+      <div class="e10-est-meta">
+        Último valor: <span class="e10-est-num">${hEsc(sMod.fmtNum(card.ultimo_valor))} ${hEsc(card.unidad)}</span> (${hEsc(card.ultimo_periodo || 'N/D')})
+        ${card.variacion_relativa_pct != null ? ` · Variación previa: <span class="e10-est-num">${card.variacion_relativa_pct > 0 ? '+' : ''}${hEsc(String(card.variacion_relativa_pct))}%</span>` : ''}
+        · Licencia: <code>${hEsc(card.licencia)}</code> · Uso comercial: <code>${hEsc(card.uso_comercial)}</code>
+      </div>
+      ${card.advertencias_y_limitaciones ? `<p class="warn">${hEsc(card.advertencias_y_limitaciones)}</p>` : ''}
+      ${renderSparkSvg(card.historial_valores)}
+      <div class="e10-est-grid24">
+        ${fields24.map(([lbl, val]) => `<div><b>${hEsc(lbl)}:</b> <span class="meta">${hEsc(String(val))}</span></div>`).join('')}
+      </div>
+      ${(card.historial_valores || []).length ? `<details style="margin-top:.45rem"><summary class="meta"><b>Serie histórica completa (${card.historial_valores.length} períodos) y trazabilidad append-only (${revs.length} snapshots)</b></summary>
+        <div class="e10-cmp-wrap"><table class="e10-cmp">
+          <thead><tr><th>Período</th><th>Valor</th><th>Unidad</th><th>Nota</th></tr></thead>
+          <tbody>${card.historial_valores.slice().reverse().slice(0, 24).map(h => `<tr><td>${hEsc(h.periodo)}</td><td class="e10-est-num">${hEsc(sMod.fmtNum(h.valor))}</td><td>${hEsc(card.unidad)}</td><td class="meta">${hEsc(h.nota || '')}</td></tr>`).join('')}</tbody>
+        </table></div>
+        ${revs.length ? `<div class="e10-est-meta">${revs.slice(-8).map(rv => `<code>${hEsc(rv.capturado_at || '')}</code>: ${hEsc(sMod.fmtNum(rv.valor))} (${hEsc(rv.periodo || '')}) [${hEsc(rv.cambio || 'inicial')}]`).join(' · ')}</div>` : ''}
+      </details>` : ''}
+      ${ecoLinks.enlaces.length ? `<div style="margin-top:.55rem;border-top:1px solid var(--line);padding-top:.45rem">
+        <div class="e10-est-meta"><b>Cruce OSINT, Empresas e Infraestructura (${ecoLinks.total})</b> — ${hEsc(ecoLinks.regla)}</div>
+        ${ecoLinks.enlaces.slice(0, 6).map(lk => `<div class="row2"><span><code>${hEsc(lk.nivel_relacion)}</code> <b>${hEsc(lk.nombre)}</b></span><span class="meta">${hEsc(lk.contexto)} · ${hEsc(lk.fuente)}</span></div>`).join('')}
+      </div>` : ''}
+    </article>`;
+  };
+
+  const origEst10 = V.estadisticas;
+  V.estadisticas = function () {
+    const legacyHtml = origEst10 ? origEst10.apply(this, arguments) : '';
+
+    const paintEstHub = () => {
+      const mount = Q('#e10-est-hub');
+      if (!mount) return;
+      const sMod = ESTAT();
+      if (!sMod) {
+        mount.innerHTML = '<p class="warn">Motor estadístico (`estadisticas_core.js`) no disponible en esta carga.</p>';
+        return;
+      }
+      const ds = buildCoreDatasets();
+      const idx = getStatIndex();
+      const qa = sMod.auditStatisticalQuality(idx);
+      const alerts = sMod.buildStatisticalAlerts(idx);
+      const qr = sMod.queryStatisticsNL(EST_ST.query, idx, { limit: 10 });
+      const selCard = EST_ST.selectedId ? idx.byId[EST_ST.selectedId] : null;
+      const verifFuentes = (idx.fuentes_consultadas || []).filter(f => f.estado_ciclo === 'actualizacion_verificada').length;
+
+      let subHtml = '';
+      if (EST_ST.tab === 'catalogo') {
+        const list = (EST_ST.dim && idx.byDimension[EST_ST.dim]) ? idx.byDimension[EST_ST.dim] : (idx.indicadores || []);
+        const flt = list.filter(c => !EST_ST.nat || c.naturaleza_valor === EST_ST.nat);
+        subHtml = `<div class="e10-chip-row" role="group" aria-label="8 Dimensiones estadísticas">
+            <button type="button" class="e10-btn${!EST_ST.dim ? ' on' : ''}" data-est-dim="">Todas (A–H · ${(idx.indicadores || []).length})</button>
+            ${sMod.DIMENSIONES_8.map(dm => `<button type="button" class="e10-btn${EST_ST.dim === dm.codigo ? ' on' : ''}" data-est-dim="${hEsc(dm.codigo)}">${hEsc(dm.codigo)}. ${hEsc(dm.nombre)} (${(idx.byDimension[dm.codigo] || []).length})</button>`).join('')}
+          </div>
+          <div class="ctl">
+            <select id="est-nat-sel" aria-label="Filtrar por naturaleza del valor">
+              <option value="">Todas las naturalezas (9 categorías)</option>
+              ${sMod.NATURALEZA_9.map(nt => `<option value="${hEsc(nt)}"${EST_ST.nat === nt ? ' selected' : ''}>${hEsc(nt.replace(/_/g, ' '))}</option>`).join('')}
+            </select>
+            <button type="button" class="e10-btn" id="est-cat-csv">⭳ Exportar catálogo visible (.csv)</button>
+          </div>
+          <div class="e10-cmp-wrap"><table class="e10-cmp">
+            <thead><tr><th>Dim.</th><th>Indicador</th><th>Valor</th><th>Var.</th><th>Período</th><th>Unidad</th><th>Cobertura / Naturaleza</th><th>Fuente</th><th>Ficha</th></tr></thead>
+            <tbody>${flt.slice(0, 80).map(c => `<tr>
+              <td><b>${hEsc(c.dimension)}</b></td>
+              <td><b>${hEsc(c.nombre)}</b><br><small class="meta">${hEsc(c.subcategoria)}</small></td>
+              <td class="e10-est-num">${hEsc(sMod.fmtNum(c.ultimo_valor))}</td>
+              <td class="e10-est-num">${c.variacion_relativa_pct != null ? hEsc((c.variacion_relativa_pct > 0 ? '+' : '') + c.variacion_relativa_pct + '%') : '—'}</td>
+              <td>${hEsc(c.ultimo_periodo || 'N/D')}</td>
+              <td>${hEsc(c.unidad)}</td>
+              <td>${hEsc(c.cobertura_geografica)}<br><code>${hEsc(c.naturaleza_valor)}</code></td>
+              <td>${hEsc(c.fuente_oficial)}<br><small class="meta">${hEsc(c.uso_comercial)}</small></td>
+              <td><button type="button" class="e10-btn" data-est-card="${hEsc(c.id)}">24 campos</button></td>
+            </tr>`).join('') || '<tr><td colspan="9">Sin indicadores en esta selección.</td></tr>'}</tbody>
+          </table></div>`;
+      } else if (EST_ST.tab === 'comparador') {
+        const cmpParams = {
+          modo: EST_ST.cmpModo,
+          entidadA: EST_ST.cmpA,
+          entidadB: EST_ST.cmpB,
+          indicadorId: EST_ST.cmpModo === 'paises' ? EST_ST.cmpPaisInd : EST_ST.cmpInd
+        };
+        const cmp = sMod.compareStatisticalEntities(cmpParams, idx);
+        const maxBar = Math.max(1, ...(cmp.graficos_valores || []).map(g => Math.abs(Number(g.valor) || 0)));
+        const provOpts = (idx.provincias || []).slice().sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+        const depOpts = (idx.departamentos || []).slice().sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+        const serOpts = (idx.indicadores || []).filter(c => c.serie && c.serie.length);
+
+        let selControls = '';
+        if (EST_ST.cmpModo === 'provincias') {
+          selControls = `<select id="est-cmp-a" aria-label="Provincia A">${provOpts.map(p => `<option value="${hEsc(p.key)}"${EST_ST.cmpA === p.key ? ' selected' : ''}>${hEsc(p.nombre)}${p.es_noa ? ' (NOA)' : ''}</option>`).join('')}</select>
+            <select id="est-cmp-b" aria-label="Provincia B">${provOpts.map(p => `<option value="${hEsc(p.key)}"${EST_ST.cmpB === p.key ? ' selected' : ''}>${hEsc(p.nombre)}${p.es_noa ? ' (NOA)' : ''}</option>`).join('')}</select>`;
+        } else if (EST_ST.cmpModo === 'departamentos') {
+          selControls = `<select id="est-cmp-a" aria-label="Departamento A">${depOpts.map(d => `<option value="${hEsc(d.key)}"${EST_ST.cmpA === d.key ? ' selected' : ''}>${hEsc(d.nombre)}</option>`).join('')}</select>
+            <select id="est-cmp-b" aria-label="Departamento B">${depOpts.map(d => `<option value="${hEsc(d.key)}"${EST_ST.cmpB === d.key ? ' selected' : ''}>${hEsc(d.nombre)}</option>`).join('')}</select>`;
+        } else if (EST_ST.cmpModo === 'paises') {
+          selControls = `<select id="est-cmp-pais-ind" aria-label="Indicador internacional">
+            <option value="wb_id_pib"${EST_ST.cmpPaisInd === 'wb_id_pib' ? ' selected' : ''}>Gasto en I+D (% del PIB · Banco Mundial WDI)</option>
+            <option value="ilo_unemp"${EST_ST.cmpPaisInd === 'ilo_unemp' ? ' selected' : ''}>Tasa de desocupación (% · OIT ILOSTAT)</option>
+            <option value="wb_industria"${EST_ST.cmpPaisInd === 'wb_industria' ? ' selected' : ''}>Valor agregado industrial (% PIB · BM WDI)</option>
+            <option value="imf_pib"${EST_ST.cmpPaisInd === 'imf_pib' ? ' selected' : ''}>Crecimiento real del PIB (% · FMI WEO)</option>
+          </select>`;
+        } else if (EST_ST.cmpModo === 'periodos') {
+          selControls = `<select id="est-cmp-ind" aria-label="Serie temporal" style="flex:1;min-width:14rem">${serOpts.map(s => `<option value="${hEsc(s.id)}"${EST_ST.cmpInd === s.id ? ' selected' : ''}>${hEsc(s.nombre)} (${s.serie.length} pts)</option>`).join('')}</select>`;
+        } else {
+          selControls = `<select id="est-cmp-a" aria-label="Serie A" style="flex:1;min-width:12rem">${(idx.indicadores || []).map(s => `<option value="${hEsc(s.id)}"${EST_ST.cmpA === s.id ? ' selected' : ''}>${hEsc(s.nombre)} [${hEsc(s.unidad)}]</option>`).join('')}</select>
+            <select id="est-cmp-b" aria-label="Serie B" style="flex:1;min-width:12rem">${(idx.indicadores || []).map(s => `<option value="${hEsc(s.id)}"${EST_ST.cmpB === s.id ? ' selected' : ''}>${hEsc(s.nombre)} [${hEsc(s.unidad)}]</option>`).join('')}</select>`;
+        }
+
+        subHtml = `<div class="ctl">
+            <select id="est-cmp-modo" aria-label="Modo de comparación">
+              <option value="provincias"${EST_ST.cmpModo === 'provincias' ? ' selected' : ''}>24 Provincias Argentinas (Censo / NOA)</option>
+              <option value="departamentos"${EST_ST.cmpModo === 'departamentos' ? ' selected' : ''}>23 Departamentos de Salta</option>
+              <option value="indicadores"${EST_ST.cmpModo === 'indicadores' ? ' selected' : ''}>Serie vs Serie / Auditoría de fuentes</option>
+              <option value="periodos"${EST_ST.cmpModo === 'periodos' ? ' selected' : ''}>Comparación Temporal (misma serie)</option>
+              <option value="paises"${EST_ST.cmpModo === 'paises' ? ' selected' : ''}>Comparador Internacional (ARG / CHL / BRA / URY / WLD)</option>
+            </select>
+            ${selControls}
+          </div>
+          ${(cmp.compatibilidad && cmp.compatibilidad.warnings && cmp.compatibilidad.warnings.length) ? `<p class="warn" role="note"><b>Control estricto de compatibilidad:</b> ${hEsc(cmp.compatibilidad.warnings.join(' · '))}</p>` : ''}
+          <h4 style="margin:.4rem 0">${hEsc(cmp.titulo)}</h4>
+          <p class="meta">${hEsc(cmp.resumen)}</p>
+          ${(cmp.graficos_valores || []).length ? `<div style="margin:.55rem 0">${cmp.graficos_valores.map(g => {
+            const pct = Math.max(2, Math.round((Math.abs(Number(g.valor) || 0) / maxBar) * 100));
+            return `<div class="e10-est-bar-row"><span>${hEsc(g.label)}</span><div class="e10-est-bar-track"><span class="e10-est-bar-fill" style="width:${pct}%"></span></div><span class="e10-est-num">${hEsc(sMod.fmtNum(g.valor))}</span></div>`;
+          }).join('')}</div>` : ''}
+          <div class="e10-cmp-wrap"><table class="e10-cmp">
+            <thead><tr><th>Métrica / Período</th><th>Unidad</th><th>Entidad / Serie A</th><th>Valor A</th><th>Entidad / Serie B</th><th>Valor B</th><th>Diferencia</th></tr></thead>
+            <tbody>${(cmp.filas || []).map(r => `<tr>
+              <td><b>${hEsc(r.metrica)}</b></td>
+              <td>${hEsc(r.unidad)}</td>
+              <td>${hEsc(r.entidadA)}</td>
+              <td class="e10-est-num">${hEsc(sMod.fmtNum(r.valorA))}</td>
+              <td>${hEsc(r.entidadB)}</td>
+              <td class="e10-est-num">${hEsc(sMod.fmtNum(r.valorB))}</td>
+              <td class="e10-est-num">${r.diferencia != null ? hEsc(sMod.fmtNum(r.diferencia)) : 'Bloqueado / N/A'}</td>
+            </tr>`).join('')}</tbody>
+          </table></div>
+          <div class="e10-chip-row">
+            <button type="button" class="e10-btn on" id="est-cmp-csv">⭳ Exportar CSV (.csv)</button>
+            <button type="button" class="e10-btn" id="est-cmp-md">⭳ Exportar Markdown (.md)</button>
+            <button type="button" class="e10-btn" id="est-cmp-json">⭳ Exportar JSON</button>
+          </div>`;
+      } else if (EST_ST.tab === 'mapa') {
+        const ml = sMod.buildStatisticalMapLayers(idx, EST_ST.mapLayer);
+        const pts = ml.departamentos.filter(d => d.lat != null && d.lon != null);
+        let svgTerr = '';
+        if (pts.length) {
+          const lons = pts.map(d => d.lon), lats = pts.map(d => d.lat);
+          const minLo = Math.min.apply(null, lons) - 0.3, maxLo = Math.max.apply(null, lons) + 0.3;
+          const minLa = Math.min.apply(null, lats) - 0.3, maxLa = Math.max.apply(null, lats) + 0.3;
+          const w = 520, h = 260;
+          const px = lo => ((lo - minLo) / ((maxLo - minLo) || 1)) * (w - 40) + 20;
+          const py = la => h - (((la - minLa) / ((maxLa - minLa) || 1)) * (h - 40) + 20);
+          const maxVal = Math.max(1, ...pts.map(d => Math.abs(d.valor_capa || 0)));
+          const circles = pts.map(d => {
+            const cx = px(d.lon), cy = py(d.lat);
+            const r = d.valor_capa != null ? Math.min(19, Math.max(5, 5 + Math.sqrt(Math.max(0, d.valor_capa) / maxVal) * 14)) : 4.5;
+            const fill = d.valor_capa != null ? 'var(--indigo)' : 'var(--soft)';
+            return `<g><circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(1)}" fill="${fill}" stroke="var(--ink)" stroke-width="1" opacity="0.85"><title>${hEsc(d.nombre)}: ${d.valor_capa != null ? hEsc(sMod.fmtNum(d.valor_capa) + ' ' + ml.capa.unidad) : 'Sin desglose'}</title></circle><text x="${cx.toFixed(1)}" y="${(cy - r - 3).toFixed(1)}" text-anchor="middle" font-size="9" fill="var(--ink)">${hEsc(d.nombre.slice(0, 14))}</text></g>`;
+          }).join('');
+          svgTerr = `<div class="e10-graph-wrap" style="margin:.55rem 0"><svg viewBox="0 0 ${w} ${h}" class="e10-graph-svg" style="max-height:270px" role="img" aria-label="Mapa estadístico de Salta por departamentos">${circles}</svg></div>`;
+        }
+        subHtml = `<div class="ctl">
+            <select id="est-map-layer" aria-label="Capa estadística departamental">
+              ${ml.catalogo_capas.map(c => `<option value="${hEsc(c.id)}"${c.id === ml.capa.id ? ' selected' : ''}>${hEsc(c.label)} (${hEsc(c.unidad)})</option>`).join('')}
+            </select>
+            <a class="e10-btn" href="#/mapa">Abrir vista completa #/mapa →</a>
+          </div>
+          <p class="note">${hEsc(ml.aviso_coordenadas)}</p>
+          ${svgTerr}
+          <div class="e10-cmp-wrap"><table class="e10-cmp">
+            <thead><tr><th>#</th><th>Departamento</th><th>${hEsc(ml.capa.label)}</th><th>Población Censo 2022</th><th>Obras</th><th>Munis Georef</th></tr></thead>
+            <tbody>${ml.departamentos.map((dp, i) => `<tr>
+              <td class="e10-est-num">${i + 1}</td>
+              <td><b>${hEsc(dp.nombre)}</b></td>
+              <td class="e10-est-num">${dp.valor_capa != null ? hEsc(sMod.fmtNum(dp.valor_capa) + ' ' + ml.capa.unidad) : 'Sin desglose'}</td>
+              <td class="e10-est-num">${hEsc(sMod.fmtNum(dp.poblacion, 0))}</td>
+              <td class="e10-est-num">${dp.obras_count || 0}</td>
+              <td class="e10-est-num">${dp.municipios_count || 0}</td>
+            </tr>`).join('')}</tbody>
+          </table></div>`;
+      } else if (EST_ST.tab === 'calidad') {
+        subHtml = `<p class="warn"><b>Política epistemológica y de unidades:</b> ${hEsc(qa.politica_unidades)}</p>
+          <div class="e10-est-kpis">
+            <div class="e10-est-kpi"><b>${qa.disponibles}/${qa.total_indicadores}</b><span>Series disponibles</span></div>
+            <div class="e10-est-kpi"><b>${qa.brechas_declaradas}</b><span>Brechas declaradas</span></div>
+            <div class="e10-est-kpi"><b>${qa.discrepancias.length}</b><span>Discrepancias explicadas</span></div>
+            <div class="e10-est-kpi"><b>${qa.series_nominales_count}</b><span>Series ARS nominales</span></div>
+            <div class="e10-est-kpi"><b>${qa.aglomerado_urbano_count}</b><span>Series EPH aglomerado</span></div>
+            <div class="e10-est-kpi"><b>${qa.fuentes_bloqueadas.length}</b><span>Fuentes bloqueadas (404/403)</span></div>
+          </div>
+          <h4 style="margin:.6rem 0 .35rem">Reconciliación de discrepancias inter-fuente (${qa.discrepancias.length})</h4>
+          ${qa.discrepancias.map(d => `<div class="row2"><span><b>${hEsc(d.tema)}</b><br><small class="meta">${hEsc(d.fuenteA)} vs ${hEsc(d.fuenteB)}${d.fuenteC ? ' · ' + hEsc(d.fuenteC) : ''}</small><br><small class="note">${hEsc(d.explicacion)}</small></span></div>`).join('')}
+          <h4 style="margin:.7rem 0 .35rem">Fuentes bloqueadas o limitadas y alternativas verificadas (${qa.fuentes_bloqueadas.length})</h4>
+          ${qa.fuentes_bloqueadas.map(b => `<div class="row2"><span><span class="tag negativo">${hEsc(String(b.http_status || b.estado))}</span> <b>${hEsc(b.nombre || b.fuente_id)}</b><br><small class="meta">${hEsc(b.detalle)} · Alternativa: ${hEsc(b.alternativa_verificada || 'manual')}</small></span></div>`).join('') || '<p class="note">Sin bloqueos activos.</p>'}
+          <h4 style="margin:.7rem 0 .35rem">Alertas de actualización y revisiones históricas (${alerts.total})</h4>
+          <p class="note">${hEsc(alerts.politica_monitoreo)}</p>
+          ${alerts.alertas.slice(0, 12).map(a => `<div class="row2"><span><span class="tag ${a.prioridad === 'alta' ? 'negativo' : 'warnc'}">${hEsc(a.tipo.replace(/_/g, ' '))}</span> <b>${hEsc(a.titulo)}</b></span><span class="meta">${hEsc(a.detalle)}</span></div>`).join('')}`;
+      } else if (EST_ST.tab === 'informes') {
+        const rep = sMod.generateStatisticalReport(EST_ST.repModel, { query: EST_ST.repQuery }, idx, ds);
+        subHtml = `<div class="ctl">
+            <select id="est-rep-mod" aria-label="Modelo de informe estadístico A-J">
+              ${sMod.STATISTICAL_REPORT_MODELS_AJ.map(m => `<option value="${hEsc(m.codigo)}"${EST_ST.repModel === m.codigo ? ' selected' : ''}>Modelo ${hEsc(m.codigo)} · ${hEsc(m.nombre)}</option>`).join('')}
+            </select>
+            <input type="text" id="est-rep-q" value="${hEsc(EST_ST.repQuery)}" placeholder="Foco opcional (ej. litio, IPC, salarios)…" style="flex:1;min-width:12rem">
+            <button type="button" class="e10-btn on" id="est-rep-md">⭳ Descargar Markdown (.md)</button>
+            <button type="button" class="e10-btn" id="est-rep-json">⭳ Descargar JSON</button>
+            <a class="e10-btn" href="#/informes/estadistico_aj:${hEsc(encodeURIComponent(EST_ST.repModel))}">Abrir en #/informes →</a>
+          </div>
+          <article class="e10-doc-box">
+            <div class="e10-est-meta">${hEsc(rep.alcance)} · Fecha de corte: ${hEsc(rep.fecha_corte)}</div>
+            <h4 style="margin:.25rem 0">${hEsc(rep.titulo)}</h4>
+            <p class="meta">${hEsc(rep.resumen_ejecutivo)}</p>
+            <ul>${(rep.hallazgos_clave || []).slice(0, 6).map(h => `<li class="meta">${hEsc(h)}</li>`).join('')}</ul>
+            ${(rep.brechas_declaradas || []).length ? `<p class="warn"><b>Brechas declaradas:</b> ${hEsc(rep.brechas_declaradas.join(' · '))}</p>` : ''}
+          </article>`;
+      }
+
+      mount.innerHTML = `<div class="traz-ficha-head">
+          <div>
+            <h2 class="sec" style="margin:0">Motor de Inteligencia Estadística, Económica y Territorial</h2>
+            <p class="lede" style="margin:.2rem 0 .4rem">Consulta rápida en lenguaje natural (&lt; 20 ms), catálogo en 8 dimensiones (A–H), ficha de 24 campos, comparador multiterritorial y trazabilidad total de costo $0.</p>
+          </div>
+        </div>
+        <div class="e10-est-kpis">
+          <div class="e10-est-kpi"><b>${idx.disponibles_count}/${idx.total_indicadores}</b><span>Indicadores verificados</span></div>
+          <div class="e10-est-kpi"><b>${idx.brechas_count}</b><span>Brechas oficiales declaradas</span></div>
+          <div class="e10-est-kpi"><b>24 · 23 · 60</b><span>Provincias · Deptos · Munis</span></div>
+          <div class="e10-est-kpi"><b>${verifFuentes}/${(idx.fuentes_consultadas || []).length}</b><span>Fuentes activas (costo $0)</span></div>
+          <div class="e10-est-kpi"><b>${qr.tiempo_ms} ms</b><span>Latencia de consulta NL</span></div>
+        </div>
+        <form class="ctl" id="est-nl-form" role="search">
+          <input type="search" id="est-nl-q" value="${hEsc(EST_ST.query)}" placeholder="Preguntá en lenguaje natural (ej. ¿Cuál es el PBG de Salta?, Inflación NOA, Litio, Desempleo…)" aria-label="Consulta rápida estadística" style="flex:1;min-width:16rem">
+          <button type="submit" class="e10-btn on" id="est-nl-go">Consultar (&lt;20 ms)</button>
+        </form>
+        <div class="e10-chip-row" aria-label="Consultas de ejemplo">
+          ${[
+            '¿Cuál es el Producto Bruto Geográfico de Salta?',
+            '¿Cómo está la economía de Salta?',
+            '¿Cuántos establecimientos industriales hay en Salta?',
+            '¿Cuál es la tasa de desempleo de Salta?',
+            '¿Cuánto exporta Salta?',
+            'Evolución inflación NOA'
+          ].map(pr => `<button type="button" class="e10-btn" data-est-preset="${hEsc(pr)}">${hEsc(pr)}</button>`).join('')}
+        </div>
+        <div class="e10-est-answer${qr.brechaDetectada ? ' gap' : ''}" id="e10-est-answer" role="region" aria-label="Respuesta estadística directa">
+          <div class="e10-est-meta">Respuesta directa en <b>${qr.tiempo_ms} ms</b> · Estado: <code>${hEsc(qr.estado_respuesta)}</code> · Resultados encontrados: ${qr.total_coincidencias}</div>
+          <p style="margin:.35rem 0;font-weight:500">${hEsc(qr.respuesta_concreta)}</p>
+          ${qr.brechaDetectada ? `<div class="warn" style="margin:.4rem 0"><b>Brecha oficial declarada:</b> ${hEsc(qr.brechaDetectada)}${(qr.fuentesSugeridas || []).length ? `<br><b>Fuentes primarias requeridas:</b> ${hEsc(qr.fuentesSugeridas.join(' · '))}` : ''}</div>` : ''}
+          ${qr.resultados.length ? `<div style="margin-top:.5rem">${qr.resultados.slice(0, 6).map(r => `<div class="row2">
+            <span><span class="tag ind">${hEsc(r.dimension)}</span> <b>${hEsc(r.nombre)}</b><br><small class="meta">${hEsc(r.cobertura_geografica)} · ${hEsc(r.fuente_oficial)} · <code>${hEsc(r.naturaleza_valor)}</code></small></span>
+            <span class="e10-chip-row"><span class="e10-est-num">${hEsc(sMod.fmtNum(r.ultimo_valor))} ${hEsc(r.unidad)}</span> (${hEsc(r.ultimo_periodo || 'N/D')}) <button type="button" class="e10-btn" data-est-card="${hEsc(r.id)}">24 campos</button></span>
+          </div>`).join('')}</div>` : ''}
+        </div>
+        ${selCard ? renderCard24Html(selCard, sMod, idx, ds) : ''}
+        <div class="e10-subnav" role="tablist" aria-label="Módulos del Motor Estadístico">
+          ${[
+            ['catalogo', 'Catálogo 8 Dimensiones (A–H)'],
+            ['comparador', 'Comparador Multi-Territorial'],
+            ['mapa', 'Mapa Estadístico (7 capas)'],
+            ['calidad', 'Calidad, Brechas y Discrepancias'],
+            ['informes', 'Informes Estadísticos (A–J)']
+          ].map(([id, lbl]) => `<button type="button" class="e10-btn${EST_ST.tab === id ? ' on' : ''}" data-est-tab="${hEsc(id)}" role="tab" aria-selected="${EST_ST.tab === id}">${hEsc(lbl)}</button>`).join('')}
+        </div>
+        <div id="e10-est-subview">${subHtml}</div>`;
+
+      // Bind event listeners cleanly (cero manejadores inline para auditoria_seguridad.py)
+      const form = Q('#est-nl-form');
+      if (form) form.addEventListener('submit', e => {
+        e.preventDefault();
+        const inp = Q('#est-nl-q');
+        EST_ST.query = inp ? inp.value : '';
+        paintEstHub();
+      });
+      QA('[data-est-preset]').forEach(b => b.addEventListener('click', () => {
+        EST_ST.query = b.dataset.estPreset;
+        paintEstHub();
+      }));
+      QA('[data-est-tab]').forEach(b => b.addEventListener('click', () => {
+        EST_ST.tab = b.dataset.estTab;
+        paintEstHub();
+      }));
+      QA('[data-est-dim]').forEach(b => b.addEventListener('click', () => {
+        EST_ST.dim = b.dataset.estDim;
+        paintEstHub();
+      }));
+      QA('[data-est-card]').forEach(b => b.addEventListener('click', () => {
+        EST_ST.selectedId = b.dataset.estCard;
+        paintEstHub();
+        const el24 = Q('#e10-est-card24');
+        if (el24 && el24.scrollIntoView) el24.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }));
+      const clsBtn = Q('#est-close-card24');
+      if (clsBtn) clsBtn.addEventListener('click', () => { EST_ST.selectedId = ''; paintEstHub(); });
+
+      const natSel = Q('#est-nat-sel');
+      if (natSel) natSel.addEventListener('change', () => { EST_ST.nat = natSel.value; paintEstHub(); });
+      const catCsvBtn = Q('#est-cat-csv');
+      if (catCsvBtn) catCsvBtn.addEventListener('click', () => {
+        const list = (EST_ST.dim && idx.byDimension[EST_ST.dim]) ? idx.byDimension[EST_ST.dim] : (idx.indicadores || []);
+        const flt = list.filter(c => !EST_ST.nat || c.naturaleza_valor === EST_ST.nat);
+        const safeC = v => '"' + String(v == null ? '' : v).replace(/^[=+\-@]/, "'$&").replace(/"/g, '""') + '"';
+        const lines = ['Dimension,ID,Indicador,Valor,Periodo,Unidad,Cobertura,Naturaleza,Fuente,Licencia'].concat(
+          flt.map(c => [c.dimension, c.id, c.nombre, c.ultimo_valor == null ? '' : c.ultimo_valor, c.ultimo_periodo, c.unidad, c.cobertura_geografica, c.naturaleza_valor, c.fuente_oficial, c.licencia].map(safeC).join(','))
+        );
+        dlBlob('newar-catalogo-estadistico.csv', '\ufeff' + lines.join('\n'), 'text/csv;charset=utf-8');
+      });
+
+      const bindSel = (sel, key) => {
+        const el = Q(sel);
+        if (el) el.addEventListener('change', () => { EST_ST[key] = el.value; paintEstHub(); });
+      };
+      const modoEl = Q('#est-cmp-modo');
+      if (modoEl) modoEl.addEventListener('change', () => {
+        EST_ST.cmpModo = modoEl.value;
+        if (EST_ST.cmpModo === 'departamentos') { EST_ST.cmpA = 'capital'; EST_ST.cmpB = 'oran'; }
+        else if (EST_ST.cmpModo === 'provincias') { EST_ST.cmpA = 'salta'; EST_ST.cmpB = 'tucuman'; }
+        else if (EST_ST.cmpModo === 'indicadores') { EST_ST.cmpA = 'dge:expo-totales-salta'; EST_ST.cmpB = 'ckan:exportaciones_origen_rubros'; }
+        paintEstHub();
+      });
+      bindSel('#est-cmp-a', 'cmpA');
+      bindSel('#est-cmp-b', 'cmpB');
+      bindSel('#est-cmp-ind', 'cmpInd');
+      bindSel('#est-cmp-pais-ind', 'cmpPaisInd');
+      bindSel('#est-map-layer', 'mapLayer');
+      bindSel('#est-rep-mod', 'repModel');
+      bindSel('#est-rep-q', 'repQuery');
+
+      const cmpObj = sMod.compareStatisticalEntities({
+        modo: EST_ST.cmpModo,
+        entidadA: EST_ST.cmpA,
+        entidadB: EST_ST.cmpB,
+        indicadorId: EST_ST.cmpModo === 'paises' ? EST_ST.cmpPaisInd : EST_ST.cmpInd
+      }, idx);
+      const cmpCsvBtn = Q('#est-cmp-csv');
+      if (cmpCsvBtn) cmpCsvBtn.addEventListener('click', () => dlBlob(`comparador-newar-${EST_ST.cmpModo}.csv`, sMod.comparatorToCSV(cmpObj), 'text/csv;charset=utf-8'));
+      const cmpMdBtn = Q('#est-cmp-md');
+      if (cmpMdBtn) cmpMdBtn.addEventListener('click', () => dlBlob(`comparador-newar-${EST_ST.cmpModo}.md`, sMod.comparatorToMarkdown(cmpObj), 'text/markdown;charset=utf-8'));
+      const cmpJsBtn = Q('#est-cmp-json');
+      if (cmpJsBtn) cmpJsBtn.addEventListener('click', () => dlBlob(`comparador-newar-${EST_ST.cmpModo}.json`, JSON.stringify(cmpObj, null, 2), 'application/json;charset=utf-8'));
+
+      const repObj = sMod.generateStatisticalReport(EST_ST.repModel, { query: EST_ST.repQuery }, idx, ds);
+      const repMdBtn = Q('#est-rep-md');
+      if (repMdBtn) repMdBtn.addEventListener('click', () => dlBlob(`informe-estadistico-${repObj.modelo}.md`, sMod.statisticalReportToMarkdown(repObj), 'text/markdown;charset=utf-8'));
+      const repJsBtn = Q('#est-rep-json');
+      if (repJsBtn) repJsBtn.addEventListener('click', () => dlBlob(`informe-estadistico-${repObj.modelo}.json`, JSON.stringify(repObj, null, 2), 'application/json;charset=utf-8'));
+    };
+
+    setTimeout(() => {
+      paintEstHub();
+      need('estInt', 'estHist', 'cen', 'pais', 'serNac', 'mac', 'sckexp', 'geoSal', 'obr', 'atlasOs', 'bcra', 'ind')
+        .then(paintEstHub)
+        .catch(paintEstHub);
+    }, 0);
+
+    return `<section id="e10-est-hub" class="e10-est-hub" aria-label="Motor de Inteligencia Estadística Económica y Territorial">
+        <p class="note" role="status">Inicializando índice estadístico preprocesado…</p>
+      </section>
+      <section id="e10-est-legacy" class="e10-est-legacy" aria-label="Estadísticas de medios, BCRA y agenda por poder">
+        ${legacyHtml}
+      </section>`;
+  };
+
+  /* ---------- 12) ESPACIO DE TRABAJO PROFESIONAL E INTELIGENCIA INSTITUCIONAL (#/workspace) ---------- */
+  const WS_ROLE_KEY = 'newar_workspace_role_v1';
+  const WS_ST = {
+    roleId: (() => {
+      try {
+        return localStorage.getItem(WS_ROLE_KEY) || 'consultora';
+      } catch (_) { return 'consultora'; }
+    })(),
+    tab: 'operacion',
+    flowId: 'municipio',
+    target: 'Salta',
+    lastResult: null,
+    nexusRun: null,
+    saveMsg: ''
+  };
+
+  V.workspace = spec => {
+    const wsMod = WORKSPACE();
+    if (!wsMod) {
+      return '<div class="traz-empty">No se cargó <code>workspace_core.js</code>. Recargá la aplicación.</div>';
+    }
+    if (spec) {
+      const sRaw = String(spec);
+      if (['operacion', 'primeruso', 'nexus8', 'producto'].includes(sRaw)) {
+        WS_ST.tab = sRaw;
+      } else if (sRaw.includes(':')) {
+        const col = sRaw.indexOf(':');
+        const fk = sRaw.slice(0, col);
+        const ft = decodeURIComponent(sRaw.slice(col + 1));
+        if (['municipio', 'institucion', 'persona', 'sector', 'legislativo', 'briefing'].includes(fk)) {
+          WS_ST.flowId = fk;
+          WS_ST.target = ft;
+          WS_ST.tab = 'operacion';
+          WS_ST.lastResult = null;
+        }
+      }
+    }
+
+    const paintWorkspace = () => {
+      const mount = Q('#e10-ws-root');
+      if (!mount) return;
+      const ds = buildCoreDatasets();
+      const tr = getTrace();
+      const sMod = ESTAT();
+      const aMod = ATLAS();
+      const statIdx = sMod ? getStatIndex() : null;
+      const atlasBundle = aMod ? getAtlasBundle() : null;
+      const dossiers = loadDossiersPro();
+      const follows = getAllFollows();
+      const opsLog = loadOpsLog();
+      const sh = getStorageHealth();
+      const perfilUso = getPerfilUso();
+      const deps = { CORE, ESTAT: sMod, ATLAS: aMod, ds, tr, statIdx, atlasBundle, docCat: getDocCat(), procIdx: getProc(), follows, dossiers };
+
+      if (!WS_ST.lastResult || WS_ST.lastResult.flow_id !== WS_ST.flowId || WS_ST.lastResult.target !== WS_ST.target) {
+        WS_ST.lastResult = wsMod.executeProfessionalWorkflow(WS_ST.flowId, WS_ST.target, deps);
+      }
+      if (!WS_ST.nexusRun) {
+        WS_ST.nexusRun = wsMod.runNexusEightUseCases(deps);
+      }
+
+      const ov = wsMod.buildWorkspaceOverview({
+        roleId: WS_ST.roleId,
+        dossiers,
+        follows,
+        ds,
+        tr,
+        statIdx,
+        CORE,
+        opsLog,
+        backupMeta: readBackupMeta()
+      });
+
+      const roleObj = ov.role;
+      const wf = WS_ST.lastResult;
+      const nx = WS_ST.nexusRun;
+      const met = ov.metricas_locales;
+
+      const flowLabels = {
+        municipio: '1. Investigar un municipio / depto',
+        institucion: '2. Investigar una institución',
+        persona: '3. Investigar una persona pública',
+        sector: '4. Investigar un sector económico',
+        legislativo: '5. Investigar un tema legislativo',
+        briefing: '6. Generar un briefing profesional'
+      };
+      const flowPlaceholders = {
+        municipio: 'Ej. Salta, Orán, Tartagal, Cafayate…',
+        institucion: 'Ej. Ministerio de Salud Pública, Ministerio de Economía…',
+        persona: 'Nombre completo o ID de nómina…',
+        sector: 'Ej. Industria, Minería, Litio, Empleo, Turismo…',
+        legislativo: 'Ej. Presupuesto, Salud, Minería, Seguridad…',
+        briefing: 'Ej. Salta, general, Salud, Orán…'
+      };
+
+      const renderOperacion = () => `
+        <section class="ws-workbench" aria-label="Ejecutor de 6 flujos profesionales completos">
+          <div class="traz-ficha-head">
+            <div>
+              <h3 class="sh" style="margin:0">Flujos Profesionales Integrados (6 recorridos de punta a punta)</h3>
+              <span class="meta">Combinan ontología, documentos, contrataciones, estadísticas, Atlas OSINT y brechas en una sola salida reutilizable.</span>
+            </div>
+            <div class="e10-chip-row">
+              <a class="e10-btn" href="#/casos">Dossiers (${dossiers.length})</a>
+              <a class="e10-btn" href="#/seguimientos">Seguimientos (${follows.filter(f => f.estado !== 'archivado').length})</a>
+              <a class="e10-btn" href="#/estadisticas">Motor estadístico</a>
+            </div>
+          </div>
+          <div class="ws-role-strip" role="tablist" aria-label="Seleccionar flujo profesional">
+            ${Object.keys(flowLabels).map(fid => `<button type="button" class="ws-role-btn${WS_ST.flowId === fid ? ' on' : ''}" data-ws-flow="${hEsc(fid)}">${hEsc(flowLabels[fid])}</button>`).join('')}
+          </div>
+          <form class="ctl" id="ws-flow-form">
+            <input type="text" id="ws-flow-target" value="${hEsc(WS_ST.target)}" placeholder="${hEsc(flowPlaceholders[WS_ST.flowId] || 'Objetivo del flujo…')}" aria-label="Objetivo del flujo" style="flex:1;min-width:14rem">
+            <button type="submit" class="e10-btn on" id="ws-run-flow">Ejecutar flujo completo</button>
+          </form>
+          ${WS_ST.saveMsg ? `<p class="note" style="color:var(--pos);font-weight:600;margin:.3rem 0">${hEsc(WS_ST.saveMsg)}</p>` : ''}
+          <article class="ws-flow-out" id="ws-flow-output">
+            <div class="traz-ficha-head">
+              <div>
+                <div class="ws-meta-sep">Flujo <b>${hEsc(wf.flow_id)}</b> · Tiempo: <b>${hEsc(String(wf.tiempo_ms))} ms</b> · Fuentes: <b>${wf.fuentes.length}</b> · Brechas declaradas: <b>${wf.brechas_y_limitaciones.length}</b></div>
+                <h4 style="margin:.25rem 0;font-size:1.08rem">${hEsc(wf.titulo)}</h4>
+                <p class="meta" style="margin:.2rem 0">${hEsc(wf.resumen)}</p>
+              </div>
+              <div class="e10-chip-row">
+                <button type="button" class="e10-btn on" id="ws-save-dos">📁 Guardar en Dossier</button>
+                <button type="button" class="e10-btn" id="ws-follow-obj">🧭 Seguir objeto</button>
+                <a class="e10-btn" href="${hEsc(wf.informe_href)}">📄 Abrir Informe</a>
+                <button type="button" class="e10-btn" id="ws-dl-md">⭳ .md</button>
+                <button type="button" class="e10-btn" id="ws-dl-csv">⭳ .csv</button>
+                <button type="button" class="e10-btn" id="ws-dl-json">⭳ .json</button>
+              </div>
+            </div>
+            <div class="ws-kpi-row">
+              <div class="ws-kpi"><b>${wf.secciones.length}</b><span>Bloques del flujo</span></div>
+              <div class="ws-kpi"><b>${wf.indicadores.length}</b><span>Series estadísticas</span></div>
+              <div class="ws-kpi"><b>${wf.actores_relacionados.length}</b><span>Actores / entidades</span></div>
+              <div class="ws-kpi"><b>${wf.contrataciones.length}</b><span>Contrataciones</span></div>
+              <div class="ws-kpi"><b>${wf.documentos.length}</b><span>Documentos primarios</span></div>
+            </div>
+            <div class="e10-dos-grid">
+              ${wf.secciones.map(s => `<div class="e10-dos-card">
+                <h4>${hEsc(s.titulo)}</h4>
+                ${s.items.length ? `<ul style="margin:.3rem 0;padding-left:1.1rem">${s.items.slice(0, 8).map(it => `<li class="meta" style="margin:.2rem 0">${hEsc(it)}</li>`).join('')}</ul>` : '<p class="note">Sin registros directos en este corte; revisá las brechas declaradas.</p>'}
+              </div>`).join('')}
+            </div>
+            ${wf.brechas_y_limitaciones.length ? `<div class="warn" style="margin-top:.6rem"><b>Brechas y cautelas metodológicas (${wf.brechas_y_limitaciones.length}):</b> ${hEsc(wf.brechas_y_limitaciones.join(' · '))}</div>` : ''}
+            <div class="ws-meta-sep" style="margin-top:.55rem"><b>Fuentes consultadas:</b> ${wf.fuentes.map(f => hEsc(f.nombre)).join(' · ') || 'Base NEWAR preprocesada'}</div>
+          </article>
+        </section>
+
+        <div class="e10-dos-grid">
+          <section class="e10-dos-card" aria-label="Investigaciones y seguimientos activos">
+            <div class="traz-ficha-head">
+              <h4 style="margin:0">Investigaciones recientes y seguimientos (${ov.investigaciones_recientes.length} dossiers · ${ov.actores_y_organizaciones_seguidos.length} seguidos)</h4>
+              <a class="e10-btn" href="#/casos">Abrir Dossiers →</a>
+            </div>
+            ${ov.investigaciones_recientes.slice(0, 5).map(d => `<div class="row2"><span><a href="#/casos">${hEsc(d.titulo)}</a><br><small class="meta">${hEsc(d.tipo_investigacion)} · ${hEsc(d.estado)}</small></span><span class="ws-meta-sep">${d.hechos_comprobados.length} hechos · ${d.documentos_vinculados.length} docs</span></div>`).join('') || '<p class="note">Aún no guardaste dossiers en este navegador. Podés crear uno desde cualquier flujo o en <a href="#/casos">Dossiers</a>.</p>'}
+            <h4 style="margin:.65rem 0 .35rem">Entidades seguidas y novedades (${ov.alertas_relevantes.length})</h4>
+            ${ov.actores_y_organizaciones_seguidos.slice(0, 5).map(f => `<div class="row2"><span><a href="${hEsc(f.href || '#/seguimientos')}">${hEsc(f.nombre)}</a></span><span class="ws-meta-sep">${hEsc(f.tipo)} · ${hEsc(f.estado)}</span></div>`).join('') || '<p class="note">Sin seguimientos activos todavía.</p>'}
+          </section>
+
+          <section class="e10-dos-card" aria-label="Cambios institucionales, estadísticos y documentos">
+            <div class="traz-ficha-head">
+              <h4 style="margin:0">Novedades de fuentes, estadísticas y documentos</h4>
+              <a class="e10-btn" href="#/radar">Ver Radar →</a>
+            </div>
+            ${ov.cambios_institucionales.slice(0, 4).map(c => `<div class="row2"><span><a href="${hEsc(c.href)}">${hEsc(c.titulo)}</a></span><span class="ws-meta-sep">${hEsc(c.categoria)} · ${hEsc(fmtFecha(c.fecha) || 's/f')}</span></div>`).join('')}
+            <h4 style="margin:.65rem 0 .35rem">Actualizaciones estadísticas recientes</h4>
+            ${ov.actualizaciones_estadisticas.slice(0, 4).map(st => `<div class="row2"><span><a href="#/estadisticas">${hEsc(st.nombre || st.indicador || 'Serie estadística')}</a></span><span class="ws-meta-sep">${hEsc(String(st.ultimo_valor != null ? st.ultimo_valor : 'N/D'))} ${hEsc(st.unidad || '')} (${hEsc(st.ultimo_periodo || 's/f')})</span></div>`).join('')}
+            <h4 style="margin:.65rem 0 .35rem">Pendientes por verificar (${ov.actividades_pendientes.length})</h4>
+            ${ov.actividades_pendientes.slice(0, 3).map(p => `<div class="meta" style="padding:.2rem 0;border-bottom:1px solid var(--line)">• <b>${hEsc(p.dossier)}:</b> ${hEsc(p.texto)}</div>`).join('') || '<p class="note">Sin tareas pendientes abiertas en dossiers.</p>'}
+          </section>
+        </div>
+
+        <section class="e10-dos-card" aria-label="Estado del almacenamiento local y portabilidad (§15)">
+          <div class="traz-ficha-head">
+            <div>
+              <h4 style="margin:0">Confiabilidad Operativa, Almacenamiento Local y Límites ($0)</h4>
+              <span class="meta">Persistencia local-first en este navegador (~5 MB límite típico). Exportá respaldos <code>.json</code> para mover tu trabajo entre equipos sin perder historial ni citas.</span>
+            </div>
+            <div class="e10-chip-row">
+              <button type="button" class="e10-btn on" id="ws-dl-bundle">⭳ Exportar respaldo .json</button>
+              <a class="e10-btn" href="#/seguimientos#seg-portabilidad">Importar / restaurar →</a>
+            </div>
+          </div>
+          <div class="ws-kpi-row">
+            <div class="ws-kpi"><b>${sh.kb_used} KB</b><span>Uso en localStorage</span></div>
+            <div class="ws-kpi"><b>${sh.dirty_edits}</b><span>Cambios sin exportar</span></div>
+            <div class="ws-kpi"><b>${met.afirmaciones_registradas}</b><span>Afirmaciones en dossiers</span></div>
+            <div class="ws-kpi"><b>${met.porcentaje_afirmaciones_respaldadas != null ? met.porcentaje_afirmaciones_respaldadas + '%' : 'N/A'}</b><span>Con fuente declarada</span></div>
+          </div>
+          ${sh.needs_export_reminder ? '<p class="warn" style="margin:0">Tenés cambios locales acumulados sin exportar en archivo <code>.json</code>. Recomendamos descargar respaldo para evitar pérdida al limpiar datos del navegador.</p>' : ''}
+        </section>`;
+
+      const renderPrimerUso = () => `
+        <section class="ws-workbench" aria-label="Guía de primera experiencia con 7 consultas reales">
+          <h3 class="sh" style="margin-top:0">Primera Experiencia Real: 7 Consultas Reales sobre Salta y Argentina</h3>
+          <p class="meta">Cada consulta ejecuta el flujo real de NEWAR sobre los datasets verificados en disco, declarando sus fuentes y brechas oficiales cuando faltan datos.</p>
+          <div class="e10-grid">
+            ${wsMod.FIRST_USE_EXAMPLES.map((ex, i) => `<div class="e10-card">
+              <div class="ws-meta-sep">Consulta ${i + 1} · Flujo <code>${hEsc(ex.flujo)}</code></div>
+              <h4>${hEsc(ex.pregunta)}</h4>
+              <p class="meta">${hEsc(ex.nota)}</p>
+              <div class="e10-chip-row">
+                <button type="button" class="e10-btn on" data-ws-example="${hEsc(ex.id)}">▶ Ejecutar en Espacio de trabajo</button>
+                <a class="e10-btn" href="${hEsc(ex.ruta)}">Abrir vista directa</a>
+              </div>
+            </div>`).join('')}
+          </div>
+          <h3 class="sh" style="margin-top:1rem">Los 6 Grandes Problemas Profesionales que Resuelve NEWAR</h3>
+          <div class="e10-grid">
+            ${wsMod.SIX_CORE_PROBLEMS.map(pr => `<div class="e10-card">
+              <div class="ws-meta-sep">Problema ${pr.numero}</div>
+              <h4>${hEsc(pr.pregunta)}</h4>
+              <p class="meta">${hEsc(pr.resumen)}</p>
+              <div class="e10-chip-row">
+                <button type="button" class="e10-btn" data-ws-flow="${hEsc(pr.flujo_recomendado)}">Probar flujo ${hEsc(pr.flujo_recomendado)}</button>
+                ${pr.rutas.slice(0, 2).map(rt => `<a class="e10-btn" href="${hEsc(rt)}">${hEsc(rt)}</a>`).join('')}
+              </div>
+            </div>`).join('')}
+          </div>
+        </section>`;
+
+      const renderNexus8 = () => `
+        <section class="ws-workbench" id="ws-nexus8-panel" aria-label="Validación de 8 casos reales de Nexus">
+          <div class="traz-ficha-head">
+            <div>
+              <h3 class="sh" style="margin:0">Validación Demostrable: 8 Casos Reales de Nexus (${nx.aprobados}/${nx.total} aprobados)</h3>
+              <span class="meta">Cada caso ejecuta el flujo completo sobre datos reales del repositorio, mide el tiempo de respuesta y expone fuentes y brechas honestas.</span>
+            </div>
+            <button type="button" class="e10-btn on" id="ws-rerun-nexus8">↻ Re-ejecutar los 8 casos</button>
+          </div>
+          <div class="e10-cmp-wrap"><table class="e10-cmp">
+            <thead><tr><th>#</th><th>Caso de uso real</th><th>Datos hallados</th><th>Tiempo</th><th>Resultado y utilidad profesional</th><th>Limitaciones declaradas</th><th>Acción</th></tr></thead>
+            <tbody>${nx.casos.map(c => `<tr>
+              <td class="ws-table-num"><b>${c.numero}</b><br><span class="tag ${c.ok ? 'vigente' : 'negativo'}">${c.ok ? 'OK' : 'FALLO'}</span></td>
+              <td><b>${hEsc(c.titulo)}</b><br><small class="meta">${hEsc(c.pregunta_inicial)}</small><br><small class="ws-meta-sep">Servicio Nexus: ${hEsc(c.servicio_nexus)}</small></td>
+              <td class="ws-table-num">${c.datos_disponibles.secciones} bloq. · ${c.datos_disponibles.indicadores} ind.<br>${c.datos_disponibles.actores} act. · ${c.datos_disponibles.documentos} docs<br>${c.datos_disponibles.contrataciones} contr.</td>
+              <td class="ws-table-num"><b>${hEsc(String(c.tiempo_ms))} ms</b></td>
+              <td><b>${hEsc(c.resultado_producido)}</b><br><small class="meta">${hEsc(c.utilidad_profesional)}</small></td>
+              <td><small class="meta">${hEsc((c.limitaciones || []).join(' · '))}</small></td>
+              <td><button type="button" class="e10-btn" data-ws-nxcaso="${hEsc(c.flow_id)}" data-ws-nxtarget="${hEsc(c.target)}">Abrir flujo</button></td>
+            </tr>`).join('')}</tbody>
+          </table></div>
+        </section>`;
+
+      const renderProducto = () => `
+        <section class="ws-workbench" aria-label="Arquitectura comercial conceptual, comparación competitiva y validación">
+          <h3 class="sh" style="margin-top:0">Niveles Conceptuales de Producto ($0 en etapa actual, sin cobros ni multiusuario real)</h3>
+          <div class="e10-grid">
+            ${wsMod.COMMERCIAL_TIERS.map(t => `<div class="e10-card" style="${perfilUso === t.id ? 'border-color:var(--indigo);border-width:2px' : ''}">
+              <div class="ws-meta-sep">${hEsc(t.estado_actual)}</div>
+              <h4>${hEsc(t.id)}</h4>
+              <p class="meta"><b>Público:</b> ${hEsc(t.publico)}</p>
+              <ul style="padding-left:1.05rem;margin:.35rem 0">${t.capacidades.map(cp => `<li class="meta">${hEsc(cp)}</li>`).join('')}</ul>
+              <p class="warn" style="margin:.35rem 0 0"><b>Alcance honesto hoy:</b> ${hEsc(t.fuera_de_alcance_hoy)}</p>
+            </div>`).join('')}
+          </div>
+
+          <h3 class="sh" style="margin-top:1rem">Evaluación Comparativa Objetiva frente a Plataformas Globales</h3>
+          <p class="meta"><b>Hipótesis evaluada:</b> ${hEsc(wsMod.COMPETITIVE_BENCHMARK.hipotesis)}</p>
+          <p class="note">${hEsc(wsMod.COMPETITIVE_BENCHMARK.conclusion_evaluacion)}</p>
+          <div class="e10-cmp-wrap"><table class="e10-cmp">
+            <thead><tr><th>Plataforma de referencia</th><th>Problema que resuelve</th><th>Limitaciones frente al contexto Salta/$0</th><th>Diferenciación verificable de NEWAR</th></tr></thead>
+            <tbody>${wsMod.COMPETITIVE_BENCHMARK.plataformas.map(p => `<tr>
+              <td><b>${hEsc(p.plataforma)}</b><br><small class="meta">${hEsc(p.usuarios)}</small></td>
+              <td>${hEsc(p.problema)}<br><small class="meta">${hEsc(p.funciones)}</small></td>
+              <td>${hEsc(p.limitaciones)}</td>
+              <td>${hEsc(p.diferenciacion_newar)}</td>
+            </tr>`).join('')}</tbody>
+          </table></div>
+
+          <h3 class="sh" style="margin-top:1rem">Matriz de Validación de Valor (hipótesis a probar con clientes reales)</h3>
+          <div class="e10-cmp-wrap"><table class="e10-cmp">
+            <thead><tr><th>Perfil usuario</th><th>Problema real</th><th>Funcionalidad integrada NEWAR</th><th>Resultado esperado</th><th>Validación</th></tr></thead>
+            <tbody>${wsMod.VALUE_VALIDATION_MATRIX.map(v => `<tr>
+              <td><b>${hEsc(v.usuario)}</b></td>
+              <td>${hEsc(v.problema)}</td>
+              <td>${hEsc(v.funcionalidad)}</td>
+              <td>${hEsc(v.resultado)}</td>
+              <td><span class="tag">${hEsc(v.valor_comercial)}</span></td>
+            </tr>`).join('')}</tbody>
+          </table></div>
+        </section>`;
+
+      const tabHtml = WS_ST.tab === 'primeruso'
+        ? renderPrimerUso()
+        : (WS_ST.tab === 'nexus8' ? renderNexus8() : (WS_ST.tab === 'producto' ? renderProducto() : renderOperacion()));
+
+      mount.innerHTML = `<div class="ws-shell">
+        <header class="ws-head">
+          <div class="traz-ficha-head">
+            <div>
+              <div class="ws-meta-sep">NEWAR · Nexus Consultora · Costo operativo $0 · Enfoque: <b>${hEsc(roleObj.nombre)}</b> · Nivel conceptual: <b>${hEsc(perfilUso)}</b></div>
+              <h2 class="sec" style="margin:.2rem 0">Espacio de Trabajo de Inteligencia Institucional, Económica y Territorial</h2>
+              <p class="meta" style="margin:0">${hEsc(roleObj.subtitulo)}</p>
+            </div>
+            <select id="ws-tier-sel" aria-label="Nivel conceptual de producto">
+              ${VALID_PERFILES_USO.map(pv => `<option value="${hEsc(pv)}"${perfilUso === pv ? ' selected' : ''}>${hEsc(pv)}</option>`).join('')}
+            </select>
+          </div>
+          <div class="ws-role-strip" role="group" aria-label="Perfil profesional">
+            ${wsMod.PROFESSIONAL_ROLES.map(r => `<button type="button" class="ws-role-btn${WS_ST.roleId === r.id ? ' on' : ''}" data-ws-role="${hEsc(r.id)}">${hEsc(r.nombre)}</button>`).join('')}
+          </div>
+          <div class="e10-chip-row" aria-label="Accesos rápidos del perfil">
+            ${roleObj.acciones_rapidas.map(ac => `<a class="e10-btn" href="${hEsc(ac.href)}">${hEsc(ac.label)}</a>`).join('')}
+          </div>
+        </header>
+
+        <nav class="e10-subnav" role="tablist" aria-label="Vistas del Espacio de Trabajo">
+          <button type="button" class="e10-btn${WS_ST.tab === 'operacion' ? ' on' : ''}" data-ws-tab="operacion" role="tab" aria-selected="${WS_ST.tab === 'operacion'}">Flujos y operación diaria</button>
+          <button type="button" class="e10-btn${WS_ST.tab === 'primeruso' ? ' on' : ''}" data-ws-tab="primeruso" role="tab" aria-selected="${WS_ST.tab === 'primeruso'}">Primera experiencia (7 consultas)</button>
+          <button type="button" class="e10-btn${WS_ST.tab === 'nexus8' ? ' on' : ''}" data-ws-tab="nexus8" role="tab" aria-selected="${WS_ST.tab === 'nexus8'}">Validación 8 Casos Nexus (${nx.aprobados}/${nx.total})</button>
+          <button type="button" class="e10-btn${WS_ST.tab === 'producto' ? ' on' : ''}" data-ws-tab="producto" role="tab" aria-selected="${WS_ST.tab === 'producto'}">Producto, benchmark y validación</button>
+        </nav>
+
+        <div id="ws-tab-panel">${tabHtml}</div>
+      </div>`;
+
+      // Bind listeners (sin inline handlers)
+      QA('[data-ws-role]').forEach(b => b.addEventListener('click', () => {
+        WS_ST.roleId = b.dataset.wsRole || 'consultora';
+        try { localStorage.setItem(WS_ROLE_KEY, WS_ST.roleId); } catch (_) {}
+        const rFound = wsMod.PROFESSIONAL_ROLES.find(x => x.id === WS_ST.roleId);
+        if (rFound && rFound.flujo_inicial) {
+          WS_ST.flowId = rFound.flujo_inicial;
+          WS_ST.target = WS_ST.flowId === 'municipio' ? 'Salta' : (WS_ST.flowId === 'sector' ? 'Industria' : (WS_ST.flowId === 'legislativo' ? 'Presupuesto' : ''));
+          WS_ST.lastResult = null;
+        }
+        WS_ST.saveMsg = '';
+        paintWorkspace();
+      }));
+
+      const tierSel = Q('#ws-tier-sel');
+      if (tierSel) tierSel.addEventListener('change', () => {
+        setPerfilUso(tierSel.value);
+        paintWorkspace();
+      });
+
+      QA('[data-ws-tab]').forEach(b => b.addEventListener('click', () => {
+        WS_ST.tab = b.dataset.wsTab || 'operacion';
+        paintWorkspace();
+      }));
+
+      QA('[data-ws-flow]').forEach(b => b.addEventListener('click', () => {
+        WS_ST.flowId = b.dataset.wsFlow || 'municipio';
+        WS_ST.target = WS_ST.flowId === 'municipio' ? 'Salta' : (WS_ST.flowId === 'sector' ? 'Industria' : (WS_ST.flowId === 'legislativo' ? 'Presupuesto' : (WS_ST.flowId === 'briefing' ? 'Salta' : '')));
+        WS_ST.tab = 'operacion';
+        WS_ST.lastResult = null;
+        WS_ST.saveMsg = '';
+        paintWorkspace();
+      }));
+
+      QA('[data-ws-example]').forEach(b => b.addEventListener('click', () => {
+        const ex = wsMod.FIRST_USE_EXAMPLES.find(x => x.id === b.dataset.wsExample);
+        if (!ex) return;
+        WS_ST.roleId = ex.perfil || WS_ST.roleId;
+        WS_ST.flowId = ex.flujo;
+        WS_ST.target = ex.target || '';
+        WS_ST.tab = 'operacion';
+        WS_ST.lastResult = null;
+        WS_ST.saveMsg = '';
+        paintWorkspace();
+      }));
+
+      QA('[data-ws-nxcaso]').forEach(b => b.addEventListener('click', () => {
+        WS_ST.flowId = b.dataset.wsNxcaso || 'municipio';
+        WS_ST.target = b.dataset.wsNxtarget || '';
+        WS_ST.tab = 'operacion';
+        WS_ST.lastResult = null;
+        WS_ST.saveMsg = '';
+        paintWorkspace();
+      }));
+
+      const flowForm = Q('#ws-flow-form');
+      if (flowForm) flowForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const inp = Q('#ws-flow-target');
+        WS_ST.target = inp ? inp.value.trim() : '';
+        WS_ST.lastResult = wsMod.executeProfessionalWorkflow(WS_ST.flowId, WS_ST.target, deps);
+        WS_ST.saveMsg = '';
+        paintWorkspace();
+      });
+
+      const svBtn = Q('#ws-save-dos');
+      if (svBtn && wf.dossier_seed) svBtn.addEventListener('click', () => {
+        const created = upsertDossierFromSeed(wf.dossier_seed);
+        appendOpsLog({ accion: 'Dossier creado desde flujo ' + wf.flow_id + ': ' + created.titulo, dossier_id: created.id });
+        WS_ST.saveMsg = 'Dossier guardado en Espacio de Dossiers: «' + created.titulo + '».';
+        paintWorkspace();
+      });
+
+      const folBtn = Q('#ws-follow-obj');
+      if (folBtn) folBtn.addEventListener('click', () => {
+        const fType = wf.flow_id === 'persona' ? 'persona' : (wf.flow_id === 'municipio' ? 'municipio' : (wf.flow_id === 'legislativo' ? 'tematica_legislativa' : (wf.flow_id === 'institucion' ? 'organismo' : 'investigacion')));
+        const rawF = CORE.normalizeStrategicFollow({
+          tipo: fType,
+          nombre: wf.objeto || wf.titulo,
+          titulo: wf.objeto || wf.titulo,
+          objetivo: 'Seguimiento iniciado desde Espacio de trabajo (' + wf.flow_id + ')',
+          href: '#/workspace/' + encodeURIComponent(wf.flow_id) + ':' + encodeURIComponent(wf.target || '')
+        });
+        const list = getFollows();
+        if (!list.some(x => x.tipo === rawF.tipo && x.nombre === rawF.nombre && x.estado !== 'archivado')) {
+          const withChk = CORE.recordFollowCheckpoint(rawF, ds, tr, dossiers, 'Alta desde Espacio de Trabajo');
+          list.unshift(withChk);
+          setFollows(list);
+          WS_ST.saveMsg = 'Seguimiento estratégico activado para «' + rawF.nombre + '».';
+        } else {
+          WS_ST.saveMsg = 'Ya existe un seguimiento activo para «' + rawF.nombre + '».';
+        }
+        paintWorkspace();
+      });
+
+      const mdBtn = Q('#ws-dl-md');
+      if (mdBtn) mdBtn.addEventListener('click', () => dlBlob(`flujo-${wf.flow_id}.md`, wsMod.workflowToMarkdown(wf), 'text/markdown;charset=utf-8'));
+      const csvBtn = Q('#ws-dl-csv');
+      if (csvBtn) csvBtn.addEventListener('click', () => dlBlob(`flujo-${wf.flow_id}.csv`, wsMod.workflowToCSV(wf), 'text/csv;charset=utf-8'));
+      const jsBtn = Q('#ws-dl-json');
+      if (jsBtn) jsBtn.addEventListener('click', () => dlBlob(`flujo-${wf.flow_id}.json`, JSON.stringify(wf, null, 2), 'application/json;charset=utf-8'));
+
+      const rerunBtn = Q('#ws-rerun-nexus8');
+      if (rerunBtn) rerunBtn.addEventListener('click', () => {
+        WS_ST.nexusRun = wsMod.runNexusEightUseCases(deps);
+        paintWorkspace();
+      });
+
+      const bdlBtn = Q('#ws-dl-bundle');
+      if (bdlBtn) bdlBtn.addEventListener('click', () => {
+        const bdl = exportBundle();
+        dlBlob('newar-respaldo-espacio-' + CORE.isoDay(new Date().toISOString()) + '.json', JSON.stringify(bdl, null, 2), 'application/json;charset=utf-8');
+        markWorkspaceExported();
+        WS_ST.saveMsg = 'Respaldo JSON portable descargado correctamente.';
+        paintWorkspace();
+      });
+    };
+
+    setTimeout(() => {
+      paintWorkspace();
+      need('dos', 'of', 'ofa', 'odd', 'elec', 'elres', 'elnot', 'tdoc', 'fidx', 'sck', 'sckexp', 'geoSal', 'serNac', 'estInt', 'estHist', 'cen', 'pais', 'fciclo', 'obr', 'con', 'conw', 'en', 'bcra', 'ind', 'atlasOs', 'osintCiclo', 'osintHist', 'mac')
+        .then(paintWorkspace)
+        .catch(paintWorkspace);
+    }, 0);
+
+    return `<div id="e10-ws-root"><p class="note" role="status">Cargando Espacio de Trabajo Profesional NEWAR…</p></div>`;
   };
 
   window.NewarEtapa10 = {
@@ -4136,6 +6497,12 @@
     countEntitySignals,
     loadDossiersPro,
     saveDossiersPro,
-    getStorageHealth
+    getStorageHealth,
+    getOntology,
+    getAtlasBundle,
+    getStatIndex,
+    loadEntityResolutions,
+    loadOpsLog,
+    workspaceCore: WORKSPACE
   };
 })();

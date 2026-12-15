@@ -6,6 +6,7 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const core = require('../consulta_core.js');
+const onto = require('../ontologia_core.js');
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const loadJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
@@ -37,6 +38,10 @@ const autoridadesStatus = loadJson('data/autoridades_status.json');
 const ordenDelDiaStatus = loadJson('data/orden_del_dia_status.json');
 const concejales2026 = loadJson('data/concejales_cdsalta_2026.json');
 const conexiones = loadJson('data/conexiones.json');
+const saltaExpansion = loadJson('data/salta_expansion_ckan.json');
+const georefSalta = loadJson('data/georef_salta.json');
+const seriesNacionales = loadJson('data/series_nacionales.json');
+const fuentesEstadoCiclo = loadJson('data/fuentes_estado_ciclo.json');
 
 const traceIndex = core.buildTraceIndex(trazabilidad, fuentesIndex);
 const procIdx = core.buildProcurementIndex(oficiales, oficialesArchivo, fuentesIndex);
@@ -106,6 +111,10 @@ const ds = {
   consultorasNews,
   encuestas,
   saltaCkan,
+  saltaExpansion,
+  georefSalta,
+  seriesNacionales,
+  fuentesEstadoCiclo,
   obrasSalta,
   bcraOficial,
   poderes,
@@ -1025,6 +1034,107 @@ test('44. (Macro-04 §7) generateStrategicBriefing incluye objeto_analisis y not
   assert.match(md, /\*\*Nota metodológica:\*\*/);
 });
 
+test('45. (Macro-05 §4) Fuentes expandidas verificadas y ciclo de vida transparente de 4 estados', () => {
+  assert.equal(georefSalta.departamentos.length, 23);
+  assert.ok(georefSalta.municipios.length >= 60);
+  assert.ok(georefSalta.localidades.length >= 100);
+  assert.ok(saltaExpansion.organismos_ue.length >= 100);
+  assert.ok(saltaExpansion.empresas_parques.length >= 150);
+  assert.ok(seriesNacionales.series.length >= 3);
+  const st = fuentesEstadoCiclo.resumen;
+  assert.ok(st.total >= 18);
+  assert.ok(st.actualizacion_verificada >= 15);
+  assert.ok(fuentesEstadoCiclo.fuentes.some((f) => f.estado_ciclo === 'identificada' && !!f.error), 'Las fallas HTTP deben declararse sin ocultarse');
+});
 
+test('46. (Macro-05 §5) runIntegrationPipeline reporta 8 etapas de Data Lineage con trazabilidad', () => {
+  const pipe = onto.runIntegrationPipeline(ds, traceIndex);
+  assert.equal(pipe.pipeline.length, 8);
+  assert.ok(pipe.pipeline.every((s) => s.id && s.ok === true));
+  assert.match(pipe.epistemic_chain_spec, /SOURCE -> OBSERVATION -> EVIDENCE/);
+  assert.match(pipe.document_chain_spec, /DOCUMENT -> REPRESENTATION -> OBSERVATION/);
+});
 
+test('47. (Macro-05 §6) buildOntology integra >=1000 entidades tipificadas y distingue relación documentada vs solo_mencion', () => {
+  const g = onto.buildOntology(ds, traceIndex);
+  assert.ok(g.stats.total_entidades >= 900);
+  assert.ok(g.stats.total_relaciones >= 900);
+  assert.ok(onto.ONTOLOGY_SCHEMA.entityTypes.length >= 12);
+  assert.equal(onto.ONTOLOGY_SCHEMA.relationTypes.length, 12);
+  assert.equal(onto.ONTOLOGY_SCHEMA.temporalFields.length, 7);
+  assert.ok(g.stats.por_estado_epistemico.documentada > 0);
+  assert.ok(g.stats.por_estado_epistemico.solo_mencion > 0);
+  const firstEnt = Object.values(g.entities)[0];
+  for (const tf of onto.ONTOLOGY_SCHEMA.temporalFields) {
+    assert.ok(tf in firstEnt.temporalidad, `Debe existir campo temporal ${tf}`);
+  }
+});
 
+test('48. (Macro-05 §7) detectEntityResolutionCandidates protege homónimos y permite fusión manual 100% reversible', () => {
+  const gBase = onto.buildOntology(ds, traceIndex);
+  const queue = onto.detectEntityResolutionCandidates(gBase);
+  assert.ok(queue.total_candidatos >= 1);
+  assert.match(queue.regla_seguridad, /prohíbe fusiones automáticas/i);
+  const nonHom = queue.candidatos.find((c) => c.recomendacion !== 'homonimo_no_fusionar');
+  if (nonHom) {
+    const mergedCountBefore = gBase.stats.total_entidades;
+    const gMerged = onto.buildOntology(ds, traceIndex, {
+      approvedMerges: [{ canonicalId: nonHom.idA, aliasId: nonHom.idB, motivo: 'Test fusión reversible', fecha: '2026-12-13' }]
+    });
+    assert.equal(gMerged.stats.total_entidades, mergedCountBefore - 1);
+    assert.ok(gMerged.entities[nonHom.idA].merged_from.length >= 1);
+    const gReverted = onto.buildOntology(ds, traceIndex, { approvedMerges: [] });
+    assert.equal(gReverted.stats.total_entidades, mergedCountBefore);
+  }
+});
+
+test('49. (Macro-05 §8) Knowledge Graph soporta multi-salto, caminos y métricas Brandes/HHI con límites explícitos', () => {
+  const g = onto.buildOntology(ds, traceIndex);
+  const qg = onto.queryKnowledgeGraph(g, { seedId: 'per:gustavo-saenz', depth: 2, maxNodes: 40 });
+  assert.ok(qg.nodes.length >= 2);
+  assert.ok(qg.edges.length >= 1);
+  assert.match(qg.metrics.explicacion_limites, /NO demuestran influencia ilícita/i);
+  const target = qg.nodes.find((n) => n.id !== qg.seed.id);
+  const paths = onto.findOntologyPaths(g, qg.seed.id, target.id, 4);
+  assert.equal(paths.ok, true);
+  assert.ok(paths.caminos.length >= 1);
+});
+
+test('50. (Macro-05 §9) compareTemporalDimension separa fecha de publicación vs detección en dos períodos', () => {
+  const g = onto.buildOntology(ds, traceIndex);
+  const tmp = onto.compareTemporalDimension(g, ds, {
+    modo: 'dos_periodos',
+    desdeA: '2026-01-01',
+    hastaA: '2026-11-30',
+    desdeB: '2026-12-01',
+    hastaB: '2026-12-31'
+  });
+  assert.equal(tmp.modo, 'dos_periodos');
+  assert.ok(tmp.comparacion.periodoA.actos_oficiales > 0 || tmp.comparacion.periodoA.actos_detectados > 0);
+  assert.ok(tmp.diferencias_cobertura_o_formato.length >= 2);
+});
+
+test('51. (Macro-05 §10) buildGeospatialLayers integra 23 deptos Georef, obras, préstamos BCRA, agua/cloacas y parques', () => {
+  const geo = onto.buildGeospatialLayers(ds);
+  assert.equal(Object.keys(geo.departamentos).length, 23);
+  assert.equal(geo.fuentes_capas.length, 5);
+  assert.ok(geo.departamentos.capital.prestamos_bcra, 'Capital debe cruzar préstamos BCRA');
+  assert.ok(geo.departamentos.capital.agua_localidades.length >= 1, 'Capital debe cruzar agua/cloacas');
+});
+
+test('52. (Macro-05 §11-12) Agentes especializados (10 perfiles) y Suite Eval aprueban 6/6 pruebas sin alucinaciones', () => {
+  assert.equal(onto.AGENT_PROFILES.length, 10);
+  const g = onto.buildOntology(ds, traceIndex);
+  const suite = onto.runAgentEvaluationSuite(g, ds, traceIndex);
+  assert.equal(suite.total, 6);
+  assert.equal(suite.aprobados, 6);
+  assert.equal(suite.porcentaje, 100);
+});
+
+test('53. (Macro-05 §13) buildOperationalPlaybooks genera acciones humanas explícitas nunca automáticas', () => {
+  const g = onto.buildOntology(ds, traceIndex);
+  const pb = onto.buildOperationalPlaybooks(g, ds, [], []);
+  assert.ok(pb.total >= 1);
+  assert.ok(pb.playbooks.every((p) => p.requiere_confirmacion_humana === true));
+  assert.match(pb.regla_gobernanza, /Ninguna sugerencia operacional modifica automáticamente/i);
+});

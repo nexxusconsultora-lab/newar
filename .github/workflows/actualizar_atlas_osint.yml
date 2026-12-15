@@ -1,0 +1,51 @@
+name: Actualización semanal Atlas OSINT
+
+on:
+  schedule:
+    # Cadencia semanal gratuita en GitHub Actions (domingos 06:00 UTC) + disparo manual
+    - cron: "0 6 * * 0"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-atlas-osint
+  cancel-in-progress: false
+
+jobs:
+  actualizar-osint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Configurar Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.11"
+
+      - name: Ejecutar ciclo OSINT y detectar cambios reales
+        run: python scripts/actualizar_osint.py
+
+      - name: Guardar cambios verificados del Atlas OSINT
+        run: |
+          git config user.name "radar-politico-bot"
+          git config user.email "radar-politico-bot@users.noreply.github.com"
+          git add data/atlas_osint.json data/estadisticas_inteligencia.json data/estadisticas_snapshots_hist.json data/fuentes_estado_ciclo.json data/fuentes_registro.json data/fuentes_index.json data/trazabilidad_documental.json data/osint_ciclo_actualizacion.json data/osint_snapshots_hist.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios reales en el ciclo OSINT."
+            exit 0
+          fi
+          git commit -m "Actualización semanal automática de Atlas OSINT"
+          for intento in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push; then
+              exit 0
+            fi
+            echo "Reintentando ($intento/3)..."
+            git rebase --abort || true
+            sleep 5
+          done
+          echo "No se pudo guardar tras 3 intentos."
+          exit 1

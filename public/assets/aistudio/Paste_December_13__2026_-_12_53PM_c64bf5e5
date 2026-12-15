@@ -1,0 +1,1334 @@
+# NEWAR — MACRO-PROMPT 06
+## ATLAS GLOBAL DE INTELIGENCIA OSINT: ACTORES, ORGANIZACIONES, FINANCIAMIENTO, ESTADÍSTICAS Y ECOSISTEMAS
+
+### MISIÓN GENERAL
+
+Quiero transformar NEWAR en una infraestructura integral de inteligencia OSINT, capaz de descubrir, recopilar, estructurar, relacionar, analizar y visualizar información pública sobre organizaciones, empresas, instituciones, fundaciones, ONG, consultoras, organismos internacionales, fuentes de financiamiento, programas, proyectos, estadísticas y actores económicos, políticos y sociales.
+
+No quiero simplemente agregar un buscador de organizaciones.
+
+Quiero construir un sistema que permita descubrir ecosistemas completos, identificar actores que todavía no conocemos, reconstruir relaciones documentadas y observar cómo se distribuyen las instituciones, los recursos, los proyectos y las actividades económicas en distintos territorios y sectores.
+
+La referencia conceptual es construir un gran panorama de información pública: una infraestructura que permita observar simultáneamente distintas dimensiones de la realidad institucional, económica, política, empresarial y social.
+
+La visión del producto:
+
+**NEWAR debe permitir ver el panorama, descubrir lo desconocido, conectar lo disperso y explorar lo que normalmente permanece separado en distintas bases de datos.**
+
+El sistema debe comenzar con una cobertura profunda de Salta, expandirse a Argentina y estar preparado para integrar información internacional.
+
+---
+
+# 1. AUDITORÍA INICIAL OBLIGATORIA
+
+Antes de realizar modificaciones:
+
+1. Inspeccioná el repositorio completo.
+2. Identificá la versión funcional actual.
+3. Auditá las capacidades existentes.
+4. Ejecutá las pruebas actuales.
+5. Revisá la ontología y sus tipos de entidades y relaciones.
+6. Revisá los recolectores y las fuentes registradas.
+7. Revisá el Knowledge Graph.
+8. Revisá el sistema de agentes.
+9. Revisá los expedientes y seguimientos.
+10. Revisá las estadísticas y capas territoriales.
+11. Revisá el sistema de trazabilidad y calidad documental.
+12. Identificá los datos que ya están disponibles y los vacíos de cobertura.
+
+Tomá como punto de partida las capacidades declaradas en la última implementación:
+
+- Ontología de 13 tipos de entidad y 12 tipos de relación.
+- Motor de linaje de ocho etapas.
+- Resolución reversible de entidades.
+- Bloqueo de homónimos.
+- Knowledge Graph multi-salto.
+- Inteligencia temporal.
+- Capas geoespaciales.
+- Diez agentes especializados.
+- Evaluaciones de agentes.
+- Playbooks operacionales.
+- Registro maestro de fuentes.
+- Integración con expedientes y seguimientos.
+
+Estos elementos son el punto de partida que debés verificar, no una autorización para asumir que todo continúa funcionando.
+
+**No destruyas, reemplaces ni dupliques lo que ya funciona.**
+
+Toda capacidad nueva debe integrarse en la arquitectura existente.
+
+---
+
+# 2. CONSTRUIR EL ATLAS GLOBAL DE ACTORES
+
+Desarrollá un registro integral de actores institucionales, organizacionales y económicos.
+
+El sistema debe poder descubrir y clasificar:
+
+### A. Organizaciones de la sociedad civil
+
+- ONG.
+- Fundaciones.
+- Asociaciones civiles.
+- Asociaciones profesionales.
+- Organizaciones comunitarias.
+- Organizaciones de derechos humanos.
+- Organizaciones ambientales.
+- Organizaciones educativas.
+- Organizaciones culturales.
+- Organizaciones de desarrollo social.
+- Cámaras empresariales.
+- Confederaciones.
+- Federaciones.
+- Cooperativas.
+- Redes de organizaciones.
+- Think tanks.
+
+### B. Empresas y actores económicos
+
+- Empresas privadas.
+- Pymes.
+- Grandes compañías.
+- Grupos empresariales.
+- Empresas públicas.
+- Sociedades comerciales.
+- Consultoras.
+- Estudios profesionales.
+- Empresas tecnológicas.
+- Empresas financieras.
+- Empresas industriales.
+- Empresas mineras.
+- Empresas energéticas.
+- Empresas agropecuarias.
+- Empresas exportadoras.
+- Empresas proveedoras del Estado.
+- Cámaras y asociaciones sectoriales.
+
+### C. Instituciones públicas
+
+- Gobiernos.
+- Ministerios.
+- Secretarías.
+- Direcciones.
+- Organismos descentralizados.
+- Entidades autárquicas.
+- Municipios.
+- Empresas estatales.
+- Organismos de control.
+- Instituciones regulatorias.
+- Agencias de desarrollo.
+- Universidades públicas.
+- Institutos públicos.
+
+### D. Organizaciones internacionales
+
+- Organismos multilaterales.
+- Agencias de Naciones Unidas.
+- Bancos de desarrollo.
+- Organismos de cooperación.
+- Agencias de asistencia internacional.
+- Instituciones regionales.
+- Organismos de integración.
+- Fundaciones internacionales.
+- Redes internacionales de organizaciones.
+
+### E. Conocimiento e investigación
+
+- Universidades.
+- Centros de investigación.
+- Institutos científicos.
+- Laboratorios.
+- Observatorios.
+- Think tanks.
+- Centros de estudios económicos.
+- Centros de estudios políticos.
+- Instituciones académicas.
+- Redes de investigación.
+
+Cada actor debe tener un registro estructurado que incluya, cuando exista información pública:
+
+- Identificador.
+- Nombre oficial.
+- Denominaciones alternativas.
+- Tipo de organización.
+- País.
+- Provincia.
+- Ciudad.
+- Territorio de actuación.
+- Actividad.
+- Sector.
+- Fecha de creación.
+- Estado institucional.
+- Sitio web oficial.
+- Registro público de origen.
+- Documentos asociados.
+- Autoridades públicamente identificadas.
+- Programas.
+- Proyectos.
+- Fuentes de financiamiento documentadas.
+- Relaciones con otros actores.
+- Historial de modificaciones.
+- Fuentes que respaldan cada dato.
+
+No inventes información para completar perfiles.
+
+Un campo vacío debe permanecer vacío y señalarse como información no encontrada o no disponible.
+
+---
+
+# 3. MOTOR DE DESCUBRIMIENTO DE ACTORES DESCONOCIDOS
+
+Esta es una de las capacidades más importantes de todo el desarrollo.
+
+NEWAR no debe limitarse a buscar organizaciones que el usuario ya conoce.
+
+Debe descubrir nuevos actores mediante búsquedas cruzadas en fuentes públicas.
+
+Ejemplo:
+
+El usuario investiga el desarrollo productivo de Salta.
+
+NEWAR encuentra información sobre:
+
+- Una agencia provincial.
+- Una cámara empresarial.
+- Una fundación.
+- Una universidad.
+- Una empresa minera.
+- Un programa internacional.
+- Una consultora.
+- Un organismo financiero.
+
+A partir de esos registros, identifica otras organizaciones mencionadas en sus documentos, programas, convenios, proyectos y actividades.
+
+Después, permite incorporar los nuevos actores al grafo de conocimiento.
+
+Construí un motor que permita:
+
+1. Detectar nombres de organizaciones en documentos.
+2. Identificar organizaciones mencionadas en programas.
+3. Reconocer empresas presentes en procedimientos públicos.
+4. Detectar instituciones participantes en convenios.
+5. Identificar organismos que aparecen como financiadores.
+6. Descubrir organizaciones receptoras de fondos documentados.
+7. Encontrar entidades asociadas a proyectos.
+8. Identificar nuevas instituciones en estadísticas y registros.
+9. Detectar actores que aparecen en diferentes sectores.
+10. Proponer nuevas entidades para revisión humana.
+
+Cada descubrimiento debe indicar:
+
+- De dónde surgió.
+- Qué documento o registro lo menciona.
+- Qué tipo de actor parece ser.
+- Qué relación se observó.
+- Si la relación está documentada o solamente mencionada.
+- Qué información adicional podría encontrarse.
+- Si ya existe en NEWAR.
+- Si puede tratarse de un homónimo.
+
+No incorpores automáticamente entidades dudosas.
+
+No confundas menciones textuales con relaciones reales.
+
+---
+
+# 4. ATLAS GLOBAL DE FINANCIAMIENTO
+
+Desarrollá un módulo específico para descubrir y relacionar fuentes de financiamiento.
+
+El objetivo es conocer qué organizaciones, instituciones y programas financian actividades públicas, privadas, académicas, sociales, productivas y territoriales.
+
+Investigá e integrá, según disponibilidad pública y condiciones de uso:
+
+### A. Financiamiento internacional
+
+- Cooperación internacional.
+- Grants.
+- Subvenciones.
+- Fondos multilaterales.
+- Programas de asistencia.
+- Fondos de desarrollo.
+- Préstamos internacionales.
+- Fondos climáticos.
+- Financiamiento para infraestructura.
+- Fondos de innovación.
+- Programas de desarrollo territorial.
+- Programas educativos.
+- Programas de investigación.
+
+### B. Financiamiento estatal
+
+- Subsidios nacionales.
+- Subsidios provinciales.
+- Programas municipales.
+- Transferencias.
+- Convenios.
+- Aportes no reembolsables.
+- Fondos de infraestructura.
+- Programas productivos.
+- Programas sociales.
+- Programas de innovación.
+- Financiamiento universitario.
+
+### C. Financiamiento privado
+
+- Fondos de inversión.
+- Fundaciones empresariales.
+- Patrocinios institucionales.
+- Programas de responsabilidad social.
+- Inversiones de impacto.
+- Capital de riesgo.
+- Fondos de desarrollo.
+- Programas de aceleración.
+- Financiamiento corporativo públicamente documentado.
+
+### D. Financiamiento académico y científico
+
+- Becas.
+- Grants de investigación.
+- Fondos universitarios.
+- Programas científicos.
+- Fondos de innovación.
+- Convenios de investigación.
+- Programas internacionales de cooperación académica.
+
+### E. Financiamiento de organizaciones civiles
+
+- Fondos para ONG.
+- Programas para fundaciones.
+- Convocatorias internacionales.
+- Fondos de desarrollo comunitario.
+- Programas ambientales.
+- Fondos de derechos humanos.
+- Programas de inclusión.
+- Fondos culturales y educativos.
+
+Para cada instrumento financiero, almacenar:
+
+- Identificador.
+- Organismo financiador.
+- Programa.
+- Instrumento.
+- Organización receptora, si está identificada.
+- Monto.
+- Moneda.
+- Fecha.
+- Período.
+- País.
+- Territorio.
+- Sector.
+- Finalidad.
+- Condiciones públicas.
+- Estado del programa.
+- Convocatoria.
+- Fecha límite, cuando corresponda.
+- Documentación.
+- Fuente.
+- Estado de verificación.
+
+### Estructura fundamental
+
+El sistema debe poder reconstruir relaciones como:
+
+**FINANCIADOR → PROGRAMA → INSTRUMENTO → RECEPTOR → PROYECTO → TERRITORIO → RESULTADO DOCUMENTADO.**
+
+Diferenciá cuidadosamente:
+
+- Fondos anunciados.
+- Fondos presupuestados.
+- Fondos comprometidos.
+- Fondos aprobados.
+- Fondos desembolsados.
+- Fondos ejecutados.
+- Fondos reportados como ejecutados.
+
+No los trates como equivalentes.
+
+No deduzcas que una organización recibió dinero porque aparece mencionada en una convocatoria.
+
+No confundas una oportunidad de financiamiento con un financiamiento efectivamente concedido.
+
+---
+
+# 5. RADAR DE OPORTUNIDADES Y CONVOCATORIAS
+
+Construí un radar que encuentre oportunidades públicas de financiamiento.
+
+Debe buscar:
+
+- Grants abiertos.
+- Convocatorias.
+- Programas de cooperación.
+- Becas.
+- Fondos de investigación.
+- Programas de desarrollo.
+- Subsidios.
+- Concursos.
+- Fondos de innovación.
+- Programas empresariales.
+- Fondos para ONG.
+- Programas para universidades.
+- Financiamiento territorial.
+- Programas ambientales.
+- Convocatorias culturales y educativas.
+
+Cada oportunidad debe mostrar:
+
+- Institución convocante.
+- Nombre del programa.
+- Destinatarios elegibles.
+- Territorio.
+- Sector.
+- Objetivo.
+- Monto disponible, si está publicado.
+- Moneda.
+- Requisitos.
+- Fecha de apertura.
+- Fecha de cierre.
+- Estado.
+- Documentación.
+- Fuente oficial.
+
+Incorporá filtros por:
+
+- País.
+- Provincia.
+- Municipio.
+- Sector.
+- Tipo de organización.
+- Tipo de financiamiento.
+- Monto.
+- Fecha.
+- Elegibilidad.
+- Estado de convocatoria.
+
+No afirmes que una organización es elegible sin verificar los requisitos.
+
+No presentes convocatorias vencidas como oportunidades abiertas.
+
+La información debe mostrar su fecha de última comprobación.
+
+---
+
+# 6. MAPA DE RELACIONES ENTRE ACTORES
+
+Expandí el Knowledge Graph existente para que permita visualizar ecosistemas completos.
+
+El grafo debe integrar:
+
+- Empresas.
+- Fundaciones.
+- ONG.
+- Consultoras.
+- Instituciones.
+- Organismos públicos.
+- Organismos internacionales.
+- Bancos.
+- Programas.
+- Fondos.
+- Proyectos.
+- Documentos.
+- Personas con funciones públicas documentadas.
+- Territorios.
+- Sectores económicos.
+
+Relaciones posibles, siempre sujetas a evidencia:
+
+- Financia.
+- Recibe financiamiento.
+- Ejecuta un proyecto.
+- Participa en un programa.
+- Contrata.
+- Es contratada por.
+- Integra una red.
+- Celebra un convenio.
+- Publica un documento.
+- Regula una actividad.
+- Desarrolla una investigación.
+- Tiene presencia territorial.
+- Participa en una convocatoria.
+- Es miembro de una asociación.
+- Coopera institucionalmente.
+
+Cada relación debe tener:
+
+- Identificador.
+- Entidad de origen.
+- Entidad de destino.
+- Tipo.
+- Evidencia.
+- Fuente.
+- Fecha.
+- Vigencia conocida.
+- Estado epistémico.
+- Observaciones.
+
+Permití visualizar redes de distintos tamaños y niveles de profundidad.
+
+El usuario debe poder seleccionar una organización y descubrir su ecosistema completo.
+
+También debe poder comenzar desde un sector, un territorio o un programa y descubrir los actores relacionados.
+
+No conviertas relaciones débiles en conexiones confirmadas.
+
+---
+
+# 7. INTELIGENCIA SECTORIAL
+
+Desarrollá un sistema para estudiar sectores económicos y sociales completos.
+
+Incorporá categorías como:
+
+- Minería.
+- Energía.
+- Agroindustria.
+- Agricultura.
+- Ganadería.
+- Comercio.
+- Turismo.
+- Construcción.
+- Infraestructura.
+- Tecnología.
+- Servicios profesionales.
+- Educación.
+- Salud.
+- Transporte.
+- Logística.
+- Finanzas.
+- Industria.
+- Economía del conocimiento.
+- Ambiente.
+- Recursos naturales.
+- Cultura.
+- Desarrollo social.
+
+Para cada sector, NEWAR debe descubrir:
+
+1. Empresas.
+2. Organismos públicos.
+3. Cámaras.
+4. Asociaciones.
+5. Fundaciones.
+6. Universidades.
+7. Centros de investigación.
+8. Programas estatales.
+9. Programas internacionales.
+10. Fuentes de financiamiento.
+11. Proyectos.
+12. Estadísticas.
+13. Normativa.
+14. Actores territoriales.
+15. Documentos relevantes.
+
+Permití comparar sectores y territorios.
+
+Ejemplo:
+
+«Mostrar el ecosistema minero de Salta».
+
+El resultado debe incluir empresas identificadas, organismos públicos, infraestructura, proyectos, programas, estadísticas, instituciones académicas, documentación, financiamiento públicamente registrado y relaciones comprobables.
+
+---
+
+# 8. ATLAS ESTADÍSTICO GLOBAL
+
+Quiero que NEWAR integre una base estadística amplia.
+
+No quiero limitarme a las estadísticas que ya existen en el proyecto.
+
+Investigá fuentes gratuitas y abiertas que permitan incorporar:
+
+### A. Estadísticas económicas
+
+- PIB.
+- PBI provincial.
+- Actividad económica.
+- Inflación.
+- Tipo de cambio.
+- Tasas de interés.
+- Comercio exterior.
+- Exportaciones.
+- Importaciones.
+- Empleo.
+- Desempleo.
+- Salarios.
+- Productividad.
+- Inversión.
+- Producción industrial.
+- Actividad minera.
+- Actividad agropecuaria.
+- Consumo.
+- Finanzas públicas.
+- Presupuestos.
+- Deuda.
+- Recaudación.
+
+### B. Estadísticas sociales
+
+- Población.
+- Demografía.
+- Educación.
+- Salud.
+- Vivienda.
+- Pobreza.
+- Indigencia.
+- Empleo.
+- Condiciones habitacionales.
+- Acceso a servicios.
+- Infraestructura.
+- Desarrollo humano.
+
+### C. Estadísticas territoriales
+
+- Superficie.
+- Densidad poblacional.
+- Municipios.
+- Departamentos.
+- Localidades.
+- Infraestructura.
+- Caminos.
+- Agua.
+- Saneamiento.
+- Energía.
+- Conectividad.
+- Recursos naturales.
+- Actividad productiva.
+
+### D. Estadísticas empresariales
+
+- Cantidad de empresas.
+- Distribución sectorial.
+- Empleo privado registrado.
+- Exportaciones.
+- Actividad económica.
+- Aperturas y cierres, cuando existan registros.
+- Participación por sector.
+- Información pública de contratación.
+
+### E. Estadísticas internacionales
+
+- Indicadores del Banco Mundial.
+- Indicadores de Naciones Unidas.
+- Datos de organismos multilaterales.
+- Estadísticas de comercio.
+- Indicadores de desarrollo.
+- Datos demográficos.
+- Indicadores macroeconómicos.
+- Estadísticas de inversión y cooperación.
+
+Fuentes prioritarias:
+
+- INDEC.
+- BCRA.
+- Datos Argentina.
+- Datos Abiertos de Salta.
+- Georef.
+- IGN.
+- CEPAL.
+- Banco Mundial.
+- Naciones Unidas.
+- OCDE.
+- OIT.
+- FAO.
+- UNESCO.
+- UNData.
+- UN Comtrade.
+- IMF Data.
+- Organismos estadísticos provinciales.
+- Organismos internacionales con datos abiertos.
+
+Para cada indicador registrar:
+
+- Nombre.
+- Definición.
+- Unidad.
+- Fuente.
+- Cobertura.
+- Frecuencia.
+- Período.
+- Fecha de publicación.
+- Fecha de actualización.
+- Metodología.
+- Desagregación geográfica.
+- Limitaciones.
+
+No mezcles series con metodologías diferentes sin advertirlo.
+
+No inventes valores faltantes.
+
+No interpolés información territorial sin metodología explícita.
+
+Construí un catálogo estadístico consultable.
+
+---
+
+# 9. EXPANSIÓN DE FUENTES OSINT INTERNACIONALES
+
+Realizá una investigación amplia de fuentes públicas gratuitas.
+
+No te limites a una lista de organismos conocidos.
+
+Buscá registros, catálogos, bases descargables, APIs abiertas, archivos CSV, JSON, XML y publicaciones oficiales.
+
+Explorá especialmente:
+
+### Organizaciones y empresas
+
+- Registros públicos de personas jurídicas.
+- Registros comerciales.
+- Registros de asociaciones.
+- Directorios empresariales oficiales.
+- Registros de organizaciones civiles.
+- Registros de fundaciones.
+- Directorios institucionales.
+- Registros de proveedores públicos.
+
+### Financiamiento
+
+- IATI.
+- USAspending.gov.
+- Financial Transparency System de la Unión Europea.
+- World Bank Projects & Operations.
+- Bancos regionales de desarrollo.
+- Organismos de cooperación.
+- Fondos internacionales.
+- Portales de convocatorias públicas.
+
+### Economía y estadísticas
+
+- World Bank Data.
+- IMF Data.
+- UNData.
+- UN Comtrade.
+- OECD Data.
+- CEPALSTAT.
+- ILOSTAT.
+- FAOSTAT.
+- UNESCO Institute for Statistics.
+
+### Investigación y sociedad civil
+
+- Repositorios universitarios.
+- Directorios de centros de investigación.
+- Catálogos de organizaciones.
+- Registros públicos de ONG.
+- Repositorios de publicaciones científicas.
+- Observatorios sectoriales.
+
+### Transparencia y contratación
+
+- Portales nacionales de contratación.
+- Datos abiertos de gobiernos.
+- Registros de adjudicaciones.
+- Presupuestos públicos.
+- Informes de auditoría.
+- Registros de subvenciones.
+- Datos de ejecución presupuestaria.
+
+No incorporés indiscriminadamente todos los resultados de una búsqueda.
+
+Evaluá cada fuente según:
+
+- Autoridad.
+- Accesibilidad.
+- Calidad.
+- Cobertura.
+- Frecuencia.
+- Estructura.
+- Licencia.
+- Posibilidad de uso comercial.
+- Utilidad para NEWAR.
+
+---
+
+# 10. REGISTRO MAESTRO DE FUENTES
+
+Expandí el registro existente de fuentes.
+
+Cada fuente debe contener:
+
+- ID.
+- Nombre.
+- Organismo responsable.
+- País.
+- Jurisdicción.
+- Cobertura geográfica.
+- Categoría.
+- Temáticas.
+- URL.
+- Formato.
+- Método de acceso.
+- API, si existe.
+- Documentación.
+- Licencia.
+- Restricciones.
+- Uso comercial permitido, prohibido o no determinado.
+- Frecuencia de actualización.
+- Última comprobación.
+- Última recolección exitosa.
+- Estado de integración.
+- Problemas conocidos.
+- Datos obtenidos.
+- Limitaciones.
+
+Separá claramente:
+
+1. Fuente identificada.
+2. Fuente visitable.
+3. Fuente técnicamente accesible.
+4. Fuente recolectada.
+5. Datos procesados.
+6. Datos incorporados a NEWAR.
+7. Actualización verificada.
+8. Condiciones de reutilización comprobadas.
+
+No confundas acceso gratuito con licencia libre.
+
+No incorpores datos a la versión comercial de NEWAR cuando las condiciones de reutilización no estén claras.
+
+En esos casos, registrá la fuente y sus restricciones, sin redistribuir sus contenidos.
+
+---
+
+# 11. MOTOR DE DESCUBRIMIENTO INVERSO
+
+Desarrollá una capacidad que permita investigar partiendo de un fenómeno, no solamente de una entidad.
+
+El usuario podrá consultar:
+
+- ¿Qué organizaciones trabajan en desarrollo territorial?
+- ¿Qué fondos financian proyectos ambientales?
+- ¿Qué empresas aparecen en el ecosistema minero?
+- ¿Qué fundaciones tienen programas educativos?
+- ¿Qué organismos internacionales financian iniciativas en Argentina?
+- ¿Qué instituciones trabajan en una determinada región?
+- ¿Qué consultoras participan en proyectos públicos documentados?
+- ¿Qué programas tienen presencia en Salta?
+- ¿Qué actores aparecen vinculados a un sector?
+- ¿Qué organizaciones nuevas surgieron en los registros incorporados recientemente?
+
+El sistema debe construir búsquedas transversales, explorar fuentes y presentar nuevos actores.
+
+Permití navegar desde:
+
+**SECTOR → ORGANIZACIONES → PROGRAMAS → FINANCIADORES → PROYECTOS → TERRITORIOS → ESTADÍSTICAS.**
+
+También en sentido inverso.
+
+La capacidad de explorar en ambas direcciones es fundamental.
+
+---
+
+# 12. RADAR DE CAMBIOS Y ACTORES EMERGENTES
+
+Aprovechá el sistema de seguimiento existente.
+
+Desarrollá detección de:
+
+- Nuevas organizaciones registradas.
+- Nuevas empresas identificadas.
+- Nuevos programas.
+- Nuevos fondos.
+- Nuevas convocatorias.
+- Nuevos proyectos.
+- Nuevos convenios.
+- Nuevas adjudicaciones.
+- Nuevos documentos.
+- Nuevas estadísticas.
+- Cambios en autoridades institucionales.
+- Cambios de denominación.
+- Cambios de actividad.
+- Nuevas relaciones documentadas.
+
+El radar debe distinguir:
+
+- Primera detección por NEWAR.
+- Fecha real del acontecimiento, si se conoce.
+- Fecha de publicación.
+- Fecha de recolección.
+- Modificación documental.
+- Actualización de una fuente.
+
+No anuncies como nuevo un actor que simplemente acaba de incorporarse a NEWAR si ya existía anteriormente.
+
+La detección depende de los recolectores y las frecuencias reales disponibles. No afirmes que existe monitoreo permanente si no existe infraestructura para ello.
+
+---
+
+# 13. NUEVA EXPERIENCIA: ATLAS DE INTELIGENCIA
+
+Construí una interfaz integrada, aprovechando las rutas y componentes existentes.
+
+El usuario debería contar con un centro de exploración que permita:
+
+### A. Vista panorámica
+
+Mostrar:
+
+- Actores identificados.
+- Organizaciones.
+- Empresas.
+- Fundaciones.
+- ONG.
+- Instituciones.
+- Programas.
+- Fuentes de financiamiento.
+- Proyectos.
+- Estadísticas.
+- Distribución territorial.
+- Fuentes integradas.
+- Cambios recientes.
+
+Todas las métricas deben proceder de datos reales.
+
+### B. Explorador de actores
+
+Buscar y filtrar organizaciones por categoría, país, sector, territorio, actividad y relaciones.
+
+### C. Explorador de financiamiento
+
+Buscar programas, financiadores, receptores, montos y proyectos.
+
+### D. Explorador sectorial
+
+Seleccionar un sector y visualizar sus actores, recursos, estadísticas y relaciones.
+
+### E. Explorador territorial
+
+Seleccionar país, provincia, departamento o municipio y conocer las organizaciones, empresas, programas, proyectos y estadísticas disponibles.
+
+### F. Explorador de relaciones
+
+Visualizar conexiones documentadas y explorar relaciones a diferentes niveles.
+
+### G. Explorador estadístico
+
+Consultar indicadores, series históricas, fuentes y comparaciones.
+
+### H. Explorador de fuentes
+
+Conocer qué información existe, dónde está, qué se incorporó y qué falta.
+
+La interfaz debe ser clara, profesional, rápida y coherente con el diseño actual de NEWAR.
+
+No construyas un tablero gigantesco que muestre miles de números sin permitir investigarlos.
+
+Cada indicador debe permitir profundizar.
+
+---
+
+# 14. AGENTES ESPECIALIZADOS PARA EL ATLAS
+
+Aprovechá los diez agentes existentes.
+
+Extendé sus capacidades para trabajar con la nueva dimensión organizacional, financiera y estadística.
+
+Los agentes deben poder:
+
+- Descubrir organizaciones.
+- Investigar fundaciones.
+- Identificar ONG.
+- Explorar empresas.
+- Investigar consultoras.
+- Identificar financiadores.
+- Explorar programas.
+- Encontrar convocatorias.
+- Investigar estadísticas.
+- Construir ecosistemas sectoriales.
+- Analizar territorios.
+- Detectar relaciones.
+- Identificar información faltante.
+
+No crees agentes independientes que no compartan la ontología.
+
+Todos deben trabajar sobre las mismas entidades, fuentes, relaciones y evidencias.
+
+Cada agente debe informar qué consultó, qué encontró, qué verificó y qué no pudo comprobar.
+
+Mantené las evaluaciones automáticas y agregá pruebas específicas para los nuevos dominios.
+
+---
+
+# 15. CALIDAD, IDENTIDAD Y DEDUPLICACIÓN
+
+Este módulo es crítico porque la expansión internacional aumentará enormemente el riesgo de duplicaciones.
+
+Una misma organización puede aparecer:
+
+- Con diferentes nombres.
+- En distintos idiomas.
+- Con abreviaturas.
+- Con denominaciones históricas.
+- En distintos registros.
+- Con distintas sedes.
+- Con identificadores diferentes.
+
+Desarrollá una resolución de entidades que considere:
+
+- Nombre oficial.
+- Identificador registral.
+- País.
+- Jurisdicción.
+- Sitio web.
+- Dirección institucional pública.
+- Documentos.
+- Actividad.
+- Variantes de nombre.
+- Referencias cruzadas.
+
+No fusiones organizaciones solamente porque tengan nombres parecidos.
+
+Conservá los registros originales.
+
+Toda unificación debe ser reversible y requerir revisión humana cuando exista incertidumbre.
+
+No confundas sucursales, filiales, organizaciones asociadas y entidades jurídicamente independientes.
+
+---
+
+# 16. ARQUITECTURA DE DATOS Y ESCALABILIDAD
+
+La ampliación debe integrarse con la ontología actual.
+
+Antes de crear nuevos tipos, revisá si pueden representarse con los tipos existentes.
+
+Si necesitás ampliarla, justificá:
+
+- Qué entidad nueva hace falta.
+- Qué relación nueva hace falta.
+- Qué propiedades son necesarias.
+- Qué información se conserva.
+- Cómo se migran los datos.
+- Cómo se evita romper la compatibilidad.
+
+La arquitectura debe permitir crecer desde Salta hacia Argentina y luego hacia otros países.
+
+Debe soportar datos de distintas jurisdicciones, idiomas, monedas, calendarios, identificadores y estructuras institucionales.
+
+Preservá:
+
+- Linaje.
+- Evidencia.
+- Historial.
+- Estado epistémico.
+- Resolución reversible.
+- Relaciones temporales.
+- Identificadores de origen.
+
+No hagas cambios destructivos.
+
+No migres grandes volúmenes de datos sin pruebas de integridad.
+
+---
+
+# 17. COMERCIALIZACIÓN Y UTILIDAD PARA NEXUS
+
+El producto debe diseñarse pensando en su uso profesional futuro por parte de Nexus.
+
+Los potenciales usuarios incluyen:
+
+- Consultoras.
+- Empresas.
+- Fundaciones.
+- ONG.
+- Instituciones.
+- Estudios jurídicos.
+- Periodistas.
+- Investigadores.
+- Universidades.
+- Cámaras empresariales.
+- Profesionales de asuntos públicos.
+- Equipos de planificación.
+- Organizaciones de desarrollo.
+
+Casos de uso:
+
+1. Investigación de un sector económico.
+2. Identificación de organizaciones relevantes.
+3. Investigación de financiamiento público.
+4. Búsqueda de programas y convocatorias.
+5. Análisis de ecosistemas empresariales.
+6. Investigación institucional.
+7. Inteligencia territorial.
+8. Investigación de cooperación internacional.
+9. Identificación de proyectos y actores.
+10. Elaboración de informes estratégicos.
+
+Prepará una arquitectura que permita diferenciar en el futuro:
+
+**NEWAR CIUDADANO**
+Acceso general a información pública y estadísticas.
+
+**NEWAR PROFESSIONAL**
+Investigaciones avanzadas, exploración de relaciones, informes, seguimiento y herramientas profesionales.
+
+**NEWAR ENTERPRISE**
+Espacios de trabajo institucionales, equipos, integraciones y capacidades avanzadas.
+
+No implementes pagos, suscripciones ni servicios comerciales ahora.
+
+Primero construí y validá el valor real del producto.
+
+El uso comercial de datos debe respetar siempre las licencias y condiciones de cada fuente.
+
+---
+
+# 18. SEGURIDAD, LEGALIDAD Y LÍMITES OSINT
+
+NEWAR debe ser una plataforma de inteligencia basada en información pública y acceso legítimo.
+
+No debe utilizar:
+
+- Acceso no autorizado.
+- Robo de credenciales.
+- Evasión de autenticación.
+- Bypass de CAPTCHA.
+- Recolección de información privada.
+- Bases de datos filtradas.
+- Información obtenida ilegalmente.
+- Métodos que violen restricciones de acceso.
+
+No conviertas el sistema en una herramienta de vigilancia individual.
+
+El objeto central del atlas debe ser el ecosistema institucional, organizacional, económico y territorial.
+
+Cuando aparezcan personas, utilizá solamente información pública pertinente y respetá las limitaciones legales.
+
+No infieras afiliaciones, ideologías, relaciones personales o conductas privadas.
+
+No presentes coincidencias como pruebas.
+
+No atribuyas relaciones financieras sin evidencia.
+
+No generes conclusiones acusatorias a partir de métricas de redes.
+
+---
+
+# 19. RESTRICCIONES ECONÓMICAS Y TÉCNICAS
+
+Presupuesto total autorizado: $0.
+
+Por lo tanto:
+
+- No contratar APIs.
+- No contratar bases comerciales.
+- No agregar servicios pagos.
+- No introducir costos mensuales.
+- No incorporar infraestructura permanente paga.
+- No agregar dependencias innecesarias.
+- No comprometer el funcionamiento actual.
+- No depender de servicios externos que puedan generar costos automáticos.
+
+Priorizá:
+
+- APIs públicas gratuitas.
+- CSV.
+- JSON.
+- XML.
+- Descargas oficiales.
+- Catálogos abiertos.
+- Repositorios públicos.
+- Estadísticas oficiales.
+- Procesamiento local.
+- Scripts Python.
+- Herramientas existentes.
+
+Controlá el tamaño de los archivos.
+
+No descargues indiscriminadamente bases gigantes.
+
+Priorizá fuentes de alto valor y relevancia para el producto.
+
+---
+
+# 20. PRUEBAS REALES Y VALIDACIÓN
+
+No alcanza con que el código compile.
+
+Demostrá que NEWAR puede descubrir actores y construir ecosistemas con datos reales.
+
+Como mínimo, realizá las siguientes investigaciones de prueba:
+
+### CASO 1 — Ecosistema de desarrollo productivo de Salta
+
+Descubrir empresas, organismos, cámaras, universidades, fundaciones, programas, proyectos y estadísticas.
+
+### CASO 2 — Ecosistema minero de Salta
+
+Identificar empresas, instituciones, organismos, proyectos, proveedores y estadísticas públicas.
+
+### CASO 3 — Financiamiento internacional
+
+Investigar organismos internacionales, programas, fondos y proyectos con presencia documentada en Argentina.
+
+### CASO 4 — Ecosistema de organizaciones civiles
+
+Descubrir ONG, fundaciones, asociaciones y programas públicos vinculados a sectores de desarrollo.
+
+### CASO 5 — Ecosistema empresarial
+
+Investigar empresas, cámaras, organismos y procedimientos públicos en un sector determinado.
+
+### CASO 6 — Mapa de financiamiento
+
+Reconstruir ejemplos documentados de financiador, instrumento, receptor, proyecto y territorio.
+
+### CASO 7 — Atlas estadístico
+
+Consultar indicadores económicos, sociales y territoriales de Salta y compararlos con datos nacionales cuando las metodologías lo permitan.
+
+### CASO 8 — Descubrimiento inverso
+
+Partir de un sector o territorio desconocido para el usuario y descubrir actores mediante distintas fuentes.
+
+En cada caso, documentá:
+
+- Pregunta inicial.
+- Fuentes utilizadas.
+- Actores descubiertos.
+- Relaciones documentadas.
+- Datos estadísticos.
+- Resultados.
+- Limitaciones.
+- Elementos no verificados.
+
+No inventes resultados para completar casos de prueba.
+
+---
+
+# 21. EVALUACIÓN FINAL
+
+Ejecutá todas las pruebas existentes y las nuevas:
+
+- Node.
+- Python.
+- Integración.
+- Ontología.
+- Linaje.
+- Resolución de entidades.
+- Evaluaciones de agentes.
+- Seguridad.
+- Dependencias.
+- Compilación.
+- Lint.
+- E2E en Chromium.
+
+No elimines pruebas anteriores para conseguir resultados favorables.
+
+Ejecutá nuevamente las pruebas después del último cambio.
+
+Verificá que todas las rutas anteriores continúen funcionando.
+
+Verificá que los expedientes y seguimientos no hayan sufrido pérdidas.
+
+Verificá que las fuentes y los registros originales permanezcan preservados.
+
+---
+
+# 22. INFORME FINAL OBLIGATORIO
+
+Entregá un informe completo con estas secciones:
+
+A. Resumen ejecutivo.
+
+B. Estado inicial auditado.
+
+C. Arquitectura preservada.
+
+D. Nuevo Atlas de Actores.
+
+E. Organizaciones descubiertas.
+
+F. Empresas y actores económicos.
+
+G. Fundaciones y ONG.
+
+H. Organismos internacionales.
+
+I. Atlas de Financiamiento.
+
+J. Programas y convocatorias.
+
+K. Radar de Oportunidades.
+
+L. Inteligencia Sectorial.
+
+M. Atlas Estadístico.
+
+N. Expansión de Fuentes OSINT.
+
+O. Registro Maestro de Fuentes.
+
+P. Motor de Descubrimiento Inverso.
+
+Q. Grafo de Ecosistemas.
+
+R. Radar de Actores Emergentes.
+
+S. Nuevos agentes y capacidades.
+
+T. Interfaz y experiencia de usuario.
+
+U. Cambios en archivos y arquitectura.
+
+V. Pruebas ejecutadas.
+
+W. Auditoría de seguridad.
+
+X. Licencias y restricciones de datos.
+
+Y. Limitaciones reales.
+
+Z. Evaluación comercial y próximos pasos.
+
+Para cada capacidad, indicar si está:
+
+- Implementada.
+- Probada.
+- Parcialmente implementada.
+- Identificada, pero pendiente.
+- Bloqueada por una fuente externa.
+- No disponible por restricciones de acceso o licencia.
+
+Incluí métricas reales de cobertura.
+
+No presentes como descubrimientos los registros que ya existían antes de esta etapa.
+
+No presentes como fuentes integradas las que solamente fueron identificadas.
+
+---
+
+# VISIÓN FINAL
+
+NEWAR debe evolucionar hacia un Atlas de Inteligencia OSINT capaz de reunir información pública dispersa y transformarla en una estructura de conocimiento interconectada.
+
+La ambición no es simplemente tener más documentos.
+
+Es poder observar:
+
+- Quiénes son los actores.
+- Qué organizaciones existen.
+- Qué actividades desarrollan.
+- Qué sectores integran.
+- Qué instituciones intervienen.
+- Qué programas existen.
+- Qué recursos se movilizan.
+- Qué mecanismos de financiamiento están documentados.
+- Qué proyectos se desarrollan.
+- Qué territorios participan.
+- Qué estadísticas describen esos fenómenos.
+- Qué relaciones pueden demostrarse.
+- Qué conexiones todavía necesitan investigación.
+
+La información debe poder explorarse desde distintas escalas: organización, sector, territorio, país y dimensión internacional.
+
+**NEXUS debe poder comprender el panorama. NEWAR debe construirlo.**
+
+Quiero que el resultado sea una infraestructura de inteligencia pública que permita descubrir lo que está disperso, relacionar lo que está separado y comprender ecosistemas que no pueden entenderse mirando una sola fuente.
+
+No busques construir una aplicación más grande solamente en apariencia.
+
+Construí una plataforma con una capacidad de observación, descubrimiento y conexión progresivamente más amplia.
+
+**NEWAR: ver más allá de los datos aislados. Comprender el sistema completo a partir de evidencia pública verificable.**
