@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T15:59:15.009915+00:00",
+  "generated_at": "2026-12-16T23:02:21.649001+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 848,
+      "total_mentions": 850,
       "sentiment_breakdown": {
         "positivo": 63,
         "negativo": 77,
-        "neutral": 708
+        "neutral": 710
       },
       "sentiment_by_day": {
         "2026-12-16": {
-          "total": 6,
+          "total": 8,
           "score_sum": -2
         },
         "2026-12-15": {
@@ -456,7 +456,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 143
+          "count": 144
         },
         {
           "term": "presupuesto",
@@ -464,15 +464,15 @@
         },
         {
           "term": "informate",
-          "count": 71
+          "count": 72
         },
         {
           "term": "intransigente",
-          "count": 47
+          "count": 46
         },
         {
           "term": "diputados",
-          "count": 32
+          "count": 33
         },
         {
           "term": "pasa",
@@ -483,7 +483,7 @@
           "count": 16
         },
         {
-          "term": "milei",
+          "term": "debate",
           "count": 14
         }
       ],
@@ -594,6 +594,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Auditoría General de la Provincia (AGP) - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVnZzTTJUMmNhVjhKM1A4U0Uzb09kcjMxV085aFR2dmtvOEJPQUtJc0xVbjlNUkQ2TmpxZV92TkZHbFZxYlZOakNGSVVqdi1qVlluUDdiU1A2OC1idnVaMzVDZzZJWm1pMW4yRXdzd3gxUWZRYzNZ?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 16 Dec 2026 05:37:11 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Hay quorum en Diputados y el Congreso debate si suspende las PASO 2027 - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcTBicURhOUlodXBXT2VVN0RHb1N1ZFpCYmNTNkFQRE9EaUZ5NmRvY1R0SHhZYWpyZ1FfNmp3aEgwV1daY3ZXcHdOTDQzb1ZTT1R5ZDU1TjJxSU16N05NRDhIZEVYaHMxazFyNXpvSGxXWUlqdERDa3BOUFJ0Si10RENybWduSVFqMF8xR1dWQXM4RnhXVDVwYW9jZmtQckI5T0VJQjRuaGVVaXg2LThqVGM1M0NESkVMTWpvUXdaVWZiZS1RTm9LWnkzcG1xTWxCUHRYVNIB4wFBVV95cUxPTjhKQXZud3B1cXRHMkk1UTNhcEN1TXBIVVprQU52Wkh1dmNIU3VpYXJQYVJFWU1oa3FSbnVBQWloWHNjM1VVaUc2TXVtQjVNTXFfdW1GSHF2bFhxaTlBMlJrYkk4SGhYdGx1V2ZuN05XRHRhdzNFd244Y0E4ZnB6djVYMDlJV0RvMzYzb2RSbm9Pd0tFNGN3U216OFhMUEh4N3I5WTduSVFDem1DVUtkcktZZWk1aXhZMXRnZFlleTNaYlRqUXFocTh4cHlUQklmYTZjM1RWX2RkWkNpZDZfclB3cw?oc=5",
+          "source": "Informate Salta",
+          "date": "Wed, 16 Dec 2026 16:29:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "patricia hu - Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZUldaUTZrOXpuUHNtY3lMenpRak5hdzN5NFNKZ24xOGdnRmV1eFFFTUg2a05paW9CNzZfNFNVQXJpQ2hLQ2diemlLV0pZS1RXbnNpd1ZaT1lucHAtWWg2eEJqekJTOU9Lb2NjV2ZDWHNqOTB6U2c?oc=5",
@@ -789,20 +803,6 @@
           "source": "El Tribuno",
           "date": "Mon, 14 Dec 2026 11:08:00 GMT",
           "sentiment_label": "negativo"
-        },
-        {
-          "title": "El Gobierno Nacional negociará una nueva propuesta de financiamiento con los rectores universitarios - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZDRGdFlkLWlic0lJU01aelM2d3VLSlZYN3JmWmxlNF9yWUc4VEJSUGgtN29TeFNBWm1CVHZSRjhReEdvNXl5T19hbWFLZkFtYXdGbFZmc2x5bE45bGJULVdreEtwWVQ0cjhhbG9RblRvaVd0OVZUZ1M4a0x2YzNkRWdOZDFoNW1HSmNtMXo1cW85ck4waFdTOUJZMzF5WXJBVHItY0VPOGZvZmcxZzBjWDBKVy1YM21USkIwcEJFcw?oc=5",
-          "source": "El Intransigente",
-          "date": "Wed, 09 Dec 2026 02:45:08 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Cerrillos: Fundación Futuro realizará su tradicional Expo de cierre lectivo - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWtVZkRpUllNcHFBQnk2Z01UT3lwXzlBTlRHMkk3cVRxbTlVV1lVbDZ1WHk2UlVFRzBIeTcxZk5xLTRDdF82ckdackJHdGhYaVRrQUxWNXNmTHlpbWlGVU81ZjJrbG01dEdycEZCUl9JZTVmbUU2d0pjVFM3ejVfbWZaU3hNMTRONUoxcUpQWDZrVzVtYlRWUFRCbVR3V2hVdUFhNzlkQjM1SndlOE5fTG5qdjZJWXFlMU5NclJXOTFpdG11b2xJVkhhal9WMksz0gHWAUFVX3lxTE1JRVBHX0xDc2NmRkpBX2h6SkF4Y3B6d05IN1RjUkRTWmszQUdIY2E2azQxYnpxQ25pcVR1YzlLdXVSSExQbTBmUFZBallzQmFRNUIzYjZHNTVwSjNjYmoxeHkxNnJBejFSS1B0UklKNkxkRzgzYTFKa3UtZW12bXBTbU1VazVBVG9LYWEzOG5MQmswUFViYVhTZjRSa2RmbGdtSTJ1SmNYMHB0TERfU1lFVktfSGlQMzA5WEc5eWtzM3I3YTFsak5OSEw4OWxEMFNEYm5OS3c?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 11:53:00 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },
