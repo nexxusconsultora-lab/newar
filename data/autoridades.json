@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "_como_cargar": "Agregá una fila por persona dentro de \"autoridades\". camara: Senado, Diputados, Concejo Deliberante o Corte de Justicia. cargo: por ejemplo Presidente, Vicepresidente 1°, Presidente provisorio, Secretario Administrativo, Secretario Parlamentario, Presidente de bloque. fuente: link donde se confirma. id (opcional): el id de la persona en politicians.json, para que el recuadro lleve a su ficha. Nunca cargar un nombre sin fuente. El Presidente del Senado es el vicegobernador y sale solo de politicians.json.",
   "_ejemplo": {
     "camara": "Diputados",
@@ -92,7 +92,7 @@
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-AUTORIDADES",
       "confiabilidad_documental": "A",
-      "fecha_observacion": "2026-12-15T07:07:32+00:00"
+      "fecha_observacion": "2026-12-16T04:33:46+00:00"
     },
     {
       "camara": "Senado",
@@ -104,7 +104,7 @@
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-AUTORIDADES",
       "confiabilidad_documental": "A",
-      "fecha_observacion": "2026-12-15T07:07:32+00:00"
+      "fecha_observacion": "2026-12-16T04:33:46+00:00"
     },
     {
       "camara": "Senado",
@@ -116,7 +116,7 @@
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-AUTORIDADES",
       "confiabilidad_documental": "A",
-      "fecha_observacion": "2026-12-15T07:07:32+00:00"
+      "fecha_observacion": "2026-12-16T04:33:46+00:00"
     },
     {
       "camara": "Senado",
@@ -128,7 +128,7 @@
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-AUTORIDADES",
       "confiabilidad_documental": "A",
-      "fecha_observacion": "2026-12-15T07:07:32+00:00"
+      "fecha_observacion": "2026-12-16T04:33:46+00:00"
     },
     {
       "camara": "Senado",
@@ -140,7 +140,7 @@
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-AUTORIDADES",
       "confiabilidad_documental": "A",
-      "fecha_observacion": "2026-12-15T07:07:32+00:00"
+      "fecha_observacion": "2026-12-16T04:33:46+00:00"
     },
     {
       "camara": "Senado",
@@ -152,7 +152,7 @@
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-AUTORIDADES",
       "confiabilidad_documental": "A",
-      "fecha_observacion": "2026-12-15T07:07:32+00:00"
+      "fecha_observacion": "2026-12-16T04:33:46+00:00"
     },
     {
       "camara": "Senado",
@@ -164,7 +164,7 @@
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-AUTORIDADES",
       "confiabilidad_documental": "A",
-      "fecha_observacion": "2026-12-15T07:07:32+00:00"
+      "fecha_observacion": "2026-12-16T04:33:46+00:00"
     },
     {
       "camara": "Senado",
@@ -176,7 +176,7 @@
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-AUTORIDADES",
       "confiabilidad_documental": "A",
-      "fecha_observacion": "2026-12-15T07:07:32+00:00"
+      "fecha_observacion": "2026-12-16T04:33:46+00:00"
     }
   ]
 }
