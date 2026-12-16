@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-16T05:07:34.234717+00:00",
+  "generated_at": "2026-12-16T15:59:15.009915+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 842,
+      "total_mentions": 848,
       "sentiment_breakdown": {
-        "positivo": 62,
-        "negativo": 76,
-        "neutral": 704
+        "positivo": 63,
+        "negativo": 77,
+        "neutral": 708
       },
       "sentiment_by_day": {
-        "2026-12-15": {
-          "total": 13,
-          "score_sum": 0
-        },
         "2026-12-16": {
-          "total": 1,
-          "score_sum": 0
+          "total": 6,
+          "score_sum": -2
+        },
+        "2026-12-15": {
+          "total": 14,
+          "score_sum": 2
         },
         "2026-12-14": {
           "total": 20,
@@ -456,23 +456,23 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 142
+          "count": 143
         },
         {
           "term": "presupuesto",
-          "count": 111
+          "count": 114
         },
         {
           "term": "informate",
-          "count": 68
+          "count": 71
         },
         {
           "term": "intransigente",
-          "count": 50
+          "count": 47
         },
         {
           "term": "diputados",
-          "count": 31
+          "count": 32
         },
         {
           "term": "pasa",
@@ -484,7 +484,7 @@
         },
         {
           "term": "milei",
-          "count": 15
+          "count": 14
         }
       ],
       "politicians_involved": [
@@ -594,6 +594,48 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "patricia hu - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZUldaUTZrOXpuUHNtY3lMenpRak5hdzN5NFNKZ24xOGdnRmV1eFFFTUg2a05paW9CNzZfNFNVQXJpQ2hLQ2diemlLV0pZS1RXbnNpd1ZaT1lucHAtWWg2eEJqekJTOU9Lb2NjV2ZDWHNqOTB6U2c?oc=5",
+          "source": "Informate Salta",
+          "date": "Wed, 16 Dec 2026 05:16:34 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Emiliano Durand insiste en recaudar más: el Concejo debate el Presupuesto 2027 y la presión tributaria - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOE1vN0VFU3J3WXUzUjZCeHNuNmotdmM5SFk4RmJNMnVzQVVHSHVvak9Ub01CV1V2Y0ZHc3lNelRaTmRKT3VBVWppR2lHM2ZKcEZKd1g3REt1Y0VFR2RFSkFFZHdXOU5NWWtFbnZaXzBvbG5jTHlrR2F3ZTMtaE1iY0k5MlN2ZjdQMWhhMWs2UFZTdkxuV1Z5LVN6ODBTb2NfQV9fM2wyTW1WM3VZQ1dCWXlicHFQUkxOaG1hMTFWYXdwdFQxOGpyQllaVmRrVGVYdnc?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Wed, 16 Dec 2026 14:40:07 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027 en Salta: $5,2 billones sin recorte del gasto estatal - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXd4NjVHTUk2RTlLTGdub0VfVnM1V3pEYnhRNUlUeUJlRHF0YVlXWUw3SnQwNm9VN3JUbDFRZHg1a0o1ZU5MUjFOdk9LMWFNX2QyZmY1eVBiME8xd2hTZGh5NGlqd2hpaEY4ZjBIY1l6YTBDN1prVFpUbVU1b2RBa0xIaVFZTFl1aWNWSkJhcDcxZElvbkk1RU1yVQ?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Wed, 16 Dec 2026 15:29:19 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Diputados aprobó las cuentas de Salta de 2024 y 2025 - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNE9za210Uk1FTFRuYlJyanJkSzJiUUFVOGN4VHoyNzRudk1yZGhrcTd4NDVrcHpFSnFXajBDMDV1NGRRWHI0QlFudEtFQmhiWk9KUFJGczNROURqVnpEZmQ5aGk2Z2ROcGxFdHRIYnZ2aTExNUdkVDFlWDNKSTJqVHZnVXFoTlFiNTdxNzJyeEk0RGd3UDVLVFpySVh3WHdHbXVVcmJ5SVItM3BDM2JFT0tsY0VrM2lpaGdhaNIBywFBVV95cUxQa09Sd0llcWdwQnpCSVQyM0RGRm9aV1JLVHVWRTZOUG91Yk50amlZQWNFdzZ6djVpVEJGSWJSSXhaVWxuUVN2REo4M1pyVEFLc0pvTEUwR0RHeVQ0VmxlY1FXOG1MYmxmN05jc1dPQzlBV2F1SFFrV1ctNVh3cmpWdWlIalB3MkRCeGFSb2FYQTZDRHYxYXNHM3hibEJjVzVfcy1BLW5uZmdTNk1lU0p5YlF6NDdOMzd0dFQxcDd1OG5lb3IxeXJCcDZSaw?oc=5",
+          "source": "Informate Salta",
+          "date": "Tue, 15 Dec 2026 21:30:00 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Polémica por los millonarios anticipos y cruces por la Auditoría General de la Provincia - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDk0a3ZJZ29PRFBKTWhTd05IRU1WWXJ4ZDN4NWI1cEFOaWhKclRvYW1HNEc5TFNha01nWW5zU0pRTUV6NjFocm1uVEt5SUROb2ItaFFsT1NxTWR0NkZPQXU0V0dyT09MVE1FcWNSWVBlTVAxQ2NTSjQ0QktaVEdwVnZ6TlVrS056UG9aeVVIUndUd3FNZ2JiRUZZM1V2Rk1WTDVpUkY1ZnJvLTB4ZGxmUWtKck1TaWkzUUJ1NHBmR1JFUjduN3I3cmtwS19mSWtRT0Jj?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 16 Dec 2026 05:22:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "De Presupuesto 2027 a Juventud Antoniana: los temas que tratarán hoy en el Concejo - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUUVYMEgtbEl0QTY5VU10NDFabU5NUlN3SEdTQ0xaaEpsck42V0N6Znd0MkNTWnNDeVMyS2tnLVZZNzh4cFR2RS1fUmsxLVpndEVNbmhxVWJsWXZ3RUpvdG8tT1p1N2ZBckVnT2hLRG1ndzBEeTdPejJHZldsVDdsbS1HNUYtSXdGZ3BLWGc4bVlnSWRQTUpHMklENlU0Vks5b3dZSG9GeXlxMERSRllPcVMxR2hqS05kWHhpcVp5Tk9xOXJxcEdkcnNtYUVzR29OTzl1blpTc3V6RkpYQ3FULWJ0R1TSAfMBQVVfeXFMTThvMXZKWEpqTEpGMkFtVGRrNHBPekhlaFg0ZzNZaEYwSDhkeFJ3UnNWd1VQbmhTZ0t1djVxNEFrbTQzMTdyLUdmcXRncV9nSXFVRTNMQVMyNHl1c2ltUjZPV2pwelZwalpmbFNIOFZmMUJ2d3pxMEtXdUNCeVUzd0JpTkNFODFyYkRCcDNjbUdyNGtTMHBqbDV3NGE5ZXVCTDlHWkNYMXJyeUpma3ZnQXNSTllZLUZHWnptb1NqdXRVUFV1YThpYjJKQi1xSGFNd05tTlFoaC1YQWxxMGE4OER2cVduM1o2VGJudXhOcURpQlpV?oc=5",
+          "source": "Informate Salta",
+          "date": "Wed, 16 Dec 2026 11:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Sin finales y con paro: el conflicto universitario vuelve a complicar el calendario académico de la UNSa - Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUVpYYXpIc1FJUWtQcllCYl80cGxKcnkxY1c5aUJvUXM2OEktVXYtckg4ekhTUWRkR2JBYjB1b0tiQWFKS2xvRjBLODhHSWJhVVpLM0FVTldnenltOTRTNG04TVdKWWdMZWNpcmpKT09sNUx3MG0xMGZnWjM3MTFVZU8yRGFuZFRQRjlqUENIMUFUREFsTUdxdUFfRUtCcmQyOHg3RzJwVjNveXlGTkM0SURtRGdDc2pvNDhPVlo2TGZUd09YYTRTY2VtOHV1dWZETTlyOHFQT2JhYWFIU18xdVE4VVVmZVZadl9hZjhsbGo4MkRfY0xDLVdpblplN0HSAY4CQVVfeXFMTkJWMjFBcFVTcEF5cG5pakJpN3NnVDB2b1pnWElSdmFKMzRvQTZUWnduQnFBM0RDVDV6MFBaV2lCQ1VNQ25Uczl3eG9fRnpBVUUyb0ZTUXRvZnd1WmdCRHR5cnFaNGdBY0JJVmktQVIzYm9tSVZCYVBENlZod3g3a3FQc1RDN3NfcDgzZE9fcXo1dlRFUGVVVk9TY3NKTXluMnFfYU0wWWktcHU5dVFRaUtzQ2tPUnE0R2EwWnJmbTV3ejM2c0FmaW84WUVGSDlKaWtPZ05iUmt4emd0QWxKT3F2dWhGX29GZW5CU1Nicmt4MkFIa1J4aUFuaURtOHlHaDFTQUN2cUFyalI2T1hn?oc=5",
@@ -760,48 +802,6 @@
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWtVZkRpUllNcHFBQnk2Z01UT3lwXzlBTlRHMkk3cVRxbTlVV1lVbDZ1WHk2UlVFRzBIeTcxZk5xLTRDdF82ckdackJHdGhYaVRrQUxWNXNmTHlpbWlGVU81ZjJrbG01dEdycEZCUl9JZTVmbUU2d0pjVFM3ejVfbWZaU3hNMTRONUoxcUpQWDZrVzVtYlRWUFRCbVR3V2hVdUFhNzlkQjM1SndlOE5fTG5qdjZJWXFlMU5NclJXOTFpdG11b2xJVkhhal9WMksz0gHWAUFVX3lxTE1JRVBHX0xDc2NmRkpBX2h6SkF4Y3B6d05IN1RjUkRTWmszQUdIY2E2azQxYnpxQ25pcVR1YzlLdXVSSExQbTBmUFZBallzQmFRNUIzYjZHNTVwSjNjYmoxeHkxNnJBejFSS1B0UklKNkxkRzgzYTFKa3UtZW12bXBTbU1VazVBVG9LYWEzOG5MQmswUFViYVhTZjRSa2RmbGdtSTJ1SmNYMHB0TERfU1lFVktfSGlQMzA5WEc5eWtzM3I3YTFsak5OSEw4OWxEMFNEYm5OS3c?oc=5",
           "source": "El Tribuno",
           "date": "Mon, 14 Dec 2026 11:53:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Cristian Ritondo destacó el avance de las negociaciones por el Presupuesto: \"Hay un número claro\" - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOVZ4Z3g5ZE5DOUZoNVhIYXR6czVmejhIQXgxRlZkUG11dVEyU0ZRbmg3Q0s3V0VOV3VQaU1HVno3OFBGSzRoYzdnVnpIYTN5NXpHLUpzbVd6V0xlbG1WeHY1aDB2Nm9naTVTTWdJNTFoVFZvY3daYk01ZG4yX1loSktKaG5GUC1QUl90N09hLXM1OVhXLVdZUkxUcGdhOTBOSGF0bHlLZ1lPdFcyblVmX1RGc3M?oc=5",
-          "source": "El Intransigente",
-          "date": "Thu, 10 Dec 2026 05:12:06 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "La Legislatura de Salta demandará más de $256 millones por día en 2027 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUFVrQmh4ZTlGODB2MlJXNjFMaHN0NDdGSGNKU1JjTEN1Vks0T1JFMUpyUU5MNHFQandjNlRCYV9OeGV4U1FnZ0JRbzdjWHQtV0VKS3ZsQWN1RzRxdDZpSXZUWEw4Ym9KTXFzWjlvRUJuVUlnOTA0N1o2Mi01U0hmMmIzLU4wTDJKWkdpRVh4d09yUFd3R1RIT3RldGV2LW9URzdfZTU0TmtCMHdWUWlMUUlFOEdJSTFERVHSAb8BQVVfeXFMTllBTTZyT29KbV9nanBqSFgxbUdnT1NwMWNoZ0NZdFJtbENGTml0WU5WU0lCamxXOG5KbW5SZHZEUU9FQ2l4cW1PdXpoQ01kWVRnZUlwVnRWU3BVM0VPeVV4RTVDNDJySHhWMWJLMTJlbU4xUGI0ZDZYc2VvZ0ZYbDlMQU5aWUFXU25TQVJ4WHFyUjVxV2dYMUNRMDZEMUZJdHJtQ1EwM2RjRm01dlplOXpIRFBLMEFvOVZiOWswUDA?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 15 Dec 2026 04:42:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diputados de Salta debate el Presupuesto 2027 sin prioridades claras - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekhMWGdzaFdxdy0xY3g4SmVrSjM3X1BFbVlYSUw5YTlHTkZRdndPSlNJdWhpUWZiSUduYWVuSnI2bHJpYXRXRmVoVTF5Z0dsRXp0U193T2h1eVVyMG1IN050bzVnQThHUWNaZ2tyT1lxNVJ5TXpxZjZ1TGV3dEFfWVlScmxRWHZHRFo5WUpfTk53d1RaZWFQSGxic3psdw?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Mon, 14 Dec 2026 21:39:54 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diputados abordará este martes el proyecto para prevenir la ludopatía - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnRFa0RvZTM2WUNXclN4MGF1MHRYOW5XWjJZbXNqZ0xZOGtybXp0RDZrTEtUVlVHNVFtNG1NUEMyZE1UbTB0aXNkdTdCSXpOaHR5S2lPaHV1WkFfSFhRMHhFR2pCNjFvM3YwZXotakdIVllOSHRINWVvOUhVaUR1eUZCRnNsSUZZVC1sQm9JV2lDUmdfVVh5VVFpeURGSWdKWGdHa0QtajYya2xfQTd6OXVUNFpSeElqajdtUVR5VkxzcjZ0WF9rNjgyRUhrcDU3eDhB0gHiAUFVX3lxTE95ZnNrSEFnblZadmVDbk5BU0pReUdWR1VoaW9QMnZYQk5LVEl5VlBkX2lsak9rS3hsdDljSFBtLXRDY3RrYWtMX2doNTV2T0R6TE56SC01MXhOZWgwV2MxVjNzNHQ1Z1NKVHIwNDRiVEgyb3ZobU0yTGxKbmNyZFpHb3o1TXhyM1FQeWl4b01KM0dkZDFEclc1VUh6VUw4eWVHcHI0eVE1ZlNCdGJFa2R5Nmc1LVRTUnpuVUxxM3NRd2lxakU4cGdIY0tuQ1FrSVd4RW9ReVBXTzdGRjZjUGhST0E?oc=5",
-          "source": "Informate Salta",
-          "date": "Mon, 14 Dec 2026 23:30:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Últimas noticias de cuenta general del ejercicio hoy - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbUtkX3M2TFh2NzVpYTZsbXVQczU2WlVIUHJGdVFiY2ZBMmdQbjI5OEk1WWU5NWxhU2hDUENoQTRxY1BqbEFBcjNmUkJlaDM5ZDZibHVyN1BxWXphWHhmWGRCNGJrZUx6YnZUZ1JOdHBJQl9fUE5zNHJR?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Mon, 14 Dec 2026 14:01:38 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: Diputados debatirá cómo distribuir más de $5,2 billones en medio de los recortes nacionales - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcGRJMFRUSDUyOUJtbFQxLS10cGF6UlZHRU14dWNsNldETTVBdU85NU5YSHJLYnQ5cUl5UWdtTDQxMk9HSWJrb2lORkJGY2tCMUNLSGVLQ29wRzFuRm93QzZOREdEaTJoQlpWMTY4a28yNEw2NnZSeWJhU2JmMjhtQ3VSM0UwSUloV0dtTjlSaWF3SFdseWo1b1JremlPXzNCMHp5M1NneHFYVlZCT2hmNm5lYkFqSEVBWkNRNExBWXJfUUZRczZjWTFoQ3lybnBSeFl0dDdYUzZTUEdjcG02clRFbGZtNDZBVHM0d3Rrb0lkT0pWdU1NQUczRi05VU1RdGFuM1h0TmXSAZcCQVVfeXFMT1BKVW5zZEI2Q1IzQVRYMkUxbUpKNWJiRURUSDhHUEMwS1c5UXVOT2ZYLVpqVUJicmJxQU1teWdpQ0tydjc4bzVNQTJJd18yUkg5VTR1RjQ2RGdpN1VEeE1KUldvMFF4dzhmX3prVWN5N1VSVVZobU9CSmoxTkRFdk9pMlFZX0VLSzR5c2RhcWZtVHlvWHhaY0ctYzVkWEZRS0NjLWFQamZ2NE5vTHh2TlNLMTlMOGJSQkx3eFRCay1fVzNfVnRVMUVXTWJUam1PdFdyVHJTTDdnSG1WMlNEOHdBTjA5Z183Q0hBbGhsSXphaEpqSDdlR1R4cnZjUVVXSHpRYVBGRWQ5SjFNdXdDVXRWemJlVnBR?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 15 Dec 2026 00:00:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
