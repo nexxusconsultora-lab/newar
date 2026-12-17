@@ -12,7 +12,7 @@ const Q=s=>document.querySelector(s),DAY=864e5;
 const PS={eje:{sec:'resumen',amb:'',per:30,q:'',n:40,eper:30},leg:{sec:'resumen',amb:'',per:30,q:'',n:40,eper:30,cam:'',oper:90}};
 let PD=null,PDP=null;
 const pLoad=()=>PDP||(PDP=J('poderes',null,true).then(v=>(PD=v||{})).catch(()=>(PD={})));
-const fD=ts=>ts?new Date(ts).toLocaleDateString('es-AR',{day:'numeric',month:'short',year:'numeric'}):'';
+const fD=ts=>{const T=window.NewarTemporalCore;if(T&&T.formatSalta)return T.formatSalta(ts);return ts?new Date(ts).toLocaleDateString('es-AR',{day:'numeric',month:'short',year:'numeric'}):'Fecha no disponible'};
 const dayK=ts=>{const d=new Date(ts);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const lnk=(u,t)=>/^https?:\/\//i.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t||u)}</a>`:esc(t||'');
 const cov=(l,days)=>{const now=Date.now(),c=l.filter(n=>n.ts>=now-days*DAY).length,p=l.filter(n=>n.ts>=now-2*days*DAY&&n.ts<now-days*DAY).length;return p>=c*.5};
@@ -39,27 +39,31 @@ const pNotes=()=>{const raw=(S.news||[]).concat((ES&&ES.arc)||[]),key=raw.length
  const seen=new Set(),seenT=new Set(),eje=[],leg=[];
  raw.forEach(n=>{if(!n||!n.id||seen.has(n.id))return;seen.add(n.id);
   if(/ - temas - /i.test(n.title||''))return;
-  const t=tituloSinMedio(n),f=fold(t),ts=Date.parse(n.published_iso||n.collected_at)||0;
+  const T=window.NewarTemporalCore;
+  const pMs=T&&T.toMs?T.toMs(n.published_iso||n.published):(Date.parse(n.published_iso||'')||null);
+  const cMs=T&&T.toMs?T.toMs(n.collected_at||n.first_seen):(Date.parse(n.collected_at||'')||null);
+  const t=tituloSinMedio(n),f=fold(t),ts=pMs||cMs||0;
   const isL=RX_LG.test(f),isE=RX_EJ.test(f)||nm.some(x=>f.includes(x));
   if(!isL&&!isE)return;
   if(RX_SPORT.test(f)&&!/\b(senador|diputad|gobernador|ministro|legislatura|concejal)\w*/.test(f))return;
   const tk=f.replace(/[^a-z0-9]+/g,' ').trim()+'|'+medioKey(n.source);if(seenT.has(tk))return;seenT.add(tk);
   const ext=RX_FOR.test(f)&&!RX_ARG.test(f)?1:0;
   const sal=RX_SAL.test(f)||(n.category==='Provincial'&&!RX_NAC.test(f));
-  const o={id:n.id,t,f,link:n.link,mk:medioKey(n.source),mn:medioNombre(n.source),ts,pub:!!n.published_iso,cat:n.category,sent:n.sentiment_label||'',amb:sal?'sal':'nac',ext};
+  const o={id:n.id,t,f,link:n.link,mk:medioKey(n.source),mn:medioNombre(n.source),ts,pubMs:pMs,capMs:cMs,pub:pMs!=null,cat:n.category,sent:n.sentiment_label||'',amb:sal?'sal':'nac',ext};
   if(isL)leg.push(Object.assign({},o,{h:'leg'}));
   if(isE&&!(isL&&!/\b(gobernador|ministr|gabinete|decreto|ejecutivo|milei|saenz|adorni|caputo)\w*/.test(f)))eje.push(Object.assign({},o,{h:'eje'}))});
- eje.sort((a,b)=>b.ts-a.ts);leg.sort((a,b)=>b.ts-a.ts);return PN={k:key,eje,leg}};
+ const cmpDesc=(a,b)=>{const T=window.NewarTemporalCore;if(T&&T.compareRecords)return T.compareRecords({published_iso:a.pubMs,collected_at:a.capMs,title:a.t},{published_iso:b.pubMs,collected_at:b.capMs,title:b.t},'desc');if(a.pubMs==null&&b.pubMs!=null)return 1;if(a.pubMs!=null&&b.pubMs==null)return -1;if(a.pubMs!=null&&b.pubMs!=null&&a.pubMs!==b.pubMs)return b.pubMs-a.pubMs;return (b.capMs||0)-(a.capMs||0)};
+ eje.sort(cmpDesc);leg.sort(cmpDesc);return PN={k:key,eje,leg}};
 const nFilt=(p,o)=>{const L=pNotes()[p],lim=o.per?Date.now()-o.per*DAY:0,q=fold(o.q||'').trim();return L.filter(n=>!n.ext&&(!lim||n.ts>=lim)&&(!o.amb||n.amb===o.amb)&&(!q||n.f.includes(q)||fold(n.mn).includes(q)))};
 const ambB=a=>`<span class="jb" style="background:${a==='sal'?'var(--pos)':'var(--indigo)'}">${a==='sal'?'Salta':'Nación'}</span>`;
-const noteRow=n=>`<div class="jn"><a class="t" href="${esc(safe(n.link))}" target="_blank" rel="noopener noreferrer">${esc(n.t)}</a><div class="meta">${ambB(n.amb)}<b>${n.pub?fD(n.ts):'sin fecha de publicación (recolectada el '+fD(n.ts)+')'}</b> · ${esc(n.mn)}${n.sent?' · '+esc(n.sent):''}</div></div>`;
-const ofRow=x=>`<div class="jn"><a class="t" href="${esc(safe(x.link))}" target="_blank" rel="noopener noreferrer">${esc(x.t)}</a><div class="meta">${ambB(x.amb)}${x.tipo?`<span class="jb">${esc(x.tipo)}</span>`:''}<b>${x.pub?fD(x.ts):'fecha de publicación no informada (detectada el '+fD(x.ts)+')'}</b> · ${esc(x.fuente)}</div></div>`;
+const noteRow=n=>`<div class="jn"><a class="t" href="${esc(safe(n.link))}" target="_blank" rel="noopener noreferrer">${esc(n.t)}</a><div class="meta">${ambB(n.amb)}<b>${n.pub?fD(n.pubMs):'Fecha no disponible'+(n.capMs?' (capturada el '+fD(n.capMs)+')':'')}</b> · ${esc(n.mn)}${n.sent?' · '+esc(n.sent):''}</div></div>`;
+const ofRow=x=>`<div class="jn"><a class="t" href="${esc(safe(x.link))}" target="_blank" rel="noopener noreferrer">${esc(x.t)}</a><div class="meta">${ambB(x.amb)}${x.tipo?`<span class="jb">${esc(x.tipo)}</span>`:''}<b>${x.pub?fD(x.pubMs):'Fecha de publicación no disponible'+(x.capMs?' (detectada el '+fD(x.capMs)+')':'')}</b> · ${esc(x.fuente)}</div></div>`;
 
 /* ---------- Publicaciones oficiales ---------- */
 const OF_EJ=/gobierno de salta|ministerio|economia|boletin oficial|jefatura|casa rosada|presidencia/,OF_LG=/senado|diputad|concejo|legislatura|congreso/;
-const pOf=p=>{const it=(S.of&&S.of.items)||[],rx=p==='eje'?OF_EJ:OF_LG;
+const pOf=p=>{const it=(S.of&&S.of.items)||[],rx=p==='eje'?OF_EJ:OF_LG,T=window.NewarTemporalCore;
  return it.filter(x=>{const f=fold((x.fuente||'')+' '+(x.organismo||''));if(!rx.test(f))return false;if(p==='eje'&&OF_LG.test(f)&&!/boletin|gobierno|ministerio/.test(f))return false;return p==='eje'?!/judicial|corte suprema/.test(f):true})
-  .map(x=>{const ts=Date.parse(x.fecha_publicacion||'')||0,seen=Date.parse(x.first_seen||'')||0;return{t:x.titulo,link:x.url,fuente:x.fuente||'',amb:/salta/i.test(x.jurisdiccion||'')?'sal':'nac',tipo:x.tipo_acto||'',ts:ts||seen,pub:!!ts}}).sort((a,b)=>b.ts-a.ts)};
+  .map(x=>{const pMs=T&&T.toMs?T.toMs(x.fecha_publicacion):(Date.parse(x.fecha_publicacion||'')||null);const cMs=T&&T.toMs?T.toMs(x.first_seen):(Date.parse(x.first_seen||'')||null);return{t:x.titulo,link:x.url,fuente:x.fuente||'',amb:/salta/i.test(x.jurisdiccion||'')?'sal':'nac',tipo:x.tipo_acto||'',ts:pMs||cMs||0,pubMs:pMs,capMs:cMs,pub:pMs!=null}}).sort((a,b)=>T&&T.compareRecords?T.compareRecords({published_iso:a.pubMs,collected_at:a.capMs,title:a.t},{published_iso:b.pubMs,collected_at:b.capMs,title:b.t},'desc'):((b.pubMs||0)-(a.pubMs||0)||(b.capMs||0)-(a.capMs||0)))};
 
 /* ---------- Personas ---------- */
 const pEj=()=>personas.map(p=>[p,(p.cargos||[]).find(c=>c.p&&c.p.chamber==='Ejecutivo')]).filter(x=>x[1]);
@@ -88,7 +92,7 @@ const noticiasHtml=(p)=>{const o=PS[p],L=nFilt(p,o);return`${ctrl(p)}<p class="n
 const actividadHtml=(p)=>{const l=pOf(p),o=PS[p];const lim=o.oper?Date.now()-o.oper*DAY:0,f=l.filter(x=>!lim||x.ts>=lim);
  let h=`<div class="pdq">${segB('oper',[[30,'30 días'],[90,'90 días'],[0,'Todo']],o.oper)}</div>`;
  if(p==='leg'){const it=((S.odd&&S.odd.items)||[]).map(d=>Object.assign({},d,{_f:sesFecha(d)})),hoy=new Date();hoy.setHours(0,0,0,0);
-  const prox=it.filter(d=>d._f&&d._f>=hoy).sort((a,b)=>a._f-b._f),rec=it.filter(d=>!(d._f&&d._f>=hoy)).sort((a,b)=>(Date.parse(b.first_seen)||0)-(Date.parse(a.first_seen)||0)).slice(0,8);
+  const prox=it.filter(d=>d._f&&d._f>=hoy).sort((a,b)=>a._f-b._f),rec=it.filter(d=>!(d._f&&d._f>=hoy)).sort((a,b)=>{const ta=Date.parse(a.first_seen||''),tb=Date.parse(b.first_seen||''),va=!isNaN(ta),vb=!isNaN(tb);return (!va&&vb)?1:(va&&!vb)?-1:(tb-ta)}).slice(0,8);
   h+=`<h3 class="sh">Sesiones próximas (${prox.length})</h3>${prox.map(sesCard).join('')||'<p class="empty">No hay sesiones próximas registradas. El detalle de todas las sesiones está en <a href="#/sesiones">Sesiones</a>.</p>'}<h3 class="sh">Últimos documentos de sesión</h3>${rec.map(sesCard).join('')||'<p class="empty">Sin documentos.</p>'}<p class="note"><a href="#/sesiones">Ver todas las sesiones</a></p>`}
  h+=`<h3 class="sh">Publicaciones oficiales (${f.length})</h3>${f.slice(0,60).map(ofRow).join('')||'<p class="empty">No hay publicaciones oficiales detectadas en el período.</p>'}${f.length>60?`<p class="note">Se muestran las 60 más recientes de ${f.length}.</p>`:''}<p class="note">Salen de los boletines oficiales y sitios de gobierno que NEWAR vigila (ver <a href="#/fuentes">Fuentes</a>). Si una fuente no responde ese día, no aparece.</p>`;return h};
 const enlacesHtml=(p)=>{const l=((PD&&PD.enlaces)||[]).filter(x=>x.p===p),g={};l.forEach(x=>(g[x.g]=g[x.g]||[]).push(x));return Object.entries(g).map(([k,v])=>`<h3 class="sh">${esc(k)}</h3><ul class="note">${v.map(x=>`<li>${lnk(x.u,x.t)} <span class="meta">${esc(x.a)}</span></li>`).join('')}</ul>`).join('')||'<p class="empty">Sin enlaces.</p>'};
@@ -133,8 +137,8 @@ const BL={
  noticias:()=>noticiasHtml('leg'),
  actividad:()=>actividadHtml('leg'),
  cambios(){const hoy=Date.now(),all=personas.map(p=>[p,(p.cargos||[]).find(c=>c.p&&c.p.chamber!=='Ejecutivo')]).filter(x=>x[1]);
-  const bajas=all.filter(([p,c])=>p.v===0||c.v===0).map(([p,c])=>({p,c,f:Date.parse(c.p.ex_desde||c.hasta||'')||0})).sort((a,b)=>b.f-a.f).slice(0,25);
-  const vence=all.filter(([p,c])=>c.v===1&&c.hasta&&Date.parse(c.hasta)>hoy-DAY).map(([p,c])=>({p,c,f:Date.parse(c.hasta)})).sort((a,b)=>a.f-b.f).slice(0,25);
+  const bajas=all.filter(([p,c])=>p.v===0||c.v===0).map(([p,c])=>{const ms=Date.parse(c.p.ex_desde||c.hasta||'');return{p,c,f:isNaN(ms)?null:ms}}).sort((a,b)=>(a.f==null&&b.f!=null)?1:(a.f!=null&&b.f==null)?-1:(a.f!=null&&b.f!=null?b.f-a.f:0)).slice(0,25);
+  const vence=all.filter(([p,c])=>c.v===1&&c.hasta&&!isNaN(Date.parse(c.hasta))&&Date.parse(c.hasta)>hoy-DAY).map(([p,c])=>({p,c,f:Date.parse(c.hasta)})).sort((a,b)=>a.f-b.f).slice(0,25);
   const lic=all.filter(([p,c])=>c.p&&c.p.licencia);
   const row=(x,t)=>`<a class="row2" href="#/persona/${encodeURIComponent(x.p.id)}"><div><div class="nm">${esc(x.p.nombre)}</div><div class="meta">${esc(x.c.titulo||'')}${x.c.bloque?' · bloque '+esc(x.c.bloque):''}${x.f?' · '+t+' '+fD(x.f):''}</div></div>${badge(x.p)}</a>`;
   return`<p class="note">Altas y bajas dependen de la nómina oficial: si falta una fecha, se muestra sin fecha. No se infiere nada que la fuente no diga.</p><h3 class="sh">Con licencia (${lic.length})</h3>${lic.map(([p,c])=>row({p,c,f:0},'')).join('')||'<p class="empty">Ninguna registrada.</p>'}<h3 class="sh">Mandatos que vencen próximamente (${vence.length})</h3>${vence.map(x=>row(x,'hasta')).join('')||'<p class="empty">Ninguno con fecha de fin cargada.</p>'}<h3 class="sh">Bajas y mandatos terminados recientes (${bajas.length})</h3>${bajas.map(x=>row(x,'desde')).join('')||'<p class="empty">Ninguna registrada.</p>'}`},

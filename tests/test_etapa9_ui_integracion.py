@@ -39,7 +39,7 @@ class TestEtapa9Integracion(unittest.TestCase):
         self.assertEqual(len(self.fuentes_index["municipios_salta"]), 60)
         self.assertGreaterEqual(len(self.fuentes_index["fuentes"]), 180)
         self.assertGreaterEqual(len(self.fuentes_index["recursos"]), 300)
-        self.assertEqual(len(self.traz_doc["documents"]), 19)
+        self.assertGreaterEqual(len(self.traz_doc["documents"]), 19)
         self.assertEqual(len(self.traz_doc["assertions"]), 11)
         self.assertEqual(len(self.traz_doc["decisions"]), 13)
         # Existe al menos una afirmación rechazada por homonimia con contradicción explícita

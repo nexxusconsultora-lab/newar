@@ -14,16 +14,95 @@
     "fuente_url": "https://",
     "verificado_en": "AAAA-MM-DD"
   },
-  "actualizado": "2026-11-04",
+  "actualizado": "2026-12-16",
   "elecciones": [
     {
       "id": "salta-provincial-2027",
-      "nombre": "Elecciones provinciales de Salta 2027",
+      "nombre": "Elecciones provinciales y municipales de Salta 2027",
       "ambito": "Provincial",
-      "distrito": "Salta",
-      "fecha": null,
-      "fecha_estimada": "Mayo de 2027 (se habló del 16 o del 23 de mayo; sin confirmar)",
-      "nota_fecha": "A noviembre de 2026 la fecha no está convocada oficialmente. En 2025 la elección fue el 11 de mayo, sin PASO y con Boleta Única Electrónica; el cronograma lo fijó el Tribunal Electoral de Salta y el decreto de convocatoria se publicó meses antes. Cuando salga el decreto de 2027, escribí la fecha en 'fecha' con formato AAAA-MM-DD.",
+      "distrito": "Salta (23 departamentos · 60 municipios)",
+      "fecha": "2027-05-16",
+      "fecha_confirmacion": "confirmada_oficialmente",
+      "fecha_estimada": "16 de mayo de 2027 (convocatoria oficial del Ejecutivo provincial y cronograma aprobado por el Tribunal Electoral)",
+      "fecha_anterior_sin_confirmar_nota": "El registro del 2026-11-04 figuraba en null antes de la convocatoria oficial; el 2026-11-16 el Poder Ejecutivo convocó formalmente para el domingo 16 de mayo de 2027 y el 2026-11-24 el Tribunal Electoral aprobó el cronograma oficial.",
+      "nota_fecha": "Fecha oficial confirmada: domingo 16 de mayo de 2027. Convocatoria decretada por el Poder Ejecutivo de Salta el 16 de noviembre de 2026 (firmada por el gobernador Gustavo Sáenz y el jefe de Gabinete Sergio Camacho) y cronograma aprobado por el Tribunal Electoral de Salta el 24 de noviembre de 2026. Sistema previsto: Boleta Única Electrónica (BUE), sin PASO provinciales. Nota: las elecciones de autoridades del IPPIS 2027 son un proceso aparte.",
+      "convocatoria_oficial": {
+        "estado": "confirmada",
+        "fecha_anuncio_oficial": "2026-11-16",
+        "fecha_cronograma_aprobado": "2026-11-24",
+        "organismo_convocante": "Poder Ejecutivo de la Provincia de Salta",
+        "autoridad_aplicacion": "Tribunal Electoral de la Provincia de Salta (integración 2026-2028)",
+        "documento_observado_en": "data/oficiales.json (gobsalta-prensa-a80944168bce y justicia-salta-prensa-d0f5562ae248)",
+        "discrepancia_prensa_resuelta": "El 16/11/2026 un artículo de prensa (La Nación, data/resumenes/2026-11-16.json) citó erróneamente '17 de mayo'; el 17/11/2026 la cobertura corrigió al domingo 16 de mayo de 2027, coincidente con los actos oficiales de Gobierno y Poder Judicial."
+      },
+      "autoridad_electoral": {
+        "organismo": "Tribunal Electoral de la Provincia de Salta",
+        "periodo_integracion": "2026-2028",
+        "sede_oficial": "Poder Judicial de Salta / Ciudad Judicial",
+        "sitio_web": "https://www.electoralsalta.gov.ar",
+        "fuente_designacion_url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/nueva-integracion-del-tribunal-electoral-por-el-periodo-2026-2028",
+        "sistema_votacion": "Boleta Única Electrónica (BUE) provincial, sin PASO provinciales vigentes."
+      },
+      "cronograma_hitos": [
+        {
+          "id": "te-integracion-2026-2028",
+          "titulo": "Integración del Tribunal Electoral de Salta 2026–2028",
+          "fecha": "2026-10-21",
+          "estado": "cumplido_verificado",
+          "tipo": "Autoridad electoral",
+          "fuente_url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/nueva-integracion-del-tribunal-electoral-por-el-periodo-2026-2028"
+        },
+        {
+          "id": "convocatoria-ejecutivo-2026",
+          "titulo": "Decreto de convocatoria a elecciones provinciales y municipales para el 16/05/2027",
+          "fecha": "2026-11-16",
+          "estado": "cumplido_verificado",
+          "tipo": "Convocatoria oficial",
+          "fuente_url": "https://www.salta.gob.ar/prensa/noticias/el-ejecutivo-convoco-para-el-16-de-mayo-de-2027-las-elecciones-provinciales-y-municipales-111124"
+        },
+        {
+          "id": "aprobacion-cronograma-te-2026",
+          "titulo": "Aprobación del cronograma electoral por el Tribunal Electoral de Salta",
+          "fecha": "2026-11-24",
+          "estado": "cumplido_verificado",
+          "tipo": "Cronograma oficial",
+          "fuente_url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/el-tribunal-electoral-aprobo-el-cronograma-de-las-elecciones-provinciales-del-16-de-mayo-de-2027"
+        },
+        {
+          "id": "hito-frentes-listas-pendiente",
+          "titulo": "Cierre de frentes/alianzas y presentación/oficialización de candidaturas (plazos específicos del cronograma completo)",
+          "fecha": null,
+          "estado": "pendiente_verificacion_documental",
+          "tipo": "Cronograma detallado",
+          "nota": "El parte oficial del 24/11/2026 confirma la aprobación del cronograma; las fechas exactas de cada hito intermedio (alianzas, listas, exhibición de máquinas y veda) se incorporarán cuando se enlace el anexo del cronograma completo del Tribunal Electoral sin estimar días arbitrarios.",
+          "fuente_url": "https://www.electoralsalta.gov.ar"
+        },
+        {
+          "id": "jornada-electoral-salta-2027",
+          "titulo": "Jornada electoral provincial y municipal de Salta",
+          "fecha": "2027-05-16",
+          "estado": "confirmado_oficialmente",
+          "tipo": "Comicios generales provinciales",
+          "fuente_url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/el-tribunal-electoral-aprobo-el-cronograma-de-las-elecciones-provinciales-del-16-de-mayo-de-2027"
+        }
+      ],
+      "procesos_relacionados_separados": [
+        {
+          "id": "elecciones-ippis-2027",
+          "nombre": "Elecciones IPPIS 2027 (Instituto Provincial de Pueblos Indígenas de Salta)",
+          "fecha": null,
+          "estado": "proceso_separado_no_provincial",
+          "detalle": "El 14/12/2026 se constituyó el Tribunal Electoral de Garantías para las elecciones del IPPIS 2027. Se separa explícitamente de las elecciones provinciales y municipales del 16/05/2027.",
+          "fuente_url": "https://www.salta.gob.ar/prensa/noticias/elecciones-ippis-2027-se-constituyo-el-tribunal-electoral-de-garantias-que-supervisara-el-proceso-electoral-111593"
+        }
+      ],
+      "cargos_detalle": [
+        { "categoria": "Gobernación", "ambito": "Provincia de Salta", "alcance": "Gobernador y Vicegobernador (mandato 2027-2031)" },
+        { "categoria": "Senado Provincial", "ambito": "Por departamento", "alcance": "Renovación parcial de bancas departamentales según convocatoria oficial (base total 23 departamentos)" },
+        { "categoria": "Cámara de Diputados", "ambito": "Por departamento", "alcance": "Renovación parcial de 30 bancas de un total de 60 diputados provinciales" },
+        { "categoria": "Intendencias y Concejos", "ambito": "60 municipios", "alcance": "Intendentes municipales y concejales según Carta Orgánica / Ley Orgánica Municipal" },
+        { "categoria": "Convencionales (si aplica)", "ambito": "Municipal", "alcance": "Según ordenanzas municipales que se incorporen al decreto / resolución electoral" }
+      ],
       "candidatos_desde": null,
       "dias_post": 7,
       "no_publicar_antes": null,
@@ -34,34 +113,34 @@
       },
       "fuentes": [
         {
-          "titulo": "Ámbito: Salta apunta a mediados de mayo de 2027",
-          "url": "https://www.ambito.com/ambito-nacional/desdoblamiento-electoral-jujuy-salta-y-chaco-se-distancian-octubre-mientras-que-catamarca-se-pega-las-presidenciales-n6307512"
+          "titulo": "Gobierno de Salta (Oficial, 16/11/2026): El Ejecutivo convocó para el 16 de mayo de 2027 las elecciones provinciales y municipales",
+          "url": "https://www.salta.gob.ar/prensa/noticias/el-ejecutivo-convoco-para-el-16-de-mayo-de-2027-las-elecciones-provinciales-y-municipales-111124"
         },
         {
-          "titulo": "La Nueva (NA): Sáenz evalúa el 16 o el 23 de mayo",
-          "url": "https://www.lanueva.com/nota/2026-8-1-8-35-0-elecciones-2027-al-menos-ocho-provincias-preven-desdoblar-sus-comicios"
+          "titulo": "Poder Judicial de Salta (Oficial, 24/11/2026): El Tribunal Electoral aprobó el cronograma de las elecciones provinciales del 16 de mayo de 2027",
+          "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/el-tribunal-electoral-aprobo-el-cronograma-de-las-elecciones-provinciales-del-16-de-mayo-de-2027"
+        },
+        {
+          "titulo": "Poder Judicial de Salta (Oficial, 21/10/2026): Nueva integración del Tribunal Electoral por el período 2026-2028",
+          "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/nueva-integracion-del-tribunal-electoral-por-el-periodo-2026-2028"
+        },
+        {
+          "titulo": "Ámbito: Salta apunta a mediados de mayo de 2027 (contexto previo)",
+          "url": "https://www.ambito.com/ambito-nacional/desdoblamiento-electoral-jujuy-salta-y-chaco-se-distancian-octubre-mientras-que-catamarca-se-pega-las-presidenciales-n6307512"
         },
         {
           "titulo": "Perfil: cómo y cuándo se difundieron los resultados provinciales de Salta en 2025",
           "url": "https://www.perfil.com/noticias/politica/elecciones-en-salta-2025-cuando-se-conoceran-los-resultados.phtml"
-        },
-        {
-          "titulo": "La Nación: qué se votó en Salta el 11 de mayo de 2025",
-          "url": "https://www.lanacion.com.ar/politica/que-se-vota-en-las-elecciones-de-salta-2025-el-domingo-11-de-mayo-nid15042025/"
-        },
-        {
-          "titulo": "Noticias NQN: qué se votó en Salta en 2023 (11 senadores, 30 diputados, 60 intendentes)",
-          "url": "https://www.noticiasnqn.com.ar/noticias/2023/05/14/276730-salta-la-pampa-y-tierra-del-fuego-eligen-este-domingo-a-su-nuevo-gobernador"
         }
       ],
       "candidatos": [],
       "cargos": [
         "Gobernador y vicegobernador (el mandato 2023-2027 vence en 2027)",
-        "Senadores provinciales (uno por departamento)",
-        "30 diputados provinciales",
-        "Intendentes y concejales"
+        "Senadores provinciales (renovación parcial por departamento)",
+        "30 diputados provinciales (de un total de 60)",
+        "Intendentes y concejales en 60 municipios"
       ],
-      "cargos_nota": "Estimación a partir de cómo se renovó la Legislatura en 2023 (11 senadores y 30 diputados) y en 2025 (12 senadores y 30 diputados, cada dos años). Se confirma con el decreto de convocatoria."
+      "cargos_nota": "Renovación parcial legislativa equivalente al turno 2023 (11 senadores y 30 diputados) más Gobernación y municipios (en 2025 se renovaron 12 senadores y 30 diputados). Sujeto al detalle final del instrumento de convocatoria completo y resoluciones del Tribunal Electoral."
     },
     {
       "id": "nacional-paso-2027",

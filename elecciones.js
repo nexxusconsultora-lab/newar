@@ -13,7 +13,7 @@
 (()=>{
 if(typeof V==='undefined'||typeof TABS==='undefined')return;
 const DIA=864e5,ARG=3*36e5,CADA=30000,ACT=['candidatos','jornada','post'];
-const E={cfg:null,err:'',res:{},resErr:{},hist:{},ult:{},timer:0,tick:0,not:null,notErr:'',timerN:0,filtro:'todo'};
+const E={cfg:null,err:'',res:{},resErr:{},hist:{},ult:{},timer:0,tick:0,not:null,notErr:'',timerN:0,filtro:'todo',win:'todo',ord:'desc',refMode:'dataset'};
 const hoyAR=()=>new Date(Date.now()-ARG).toISOString().slice(0,10); /* Argentina es UTC-3 todo el año */
 const ms=s=>Date.parse(s+'T00:00:00Z');
 const suma=(s,n)=>new Date(ms(s)+n*DIA).toISOString().slice(0,10);
@@ -25,6 +25,7 @@ const pc=(n,d)=>d>0?(n/d*100).toLocaleString('es-AR',{minimumFractionDigits:1,ma
 const plegar=s=>String(s==null?'':s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const urlOk=u=>/^https?:\/\//i.test(u||'');
 const enlace=(u,t)=>urlOk(u)?`<a href="${esc(safe(u))}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`:esc(t);
+const fmtSaltaTS=v=>{const T=window.NewarTemporalCore;if(T&&T.formatSaltaDateTime)return T.formatSaltaDateTime(v);const ts=Date.parse(v);return isNaN(ts)?'Fecha no disponible':new Date(ts).toLocaleString('es-AR',{timeZone:'America/Argentina/Salta',day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})};
 
 function estado(e,hoy){
  if(e.forzar_estado)return e.forzar_estado;
@@ -119,6 +120,72 @@ function hitosHTML(hitos){
   const fs=(h.fuentes||[]).filter(f=>f&&urlOk(f.url)).map(f=>enlace(f.url,f.titulo||f.url)).join(' · ');
   return`<div class="el-card" role="status" style="border-color:var(--clay)"><h4 style="margin:0">${esc(h.titulo)}</h4>${n!=null?`<p class="el-cuenta">${n>1?'Vigente hasta el '+esc(dia(h.hasta))+' (faltan '+num(n)+' días)':n===1?'Último día mañana: '+esc(dia(h.hasta)):'Último día: hoy'}</p>`:''}<p style="margin:.2rem 0">${esc(h.detalle||'')}</p>${urlOk(h.url)?`<p style="margin:.3rem 0"><a href="${esc(safe(h.url))}" target="_blank" rel="noopener noreferrer"><b>${esc(h.enlace_texto||'Ver más')}</b></a></p>`:''}${fs?`<p class="note">Fuentes: ${fs}</p>`:''}</div>`}).join('')}
 
+function getSaltaCenterData(){
+ const ESC=window.NewarElectoralSaltaCore;
+ if(!ESC||typeof ESC.buildSaltaElectoralCenter!=='function')return null;
+ return ESC.buildSaltaElectoralCenter({
+  elecciones:E.cfg||(typeof S!=='undefined'&&S.elec)||null,
+  eleccionesNoticias:E.not||(typeof S!=='undefined'&&S.elnot)||null,
+  oficiales:typeof S!=='undefined'&&S.of?S.of.items:[],
+  encuestas:typeof S!=='undefined'?S.en:null,
+  politicians:typeof S!=='undefined'?S.pol:[],
+  mentions:typeof MEN!=='undefined'?MEN:[],
+  fuentesIndex:typeof S!=='undefined'?S.fidx:null
+ });
+}
+
+function centroSaltaHTML(){
+ const sc=getSaltaCenterData();
+ if(!sc)return'';
+ const c=sc.conciliacion;
+ const auth=sc.autoridad_electoral||{};
+ const decl=sc.declaraciones.slice(0,8);
+ const encNac=sc.encuestas.nacionales.slice(0,8);
+ return`<section class="el-card" id="el-centro-salta" style="border-left:4px solid var(--clay)">
+  <div class="meta"><span class="el-st on">Prioridad 1 · Elecciones Salta 2027</span><span>Fecha oficial verificada · Cero predicciones ni rankings</span></div>
+  <h3 class="sh" style="margin:.35rem 0 .25rem">Centro Electoral Provincial y Municipal de Salta — 16 de mayo de 2027</h3>
+  <p class="el-cuenta">${c.dias_restantes!=null?('Faltan '+num(c.dias_restantes)+' días · Domingo '+esc(dia(c.fecha_oficial_conciliada))):'16 de mayo de 2027'}</p>
+  <p style="margin:.3rem 0"><b>Conciliación documental:</b> ${esc(c.resumen_conciliacion)}</p>
+  <p class="meta"><b>Autoridad electoral:</b> ${esc(auth.organismo||'Tribunal Electoral de Salta')} (${esc(auth.periodo_integracion||'2026-2028')}) · <b>Sistema:</b> ${esc(auth.sistema_votacion||'Boleta Única Electrónica (BUE), sin PASO provinciales')} · ${auth.sitio_web?enlace(auth.sitio_web,'Portal Tribunal Electoral'):''}</p>
+
+  ${sc.alertas.length?`<div style="margin:.6rem 0"><b>Alertas objetivas de calendario y actos (${sc.alertas.length}):</b><div class="el-grid" style="margin-top:.35rem">${sc.alertas.map(a=>`<div class="el-cand"><span class="el-st${a.severidad==='alta'?' on':''}">${esc(a.tipo)}</span><b>${esc(a.titulo)}</b><p class="meta">${esc(a.detalle)}</p>${a.url?`<p style="margin:.2rem 0">${enlace(a.url,'Documento / referencia')}</p>`:''}</div>`).join('')}</div></div>`:''}
+
+  <details open style="margin:.6rem 0"><summary><b>1. Actos oficiales verificados y conciliación de fecha / discrepancias (${c.documentos_respaldo.length} actos · ${c.discrepancias_resueltas.length} notas de auditoría)</b></summary>
+   <ul class="el-claves">${c.documentos_respaldo.map(a=>`<li><b>${esc(a.fecha_referencia||'Sin fecha')}</b> — ${enlace(a.url,a.titulo)} <span class="meta">(${esc(a.organismo)})</span></li>`).join('')}</ul>
+   <ul class="el-claves">${c.discrepancias_resueltas.map(d=>`<li><b>${esc(d.tipo)}:</b> ${esc(d.detalle)} → <i>${esc(d.resolucion)}</i></li>`).join('')}</ul>
+  </details>
+
+  <details style="margin:.6rem 0"><summary><b>2. Cronograma electoral y hitos (${sc.cronograma.length})</b></summary>
+   <div style="overflow-x:auto;margin-top:.4rem"><table class="hm" style="width:100%"><thead><tr><th>Hito</th><th>Fecha</th><th>Estado epistémico</th><th>Fuente</th></tr></thead><tbody>
+   ${sc.cronograma.map(h=>`<tr><td style="text-align:left"><b>${esc(h.titulo)}</b>${h.nota?`<br><span class="meta">${esc(h.nota)}</span>`:''}</td><td>${h.fecha?esc(h.fecha):'Pendiente de verificación'}</td><td>${esc(h.estado)}</td><td>${h.fuente_url?enlace(h.fuente_url,'Ver fuente'):'—'}</td></tr>`).join('')}
+   </tbody></table></div>
+  </details>
+
+  <details style="margin:.6rem 0"><summary><b>3. Cargos en disputa (${sc.territorio_salta.departamentos_total} departamentos · ${sc.territorio_salta.municipios_total} municipios) y bloques actuales (${sc.bloques_y_espacios_actuales.length})</b></summary>
+   <ul class="el-claves">${sc.cargos_en_disputa.map(cg=>`<li><b>${esc(cg.categoria)}</b> (${esc(cg.ambito)}): ${esc(cg.alcance)}</li>`).join('')}</ul>
+   <p class="note"><b>Bloques y espacios vigentes en nómina institucional actual (no implica lista oficializada 2027; oficializadas en <code>data/elecciones.json</code>: ${sc.candidaturas_estado.oficializadas_count}):</b></p>
+   <div class="el-grid">${sc.bloques_y_espacios_actuales.slice(0,12).map(b=>`<div class="el-cand"><b>${esc(b.nombre)}</b><p class="meta">${b.representantes_actuales} autoridad(es) vigentes · ${esc(b.camaras.join(', '))}</p><p class="meta">Referentes en nómina: ${b.referentes.map(r=>esc(r.nombre)).join(', ')}</p></div>`).join('')}</div>
+  </details>
+
+  <details style="margin:.6rem 0"><summary><b>4. Encuestas y estudios de opinión (Salta: ${sc.encuestas.salta_count} · Nacionales separadas: ${sc.encuestas.nacional_count})</b></summary>
+   <p class="warn" role="status" style="margin:.4rem 0"><b>Estado en Salta:</b> ${esc(sc.encuestas.advertencia_salta)}</p>
+   <p class="note">${esc(sc.encuestas.advertencia_metodologica)}</p>
+   ${encNac.length?`<div class="el-grid">${encNac.map(f=>`<div class="el-cand"><b>${esc(f.sujeto)} · ${esc(f.medida)}: ${f.valor_pct!=null?esc(String(f.valor_pct))+'%':'s/d'}</b><p class="meta">${esc(f.encuestadora)} · ${esc(f.ambito)} · ${esc(fmtSaltaTS(f.fecha_nota))} · ${f.cobertura_medios} medio(s)</p><p class="meta"><i>Ficha técnica:</i> ${esc(f.ficha_tecnica.trabajo_de_campo)}</p>${f.url_fuente?`<p style="margin:.2rem 0">${enlace(f.url_fuente,f.fuente_periodistica||'Nota fuente')}</p>`:''}</div>`).join('')}</div>`:'<p class="empty">Sin encuestas cargadas en data/encuestas.json.</p>'}
+  </details>
+
+  <details style="margin:.6rem 0"><summary><b>5. Declaraciones atribuidas sobre agenda electoral (${sc.declaraciones.length}) y procesos separados (${sc.procesos_relacionados_separados.length})</b></summary>
+   ${sc.procesos_relacionados_separados.map(pr=>`<p class="note"><b>Proceso separado:</b> ${esc(pr.nombre)} — ${esc(pr.detalle)} ${pr.fuente_url?enlace(pr.fuente_url,'Fuente oficial'):''}</p>`).join('')}
+   ${decl.length?decl.map(d=>`<div class="el-item"><b>${d.politico_id?`<a href="#/persona/${encodeURIComponent(d.politico_id)}">${esc(d.nombre)}</a>`:esc(d.nombre)}</b>: «${esc(d.cita)}»<p class="meta">${esc(d.medio)} · ${esc(fmtSaltaTS(d.fecha_publicacion))} · Estado: declaración atribuida ${d.url?'· '+enlace(d.url,'nota'):''}</p></div>`).join(''):'<p class="empty">Sin declaraciones atribuidas filtradas en este corte.</p>'}
+  </details>
+
+  <details style="margin:.6rem 0"><summary><b>6. Trazabilidad documental completa de 10 campos (${sc.trazabilidad.length} registros)</b></summary>
+   <div style="overflow-x:auto;margin-top:.4rem"><table class="hm" style="width:100%"><thead><tr><th>Tipo</th><th>Proceso</th><th>Ámbito</th><th>Fuente</th><th>Fecha hecho</th><th>Publicación</th><th>Captura</th><th>Estado epistémico</th><th>Observación</th><th>Enlace</th></tr></thead><tbody>
+   ${sc.trazabilidad.map(t=>`<tr><td>${esc(t.tipo_dato)}</td><td>${esc(t.entidad_o_proceso)}</td><td>${esc(t.ambito_territorial)}</td><td>${esc(t.fuente_primaria_o_secundaria)}</td><td>${esc(t.fecha_hecho_o_acto)}</td><td>${esc(t.fecha_publicacion)}</td><td>${esc(t.fecha_captura)}</td><td><code>${esc(t.estado_epistemico)}</code></td><td style="text-align:left">${esc(t.observacion_discrepancia)}</td><td>${t.url_original?enlace(t.url_original,'Original'):'—'}</td></tr>`).join('')}
+   </tbody></table></div>
+  </details>
+ </section>`;
+}
+
 function inteligenciaElectoralHTML(){
  const CORE=window.NewarConsultaCore;
  if(!CORE||typeof CORE.buildElectoralIntelligence!=='function')return'';
@@ -147,7 +214,7 @@ function inteligenciaElectoralHTML(){
 
 function proximasHTML(lista,hitos){
  const v=vigentes(lista),fin=lista.filter(x=>x.st==='terminada'),act=v.filter(x=>ACT.includes(x.st));
- return convBanner()+hitosHTML(hitos)+`<p class="lede">Las próximas elecciones de la Argentina y de Salta: cuánto falta, cuándo se habilitan los candidatos y cuándo se pueden seguir los resultados en vivo. Se completa sola a medida que se acercan las fechas.</p>`
+ return centroSaltaHTML()+convBanner()+hitosHTML(hitos)+`<p class="lede">Las próximas elecciones de Salta y la Argentina: cuánto falta, cuándo se habilitan los candidatos oficializados y cuándo se habilitan resultados en vivo.</p>`
  +(act.length?`<p class="note"><b>Hay una elección en curso:</b> mirá <a href="#/elecciones/${act.some(x=>x.st==='candidatos')?'candidatos':'resultados'}">${act.some(x=>x.st==='candidatos')?'los candidatos':'los resultados'}</a>.</p>`:'')
  +(v.length?v.map(tarjetaPro).join(''):'<p class="empty">No hay elecciones cargadas.</p>')
  +(fin.length?`<h3 class="sh">Finalizadas</h3>`+fin.map(tarjetaPro).join(''):'')
@@ -155,11 +222,11 @@ function proximasHTML(lista,hitos){
 
 function candidatosHTML(lista){
  const v=vigentes(lista);
- return`<p class="lede">Candidatos, partidos y detalles de cada elección. Se muestran desde que se acerca la votación y siempre con su fuente: un dato sin fuente aparece marcado como «no confirmado».</p>`
+ return centroSaltaHTML()+`<p class="lede">Candidatos oficializados, partidos, precandidaturas y detalles de cada elección. Un dato sin fuente primaria verificada se marca explícitamente como no confirmado.</p>`
  +v.map((x,k)=>{const{e,st}=x;
   if(ACT.includes(st))return`<h3 class="sh">${esc(e.nombre)}</h3>`+candBloque(e,k);
   const d=fechaOk(e.fecha)?(fechaOk(e.candidatos_desde)?e.candidatos_desde:suma(e.fecha,-60)):null;
-  return`<h3 class="sh">${esc(e.nombre)}</h3><div class="el-card"><p style="margin:0"><b>Todavía no se habilitó.</b> ${d?'Los candidatos se muestran desde el '+esc(dia(d))+' ('+(cuenta(e,st).toLowerCase())+' para la elección).':'Se habilita cuando se confirme la fecha de la elección.'}</p><p class="note">Se cargan a medida que la Justicia Electoral oficializa las listas.</p></div>`}).join('')
+  return`<h3 class="sh">${esc(e.nombre)}</h3><div class="el-card"><p style="margin:0"><b>Todavía no se habilitó el registro oficial de listas.</b> ${d?'Las candidaturas oficializadas se habilitan desde el '+esc(dia(d))+' ('+(cuenta(e,st).toLowerCase())+' para la elección).':'Se habilita cuando se confirme la fecha de la elección.'}</p><p class="note">Se cargan a medida que el Tribunal Electoral de Salta o la Justicia Nacional Electoral oficializan listas con vínculo documental.</p></div>`}).join('')
  +inteligenciaElectoralHTML()}
 
 function resultadosHTML(lista){
@@ -187,20 +254,41 @@ function pintarNot(){
  const el=document.getElementById('elnot');if(!el)return;
  const d=E.not;
  if(!d){el.innerHTML=E.notErr?`<p class="empty">Todavía no hay noticias electorales cargadas (<code>${esc(E.notErr)}</code>). Se generan solas cada ~10 minutos una vez subidos los archivos.</p>`:'<p class="empty" role="status">Cargando…</p>';return}
- const f=E.filtro,ok=x=>f==='todo'||x.nivel===f,ns=(d.noticias||[]).filter(ok),os=(d.oficiales||[]).filter(ok);
+ const T=window.NewarTemporalCore;
+ const f=E.filtro,ok=x=>f==='todo'||x.nivel===f;
+ let rawNs=(d.noticias||[]).filter(ok),rawOs=(d.oficiales||[]).filter(ok);
+ const gen=Date.parse(d.generado);
+ let winNotice='';
+ if(T&&E.win!=='todo'&&rawNs.length){
+  const res=T.filterByWindow(rawNs,{windowId:E.win,refMode:E.refMode,sortOrder:E.ord==='asc'?'chronological_asc':'chronological_desc',nowMs:Date.now()});
+  rawNs=res.items;
+  const wDef=(T.WINDOWS||[]).find(w=>w.id===res.windowId)||{label:E.win};
+  winNotice=`Ventana temporal (${esc(wDef.label)} · ref ${res.ref.refMode==='realtime'?'reloj actual':'corte '+fmtSaltaTS(res.ref.anchorMs)}): ${res.items.length} titulares publicados dentro del período${res.excludedOldCapturedLate?`, ${res.excludedOldCapturedLate} antiguos capturados tarde excluidos`:''}.`;
+ }
+ const dirSort=(a,b)=>{if(T&&T.compareRecords)return T.compareRecords(a,b,E.ord==='asc'?'asc':'desc');const ta=Date.parse(a.fecha||a.published_iso||''),tb=Date.parse(b.fecha||b.published_iso||'');const va=!isNaN(ta),vb=!isNaN(tb);if(!va&&vb)return 1;if(va&&!vb)return -1;if(va&&vb&&ta!==tb)return E.ord==='asc'?(ta-tb):(tb-ta);return String(a.titulo||'').localeCompare(String(b.titulo||''),'es')};
+ const ns=rawNs.slice().sort(dirSort),os=rawOs.slice().sort(dirSort);
  const cnt=k=>(d.noticias||[]).filter(x=>k==='todo'||x.nivel===k).length+(d.oficiales||[]).filter(x=>k==='todo'||x.nivel===k).length;
  const tag=x=>x.nivel==='salta'?'<span class="el-st on">Salta</span>':'<span class="el-st">Argentina</span>';
- const it=(x,of)=>`<div class="el-item"><a href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.titulo)}</a><p class="meta">${tag(x)}${esc(x.fuente||'')}${of&&x.jurisdiccion?' · '+esc(x.jurisdiccion):''} · ${of?(fechaOk(x.fecha)?esc(dia(x.fecha)):esc(x.fecha||'')):esc(haceL(Math.max(0,(Date.now()-Date.parse(x.fecha))/1000)))}${x.convocatoria?' · <b>posible convocatoria</b>':''}</p></div>`;
- const gen=Date.parse(d.generado);
+ const it=(x,of)=>`<div class="el-item"><a href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.titulo)}</a><p class="meta">${tag(x)}${esc(x.fuente||'')}${of&&x.jurisdiccion?' · '+esc(x.jurisdiccion):''} · Publicación (Salta): ${esc(fmtSaltaTS(x.fecha))}${x.convocatoria?' · <b>posible convocatoria</b>':''}</p></div>`;
  el.innerHTML=convBanner()
-  +`<div role="group" aria-label="Filtrar por nivel">`+[['todo','Todo'],['salta','Salta'],['argentina','Argentina']].map(([k,t])=>`<button type="button" class="el-fil${f===k?' on':''}" data-f="${k}" aria-pressed="${f===k}">${t} (${cnt(k)})</button>`).join('')+`</div>`
+  +`<div role="group" aria-label="Filtrar por nivel" style="margin-bottom:.35rem">`+[['todo','Todo'],['salta','Salta'],['argentina','Argentina']].map(([k,t])=>`<button type="button" class="el-fil${f===k?' on':''}" data-f="${k}" aria-pressed="${f===k}">${t} (${cnt(k)})</button>`).join('')+`</div>`
+  +`<div role="group" aria-label="Ventana temporal y orden" style="margin-bottom:.5rem">`
+  +[['6h','Últimas 6 h'],['12h','12 h'],['24h','24 h'],['7d','7 días'],['todo','Todo el corte']].map(([k,t])=>`<button type="button" class="el-fil${E.win===k?' on':''}" data-el-win="${k}" aria-pressed="${E.win===k}">${t}</button>`).join('')
+  +`<button type="button" class="el-fil${E.ord==='desc'?' on':''}" data-el-ord="desc">Más recientes</button>`
+  +`<button type="button" class="el-fil${E.ord==='asc'?' on':''}" data-el-ord="asc">Más antiguos</button>`
+  +`<button type="button" class="el-fil${E.refMode==='realtime'?' on':''}" data-el-ref="${E.refMode==='dataset'?'realtime':'dataset'}">${E.refMode==='realtime'?'Ref: Tiempo real':'Ref: Último corte'}</button>`
+  +`</div>`
+  +(winNotice?`<p class="note">${winNotice}</p>`:'')
   +(os.length?`<h3 class="sh">Publicaciones oficiales</h3>`+os.slice(0,12).map(x=>it(x,1)).join(''):'')
-  +`<h3 class="sh">Titulares</h3>`+(ns.length?ns.slice(0,40).map(x=>it(x,0)).join(''):`<p class="empty">No hay titulares electorales${f==='todo'?'':' de este nivel'} en los últimos días.</p>`)
-  +`<p class="note">${isNaN(gen)?'':'Lista actualizada hace '+esc(haceL(Math.max(0,(Date.now()-gen)/1000)))+' (se renueva sola cada ~10 minutos). '}${esc(d.criterio||'')}</p>`;
- el.querySelectorAll('.el-fil').forEach(b=>{b.onclick=()=>{E.filtro=b.getAttribute('data-f');pintarNot()}})}
+  +`<h3 class="sh">Titulares</h3>`+(ns.length?ns.slice(0,40).map(x=>it(x,0)).join(''):`<p class="empty">Sin novedades verificadas en ese período${f==='todo'?'':' para este ámbito'}.</p>`)
+  +`<p class="note">${isNaN(gen)?'':'Corte de datos: '+esc(fmtSaltaTS(gen))+' (America/Argentina/Salta). '}${esc(d.criterio||'')}</p>`;
+ el.querySelectorAll('.el-fil[data-f]').forEach(b=>{b.onclick=()=>{E.filtro=b.getAttribute('data-f');pintarNot()}});
+ el.querySelectorAll('.el-fil[data-el-win]').forEach(b=>{b.onclick=()=>{E.win=b.getAttribute('data-el-win');pintarNot()}});
+ el.querySelectorAll('.el-fil[data-el-ord]').forEach(b=>{b.onclick=()=>{E.ord=b.getAttribute('data-el-ord');pintarNot()}});
+ el.querySelectorAll('.el-fil[data-el-ref]').forEach(b=>{b.onclick=()=>{E.refMode=b.getAttribute('data-el-ref');pintarNot()}})}
 
 function noticiasHTML(){
- return`<p class="lede">Lo último que publicaron los medios y los boletines oficiales sobre elecciones, separado por Salta y por Argentina. Se arma solo a partir de lo que el proyecto ya recolecta.</p><div id="elnot" aria-live="polite"></div>`}
+ return`<p class="lede">Lo último que publicaron los medios y los boletines oficiales sobre elecciones, separado por Salta y por Argentina, con filtro de 6 horas, orden cronológico y trazabilidad horaria en America/Argentina/Salta.</p><div id="elnot" aria-live="polite"></div>`}
 
 const SCEN_PRESETS={
  dip30:{nombre:'Ejercicio teórico · Cuerpo plurinominal (30 bancas, piso 1,5%)',bancasTotal:30,umbralPct:1.5,votosEnBlanco:25000,incluirBlancoEnBase:false,listas:[{nombre:'Lista A (ejemplo)',votos:210000},{nombre:'Lista B (ejemplo)',votos:155000},{nombre:'Lista C (ejemplo)',votos:98000},{nombre:'Lista D (ejemplo)',votos:42000},{nombre:'Lista E (ejemplo)',votos:7500}]},
@@ -510,7 +598,7 @@ async function pintar(id){
  else box.innerHTML=pastillas('proximas')+`<p class="warn" role="status">No existe una elección con el código «${esc(id)}».</p>`+proximasHTML(lista,c.hitos)}
 
 V.elecciones=id=>{setTimeout(()=>pintar(id||''),0);return'<h2 class="sec">Elecciones</h2><div id="elapp"><p class="empty" role="status" aria-busy="true">Cargando…</p></div>'};
-NEEDS.elecciones=['pol','men','fidx','obr','sck','of','odd','ev','elnot'];
+NEEDS.elecciones=['pol','men','fidx','obr','sck','of','odd','ev','elnot','en'];
 
 /* La pestaña «Elecciones» está siempre visible */
 function refrescarNav(){

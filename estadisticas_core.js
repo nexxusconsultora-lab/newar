@@ -135,7 +135,7 @@
 
   /* ---------- §5: Ficha Universal de 24 campos por indicador ---------- */
   function buildIndicatorCard(raw, histMap, extractedAt) {
-    const serie = Array.isArray(raw.serie) ? raw.serie.filter(p => p && p.periodo != null && toNum(p.valor) != null) : [];
+    const serie = Array.isArray(raw.serie) ? raw.serie.filter(p => p && p.periodo != null && !/^(0|s\/d|s\/f|n\/d|sin dato|sin fecha|-)$/i.test(String(p.periodo).trim()) && toNum(p.valor) != null) : [];
     const ult = serie.length ? serie[serie.length - 1] : null;
     const prev = serie.length >= 2 ? serie[serie.length - 2] : null;
     const ultVal = raw.ultimo_valor != null ? toNum(raw.ultimo_valor) : (ult ? toNum(ult.valor) : null);
@@ -447,9 +447,9 @@
     if (expMin.length) {
       const aggMin = Object.create(null);
       expMin.forEach(r => {
-        const y = String(r.anio || r.periodo || '').replace(/\.0$/, '');
+        const y = String(r.anio || r.periodo || '').replace(/\.0$/, '').trim();
         const v = toNum(r.valor_usd != null ? r.valor_usd : r.valor_fob_musd);
-        if (y && v != null) aggMin[y] = Math.round(((aggMin[y] || 0) + v) * 100) / 100;
+        if (y && y !== '0' && !/^0+$/.test(y) && v != null) aggMin[y] = Math.round(((aggMin[y] || 0) + v) * 100) / 100;
       });
       const minSer = Object.keys(aggMin).sort().map(y => ({ periodo: y, valor: aggMin[y] }));
       if (minSer.length) {
@@ -479,6 +479,7 @@
     if (obList.length) {
       const porEtapa = obras.por_etapa || {};
       const resumenO = obras.resumen || {};
+      const obSinAnio = obList.filter(o => !o || o.an == null || String(o.an).trim() === '' || String(o.an).trim() === '0').length;
       pushCard({
         id: 'obras:salta:total-proyectos',
         codigo: 'SAL-OBRAS-CANT',
@@ -495,7 +496,7 @@
         licencia: obras.licencia || 'Acceso público oficial',
         uso_comercial: 'no_determinado',
         fecha_actualizacion_fuente: String(obras.fetched_at || '').slice(0, 10),
-        advertencias_y_limitaciones: 'Los montos se desagregan estrictamente por etapa presupuestaria/ejecución (En licitación, En ejecución, Finalizada, Paralizada); NUNCA se suman presupuestos plurianuales nominales de distintas etapas como gasto devengado único.',
+        advertencias_y_limitaciones: 'Los montos se desagregan estrictamente por etapa presupuestaria/ejecución (En licitación, En ejecución, Finalizada, Paralizada); NUNCA se suman presupuestos plurianuales nominales de distintas etapas como gasto devengado único.' + (obSinAnio ? (' ' + obSinAnio + ' obras del padrón abierto no consignan año de licitación (valor 0 en CSV).') : ''),
         serie: [{ periodo: String(obras.fetched_at || '2026').slice(0, 4), valor: Number(resumenO.total_obras || obList.length) }],
         keywords: ['obras', 'infraestructura', 'proyectos', 'inversion', 'salta']
       });

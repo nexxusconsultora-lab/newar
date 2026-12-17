@@ -1,0 +1,321 @@
+/* ===== NEWAR · Macro 12 — Refinamiento Visual, Tipografía Tabular y UX Ciudadana (newar_design.css) =====
+   Sobre la identidad sobria editorial Blueprint (paper/ink/clay/indigo) tanto en modo claro como oscuro.
+   Elimina ruidos visuales, brillos pesados, exceso de píldoras y bordes izquierdos gruesos. */
+
+html, body {
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+/* Eliminar ruido visual o velos artificiales heredados */
+html::after, body::after {
+  display: none !important;
+  content: none !important;
+}
+
+.wrap, .person, .card, .pnl, .pf-card, .pf-head, .mside {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .04) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+h1, h2, h3, .card .n, .box b {
+  text-shadow: none !important;
+}
+
+/* Jerarquía numérica legible y alineada */
+.card .n, .box b, .pf-num, .pf-kpi b, .kv, .pub, .rv, .hb .meta, table td, table th, nav .upd b {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Contención de bordes izquierdos (máx. 2px para sobriedad editorial) */
+.warn, .cargo, .quote, .med, .art.mc, .news .box, .mrow, .row2.sel, .el-cand {
+  border-left-width: 2px !important;
+}
+
+/* Reducción de píldoras excesivas en etiquetas estáticas */
+.tag, .flag, .med, .dlt, .bn-k {
+  border-radius: 5px !important;
+}
+
+.pill {
+  border-radius: 6px !important;
+  text-decoration: none;
+}
+
+.card, .mside, .pnl, .pf-card, .pf-head, .el-box, .el-card, .nw-hoy-card {
+  border-radius: 10px;
+}
+
+/* Barra discreta de entorno NEWAR PUBLIC */
+.pf-env-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .35rem .8rem;
+  padding: .42rem .8rem;
+  margin: 0 0 .9rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+  font-size: .78rem;
+  color: var(--soft);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* Portada Ciudadana: Salta y Argentina hoy */
+.nw-hoy-hdr {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .5rem 1rem;
+  margin: 1.4rem 0 .6rem;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: .35rem;
+}
+
+.nw-hoy-hdr h2 {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.nw-hoy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.5rem), 1fr));
+  gap: .85rem;
+  margin: .75rem 0 1.25rem;
+}
+
+.nw-hoy-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .55rem;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--raised);
+  min-width: 0;
+}
+
+.nw-hoy-card:hover {
+  border-color: var(--ink);
+}
+
+.nw-hoy-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  font-size: .75rem;
+}
+
+.nw-hoy-title {
+  margin: 0;
+  font: 600 1.02rem/1.35 Newsreader, Georgia, serif;
+  overflow-wrap: anywhere;
+}
+
+.nw-hoy-title a {
+  text-decoration: none;
+}
+
+.nw-hoy-title a:hover {
+  text-decoration: underline;
+}
+
+.nw-hoy-meta {
+  font-size: .77rem;
+  color: var(--soft);
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+}
+
+.nw-hoy-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .4rem;
+  padding-top: .45rem;
+  border-top: 1px solid var(--line);
+}
+
+.nw-ficha-btn {
+  font: inherit;
+  font-size: .76rem;
+  font-weight: 600;
+  padding: .24rem .6rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.nw-ficha-btn:hover {
+  border-color: var(--clay);
+  color: var(--clay);
+}
+
+/* Destacado Electoral Salta 2027 */
+.nw-elec-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem 1.2rem;
+  padding: .85rem 1rem;
+  margin: .9rem 0 1.1rem;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--clay) !important;
+  border-radius: 10px;
+}
+
+.nw-elec-banner h3 {
+  margin: .15rem 0 .2rem;
+  font-size: 1.08rem;
+}
+
+.nw-more-tools {
+  margin: 1rem 0 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: .65rem .9rem;
+  background: var(--raised);
+}
+
+.nw-more-tools > summary {
+  cursor: pointer;
+  color: var(--ink);
+  font-size: .9rem;
+}
+
+#nw-provenance {
+  margin: 1.2rem 0 .5rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: .6rem .9rem;
+  background: var(--paper);
+  font-size: .82rem;
+}
+
+/* Ficha Ciudadana Modal */
+#nw-ficha-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(20, 17, 14, .62);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+#nw-ficha-modal[hidden] {
+  display: none;
+}
+
+.nw-modal-card {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 10px;
+  width: min(44rem, 100%);
+  max-height: 86vh;
+  overflow-y: auto;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .28);
+}
+
+.nw-modal-hd {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: .75rem;
+  padding: .9rem 1.1rem;
+  background: var(--raised);
+  border-bottom: 1px solid var(--line);
+}
+
+.nw-modal-hd h3 {
+  margin: .25rem 0 0;
+  font-size: 1.22rem;
+  line-height: 1.3;
+}
+
+.nw-modal-close {
+  font: inherit;
+  font-size: 1.15rem;
+  line-height: 1;
+  min-width: 2.1rem;
+  min-height: 2.1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  flex: none;
+}
+
+.nw-modal-close:hover {
+  border-color: var(--clay);
+}
+
+.nw-modal-bd {
+  padding: 1rem 1.1rem 1.2rem;
+  display: grid;
+  gap: .75rem;
+}
+
+.nw-modal-sec {
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+  font-size: .85rem;
+}
+
+.nw-modal-sec h4 {
+  margin: 0 0 .3rem;
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--soft);
+}
+
+/* Estabilidad responsiva 768px y 375px sin desborde horizontal */
+@media (max-width: 768px) {
+  .hero .ctl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+  }
+  .pf-env-bar {
+    font-size: .74rem;
+    padding: .38rem .65rem;
+  }
+  .nw-hoy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero .ctl input[type=search], .hero .ctl button {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+  .nw-elec-banner {
+    padding: .75rem .85rem;
+  }
+  .wrap {
+    padding-left: .75rem;
+    padding-right: .75rem;
+  }
+}

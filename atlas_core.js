@@ -634,9 +634,9 @@
       minExp.forEach(function (r) {
         var yr = r.anio || r.periodo;
         var val = (typeof r.valor_usd === 'number') ? r.valor_usd : r.valor_fob_musd;
-        if (yr && typeof val === 'number' && isFinite(val)) {
-          var y = String(yr).replace(/\.0$/, '');
-          minSer[y] = Math.round(((minSer[y] || 0) + val) * 100) / 100;
+        var yStr = String(yr || '').replace(/\.0$/, '').trim();
+        if (yStr && yStr !== '0' && !/^0+$/.test(yStr) && typeof val === 'number' && isFinite(val)) {
+          minSer[yStr] = Math.round(((minSer[yStr] || 0) + val) * 100) / 100;
         }
       });
       var my = Object.keys(minSer).sort();
@@ -1299,22 +1299,32 @@
       return false;
     }
 
-    // Documentos oficiales / sesiones que mencionan al actor
+    // Documentos oficiales / sesiones que mencionan al actor (orden cronológico con sin fecha al final)
+    var TCore = typeof window !== 'undefined' ? window.NewarTemporalCore : null;
     var docs = [];
     [].concat(ds.oficiales || [], ds.oficialesArchivo || []).forEach(function (it, idx) {
-      if (docs.length >= 15 || !it) return;
+      if (!it) return;
       var txt = [it.title || it.titulo || '', it.summary || it.resumen || '', it.organismo || '', it.contexto || ''].join(' ');
       if (textMatchesActor(txt)) {
+        var fIso = isoDay(it.published_iso || it.fecha_publicacion || it.fecha || it.date);
         docs.push({
           id: it.id || ('doc-' + idx),
           titulo: it.title || it.titulo || 'Documento oficial',
-          fecha: isoDay(it.published_iso || it.fecha || it.date) || 'Sin fecha',
+          fecha: fIso || 'Fecha no disponible',
+          _sortRef: it.published_iso || it.fecha_publicacion || it.fecha || it.date || null,
           fuente: it.source || it.fuente || 'Boletín / Fuente Oficial',
           url: safeUrl(it.link || it.url) || '',
           relacion: 'mencion_o_acto_documentado'
         });
       }
     });
+    docs.sort(function (a, b) {
+      if (TCore && TCore.compareRecords) return TCore.compareRecords({ fecha_publicacion: a._sortRef, title: a.titulo }, { fecha_publicacion: b._sortRef, title: b.titulo }, 'desc');
+      if (a.fecha === 'Fecha no disponible' && b.fecha !== 'Fecha no disponible') return 1;
+      if (a.fecha !== 'Fecha no disponible' && b.fecha === 'Fecha no disponible') return -1;
+      return b.fecha.localeCompare(a.fecha);
+    });
+    docs = docs.slice(0, 15).map(function (d) { delete d._sortRef; return d; });
 
     // Financiamientos recibidos, ejecutados u otorgados
     var finRel = fin.items.filter(function (f) {

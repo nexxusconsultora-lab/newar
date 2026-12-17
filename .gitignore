@@ -10,6 +10,9 @@ id_ed25519
 credentials.json
 secrets.json
 
+# Almacenamiento runtime privado del servidor (sesiones, hashes y respaldos)
+.newar-store/
+
 # Basura de Python y del sistema
 __pycache__/
 *.pyc
