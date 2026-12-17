@@ -3,20 +3,20 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 597,
+    "total_mentions": 609,
     "sentiment_breakdown": {
-      "positivo": 183,
-      "negativo": 102,
-      "neutral": 312
+      "positivo": 187,
+      "negativo": 103,
+      "neutral": 319
     },
     "sentiment_by_day": {
+      "2026-12-17": {
+        "total": 14,
+        "score_sum": 9
+      },
       "2026-12-16": {
         "total": 12,
         "score_sum": 5
-      },
-      "2026-12-17": {
-        "total": 2,
-        "score_sum": 3
       },
       "2026-08-25": {
         "total": 1,
@@ -658,11 +658,11 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 36
+        "count": 46
       },
       {
         "term": "gustavo",
-        "count": 10
+        "count": 17
       },
       {
         "term": "gobernador",
@@ -673,23 +673,35 @@
         "count": 8
       },
       {
-        "term": "intervino",
-        "count": 4
-      },
-      {
-        "term": "servicio",
-        "count": 4
-      },
-      {
         "term": "colectivos",
+        "count": 5
+      },
+      {
+        "term": "municipios",
         "count": 4
       },
       {
-        "term": "normalidad",
+        "term": "cambios",
+        "count": 4
+      },
+      {
+        "term": "nación",
         "count": 4
       }
     ],
     "quotes": [
+      {
+        "quote": "60 infernales",
+        "source": "Voces Críticas",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/17/231037-gustavo-saenz-llamo-a-dejar-de-lado-las-divisiones-reivindico-a-sus-60-infernales-y-anuncio-mas-viviendas",
+        "date": "Thu, 17 Dec 2026 14:47:25 GMT"
+      },
+      {
+        "quote": "Confiamos que Gustavo Sáenz sea de nuevo candidato",
+        "source": "Informate Salta",
+        "link": "https://informatesalta.com.ar/lup-94-7-salta/elecciones-provinciales-2027---confiamos-que-gustavo-saenz-sea-de-nuevo-candidato--_a6b23e760d642ae6fefefb163",
+        "date": "Thu, 17 Dec 2026 14:15:00 GMT"
+      },
       {
         "quote": "no es fácil gobernar en tiempos donde la economía no acompaña",
         "source": "Informate Salta",
@@ -767,18 +779,6 @@
         "source": "Aries On Line",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlJIaUU5TFdEekNtcVhMLV84ZmZfRk14NTd1TVZqNGRLekFJM0V6XzFuT2tOSm9nZGxNejZVVkxmSUhsYTVkM0lDWl8xT1ZfYjNhY2RIalpaSWpnc0I0Q3pEV0NPV2hVcFRobGZZVTI3LUpIMk1Eek5ESHJRVXlZa2xlemdsaHpkZ1NlZ1ZrVEJnYzF0d3Q0MFJ3TFBvVkNWU1NRV0RSSVQ3UkpiT0l0b3hXOEpuQ1hZM3fSAboBQVVfeXFMUEpSSGlFOUxXRHpDbXFYTC1fOGZmX0ZNeDU3dU1WajRkS3pBSTNFel8xbk9rTkpvZ2RsTXo2VVZMZklIbGE1ZDNJQ1pfMU9WX2IzYWNkSGpaWklqZ3NCNEN6RFdDT1doVXBUaGxmWVUyNy1KSDJNRHpOREhyUVV5WWtsZXpnbGh6ZGdTZWdWa1RCZ2MxdHd0NDBSd0xQb1ZDVlNTUVdEUklUN1JKYk9JdG94VzhKbkNYWTN3?oc=5",
         "date": "Tue, 02 Jun 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "Un día para celebrar",
-        "source": "Informate Salta",
-        "link": "https://informatesalta.com.ar/gobierno/-un-dia-para-celebrar---mujeres-y-diversidades-del-valle-calchaquies-tendran-ecoviviendas_a6aff1754cd25aee2883a7f9f",
-        "date": "Thu, 19 Nov 2026 21:00:00 GMT"
-      },
-      {
-        "quote": "En Salta está la reserva moral de la Argentina, papá",
-        "source": "Informate Salta",
-        "link": "https://informatesalta.com.ar/sociedad/lucas-vidal-podesta---en-salta-esta-la-reserva-moral-de-la-argentina--papa-_a6aff7499cd25aee288434341",
-        "date": "Thu, 19 Nov 2026 21:34:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -790,6 +790,90 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Gustavo Sáenz anunció un nuevo programa de fútbol que llegará a los 60 municipios de Salta",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/17/230962-gustavo-saenz-anuncio-un-nuevo-programa-de-futbol-que-llegara-a-los-60-municipios-de-salta",
+        "source": "Voces Críticas",
+        "date": "Thu, 17 Dec 2026 10:10:12 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Gustavo Sáenz impulsa controles oftalmológicos gratuitos en los 60 municipios de Salta",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/17/230965-gustavo-saenz-impulsa-controles-oftalmologicos-gratuitos-en-los-60-municipios-de-salta",
+        "source": "Voces Críticas",
+        "date": "Thu, 17 Dec 2026 10:13:46 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Emiliano Durand reafirmó su apoyo a Gustavo Sáenz y lanzó una fuerte definición sobre su gestión",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/17/231025-emiliano-durand-reafirmo-su-apoyo-a-gustavo-saenz-y-lanzo-una-fuerte-definicion-sobre-su-gestion",
+        "source": "Voces Críticas",
+        "date": "Thu, 17 Dec 2026 14:16:43 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Gustavo Sáenz confirmó que realizará cambios en el Gabinete provincial antes de fin de año",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/17/231034-gustavo-saenz-confirmo-que-realizara-cambios-en-el-gabinete-provincial-antes-de-fin-de-ano",
+        "source": "Voces Críticas",
+        "date": "Thu, 17 Dec 2026 14:44:35 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Gustavo Sáenz llamó a dejar de lado las divisiones, reivindicó a sus “60 infernales” y anunció más viviendas",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/17/231037-gustavo-saenz-llamo-a-dejar-de-lado-las-divisiones-reivindico-a-sus-60-infernales-y-anuncio-mas-viviendas",
+        "source": "Voces Críticas",
+        "date": "Thu, 17 Dec 2026 14:47:25 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Elecciones provinciales 2027: “Confiamos que Gustavo Sáenz sea de nuevo candidato”",
+        "link": "https://informatesalta.com.ar/lup-94-7-salta/elecciones-provinciales-2027---confiamos-que-gustavo-saenz-sea-de-nuevo-candidato--_a6b23e760d642ae6fefefb163",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 14:15:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Sáenz confirmó que habrá cambios en el Gabinete provincial antes de fin de año",
+        "link": "https://informatesalta.com.ar/politica/saenz-confirmo-que-habra-cambios-en-el-gabinete-provincial-antes-de-fin-de-ano_a6b23f3b2d642ae6feff1d666",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 14:45:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Colectivos: Salta reclamó a Nación los subsidios que recibe el AMBA y descartó tocar las gratuidades",
+        "link": "https://informatesalta.com.ar/politica/colectivos--salta-reclamo-a-nacion-los-subsidios-que-recibe-el-amba-y-descarto-tocar-las-gratuidades_a6b23fbd7d642ae6feff3299a",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 15:29:00 GMT",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "Primer cambio confirmado: Mohr deja SAETA",
+        "link": "https://informatesalta.com.ar/sociedad/primer-cambio-confirmado--mohr-deja-saeta_a6b2406f91aa56c5981d518b7",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 15:58:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Sáenz reunió a los intendentes de Salta y recibió el respaldo de los 60 municipios",
+        "link": "https://elintra.com.ar/2026/12/17/saenz-reunio-a-los-intendentes-de-salta-y-recibio-el-respaldo-de-los-60-municipios/",
+        "source": "El Intra",
+        "date": "Thu, 17 Dec 2026 12:35:53 +0000",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Los diputados de Sáenz y Milei votaron juntos las tres leyes debatidas en el Congreso",
+        "link": "https://elintra.com.ar/2026/12/17/los-diputados-de-saenz-y-milei-votaron-juntos-las-tres-leyes-debatidas-en-el-congreso/",
+        "source": "El Intra",
+        "date": "Thu, 17 Dec 2026 13:45:17 +0000",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Gustavo Sáenz volvió a anticipar que habrá cambios en su gabinete antes de fin de año",
+        "link": "https://www.eltribuno.com/salta/2026-12-17-12-14-0-gustavo-saenz-volvio-a-anticipar-que-habra-cambios-en-su-gabinete-antes-de-fin-de-ano",
+        "source": "El Tribuno - Salta",
+        "date": "Thu, 17 Dec 2026 15:14:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Sáenz se reunió con intendentes: “no es fácil gobernar en tiempos donde la economía no acompaña\" - Informate Salta",
         "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQjJRUFlzSW5lQkpwbnE0QVV0VFVHTlFnNF9VT3lVNDBEaVFqbDhMc0dDamI5SjhRRndEX0x0Sk92UVRaNGpzLW43aUhEQ2hRTDBXRHZtMHYtYnppb01tTU1XWEZ3Q0xsQWdja2FZOHZib2tKQ19GcEMydXZoOWtLcUZfNUU2YnNleE1MX1lXS3Z4YkVXN0JZSHBLbm5rUEZXWlBtSldXc29FNGNHNGNzd3lvd2d0QnZpV2M3RVpUVG01VjJKcUJYZHhCWTF6cUtnRXdNb01MeGUxbXRjS1NmWUsyMy1ndGE2eEhIeHIwMUl6cjjSAYICQVVfeXFMT3ZNd1R3SkJhM0dmU3JmclRvazQtV0xpNW1KeGpWRkJMb3hUNXh6WHJRZlFNNFkwU3gwdm5UbFFvdWM0Yk9pdGhOUnh2aU16anVzRVhPQ2xmcWZFTWZ6VGNOcGlhVFVmM0Z0N0hpMUJJRk95QXd1bTQ1RE9XRUFmYS1UV1hWb3NBUTR1TC00cldaeTZnR0luZFd0UjlKVUY5eEJDOHoyTDMxaFJBTmVLOTZRUTlydnUyalMwdlp1SDlhYV82bjdVcGpzMHBST1k2N0lCSFpLM2w4YXpmcFVTRmxYR0Nqb2Fac2gxdkhDM1JvR1gwdlBwc0wxcEpoYjFWUkR3?oc=5",
@@ -915,90 +999,6 @@
         "source": "El Intra",
         "date": "Tue, 15 Dec 2026 16:49:13 +0000",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "“Dicen por ahí”: los ministros que le escapan a la dieta, Mohr duerme con el enemigo, Sáenz a pura charla y Oriana activa su estrategia",
-        "link": "https://elintra.com.ar/2026/12/15/dicen-por-ahi-los-ministros-que-le-escapan-a-la-dieta-mohr-duerme-con-el-enemigo-saenz-a-pura-charla-y-oriana-activa-su-estrategia/",
-        "source": "El Intra",
-        "date": "Tue, 15 Dec 2026 20:44:44 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "En Cerrillos, el gobernador Sáenz entregó las llaves de sus casas a 300 nuevos propietarios - INSTITUTO PROVINCIAL DE VIVIENDA »",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94U2s5YndyMnFNNEtfbkp0b3ZoVm1xNGtqUUxrRHJ1cFM2aFZfOHRPRjhYdXFmRk5laTQ3ZE40Yl94ZzJlS0pn?oc=5",
-        "source": "INSTITUTO PROVINCIAL DE VIVIENDA »",
-        "date": "Mon, 10 Jul 2023 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz destacó los avances de los puentes sobre el río Vaqueros",
-        "link": "https://www.vocescriticas.com/noticias/2026/12/14/230554-gustavo-saenz-destaco-los-avances-de-los-puentes-sobre-el-rio-vaqueros",
-        "source": "Voces Críticas",
-        "date": "Mon, 14 Dec 2026 19:41:19 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Diputados de Salta debate el Presupuesto 2027 sin prioridades claras",
-        "link": "https://elintra.com.ar/2026/12/14/diputados-salta-debate-presupuesto-2027-sin-prioridades-claras/",
-        "source": "El Intra",
-        "date": "Mon, 14 Dec 2026 21:38:00 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz demora su definición y Jarsún y Durand ensayan el plan B del oficialismo - Página|12",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQajZGOWx4cGFXeDdKb01rMWozc2MyNExKbTIxd2dGeWppTGVvWmdtQkE3ZHVwbEwzc2lnZ3RTU1dod0lZUk5BU2o0OFkzMWlXUEs2UjVMVXh0dmZ2OHY0ZzFjb29YVG1CVks5WDM5Sm9ucUsxSjdQSjNLM2ZEbDFzU1RLVjJXb3BkQVozZUV4bzliX2tJbTZrTDNCd3hWTHIwWVBBZTE1dG5PS3QxclJLZEpWS3B2Y0I0V2c?oc=5",
-        "source": "Página|12",
-        "date": "Sun, 13 Dec 2026 23:03:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Salta: la Cámara Federal rechazó apartar al juez Bavio de la causa por lavado que involucra a un exfuncionario del gobernador Gustavo Sáenz - La Nación",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRXkyaDY1Vm5Ud21LOW5HMkhQZkM0ay1CUXdyTFhKbWFGX19jMjVEUGlrY01UNUloTnRNU0VsYlJVRUJGZmduQWgxYVFSRTR0RmtKRnQ1bnZsRzk0WjRTVmFiRTVMRWpGcDBDSzdlZHlQS3VSbjYzc0NDWlNCYW4yd08wMUhZTGswQmVnQ3FSb3lvLUpDemc0bHdXZzhCQm03SDdzd1ZiTHlNYUx2WmQta09pTXNNakF6enJEWDM0NWhJZm1PR1U0WHNYX09UVGUySl81VTlrN0ktRG1EbVE?oc=5",
-        "source": "La Nación",
-        "date": "Thu, 10 Dec 2026 15:20:00 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Gustavo Sáenz: \"Yo quiero irme y que el que venga sea 40 veces mejor que yo\" - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlhTdDhJOF9sQUFPcXdhMzJSaWV2RExMQWVCOEhOUVFiWkw1QkthLUlORnlZSm9UdTFMd0RFcklkXzJubjJKYjUzYXpzeFhaRDAyVlZoeEhkU2h4OFNkZm03OWROelY1NUlDMWFVNG1sSjB3cm9GNHE2ZmpmRnZXVV81Mm5FSl81dWxUSUh2a0MtZEhWeksxNlhqYXg5M2ZBM0V3NEphT21EOUNl?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Mon, 01 Jun 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz volvió a recorrer las zonas afectadas por los incendios - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONlVRQ0N1ZGVmQ3UxVHVhS3VtRzlCQzdsNUZkTFJKckIya1Jwb193YldtLThEOVUtM0tydzZTdlRwWk5fYUVzaE0yWUY4RWNrdTV2MkdMT2s5N0xEUXNtSnFFQkVnNm9XYTFDbFFZU18yR2xYUmo0VEJkV2dIeFEyYkxrNkx2ZjV2RUJOVlVpS1pYTjlZOThPY1RGaTVJSkhPZThmWVlMQQ?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Mon, 20 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El gobernador Sáenz entregará hoy 48 nuevos departamentos en Rosario de la Frontera - Salta Sur",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd3cybXl0Rjd3RjI5amhEMUs1bmcwWGlhaG1NUWtVSnhEcjYxMzJCS0FXVmdXLUFFbExKdUtkMzA3Q09CYVRMQV85STBScjZKTjVuR2RzNlg0dTRmWGlTUlV1cDFPZWpoTnpTX0FpeHlDS3RZZ2sydk1LWW5Sem5yRVNYNWtTRVk2dGpVUzRUaHpKaVlmLXVRanJ1b2k5ejBnZldKU0x2LUNINDdL0gGyAUFVX3lxTE1taDhNWl9QdVdHVVpuOEZVRVh4b0RlN1haVlRBcW11Z0NSNkJldWNKM2FrRGVJSHNfaF9oNjNGai1rNVkxUDFYdUZNM3BrOEc0UjhBb2FPcURkWmFrUDZpbXR2eXZUazlUNkNPdm9TcThGTmF5NnB3M2w4bDh3VEd4X1EzYVB3SS1qSlZyOUFHM19jUHA3T1QyY1hMbmE2RTBHTmxTQjVoSFEyWEdOa0dnaGc?oc=5",
-        "source": "Salta Sur",
-        "date": "Mon, 01 Jun 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz entregó herramientas a 27 emprendedores y destacó una inversión provincial de $370 millones - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMG1kNGRCMmdWUktQRWZpd19YLUdKZzU2YVhGeWg4bml6TzZRLTVDblpjdXdPT1FSZWp6eWZXSTl0N25ESXE0eV80Vks5dUc5cm1ueEdUX09ZRmh1WWJwNFlMRFQ4UTMxczg5TTlVQWIzRGNxaG9kZ2M4T0VhcXV6UFhWc3NTZzI4ODdiM2RReDYtSDJ0a0RpVWVMTEpqRmhiX3E4WVhXZ3d2bUpFM0FZc0xhNDJrQXhJS0RWaGNpbHRKVEdVMVFZQjJBYmswREVya2hvSlJ3?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Thu, 10 Dec 2026 07:47:04 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz apuntó contra dirigentes que cuestionan su gestión desde afuera - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGRsSU41TjJYTVRnRkRQQXlWLTIxenIxb0kzclZUZXhVNU5qTXR0Mk1MV29QR3VuY0VFWlkyazU2SGRTTHFaYW1RV0NhTU1VYjdsR3RkdWtVZFEtbFdsTkJYYmQ4TDI1M3F0WXVXNVRVV0Y3clhQZzFGRDFYUHAtVGJIZWRmSTZ0THpST0w5akNiRkpockdDZDVsRUtua3hEbHZzVW55YTg3MlhOdUM0QXhn?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Thu, 10 Dec 2026 23:48:05 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El PJ salteño empieza a ordenar su estrategia electoral y destaca su coincidencia con Sáenz - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORmtkZnIwQkpDY1Zzc2FUTWw0OHpLRWliLVhHLWpYV0dTeGJ2OF9xLVhQUmEwczFVXzZYUC1TM1NmMkxWcnRhaS1TVU1oQlRNbGhBLUZtS21VMkR4bUZMY3YwU0IxbEF0QldOeHJhM1RSd2IxclBJb3JObFNESU1WdldvWHVqN0dwdm01d3V3VldTaDN5a3ZhR0NqS3RXbTZiQkFHRTVscUVLWWdIT3p5MEJObF9WV1luVkxJZlBBbTJoYjIxRGRGYW1vdWR5TFlLdHJCUEs2TEdONk4wZGloSUsxeGxnZkhwXzBrZtIB-wFBVV95cUxNcks3WDQyUUJycDUydkpqRm93Z3lrd2M5Nk92MTV2LXVpUkFkYzdoc0hQWG15Tl83dlNTcURkZnRtaWhsUzJnM0FJU0VCTm5lb19qY3VnSG9oSXdsUEppaEs3WW1WaXNKb3RNZlN6a2dwNDlLS0trb1pwQ1NuNmRpYzZHd29SXzVzTUlfRUtxOV9YS0Y0M2xxdDVzWDF2RERPOGNMQzROdU9JVVdpSVF0RFZhVVBFaW9nVmVROUt6TTdMcVdIbG1oNXZMdG4tZTE1Wjl4bk92RlNUcjJZSzhldHpJZVdHTHJrZnU5Z19KUFRvMGtJbXhoSVNuRQ?oc=5",
-        "source": "Informate Salta",
-        "date": "Thu, 10 Dec 2026 18:00:00 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -3720,11 +3720,11 @@
     "id": "sen-juan-cruz-cura",
     "name": "Juan Cruz Curá",
     "role": "Senador/a provincial por Orán",
-    "total_mentions": 50,
+    "total_mentions": 33,
     "sentiment_breakdown": {
-      "positivo": 10,
-      "negativo": 6,
-      "neutral": 34
+      "positivo": 9,
+      "negativo": 4,
+      "neutral": 20
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -3858,70 +3858,6 @@
       "2026-03-31": {
         "total": 1,
         "score_sum": 0
-      },
-      "2024-01-17": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-08-23": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "2026-09-18": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-09-17": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "2024-04-22": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-07-02": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-05-31": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-08-03": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-03-05": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-10-23": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-03-07": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "2025-09-09": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-06-04": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2025-09-07": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-05-18": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-07-31": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -3967,30 +3903,6 @@
         "source": "Informate Salta",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2lhRkxYUEdwZXZXRjhjT3NDUFBMa05ibF9NYnF1dGJ4cko5a3hjQ0toaWdRSmg5d2pRYVlzUEMxLXoxS2dKNHg0aVd2NTFGSFlYYm9LTEJNdGJSSkRHVkQ1WWVxem1nZGc5XzQxRGNmWjFYbF9QeVJWU2lUYjZwLVVSUVRaOVY0YnMwNWtWMTB5RkVCSGh6c1NJcnlPdUo1ell1UzlCMDZ0TWxYeVEzYjJzWEZJcm9ZRmRKOW12M1M4NEIyWVhGWjlYM3BpeFc0U0lmU25n0gHkAUFVX3lxTE9XclVFaW9ldXZ1aHFTVjRsZnZDSkktWUxCZjdaZ3gxUWlzaXdOWFhYaGFDQ2lhbWJ6VGJKNWt0bEg1b2hyTG55OXlIVzIwb0tuZ3hYQVNzXzl4c1FzQ1hQLVlwM3NtVFRYMDA3aG1EaHIyLTBJaDRPNVNyZjl2eXFvT1BNTFBtV1JRV0ZzZ0NYTk1LbXZaeXB5ZHl0VGVodF9DaC1leWE2MVg4V3JIZmZzUUUxckQtOXZQcDFfNnRCNlhZRDh6Z0dBV2t1OU1hT2c3b09ycXN2YlgyUlRvY3pzT2t2Rg?oc=5",
         "date": "Thu, 11 Jun 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "Hablan de libertad y puerta adentro hacen todo lo contrario",
-        "source": "Voces Criticas - Salta",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSGFQekxsTnJIQTZ6MWVZZXJiSmxkZUFSc09SaHZaOXVWMkhickZqZTZXLU50Z05aSzhoMGN6Y2JmQXdTNTFyY2o3dlhLbHVqOTdsQ3YwQ0o5V3dlOFQ0SGhKcnRpZUVmcUVGQi13QllMWTRZTzA4OVg0X29UeVFKOEZFMjhpTzE3UUVvUmp2bHNTZDNPUkdBY29QMTRET0dtQmhjdjV3LUY1UXFaclk3WUcyRDZpLWtJWUsxSnpmSDhjZGxtZGh1ZUJqSjFxalJkUmpsalcwYURrenV2SlFMRFNYR3JvTGhxdk1udUhLWHJPX2JwSk1v0gH8AUFVX3lxTFBObFppUkxQT1VXdGo1TkFmcDNCcTJkaUZsVHZrSGRnMFhDVmJONURid2tpMVk4Y2V0a1dEdlVTUTlYNUhGelF5RkFrRHlBV0hDV3gwV0dsdG56REwtSEhLUXg5dlpYcEUxX1RJTGtfXzdMR0Q0QTd6ZFlOWHVaRUFPY2l4T0FUdUN6UVB4c2hnbHJ5T0taUVRPWWgwRVRqMjZnZWkyWHExWTVNeDhILUgzOFpXY2dCaktEMUJSYkVBVHM1a2NMT0JMUW9rNU9oYXlqZFZveHJ1Uzdkbm5uNHhkQld0enNnakJlR0lUS0M4UTh1TmdsNG5taFFaag?oc=5",
-        "date": "Fri, 18 Sep 2026 00:41:05 GMT"
-      },
-      {
-        "quote": "No están escuchando la realidad de la provincia",
-        "source": "Voces Criticas - Salta",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQWljemZtUlFKTWU0SFA4Z09vdVliNmZiN0FyMmR2blpyT3dMdVBhbTRaSWk3RjMzNk1KODgyQmF1UTNDTU8tWElTdUtFbGVlSWI5N0pOOTBRRGJTb18taVNleFJMYUJlM2xmazE4a1l4WkNqMHphU2MwX2I0aVBKQVhCR0tEaTFQTF93dmJ0eDBRcHNjdC1GQW9OZEZ0R0M1QVFJaTdTODc3ZEdsSVpyY3htR2Fub09XcVBibURvSXFyY094d2dseldkQ2twM1pUZzdSbnBld2tmN21BenhDMERtc1FOS09iWEl3WGh3MWlJY0tDdGFxWUMwcmpsLU9HMWh2MW50bkVKU1nSAZACQVVfeXFMUDRGUmJRdVczZld0dUdLZ1N1bEJDdzdwS2FuaThEXy04UERxQmNWbHd0dGxsc19aekNkckp2RnhjR0xZOWxZVWRxYndMU3NSUWQ4WWZQbWRvRWxwWkk2eExMVnFnOHBpMVltS0E3VHF4YXExRXBiUkJudzVzcDBUYjNSVjVuSFU2eXFCOS13LXcwZ0E2azhDZVhEd05FaFFkR0FucnphTmpjN0JvVHFNbDNpNTJ6UVpSdlh4TDJsSnB1ZnlKTmxxRmtYZERQOWVWMnZUN2RxUWhMdFBRR3JSaVFNemUxeDI5MDc0bTF3MHpxTmZYT1hQM0F0d0gtSC1BSTExcEJObU5CU1JqLUdMRDY?oc=5",
-        "date": "Thu, 17 Sep 2026 23:22:14 GMT"
-      },
-      {
-        "quote": "Llevamos un mensaje claro: que se discutan los temas de Salta",
-        "source": "Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQW05V0ljaEstSGUzNmpiTWg5UHUxb1ZMdkZ5YjJ4czZHMnh3V2N2NGJXTFBQMGxXZEJKQVhNenNjNTY1MG9UQl9UZVh0VHhLT2pLZ1VpSlRhQWJqUXkxQ0F2WTRnQUF4ZnJTcTQ2QnFPUllVN1J1UkZWay1WR0RJVktJeWdRMUViTmtFUzVXRmh1Tm03U08zUG5VR1pXX2NSbWR3TnIyNHJ3Ul9EWk1r?oc=5",
-        "date": "Thu, 23 Oct 2025 07:00:00 GMT"
-      },
-      {
-        "quote": "El sueño es que nuestros jóvenes puedan progresar y construir su futuro acá",
-        "source": "Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM2lEYXo4ZmFCQlB6cHBaMi1xcDFXRHJJMWxXenlLTDZiTzh4Z2lGd2NDWmhvX0JUOF9CNzlObFpUZ05iVWt3UkNzSGVWdWpBVG5fV1hQUDBjTXJNdjBlamRrTUxFa1YzNDIwc1NTbWYtU0pvem1LR1ozS1p3dGUxd3VmSHdudXVzS2RJbllDWnRhUnlkclRwVjBESTltc0pFY3RqT2FSY0lDdlNCbm5rdVBfUTNoay1VSldHZGtoRE9KQkl5cTJJTnllcGJ0U19KS0xn0gHTAUFVX3lxTE4zaURhejhmYUJCUHpwcFoyLXFwMVdEckkxbFd6eUtMNmJPOHhnaUZ3Y0NaaG9fQlQ4X0I3OU5sWlRnTmJVa3dSQ3NIZVZ1akFUbl9XWFBQMGNNck12MGVqZGtNTEVrVjM0MjBzU1NtZi1TSm96bUtHWjNLWnd0ZTF3dWZId251dXNLZEluWUNadGFSeWRyVHBWMERJOW1zSkVjdGpPYVJjSUN2U0Jubmt1UF9RM2hrLVVKV0dka2hET0pCSXlxMklOeWVwYnRTX0pLTGc?oc=5",
-        "date": "Mon, 18 May 2026 07:00:00 GMT"
       }
     ],
     "legal_mentions": [],
@@ -4211,11 +4123,11 @@
     "id": "sen-jorge-soto",
     "name": "Jorge Pablo Soto",
     "role": "Senador/a provincial por La Viña",
-    "total_mentions": 47,
+    "total_mentions": 45,
     "sentiment_breakdown": {
       "positivo": 8,
       "negativo": 5,
-      "neutral": 34
+      "neutral": 32
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -4243,7 +4155,7 @@
         "score_sum": 0
       },
       "2026-09-18": {
-        "total": 3,
+        "total": 2,
         "score_sum": 0
       },
       "2023-11-23": {
@@ -4379,10 +4291,6 @@
         "score_sum": 2
       },
       "2016-05-06": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-09-17": {
         "total": 1,
         "score_sum": 0
       }
@@ -20271,13 +20179,17 @@
     "id": "concejal-rodrigo-alfredo-perez-quinteros",
     "name": "Rodrigo Alfredo Pérez Quinteros",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 24,
+    "total_mentions": 25,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 7,
-      "neutral": 16
+      "neutral": 17
     },
     "sentiment_by_day": {
+      "2026-12-17": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-11": {
         "total": 1,
         "score_sum": 0
@@ -20359,7 +20271,16 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "rodrigo",
+        "count": 2
+      },
+      {
+        "term": "quinteros",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Se los advertí",
@@ -20407,6 +20328,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Ruptura en La Libertad Avanza de Salta: Rodrigo Quinteros abandonó el bloque y apuntó contra Emilia Orozco",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/17/230986-ruptura-en-la-libertad-avanza-de-salta-rodrigo-quinteros-abandono-el-bloque-y-apunto-contra-emilia-orozco",
+        "source": "Voces Críticas",
+        "date": "Thu, 17 Dec 2026 11:56:56 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Rodrigo Quinteros y el PRO avanzan en una agenda común",
         "link": "https://elintra.com.ar/2026/12/11/rodrigo-quinteros-y-el-pro-avanzan-en-una-agenda-comun/",
@@ -21614,13 +21542,17 @@
     "id": "snac-emilia-orozco",
     "name": "Emilia Orozco",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 153,
+    "total_mentions": 155,
     "sentiment_breakdown": {
       "positivo": 10,
       "negativo": 33,
-      "neutral": 110
+      "neutral": 112
     },
     "sentiment_by_day": {
+      "2026-12-17": {
+        "total": 2,
+        "score_sum": 0
+      },
       "2024-06-28": {
         "total": 1,
         "score_sum": 0
@@ -22145,11 +22077,19 @@
     "top_topics": [
       {
         "term": "emilia",
-        "count": 9
+        "count": 11
       },
       {
         "term": "orozco",
-        "count": 9
+        "count": 11
+      },
+      {
+        "term": "libertad",
+        "count": 3
+      },
+      {
+        "term": "avanza",
+        "count": 3
       },
       {
         "term": "elintra",
@@ -22165,14 +22105,6 @@
       },
       {
         "term": "libertaria",
-        "count": 2
-      },
-      {
-        "term": "libertad",
-        "count": 2
-      },
-      {
-        "term": "avanza",
         "count": 2
       }
     ],
@@ -22319,6 +22251,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Emilia Orozco fue invitada junto a otros legisladores a un seminario en la Cámara de Comercio de EEUU - El Tribuno",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGJIMjYxN0U4cUZsZXhGQzlGVVItUlhzZ3UzcE1SRTJQWUk2YnpBaFpVZ0FFQnRHb29WTzN4OGdqSVZtaUdTNXY3UV81MWhBYTJudFhheEpHdzRJeXN3Y1NHTFRHNVM2OTFPbTNWQUhhb1NjVnRsaDkwQm02MXdXbXFjRExIQTdWT0VzTTVydXhwMFdFNEtPLTUzbEpzX1Vsc1h6YW1Sem14QXAzVzQ3RTloTXFRcGl3RzVlMDRDRjBwSFVrNTFLcGF0bUhXVnQ4dWlncnhMVkphSGwwaUdQMmpPREZ3Q0lhemxKajZCQV_SAfYBQVVfeXFMTkx6MVdPc201cTI4emZiQ3dQVEkxT3B1ek5acnNmNTlNNFRicGVMbjdjTnpVSEgxelcxTEhBX2xYdzl5STZrQXNud3BzdjVQSm5QdEJDdEVtSXFxN2dSTTc3TlNvN2t2MWxQSHhnZ0V5RjF0NEdxRjZJa1FEV08tUEMxMFg4dWdWZ3FVRjVkelJoTVA2NzlyLVlCaFByRmNXLVU3Y1FxTGE0TTFNcDJnVl9rRmlKOVNUNjA1akZyZWVDaW13Z0tBcmVtQ2hwUlR1NTFWWklFUDJqWlBHLWxCQzV1WlBQazg5em9ueU9UMjdQaDM4alVR?oc=5",
+        "source": "El Tribuno",
+        "date": "Thu, 17 Dec 2026 14:34:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Ruptura en La Libertad Avanza de Salta: Rodrigo Quinteros abandonó el bloque y apuntó contra Emilia Orozco",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/17/230986-ruptura-en-la-libertad-avanza-de-salta-rodrigo-quinteros-abandono-el-bloque-y-apunto-contra-emilia-orozco",
+        "source": "Voces Críticas",
+        "date": "Thu, 17 Dec 2026 11:56:56 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Laura Cartuccia: «entre Emiliano Estrada y Emilia Orozco no hay muchas diferencias» - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV1JQcWNYMEExcUpBSTRfdWJza1FfY2pKcHlqSnE4X3d4Q0VlYWpDV3FYcGwzZ0VHYWd1MDFRNGd5dnBBUzVBOHJibUtMaklDNWVxTDlZMFZnTzVLVHQzT0pVQkd3TTQ3dUtsZjhvNGVXbkJhZnI5TzlJVUVXNi14VTZncWs3dEJQV0REdDZQcEE5MXh3dkxMSnpzR0twcmJqUHVkcWFYQzJEV3k3eVo2b1VtSnRXdw?oc=5",
@@ -22514,20 +22460,6 @@
         "source": "Informate Salta",
         "date": "Fri, 20 Nov 2026 02:59:00 GMT",
         "sentiment_label": "negativo"
-      },
-      {
-        "title": "Emilia Orozco cruzó a Patricia Bullrich y advirtió que pone en riesgo la reelección de Milei",
-        "link": "https://elintra.com.ar/2026/11/19/emilia-orozco-cruzo-a-patricia-bullrich-y-advirtio-que-pone-en-riesgo-la-reeleccion-de-milei/",
-        "source": "El Intra",
-        "date": "Thu, 19 Nov 2026 19:44:50 +0000",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Emilia Orozco expresó su preocupación por el futuro electoral de Milei ante el rol de Bullrich - El Intransigente",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOTg1WW1kcUE4RlFkczJDLXNlQ1pLWFNiXzB4ZVE5MTZQNDJlWS1Cck9kWFBMelFSZTdCMjNnWERGeG9TS0hlTUhZV3lha0lUamI3MTI2QUZHNmJ0VThyTGtqUmJ5OXB4MlkwdjBpODlSVlE4YnhSSlZEbi02UzBaVlRDQ1lVY2hWM241bkN0S1Nsd2dGNUc5SFkwTWJ1R2ZkQ0NUQlBweWNHMzhBLUdr?oc=5",
-        "source": "El Intransigente",
-        "date": "Wed, 18 Nov 2026 22:42:16 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -23875,15 +23807,15 @@
     "id": "dnac-carlos-raul-zapata",
     "name": "Carlos Raúl Zapata",
     "role": "Diputado/a nacional por Salta",
-    "total_mentions": 60,
+    "total_mentions": 61,
     "sentiment_breakdown": {
       "positivo": 6,
       "negativo": 9,
-      "neutral": 45
+      "neutral": 46
     },
     "sentiment_by_day": {
       "2026-12-17": {
-        "total": 1,
+        "total": 2,
         "score_sum": -1
       },
       "2026-12-16": {
@@ -24125,11 +24057,29 @@
     },
     "top_topics": [
       {
+        "term": "carlos",
+        "count": 2
+      },
+      {
+        "term": "zapata",
+        "count": 2
+      },
+      {
+        "term": "paso",
+        "count": 2
+      },
+      {
         "term": "diputados",
         "count": 2
       }
     ],
     "quotes": [
+      {
+        "quote": "No resisten a un archivo",
+        "source": "El Intra",
+        "link": "https://elintra.com.ar/2026/12/17/no-resisten-a-un-archivo-el-carpetazo-de-ignacio-jarsun-a-carlos-zapata-por-las-paso/",
+        "date": "Thu, 17 Dec 2026 15:00:22 +0000"
+      },
       {
         "quote": "nunca hay que cortar el dialogo en la política",
         "source": "Elintra.com.ar",
@@ -24213,12 +24163,6 @@
         "source": "Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0s3SGxZOHZFeGo0Z3pjbXBiaGV4MGl3dThPZ1RjSXd4cDFWQm5TNlN4NU1XMmVxSjZMU3lkYURTNlRZVkh5Q2xWcEV0NGowc1JRUl91M0l3NUxQVVlvdlM5YmhTZHhCbVpsaDV6d0o5MFNCRFhnRnVYX1I0cEgwaUNlNU44NVhJNjBKSzJhUUZrYzRVRjdfUnhSYXQxYUFGQ2pKOXMzcWdxOTlwcEQ3Uzc4cw?oc=5",
         "date": "Fri, 18 Nov 2022 08:00:00 GMT"
-      },
-      {
-        "quote": "respuestas inmediatas",
-        "source": "Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORV9VRDFNSDRMMWx4VEEySS1jbU94NTVyaC1VbUowLUZPaWpyMXZWMUhfVGlXcTYxTDAwa0x1YkpSOU1aS2NtZmVrMHR1bzJIOFo3US1WdjRRdlhnbzRMWXg5dzJZTmYzcWpheVdzOFZ4SXpEbUN4U0h2STI4UllYMUw2QzAyUUxEUjB1NU1fMHpjenZuc1dPaXBlQllmNDVhdzQxVmRDSWJlUENBWlY0d0E0VTY5M3RsTEtJVG9jNDI?oc=5",
-        "date": "Wed, 04 Jan 2023 08:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -24236,6 +24180,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "“No resisten a un archivo”: el carpetazo de Ignacio Jarsún a Carlos Zapata por las PASO",
+        "link": "https://elintra.com.ar/2026/12/17/no-resisten-a-un-archivo-el-carpetazo-de-ignacio-jarsun-a-carlos-zapata-por-las-paso/",
+        "source": "El Intra",
+        "date": "Thu, 17 Dec 2026 15:00:22 +0000",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Plancha total en el Congreso: dos diputados libertarios de Salta cobraron $85 millones en 2026 y no redactaron ni una ley",
         "link": "https://informatesalta.com.ar/legislativa/plancha-total-en-el-congreso--dos-diputados-libertarios-de-salta-cobraron--85-millones-en-2026-y-no-redactaron-ni-una-ley_a6b234252d642ae6fefe558ef",
@@ -24437,13 +24388,6 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeG5wYjRUOVFMd2dXRVNKUS1CNXlkbEJCZFhRWldUNk0zS2lQVGwwWGpXZWVDVjdoY3gtMHlOdkNPVV96dTBmeXVEWlNrZ05hbUNFWm5qd3VJZkd4SV9UVzBsaG1IMU5NcWpfTjNfcHRvYWFXRFVXbWNfbnI1MS03Vmw1dXctT2w3RG5YOXBkcWt5ekhBanBKX0VUQTBFMWFXSHpqRHB4R1l1bzZfdmU5WkNLbU9vWFEta2VJRFRhZk5JTms?oc=5",
         "source": "Elintra.com.ar",
         "date": "Mon, 11 Mar 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "«El progreso está en la libertad»: el fuerte discurso de Carlos Zapata contra el kirchnerismo - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdXoxVE9YWVJvRXZWV0J0cDM5N2Y1amRRejV0TGJLVnFSak9HVnVxSjdtbTU3dEtSS2Y5TU1iTllsREJaMGNBNWZHZEN3d1hnaThmUjJIVTJSZElBYkc4TmNLc3NSLVppc2tSWG5mNzIwSW9sMDVEc0dnSHVlOEhxN1RFRFVtMk1xenY5ZTg5b1BBZmY0dEJZc21PRUN0Ymg3S0E2LUpGSXFnV1Q1ZzgxcHEzc0hTYW1hYzhJSGtGZDA1M00?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Tue, 30 Dec 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -30691,13 +30635,17 @@
     "id": "eje-ignacio-jarsun",
     "name": "Ignacio Jarsún",
     "role": "Ministro de Gobierno y Justicia",
-    "total_mentions": 60,
+    "total_mentions": 63,
     "sentiment_breakdown": {
       "positivo": 12,
-      "negativo": 7,
-      "neutral": 41
+      "negativo": 8,
+      "neutral": 43
     },
     "sentiment_by_day": {
+      "2026-12-17": {
+        "total": 3,
+        "score_sum": -1
+      },
       "2026-12-16": {
         "total": 3,
         "score_sum": 1
@@ -30902,22 +30850,42 @@
     "top_topics": [
       {
         "term": "ignacio",
-        "count": 4
+        "count": 5
       },
       {
         "term": "jarsún",
-        "count": 4
-      },
-      {
-        "term": "sáenz",
-        "count": 2
+        "count": 5
       },
       {
         "term": "elecciones",
+        "count": 3
+      },
+      {
+        "term": "sáenz",
+        "count": 3
+      },
+      {
+        "term": "gustavo",
+        "count": 2
+      },
+      {
+        "term": "nuevo",
         "count": 2
       }
     ],
     "quotes": [
+      {
+        "quote": "Confiamos que Gustavo Sáenz sea de nuevo candidato",
+        "source": "Informate Salta",
+        "link": "https://informatesalta.com.ar/lup-94-7-salta/elecciones-provinciales-2027---confiamos-que-gustavo-saenz-sea-de-nuevo-candidato--_a6b23e760d642ae6fefefb163",
+        "date": "Thu, 17 Dec 2026 14:15:00 GMT"
+      },
+      {
+        "quote": "No resisten a un archivo",
+        "source": "El Intra",
+        "link": "https://elintra.com.ar/2026/12/17/no-resisten-a-un-archivo-el-carpetazo-de-ignacio-jarsun-a-carlos-zapata-por-las-paso/",
+        "date": "Thu, 17 Dec 2026 15:00:22 +0000"
+      },
       {
         "quote": "Todos por Salta",
         "source": "Gente de Salta",
@@ -31012,6 +30980,27 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Elecciones provinciales 2027: “Confiamos que Gustavo Sáenz sea de nuevo candidato”",
+        "link": "https://informatesalta.com.ar/lup-94-7-salta/elecciones-provinciales-2027---confiamos-que-gustavo-saenz-sea-de-nuevo-candidato--_a6b23e760d642ae6fefefb163",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 14:15:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Colectivos: Salta reclamó a Nación los subsidios que recibe el AMBA y descartó tocar las gratuidades",
+        "link": "https://informatesalta.com.ar/politica/colectivos--salta-reclamo-a-nacion-los-subsidios-que-recibe-el-amba-y-descarto-tocar-las-gratuidades_a6b23fbd7d642ae6feff3299a",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 15:29:00 GMT",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "“No resisten a un archivo”: el carpetazo de Ignacio Jarsún a Carlos Zapata por las PASO",
+        "link": "https://elintra.com.ar/2026/12/17/no-resisten-a-un-archivo-el-carpetazo-de-ignacio-jarsun-a-carlos-zapata-por-las-paso/",
+        "source": "El Intra",
+        "date": "Thu, 17 Dec 2026 15:00:22 +0000",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "La sucesión de Sáenz empieza a mover al oficialismo: qué dijo Ignacio Jarsún sobre las elecciones 2027",
         "link": "https://elintra.com.ar/2026/12/16/la-sucesion-de-saenz-empieza-a-mover-al-oficialismo-que-dijo-ignacio-jarsun-sobre-las-elecciones-2027/",
@@ -31200,27 +31189,6 @@
         "source": "Elintra.com.ar",
         "date": "Thu, 15 Dec 2022 08:00:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Elecciones: “No hay Plan B”, afirmó Jarsún apoyando la reelección de Sáenz",
-        "link": "https://informatesalta.com.ar/sin-vueltas-tv/elecciones---no-hay-plan-b---afirmo-jarsun-apoyando-la-reeleccion-de-saenz_a6ada31a65c9f5798b2d3702c",
-        "source": "Informate Salta",
-        "date": "Fri, 23 Oct 2026 10:05:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Un paseo especial: acompañado de su familia, Ignacio Jarsún aprovechó el sol de Salta - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUdTYWFrLVVLU2djeVQzMnBpTEJmS2JFUnd5X1lKSlhPeFA2eDlaMlIzNnAyb2hTSTZHbzg4TlIwR1QtSjU4ZG5hY2lTYXFTSS10SzVNMTNrdUt0alZEZ1lxSFlqYnh0VEVwcGRxRUVjb1ViRGJITjczWHY3WDNGazNyb3FWQXJ6RE83TFJWb3ZxWjRDSzBwa1hDeXNHd1ZLaU5oX29RczBPNUpFa015cnN1eGlGd0NzVXc?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Mon, 18 Jul 2022 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Ignacio Jarsún reemplazará a García Salado en Aguas del Norte - Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOODVsOWZWcUVtTTc5cXQtNi1tcnZxa0R6ajR5SWItMkZFMVNnQTBKY3FaaTZjQXdLQ09CRlpaZE9CcE1qNmVuWW8yN0lTcVIwQjJXbEg3TjZzOTlrbktlaFBtNVpBaGVzM09ZSTcyRjQzb21GUG4zZkpOUlhOeFZZM2Ryd2pXTWRWSkhRMnJPN3F0SWhVV3plOTdGNVQ?oc=5",
-        "source": "Nuevo Diario de Salta",
-        "date": "Sat, 17 Dec 2022 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T09:59:50.261725+00:00",
+  "generated_at": "2026-12-17T16:25:35.043836+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 856,
+      "total_mentions": 858,
       "sentiment_breakdown": {
         "positivo": 64,
         "negativo": 77,
-        "neutral": 715
+        "neutral": 717
       },
       "sentiment_by_day": {
         "2026-12-17": {
-          "total": 1,
+          "total": 3,
           "score_sum": 0
         },
         "2026-11-05": {
@@ -464,11 +464,11 @@
         },
         {
           "term": "presupuesto",
-          "count": 116
+          "count": 117
         },
         {
           "term": "informate",
-          "count": 74
+          "count": 75
         },
         {
           "term": "intransigente",
@@ -480,7 +480,7 @@
         },
         {
           "term": "pasa",
-          "count": 24
+          "count": 25
         },
         {
           "term": "senado",
@@ -598,6 +598,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Más pavimento, iluminación y plazas: el camino hacia una Salta más moderna - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VbHFpWHlJOEVpUnNmUkdXWkR5YUwzNm1KMmFvR3MxT0hJbEVEY3VOREM3bGQySk1UdFROVXROamw2LTBGRFpycy1NU2VBVC1CZU1zdkNRODctanVTMVJXNzFNWHZnNXczZ1JNTVJRMkJWTDRMVU5OY2dnQkNvWFHSAX9BVV95cUxPVWxxaVh5SThFaVJzZlJHV1pEeWFMMzZtSjJhb0dzMU9ISWxFRGN1TkRDN2xkMkpNVHRUTlV0TmpsNi0wRkRacnMtTVNlQVQtQmVNc3ZDUTg3LWp1UzFSVzcxTVh2ZzV3M2dSTU1SUTJCVkw0TFVOTmNnZ0JDb1hR?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Thu, 17 Dec 2026 14:07:02 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Con el rechazo de La Libertad Avanza, el Concejo aprobó el Presupuesto 2027 de la Municipalidad de Salta - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVUNNVGprV3Byb0pNUXZuWldNVXFFXzI4a3RjRWpENzZoMjdJX0ZlYnpBeVpMQndHVHhhMFR4cFFNcjBkdGJyWnEySVMxOGxaVDl0aVpmUldKT2xoN0xTbWZsZ1UySXNCNTlvOG01Tmk3Qi1Ra2Nsb2hsRjQzZTJPLVRhVFZ4NTZpLXZ1VkZCNC1mTFBmb0VfNWZQdHN4eVdoRzE3cmYtbldyV2VsemRJSXMyYm00UXkzZmp3TFZSb2dmUWtCQVdLaHZFSXhSREtjWTFFbl9pWjhVSHRkaTh2Mzd4OWo3MktmeEZlNXJWUklJRzNRTG85M1ZpRjBpaUnSAY4CQVVfeXFMTS1mRmIyOVBKT2syeXUxWFYwWm1rR25tZl9VdmtDT3gyYVFfdW9SSDdqRHlfSkM3VzI1MENVdkw1dXd1QURwZ0RicG9JOWpVSjhqdGtKdU80UV91V3FfaHFEVjFQUmgtRDZfYmppOVN0SHppb2NwUTJhbmNBTGliRzRRTThuSVZfYlhwN0JCWlo4Z0M5NldpWVdrOTFraFVTWEVSV1IyMnU5VVJqQUhER3J4X0dUQzFueUhNSG4yQVZScUsxVjRtTFNPbEY3aHMxZEhFdlVCOU9IZmpXVFpBR3FoU1diZWYzNjktYTdyamxxWGpfTWxfSUVEVVVZSURBeVZlRnQ4ZkdVbndLampn?oc=5",
+          "source": "Informate Salta",
+          "date": "Thu, 17 Dec 2026 10:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Saeta: Provincia pasó de financiar 16% del sistema a proyectar 72% en 2027 - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0ZXRzkwSTNlZW1oWkdPZHdURnoteG1uOEItdC1WTGZVVU9rZXo3ZXFBMlB1ODRBNlNJZzB1UWlWbkF6TUhaeWVGdVc1NlNycEdhNFhkcEpfVldodkdiU3dpUEFoLWlWX3NhMHktVlJSaTVNOEhfTk91ZUxuSVd5Q0pzcW10Z3gxSV84djRvb0tTOGNZajNKSmdrWWR4Tm1oVlc5czFlVXB2c3lqVHRHcHVqVXd3cFdCWjUtMg?oc=5",
@@ -793,20 +807,6 @@
           "source": "El Tribuno",
           "date": "Tue, 15 Dec 2026 04:42:00 GMT",
           "sentiment_label": "negativo"
-        },
-        {
-          "title": "La Cámara de Diputados homenajea hoy al Sub-13 bicampeón nacional - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2NyOFc2N1FUeTdia0tWaXVkMElCRVlvSWZOYjBPcEgyc2pqbVFybUh0ZVRTTTk3SUJ4RWFuZXp3WnVObTItSlhZV043ZnFCclZSd3JOZ2cxVzJPaVNFdEtyMVZvVEdnblU5X0t5UVZwWlc0VXd6WXVENGlJWVI5bXNjeUduS29XSzkyTHpwNnp1ZzEwcnE1a1R0WUZTdFV2LXN0SFk0c19OQ0ljVVJ2MXcwX3EtaXBIUEhj?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 04:42:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Cuánto cuesta acampar en San Carlos, Cafayate y Cachi - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWXR6OXFzRC1MMktPZUN0QldpYWJWRFJSLW1iNUhlYWFqVlZTaG5vbnNGVG13MWNyRVZ6N2R5MGtGV3d4LV9CYmlwTl9DRUZVNVhKVWpCUk1xdVh3YklDVklZdE9vZjkxdDZRMUh1VTNBVDlSZVRLckpWRDRtNzdnd0w3TnlrZ25UNHVXZ01FWHNoTFB0bDZaaGNoR0kxWlRORE1pZkln0gGrAUFVX3lxTE1MU0QtczZoQ090MjhydVoweDI0MXp5MUI5U1RyWTdiQTlZM2N0Q1BjYk41Yk0tdUVTS1dubXF2eDhkRzAtX251T19manZNS2NQNmRVLUlvVThoWTQ1MHprYXZNLVRyZFd4X0JkR1prbGFjMHdOeEl5a0x4WVVfTVJFSFRsdHpjakRuSW9uci0zVUlFZlNsWkRRQmNQZzhIZVlrMU5vTWxMUW1XYw?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 22:40:00 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },
