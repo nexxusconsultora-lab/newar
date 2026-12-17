@@ -1,8 +1,5 @@
 {
  "avisos": {
-  "2026-11-10-noche": {
-   "telegram": "2026-11-11T00:15:10+00:00"
-  },
   "2026-11-10-tarde": {
    "telegram": "2026-11-10T18:50:47+00:00"
   },
@@ -234,6 +231,9 @@
   "2026-12-15-mediodia": {
    "telegram": "2026-12-15T14:50:08+00:00"
   },
+  "2026-12-16": {
+   "telegram": "2026-12-17T03:32:38+00:00"
+  },
   "2026-12-16-noche": {
    "telegram": "2026-12-16T22:22:13+00:00"
   },
@@ -242,7 +242,6 @@
   }
  },
  "enviados": {
-  "2026-12-14": [],
   "2026-12-15": [
    [
     "anuncio",
@@ -1357,6 +1356,38 @@
     "secretos",
     "vuelven",
     "wanda"
+   ]
+  ],
+  "2026-12-17": [
+   [
+    "ajuste",
+    "armada",
+    "atrasados",
+    "fondos",
+    "golpea",
+    "milei",
+    "sueldos",
+    "traslados"
+   ],
+   [
+    "aprobo",
+    "diputados",
+    "explotacion",
+    "ilegal",
+    "islas",
+    "malvinas",
+    "penaliza",
+    "petrolera"
+   ],
+   [
+    "artificial",
+    "cordoba",
+    "estado",
+    "futuro",
+    "inteligencia",
+    "oportunidad",
+    "potencial",
+    "tecnologico"
    ]
   ]
  }
