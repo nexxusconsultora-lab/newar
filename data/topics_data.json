@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-17T16:29:34.179061+00:00",
+  "generated_at": "2026-12-17T20:46:01.525609+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 862,
+      "total_mentions": 864,
       "sentiment_breakdown": {
-        "positivo": 64,
+        "positivo": 65,
         "negativo": 79,
-        "neutral": 719
+        "neutral": 720
       },
       "sentiment_by_day": {
+        "2026-12-17": {
+          "total": 5,
+          "score_sum": 2
+        },
         "2026-12-16": {
           "total": 14,
           "score_sum": 0
@@ -19,10 +23,6 @@
         "2026-12-15": {
           "total": 16,
           "score_sum": -2
-        },
-        "2026-12-17": {
-          "total": 3,
-          "score_sum": 0
         },
         "2026-11-05": {
           "total": 8,
@@ -464,7 +464,7 @@
         },
         {
           "term": "presupuesto",
-          "count": 117
+          "count": 119
         },
         {
           "term": "informate",
@@ -472,15 +472,15 @@
         },
         {
           "term": "intransigente",
-          "count": 46
+          "count": 45
         },
         {
           "term": "diputados",
-          "count": 34
+          "count": 33
         },
         {
           "term": "pasa",
-          "count": 25
+          "count": 26
         },
         {
           "term": "senado",
@@ -598,6 +598,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Concejales de Yrigoyen no quieren aprobar contratos y el Presupuesto 2027 - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcTJacV9mYmdySFdKOTRpV2RpMmtWN0hiMW1YWGlLbEpzWE1jdk5fYkIxUUFZeElreHJKS1JlWmttNVZsYl9Dc0ZWSE1QcmZHZ3d4ZmRSNHJhUXVGLTFIOFJkMjY2T1prMU8wUmNjalViV2Y0UG05RkttMHU4QmJuYlpTTGV4YzJKSENhdFEyandsSi0wazZSQzZoRU83dE1jTkttaDFZLWlqa3dfX1hrTFRRcmNYd9IBtgFBVV95cUxPcTJacV9mYmdySFdKOTRpV2RpMmtWN0hiMW1YWGlLbEpzWE1jdk5fYkIxUUFZeElreHJKS1JlWmttNVZsYl9Dc0ZWSE1QcmZHZ3d4ZmRSNHJhUXVGLTFIOFJkMjY2T1prMU8wUmNjalViV2Y0UG05RkttMHU4QmJuYlpTTGV4YzJKSENhdFEyandsSi0wazZSQzZoRU83dE1jTkttaDFZLWlqa3dfX1hrTFRRcmNYdw?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Thu, 17 Dec 2026 14:57:29 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Concejo aprobó el Presupuesto 2027: más de $116 mil millones para obras - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY09mQlZLZHIwVzZLU05Cc3RrWE8zUVlfSVRnNWgzVl9sRGVEZGdkVUdjc1p6SG5LeG52RnJjZE9TOHB0WEN5MjF0dFZhWG83bFNFMUJHQjNhaVMzYUs3aFQ0cDJiY1haanJOZXNRei1vbzdvU2hDMEFONXVVTURaNFVaemNkMkpSakMzdkFPU3d2bVFTNDV6c0x6ZXZvd9IBngFBVV95cUxPY09mQlZLZHIwVzZLU05Cc3RrWE8zUVlfSVRnNWgzVl9sRGVEZGdkVUdjc1p6SG5LeG52RnJjZE9TOHB0WEN5MjF0dFZhWG83bFNFMUJHQjNhaVMzYUs3aFQ0cDJiY1haanJOZXNRei1vbzdvU2hDMEFONXVVTURaNFVaemNkMkpSakMzdkFPU3d2bVFTNDV6c0x6ZXZvdw?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Thu, 17 Dec 2026 00:50:46 GMT",
+          "sentiment_label": "positivo"
+        },
         {
           "title": "La salteña Sol Tiratel brilló y fue podio en el Mundial de Pole Sport - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOG9NM3FPV0FYejVEdFhjRmM3bW1YOW4wb1FqNkRLaXZNbVZhWDJheDcwRjdBSXBQcFNyXzlEU0VDemRjWjlCUUhZemhKeWlRNWNWRTN1dHlnT3FkbzM3UVVLay1GbFBjcHk1TDlBZVhUUmZGNWJ4dTJRWjRwU2dNNmozRHlEcEs3OVotd1kxbnhEalRGcUctczByWWNVaXRaZGp3bFFtWHVLTThoT04wWVluWTcwZzhwVk42VFVOWjI?oc=5",
@@ -792,20 +806,6 @@
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaGpEZFV2TDFubUtIRDk5eDNaM20tbU5mYUFyQ2hoeFZMWmZMTXNvS3g1RGl4R1BCajlXX3g0MUQ4VkRlM1gxM3lYSVNrbjhVSmlnUm5RVXFsSEhPZFBsX2hUYmpIdVl0djBwY2hDS2kwZlhBeDU0cU1oMTRQYXBxM2xUbjBZUldQM1I5R09sUW5oLU5tZ293eF9jbmtsLVVRd29JX1BHVUNTZjFFdW5FYy1OeUVOVEhsaXp3TkR5U1J2U09aWTYzS0lneDExUVpnWVRZb1BtMVlaY0JlaGfSAewBQVVfeXFMTVZXMlFxV0RIcHRkMWRUM2pLcHNIWlZTQVB2VkMtOXBPTUtHSDRkS0tYd0hjTDhtZFRHRmpWRkQ3OExmZnc4d1lVbWg0SjBsNG1sQk1iSlV4elVOeEpzV0VhclExVFVjeDZwb19vTkFmQVJ2WmZrc0ZvU1VoTUI2aUc4Q1ZiRWhUWG9oMVN6MHVDdHJBSDdvSjBWbkNPQzR2Zm9YRTVYTmpxUzZjMl9oLXhGanpST0QxVllUQi1mV0dNNkxGamx0SFpiSW1qbTY4SEdYcWp0aFhkZFlPU0RzUnF6aVNyU3dabXI3aVc?oc=5",
           "source": "Informate Salta",
           "date": "Tue, 15 Dec 2026 15:10:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diputados debate el Presupuesto 2027: “Nueve de cada diez pesos están destinados a los servicios esenciales\" - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQU3M2VVJBemQwUTRCTGJ6TWVvSVRvcnpLODR2UWI5QjFYRS1sUmo0Y09fLXh6Vm5qdUVVWUlfXzljcW5tdk4zSGNrZVFmclc0ajZ5RElERmd1TEF0Z09JaG5HUkM2X0JEeldPWjRuX1IxZ19lT3hUZ01QaG1YQXR6UGdtVlMwMWpXdnZUdFhQZ2F0ZnI1MTdvY2Ytd1JQU1BNMmJSRDBWS0VlekFXM1FmUkp4YmV3Tm9sMVVzQ2JUclBrNTR2X2U2amVNc25jQTJTby05ZzBHMWZXTFdhRGM3bmc3enBpbFJUWmZBcVhFSmdrcUZKUWJ1MlRLNVIyVklmLVFqcHJXb2xrRGfSAZoCQVVfeXFMT051b3RrSnhSdi13a2d6TlEzcG52Z0EyLWlDQUdUQmhSTEVvNG1WcXYwNmxwSHVnUVBlcTVqem1lSmVuUF9lOGViT0NrRHdHMnFtVkNjNTFYaURtdkdkT0cxZk9wakxqTEd4VldTQXJvVWZsb3lFODdDMGVoWmRqLVlWMklKcHE0WjI1SWFrNUJVcVZTOG9zUWItRFR4MmlZSHgtUjBpTmwwWFhmYjV2eGFCR1djb2JkTHRmR0FZY29CQkJ2UnZNSkxzRXhYSkpxYUtfczF0S2FWbEswUkE2UElqMElVOVA4RXRLWFdndnMweXk1QkMyU2FYR2hMWmxWOGxFclZtQkJNNEhPRE9Xdi1IR3pDVk45YllR?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 15 Dec 2026 14:52:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: Salta proyecta sumar 20.000 luminarias LED y alcanzar al 60% de la ciudad - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNkY5WlJwVEV5WE55SmtDekxMUGIyLVdWNWZmY09NU3pSNXdld0UzQmhLYjJLT2RfR0hHSVB6eWVrcE9oUmdmaXVXT0RQcFFLNEZOdUtXeFJQckNwTzRpdVdnbUR4WVI0T3hiTXQtWG9uMjFwX0tEUElodmUwU0JaTWJnRUhwbHJYbFN3LXFienh1RkdnNU9XdEdPN0xqbll2YWlIRkFnQmJ4NjBqTmNkcGlLeWlfMlJZVlJnVXptYjBYcTJqbHVWMWpkRXoxY2ZrcUFBRFowTdIB3AFBVV95cUxOYnJEMGx4aUx0NldZY0N6ZkxrVFc4RzJYRXkwUnBMY0Q1VEdpQUJ6eVY4NlhBX2hXdVRUY1ktT20zNTRTWmg2czNOQktBX3lsSHdzcW9vejQxVHVsQW1zZlZ6MmlwQWFPaG1Lb3ZOR0RHckREaWF5YWZLY3JoX2NaMmlSSWRhRDRmREI2dGtmMTNDTk5faEJ5YXpwcWNUQzdyRVpBSlQ2SDVvOFh4YjdJNms3Rk5Hc01fR3FoUzV3LTh1N1ctTlVNWS1zd0pPMUFOWjZ2TTQtU2g5b3hU?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 16 Dec 2026 01:18:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
