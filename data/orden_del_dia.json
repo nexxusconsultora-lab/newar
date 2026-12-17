@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-17T01:30:59+00:00",
+  "generated_at": "2026-12-17T17:16:59+00:00",
   "items": [
+    {
+      "id": "4bb25e7f8e5d",
+      "camara": "senado-salta",
+      "camara_nombre": "Cámara de Senadores de Salta",
+      "ambito": "Salta",
+      "titulo": "Orden del Día N° 32",
+      "url": "https://senadosalta.gob.ar/orden-del-dia/orden-del-dia-2026/orden-del-dia-n-32-6/",
+      "first_seen": "2026-12-17T17:16:56+00:00",
+      "fecha_observacion": "2026-12-17T17:16:56+00:00",
+      "avisado": true,
+      "fuente_id": "SAL-LEG-SEN",
+      "confiabilidad_documental": "A",
+      "texto_leido": true,
+      "temas": [
+        "salta",
+        "presupuesto"
+      ],
+      "personas": [
+        "Gonzalo Caro Dávalos",
+        "Diego Evaristo Cari",
+        "Alejandra Beatriz Navarro",
+        "Carlos Fabián López",
+        "Juan Cruz Curá",
+        "Carlos Nicolás Guitián"
+      ],
+      "paginas": 1,
+      "extracto": "Orden del Día N° 32 - Cámara de Senadores Skip to content Orden del día 2026 diciembre 17, 2026 Jorgelina La Torre Proyecto de Ley 1.- La Comisión de LEGISLACIÓN GENERAL, DEL TRABAJO Y RÉGIMEN PREVISIONAL , ha considerado el Proyecto de Ley nuevamente en revisión, por el cual el estado provincial debe implementar acciones de visualización, concientización y prevención de la ludopatía destinadas a niñas, niños, adolescentes y jóvenes; y, por las razones que dará el miembro informante aconseja la acumulación de los expedientes N° 91-54.433/2026 igualmente de la Cámara de Diputados, y N° 90-34.492/26 de autoría de la senadora Alejandra Navarro y su Aprobación de la siguiente forma: Exptes. N ros 91-54.059/26, 91-53.890/26, 91-54.433/26 y 90-34.492/26 –acumulados. Proyecto de Resolución 2.- Proyecto de Resolución de los Señores Senadores GONZALO CARO DAVALOS, ESTEBAN D´ANDREA y DIEGO CARI expresando su reconocimiento a la destacada trayectoria del productor y dirigente tabacalero salteño José Javier Aranda, quien se desempeñará como Presidente reelecto de la Asociación Internacional de Productores de Tabaco ITGA, lo que constituye una distinción de excepcional relevancia para la provincia de Salta y la República Argentina. Expte. N° 90-34.900/26 . Proyectos de Declaración De Salud Pública y Seguridad Social 3.- Proyecto de Declaración del Señor Senador JUAN CRUZ CURA, viendo con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Salud Pública, y los organismos c…",
+      "agenda": [
+        "La Comisión de LEGISLACIÓN GENERAL, DEL TRABAJO Y RÉGIMEN PREVISIONAL , ha considerado el Proyecto de Ley nuevamente en revisión, por el cual el estado provincial debe implementar acciones de visualización, concientización y prevención de la ludopatía destina…",
+        "Proyecto de Resolución de los Señores Senadores GONZALO CARO DAVALOS, ESTEBAN D´ANDREA y DIEGO CARI expresando su reconocimiento a la destacada trayectoria del productor y dirigente tabacalero salteño José Javier Aranda, quien se desempeñará como Presidente r…",
+        "Proyecto de Declaración del Señor Senador JUAN CRUZ CURA, viendo con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Salud Pública, y los organismos competentes, arbitre los medios para dar prioridad al tratamiento de los expedientes refe…",
+        "Proyecto de Declaración del Señor Senador CARLOS GUITIAN, viendo con agrado que el Poder Ejecutivo Provincial incluya en las partidas correspondientes del Presupuesto General de la Provincia Ejercicio 2027, para el Municipio de Tolar Grande, departamento Los…",
+        "Proyecto de Declaración del Señor Senador CARLOS LÓPEZ, viendo con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Salud Pública, disponga las medidas y recursos necesarios para la incorporación de dos (2) profesionales de enfermería para…",
+        "Proyecto de Declaración del Señor Senador CARLOS LÓPEZ, viendo con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Salud Pública, disponga las medidas y recursos necesarios para garantizar la incorporación de un profesional de enfermería…"
+      ],
+      "destacados": [
+        {
+          "t": "Proyecto de Declaración del Señor Senador CARLOS GUITIAN, viendo con agrado que el Poder Ejecutivo Provincial incluya en las partidas correspondientes del Presupuesto General de la Provincia Ejercicio 2027, para el Municipio de Tolar Grande, departamento Los…",
+          "tipo": "Declaración",
+          "temas": [
+            "presupuesto"
+          ]
+        },
+        {
+          "t": "La Comisión de LEGISLACIÓN GENERAL, DEL TRABAJO Y RÉGIMEN PREVISIONAL , ha considerado el Proyecto de Ley nuevamente en revisión, por el cual el estado provincial debe implementar acciones de visualización, concientización y prevención de la ludopatía destina…",
+          "tipo": "Ley",
+          "temas": []
+        },
+        {
+          "t": "Proyecto de Resolución de los Señores Senadores GONZALO CARO DAVALOS, ESTEBAN D´ANDREA y DIEGO CARI expresando su reconocimiento a la destacada trayectoria del productor y dirigente tabacalero salteño José Javier Aranda, quien se desempeñará como Presidente r…",
+          "tipo": "Resolución",
+          "temas": []
+        },
+        {
+          "t": "Proyecto de Declaración del Señor Senador JUAN CRUZ CURA, viendo con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Salud Pública, y los organismos competentes, arbitre los medios para dar prioridad al tratamiento de los expedientes refe…",
+          "tipo": "Declaración",
+          "temas": []
+        },
+        {
+          "t": "Proyecto de Declaración del Señor Senador CARLOS LÓPEZ, viendo con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Salud Pública, disponga las medidas y recursos necesarios para la incorporación de dos (2) profesionales de enfermería para…",
+          "tipo": "Declaración",
+          "temas": []
+        },
+        {
+          "t": "Proyecto de Declaración del Señor Senador CARLOS LÓPEZ, viendo con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Salud Pública, disponga las medidas y recursos necesarios para garantizar la incorporación de un profesional de enfermería…",
+          "tipo": "Declaración",
+          "temas": []
+        }
+      ],
+      "agenda_v": 1,
+      "avisado_at": "2026-12-17T17:16:59+00:00"
+    },
     {
       "id": "4953eb8c1272",
       "camara": "senado-nacion",
