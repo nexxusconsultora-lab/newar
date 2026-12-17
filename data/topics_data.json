@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T23:02:21.649001+00:00",
+  "generated_at": "2026-12-17T03:14:46.955611+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 850,
+      "total_mentions": 854,
       "sentiment_breakdown": {
-        "positivo": 63,
+        "positivo": 64,
         "negativo": 77,
-        "neutral": 710
+        "neutral": 713
       },
       "sentiment_by_day": {
         "2026-12-16": {
-          "total": 8,
-          "score_sum": -2
+          "total": 12,
+          "score_sum": 0
         },
         "2026-12-15": {
           "total": 14,
@@ -456,15 +456,15 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 144
+          "count": 145
         },
         {
           "term": "presupuesto",
-          "count": 114
+          "count": 116
         },
         {
           "term": "informate",
-          "count": 72
+          "count": 73
         },
         {
           "term": "intransigente",
@@ -472,11 +472,11 @@
         },
         {
           "term": "diputados",
-          "count": 33
+          "count": 34
         },
         {
           "term": "pasa",
-          "count": 22
+          "count": 24
         },
         {
           "term": "senado",
@@ -484,7 +484,7 @@
         },
         {
           "term": "debate",
-          "count": 14
+          "count": 15
         }
       ],
       "politicians_involved": [
@@ -594,6 +594,34 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Salud necesita 18.000 implantes al año para prevenir embarazos de niñas - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUZfVEtFS3dBQW5aNWg4Nng5TDdRZjF0OXVrdE54bWZhUlNTN2s4S3R4Q0lQaWtNcFlUMHJwTk9oOEpDazJFYThyN1AzM3RZOG9paDMzYVR4aV9sbnNrTE9oUlZwYnR4UjdPVFcwT0Y0YUVZQ3NHZ2FENEdnUHFOd1JQcWpxTE95N1NkeTJPQ2hGRDZiRlIxbWUxVjR4R0hXckhaQ0xsTTR6R0JBX2ZYUVlZUkxFUEJwR2xuetIBwgFBVV95cUxPMVM0NkJyTkJDeWl5RGdab1ZHb0cyYXdEbVRReXZ2cHl5RUE3WVdZS1dIanNKcXRNUjV2ME9HSmc0YnF0R1R2YlNBcXNMemV5d3kwTHVEZXBSWERZQ3VsZ3VZN3JmcDl3NjNIbDJhWEE0OEZvcG9NZ1VoLXlkWTV4Q0JmRjlZMmFNVnE1blE0LXBSd3lMNkgyUm5uY0FZWm5tOUEtbTBGeFNJS09KS0RFcFhKTkdzbGxiWU42Zk9xcjA2QQ?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 16 Dec 2026 05:22:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027 en Salta: media sanción de $5,2 billones tras casi 10 horas de debate - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblFlZmV3bnZxWFlpbVMyR3JrUUp4eG1aSUNDTjMwclFkOUNkOThmWTNqVkh5d2tOZTE5Qi1BLUwzVE9nb0NRcXo2WXd4dl9ua3BXU3dXZTBfSG1mUVpRaHBUYVNMOExCU194alF4dW93YXJ3V1pzXzBXU3pDVndWN2VpWUVDNXhaT3hqLVVUTVJDQzNaUkw2UnBrSk12R0J0QjlzakpkdEFFV05jbzkzR1pCeUp5WXBBZjFmVVFYczNsU1Iw0gHEAUFVX3lxTFBuUWVmZXdudnFYWWltUzJHcmtRSnh4bVpJQ0NOMzByUWQ5Q2Q5OGZZM2pWSHl3a05lMTlCLUEtTDNUT2dvQ1FxejZZd3h2X25rcFdTd1dlMF9IbWZRWlFocFRhU0w4TEJTX3hqUXh1b3dhcndXWnNfMFdTekNWd1Y3ZWlZRUM1eFpPeGotVVRNUkNDM1pSTDZScGtKTXZHQnRCOXNqSmR0QUVXTmNvOTNHWkJ5SnlZcEFmMWZVUVhzM2xTUjA?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Wed, 16 Dec 2026 00:21:34 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Diputados aprobó la reforma política y no habrá PASO en el 2027 - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdGdUM1VFWW1DcTFWR1lval9fTHd0QWs5VHhhQUZqN3dKdGFWT0JSdk9ZdE1Sb1RBcW81bWZQYU1fNlUtUGNHRlFua2pWRUpZTzFRZXIxY2lFcUxjUnBfX3duOE41SkZqaFdfbW4wQ0RhSFZ0eFQwOTBTcWxsTkJ4YkdsSlNteG9JSVFEemZYbVR4WW9MS0JmdHA5NEI4b1BSNGdVekRqdGlEcElJQm1Kc0x4MF9vR2hlR1BZdng1OU11TURtdG5VczJvZ9IB2gFBVV95cUxQNWp3MEFaS1JoQWdCellHLXgwRmJhT2VxbEloME0zSXY2Y25jUjJ2WnRydU5NN192OERiUGxLNXlvUVNLRzFGX194aHkyVVNOY1dFbW5LUXJ6U0JLZHFHLXRrR20ybUdCTGFqaFJmTkVGalctanU1d1pFVU9pSm94S3RRYzlUcEw3bU5Qem13VUxJQVh2VUJwSGtXb2RBclVoR1R6SVFETWdMaHB3NTI4Z0V1d2t0V2tQZ1FxcVVHWTJva1BTSHFROV9HN25HYVROUUsxRENFMV9hQQ?oc=5",
+          "source": "Informate Salta",
+          "date": "Wed, 16 Dec 2026 20:30:00 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "En plena discusión por el Presupuesto 2027, concejal se acordó de las mujeres de Afganistán - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDVHSkcxdWxMX3R5Y0VnUjVnZHNTRzB1RWYzakpyTFA4SkV3UFRxN0F4Sl90TktCbXk3SUdDclRTYTBmN0RHc1k2UUJldy1kSmpOUkhrQTlFYzRUQV90WFhOcXlJSWlUS0JyY29DSTVzVWY0RGl2ODNKOVh2b1IzN2JFdTJPd040clR6cUtSR21CT25qeXFnMdIBmAFBVV95cUxPTDVHSkcxdWxMX3R5Y0VnUjVnZHNTRzB1RWYzakpyTFA4SkV3UFRxN0F4Sl90TktCbXk3SUdDclRTYTBmN0RHc1k2UUJldy1kSmpOUkhrQTlFYzRUQV90WFhOcXlJSWlUS0JyY29DSTVzVWY0RGl2ODNKOVh2b1IzN2JFdTJPd040clR6cUtSR21CT25qeXFnMQ?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Wed, 16 Dec 2026 20:52:06 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Auditoría General de la Provincia (AGP) - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVnZzTTJUMmNhVjhKM1A4U0Uzb09kcjMxV085aFR2dmtvOEJPQUtJc0xVbjlNUkQ2TmpxZV92TkZHbFZxYlZOakNGSVVqdi1qVlluUDdiU1A2OC1idnVaMzVDZzZJWm1pMW4yRXdzd3gxUWZRYzNZ?oc=5",
@@ -775,34 +803,6 @@
           "source": "El Tribuno",
           "date": "Mon, 14 Dec 2026 18:23:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "Colectivos en Salta: otra vez los empresarios anuncian una reducción de frecuencias, pero no explican cómo ser - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWVpDYW05SWY0THVJQWZ6TmFkQzdIWUFfN2Y3NFJ5LVB5VUZzd1BFMmN3YnRMZmpQQk5lS2Q1RkxuMWx4dHBLOE91Z3Bhd0ZkYkFHaHlJcVd1VFU4ZWh5Skhlc1JsdmdqbDFzVURjTHRVaFA4akVoS08yYWhQenNjX3hGR2ZhNEdRVTc1VURXYTFURDZMbExMYTdRWUlhRVltaDh4TU82NWwzZTQxc1loaWVMcEpCNXVNa1lnWmotV1lsclQ2UUVwUHppSVhSUHNQYUNRclRtem4yRXFrQThJS19tRkMxU1JD0gHuAUFVX3lxTE5Lc2ZGdXRRc0xPNjNpYkdQekhHaGxsMl9pYkw0TGtiRUVKVTJIYjJNZ0Q3aTd5UFNuT1VIbHB2aXlUYlNSQ05wOVdSdGsxUFFuTGN1UE94MkNWZWxaVzd4WjdJTlhyNmhCNjZoNFc0dW5HdjN4OXlFb2V3RUpwS21EdzBJMGFEZUVuMmg2aWlXX09UdDFHdEhwZ1dSNTllMTk5cjQ5STJFbHRTWm9MVUxsTTN3clRLTU1tSUpYZlZxaG5wTzZiRnNNS1Vjc3hrS3R5Ry02aExNUlhiN05fV3RUTGNDc2ZSamVuNEMwQUE?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 23:59:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Guzmán Coraita convoca en el Senado a una jornada sobre deepfakes y violencia digital - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYzBmZTVuS0tEUXhyVnJ0bVNjRXlCT184bWFRNlMtc3NLSVVwR0dpcW1LNktDTFNKWW0yVzAxQWNlanhta0hENG44RkQxRUhzLXlMYzhPMGZwSEdva0E4VndndENHWFVRTmRyQ3d4QkNPQ2J6NndBZEtBcU5meHY1WVZKbWNncTFEaVB6WEtySlg2ZllzbDFvekJSaHpqV3MtVExiUkdDZjdqOEh1Zk1jM2hieU1sMEdkNGhybHVkcTM5bjRxUnhBWXRuNXdkT1JENWfSAdcBQVVfeXFMUFZ5S0JDLVBTZUdwQlVxVGgyLVJ3OEFGclJzaWpaMFRNN3BVejNlLUgtR2QycmNxWl9uVjZONU5CYTdTUDRSX2dJMFRuUmE1R0xRVTA3alpLclUweXdDV3M3Nk55T3RKRW80b2ZTMlk5aGQ4enotWHVSNFlqUjNrc3ZzY3pXN2o4SV9iMllpRnhPOEp6VTVRa1p6Q2ZVaHZnRWdpc19YdUNQd1FvRkNFb19XS2ZVMzVOYWV6azdVZ3NQZTlLcEZScTZRT04zU0dlQ0dLY0tUOG8?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 21:18:27 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Detrás de una donación, hay un conflicto de intereses en puerta - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHRsRVJjZktyb0YwZ0E5ZC1TM1ZiYVd3WExsM1B0N1pud203bHBFN2xIRDJ3WVRNbHNOSU1LX0RkZ2ZTOHFET1p4V2JoeHF2bjdMLU95VERiaGhqQTJoZGpWMHczYUswZElxdzBlTmI4VC1aWFJQQkg5aUlEcmMzS205dnR3QjdhQUtjLVNxeUo0Q0ZrTDdFZFBUUlAyZWc5dGlNZ2hGTl91UEE4ODlqcdIBtgFBVV95cUxPWXAyRTBaXzlpYnE5N1o2TUp5TmFDQk5UY2hfaC0tVlBBTFVGUGp6emx6MFdBblhZaHZNZHNPNmlPQ0lCa19XQXUyZlM2OEt0SVc4cHZtZXZJdmdLRzZGRFk2WTdIdUxYUGtneldsLVhnYUVYTnZfSGxJb1haMF9KZmJrWnZCOF80LUZOYUtiMmNOaGxnbnV1REFGM3IxU2R6dVJMOExlRUxSaEhxc3YxNUZ4Q0xNQQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 04:42:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Dos salteños fueron imputados en Mendoza por hurtar un utilitario y usar una tarjeta - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVENwZlMxdFR3bDZvcjFIcUt1LVA0RmRjbDUzNFAzUFVtS2NsX0dUYjJjc2RxNF9TY21PUUs3V0dyWndlQnRKcE5vVXI2bVFzaWlSR2tGWFE0Y1k4cmtlcnpLMG14T1U0YWp1RzZ1UW1ydnFYS1JQVzM1VnF1OF9oNGdGNVhNZ3dDdzZUa2lJY2NoM21mcVVsenRTOExreXNzQi1QNnNiTHBZM0tPMkpIaTZuZGszVmh5aUt1NThodFRTUDl6UklqY0NHQU1wTmdGUFhXedIB2gFBVV95cUxPYTdrSWtQOFdhVEt0Yy1XRmhDSHR1NVBKVHBEZ2J3NFV3bGtVb211d1c0RHNZR2JYdC1nLWxLTmlNT3REU0NvQXpvVjZWMmxZSWIzNUtUR2dLa0tZQnRGX1dPUlphOExxcHNRMDdFRkMtQTBZQ2hrUnhRQ3YtSmJVd2hQUVEyMW5WU1hGc2RRRXB5QjhwRk41ZW9jUFNfWmxMYURpX0FpV0lWMVRrNUlLVDBJLXl6QVZVZk9FZHhlSkpTaGl2OVA2SXZvMzR6cER1UWdNU0NtS3VlZw?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 11:08:00 GMT",
-          "sentiment_label": "negativo"
         }
       ]
     },
