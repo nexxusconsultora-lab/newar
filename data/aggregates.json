@@ -1,6 +1,55 @@
 {
-  "generated_at": "2026-12-17T03:14:45.896456+00:00",
+  "generated_at": "2026-12-17T09:59:49.363443+00:00",
   "by_politician": {
+    "dip-griselda-edith-galleguillos": {
+      "total": 35,
+      "positivo": 1,
+      "negativo": 5,
+      "neutral": 29,
+      "score_sum": -7
+    },
+    "concejal-angel-ortiz": {
+      "total": 58,
+      "positivo": 7,
+      "negativo": 15,
+      "neutral": 36,
+      "score_sum": -7
+    },
+    "concejal-camila-lobo": {
+      "total": 14,
+      "positivo": 3,
+      "negativo": 1,
+      "neutral": 10,
+      "score_sum": 5
+    },
+    "concejal-maria-florencia-leon": {
+      "total": 12,
+      "positivo": 3,
+      "negativo": 3,
+      "neutral": 6,
+      "score_sum": 1
+    },
+    "concejal-laura-jorge-saravia": {
+      "total": 56,
+      "positivo": 2,
+      "negativo": 17,
+      "neutral": 37,
+      "score_sum": -31
+    },
+    "concejal-gustavo-farquharson": {
+      "total": 74,
+      "positivo": 7,
+      "negativo": 16,
+      "neutral": 51,
+      "score_sum": -18
+    },
+    "concejal-agustina-alvarez-eichele": {
+      "total": 78,
+      "positivo": 6,
+      "negativo": 18,
+      "neutral": 54,
+      "score_sum": -26
+    },
     "eje-cristina-fiore": {
       "total": 83,
       "positivo": 11,
@@ -21,13 +70,6 @@
       "negativo": 102,
       "neutral": 312,
       "score_sum": 253
-    },
-    "concejal-agustina-alvarez-eichele": {
-      "total": 77,
-      "positivo": 5,
-      "negativo": 18,
-      "neutral": 54,
-      "score_sum": -29
     },
     "concejal-pablo-emanuel-lopez": {
       "total": 65,
@@ -65,10 +107,10 @@
       "score_sum": 9
     },
     "sen-juan-cruz-cura": {
-      "total": 57,
+      "total": 50,
       "positivo": 10,
       "negativo": 6,
-      "neutral": 41,
+      "neutral": 34,
       "score_sum": 8
     },
     "sen-dani-nolasco": {
@@ -133,41 +175,6 @@
       "negativo": 1,
       "neutral": 7,
       "score_sum": 10
-    },
-    "concejal-angel-ortiz": {
-      "total": 57,
-      "positivo": 6,
-      "negativo": 15,
-      "neutral": 36,
-      "score_sum": -10
-    },
-    "concejal-camila-lobo": {
-      "total": 13,
-      "positivo": 2,
-      "negativo": 1,
-      "neutral": 10,
-      "score_sum": 2
-    },
-    "concejal-maria-florencia-leon": {
-      "total": 11,
-      "positivo": 2,
-      "negativo": 3,
-      "neutral": 6,
-      "score_sum": -2
-    },
-    "concejal-laura-jorge-saravia": {
-      "total": 55,
-      "positivo": 1,
-      "negativo": 17,
-      "neutral": 37,
-      "score_sum": -34
-    },
-    "concejal-gustavo-farquharson": {
-      "total": 73,
-      "positivo": 6,
-      "negativo": 16,
-      "neutral": 51,
-      "score_sum": -21
     },
     "dnac-carlos-raul-zapata": {
       "total": 60,
@@ -329,13 +336,6 @@
       "negativo": 4,
       "neutral": 9,
       "score_sum": -2
-    },
-    "dip-griselda-edith-galleguillos": {
-      "total": 34,
-      "positivo": 1,
-      "negativo": 5,
-      "neutral": 28,
-      "score_sum": -7
     },
     "snac-flavia-royon": {
       "total": 173,
@@ -948,6 +948,138 @@
     }
   },
   "by_day": {
+    "2025-05-11": {
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-leonor-minetti": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-flavia-royon": {
+        "total": 4,
+        "score_sum": 0
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "sen-enrique-cornejo-saravia": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "dnac-pablo-outes": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-juan-jose-esteban": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-bernardo-biella": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-claudio-jose-cansino": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-guillermo-alejandro-kripper": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-omar-exeni-arminana": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-dario-madile": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-pablo-emanuel-lopez": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "concejal-maria-florencia-leon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-gustavo-farquharson": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-carlos-maximiliano-casasola": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-gustavo-orlando-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-jorge-miguel-restom": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-17": {
+      "concejal-angel-ortiz": {
+        "total": 2,
+        "score_sum": 6
+      },
+      "concejal-camila-lobo": {
+        "total": 2,
+        "score_sum": 6
+      },
+      "concejal-maria-florencia-leon": {
+        "total": 2,
+        "score_sum": 6
+      },
+      "concejal-laura-jorge-saravia": {
+        "total": 2,
+        "score_sum": 6
+      },
+      "concejal-gustavo-farquharson": {
+        "total": 2,
+        "score_sum": 6
+      },
+      "concejal-agustina-alvarez-eichele": {
+        "total": 2,
+        "score_sum": 6
+      },
+      "gustavo-saenz": {
+        "total": 2,
+        "score_sum": 3
+      },
+      "concejal-pablo-emanuel-lopez": {
+        "total": 1,
+        "score_sum": -1
+      },
+      "dnac-carlos-raul-zapata": {
+        "total": 1,
+        "score_sum": -1
+      },
+      "dnac-julio-moreno-ovalle": {
+        "total": 1,
+        "score_sum": -1
+      },
+      "dnac-maria-gabriela-flores": {
+        "total": 1,
+        "score_sum": -1
+      }
+    },
     "2024-05-03": {
       "eje-cristina-fiore": {
         "total": 1,
@@ -1078,52 +1210,6 @@
       "concejal-angel-ortiz": {
         "total": 1,
         "score_sum": -2
-      }
-    },
-    "2026-12-17": {
-      "gustavo-saenz": {
-        "total": 2,
-        "score_sum": 3
-      },
-      "concejal-pablo-emanuel-lopez": {
-        "total": 1,
-        "score_sum": -1
-      },
-      "concejal-angel-ortiz": {
-        "total": 1,
-        "score_sum": 3
-      },
-      "concejal-camila-lobo": {
-        "total": 1,
-        "score_sum": 3
-      },
-      "concejal-maria-florencia-leon": {
-        "total": 1,
-        "score_sum": 3
-      },
-      "concejal-laura-jorge-saravia": {
-        "total": 1,
-        "score_sum": 3
-      },
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": 3
-      },
-      "concejal-agustina-alvarez-eichele": {
-        "total": 1,
-        "score_sum": 3
-      },
-      "dnac-carlos-raul-zapata": {
-        "total": 1,
-        "score_sum": -1
-      },
-      "dnac-julio-moreno-ovalle": {
-        "total": 1,
-        "score_sum": -1
-      },
-      "dnac-maria-gabriela-flores": {
-        "total": 1,
-        "score_sum": -1
       }
     },
     "2024-11-30": {
@@ -3040,88 +3126,6 @@
       "dip-franco-agustin-lastra": {
         "total": 1,
         "score_sum": 3
-      }
-    },
-    "2025-05-11": {
-      "sen-leonor-minetti": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 4,
-        "score_sum": 0
-      },
-      "sen-roque-cornejo-avellaneda": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "sen-enrique-cornejo-saravia": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "dnac-pablo-outes": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-juan-jose-esteban": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-claudio-jose-cansino": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-guillermo-alejandro-kripper": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-omar-exeni-arminana": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-dario-madile": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-rodrigo-alfredo-perez-quinteros": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-pablo-emanuel-lopez": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "concejal-maria-florencia-leon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-carlos-maximiliano-casasola": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-jorge-miguel-restom": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2019-07-24": {
@@ -9234,10 +9238,6 @@
       "concejal-laura-garcia": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-05-07": {
@@ -9332,10 +9332,6 @@
     },
     "2026-06-12": {
       "eje-mario-mimessi": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
       }
@@ -9786,7 +9782,7 @@
         "score_sum": 0
       },
       "sen-juan-cruz-cura": {
-        "total": 2,
+        "total": 1,
         "score_sum": -2
       }
     },
@@ -10226,7 +10222,7 @@
         "score_sum": 0
       },
       "sen-juan-cruz-cura": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       }
     },
@@ -11804,10 +11800,6 @@
       "dip-sergio-mauricio-lopez": {
         "total": 1,
         "score_sum": 2
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2018-05-14": {
@@ -13702,10 +13694,6 @@
       "concejal-erica-yanina-castro-nieva": {
         "total": 1,
         "score_sum": -2
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-08-04": {
@@ -15837,12 +15825,6 @@
       }
     },
     "2025-10-23": {
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-08-24": {
       "sen-juan-cruz-cura": {
         "total": 1,
         "score_sum": 0
@@ -19739,8 +19721,16 @@
       "count": 14
     },
     {
+      "term": "tributaria",
+      "count": 12
+    },
+    {
       "term": "presupuesto",
       "count": 10
+    },
+    {
+      "term": "municipal",
+      "count": 8
     },
     {
       "term": "paso",
@@ -19749,14 +19739,6 @@
     {
       "term": "salteños",
       "count": 7
-    },
-    {
-      "term": "unidad",
-      "count": 6
-    },
-    {
-      "term": "tributaria",
-      "count": 6
     }
   ],
   "comentions": [
@@ -19776,23 +19758,28 @@
       "count": 12
     },
     {
+      "a": "Ángel Ortiz",
+      "b": "Laura Jorge Saravia",
+      "count": 11
+    },
+    {
+      "a": "Gustavo Farquharson",
+      "b": "Laura Jorge Saravia",
+      "count": 11
+    },
+    {
       "a": "Gonzalo Nieva",
       "b": "Laura Jorge Saravia",
       "count": 11
     },
     {
-      "a": "Ángel Ortiz",
-      "b": "Laura Jorge Saravia",
-      "count": 10
-    },
-    {
-      "a": "Gustavo Farquharson",
-      "b": "Laura Jorge Saravia",
+      "a": "Agustina Álvarez Eichele",
+      "b": "Gustavo Farquharson",
       "count": 10
     },
     {
       "a": "Agustina Álvarez Eichele",
-      "b": "Gustavo Farquharson",
+      "b": "Laura Jorge Saravia",
       "count": 9
     },
     {
@@ -19826,11 +19813,6 @@
       "count": 9
     },
     {
-      "a": "Agustina Álvarez Eichele",
-      "b": "Laura Jorge Saravia",
-      "count": 8
-    },
-    {
       "a": "Ignacio Jarsún",
       "b": "Gustavo Sáenz",
       "count": 8
@@ -19846,18 +19828,18 @@
       "count": 8
     },
     {
+      "a": "Agustina Álvarez Eichele",
+      "b": "Ángel Ortiz",
+      "count": 7
+    },
+    {
+      "a": "Ángel Ortiz",
+      "b": "Gustavo Farquharson",
+      "count": 7
+    },
+    {
       "a": "Gustavo Sáenz",
       "b": "Emilia Orozco",
-      "count": 7
-    },
-    {
-      "a": "Flavia Gabriela Royón",
-      "b": "Gonzalo Guzmán Coraita",
-      "count": 7
-    },
-    {
-      "a": "Laura García",
-      "b": "Laura Jorge Saravia",
       "count": 7
     }
   ]

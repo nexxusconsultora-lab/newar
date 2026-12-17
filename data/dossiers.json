@@ -3720,11 +3720,11 @@
     "id": "sen-juan-cruz-cura",
     "name": "Juan Cruz Curá",
     "role": "Senador/a provincial por Orán",
-    "total_mentions": 57,
+    "total_mentions": 50,
     "sentiment_breakdown": {
       "positivo": 10,
       "negativo": 6,
-      "neutral": 41
+      "neutral": 34
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -3824,7 +3824,7 @@
         "score_sum": -2
       },
       "2026-07-24": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2025-03-14": {
@@ -3872,7 +3872,7 @@
         "score_sum": 0
       },
       "2026-09-17": {
-        "total": 2,
+        "total": 1,
         "score_sum": -2
       },
       "2024-04-22": {
@@ -3920,26 +3920,6 @@
         "score_sum": 0
       },
       "2026-07-31": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-06-27": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-08-28": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-06-12": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-05-11": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-08-24": {
         "total": 1,
         "score_sum": 0
       }
@@ -4011,24 +3991,6 @@
         "source": "Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM2lEYXo4ZmFCQlB6cHBaMi1xcDFXRHJJMWxXenlLTDZiTzh4Z2lGd2NDWmhvX0JUOF9CNzlObFpUZ05iVWt3UkNzSGVWdWpBVG5fV1hQUDBjTXJNdjBlamRrTUxFa1YzNDIwc1NTbWYtU0pvem1LR1ozS1p3dGUxd3VmSHdudXVzS2RJbllDWnRhUnlkclRwVjBESTltc0pFY3RqT2FSY0lDdlNCbm5rdVBfUTNoay1VSldHZGtoRE9KQkl5cTJJTnllcGJ0U19KS0xn0gHTAUFVX3lxTE4zaURhejhmYUJCUHpwcFoyLXFwMVdEckkxbFd6eUtMNmJPOHhnaUZ3Y0NaaG9fQlQ4X0I3OU5sWlRnTmJVa3dSQ3NIZVZ1akFUbl9XWFBQMGNNck12MGVqZGtNTEVrVjM0MjBzU1NtZi1TSm96bUtHWjNLWnd0ZTF3dWZId251dXNLZEluWUNadGFSeWRyVHBWMERJOW1zSkVjdGpPYVJjSUN2U0Jubmt1UF9RM2hrLVVKV0dka2hET0pCSXlxMklOeWVwYnRTX0pLTGc?oc=5",
         "date": "Mon, 18 May 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "Sienta las bases de una ciudad participativa y transparente",
-        "source": "Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObThScFo2dEFmczk1VHJLQmVIUzlnOTM3MzhiZ21oUHU2MHQ2NVdydkdXMTRvQ0N0RU9nRnliZjI3Z1laT1BnZDAyUDhORnRKeDdfanI5Szh2M3YyYUZYbUloblY4UTcxZk1KNGJjWVJBMnBPaWJEYTFlajNoVVZPZ3RpVk1XamtCSUlUUFNUS2w4X1hPc0RNVmVhZUhTcEZMQ0czZjJ0T05HVTN2T1JBZU5zNmFUOElFM1d2Z2hMWUlrVDZhM0plWFhTRUdMV1lsZjBLVF9Ga2tYZ3pvQkRXRg?oc=5",
-        "date": "Sat, 27 Jun 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "Los productores más chicos corren riesgo de desaparecer",
-        "source": "Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREYzaENZYzdlcGNuQU42YjB0WE1TaXZqSVdDeGNMS2ZPT195dlV2VlpZZUhwNzljQTlrUXBFRHFUaHVuQ1kzQzRBaGl5LXVCclJtSzh0dTJpY2M4T2l5V09IeGh4OXE1VC04Zld0NTdnUzdoQTZwQ3NkdTV0eWllb081czZpY0oxTXhBZldoOFo5bllnRUh3akREY3ZVYmN4?oc=5",
-        "date": "Fri, 28 Aug 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "No están para los bifes",
-        "source": "Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmoyVW5jcHJ2dkdsSVZTTEpWbEJjZFRoVnNUX3JMZDNfaUE0aGRNd3BXeXlnQzhmSE4xMDVjeW43c1JfWmVGSjByWXdMVUpGMHUyUGpkSVg5bFhEVEpIcmZhOHQzdjJVdDVoRUlZSE8yOTJ4MThmbm5aOXhIeC0xb3RZcjRfNGtTVTBLYUVkUm9XQTVGRkc5Qg?oc=5",
-        "date": "Thu, 17 Sep 2026 20:53:39 GMT"
       }
     ],
     "legal_mentions": [],
@@ -13236,20 +13198,20 @@
     "id": "concejal-agustina-alvarez-eichele",
     "name": "Agustina Álvarez Eichele",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 77,
+    "total_mentions": 78,
     "sentiment_breakdown": {
-      "positivo": 5,
+      "positivo": 6,
       "negativo": 18,
       "neutral": 54
     },
     "sentiment_by_day": {
+      "2026-12-17": {
+        "total": 2,
+        "score_sum": 6
+      },
       "2026-12-16": {
         "total": 1,
         "score_sum": -1
-      },
-      "2026-12-17": {
-        "total": 1,
-        "score_sum": 3
       },
       "2026-07-27": {
         "total": 1,
@@ -13508,7 +13470,12 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "tributaria",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Hablan de los pobres y viven como ricos",
@@ -13610,6 +13577,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Simplificación tributaria municipal: qué dispone la ordenanza aprobada por el Concejo",
+        "link": "https://informatesalta.com.ar/legislativa/simplificacion-tributaria-municipal--que-dispone-la-ordenanza-aprobada-por-el-concejo_a6b231b27d642ae6fefe25bc0",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Una concejala libertaria se disfrazó de musulmana en plena sesión y desató un fuerte cruce",
         "link": "https://www.vocescriticas.com/noticias/2026/12/16/230935-una-concejala-libertaria-se-disfrazo-de-musulmana-en-plena-sesion-y-desato-un-fuerte-cruce",
@@ -13812,13 +13786,6 @@
         "source": "Expresión del Sur",
         "date": "Thu, 07 May 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Agustina Álvarez celebró la decisión de Mauricio Macri y dijo que es un “gran ejemplo” - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVkNmeFdQZmZkalNiUHRtWC1KUVoyUlFWMkN3ckRkN1B3Z1ZyMVJhUjJoc2VhTVc3UWo1QzJXVHRoajB5eHBjWDZmOXk1V3paQS1JRTJIbG9ESnhsV2lYQlBsTHZUbWxTZVlkazd2M3R1MzRiSnVaNHBMcVVla2lXTndEOEpXVGxxaksyVXRxenpHMk1Sckt5R1l3ZnpDRFFVWFlzd0lmM0xWMWVGczJIV3dzRUVEbWlrLVlZ?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Mon, 27 Mar 2023 07:00:00 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -14746,16 +14713,16 @@
     "id": "concejal-gustavo-farquharson",
     "name": "Gustavo Farquharson",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 73,
+    "total_mentions": 74,
     "sentiment_breakdown": {
-      "positivo": 6,
+      "positivo": 7,
       "negativo": 16,
       "neutral": 51
     },
     "sentiment_by_day": {
       "2026-12-17": {
-        "total": 1,
-        "score_sum": 3
+        "total": 2,
+        "score_sum": 6
       },
       "2024-06-27": {
         "total": 1,
@@ -15020,6 +14987,10 @@
     },
     "top_topics": [
       {
+        "term": "tributaria",
+        "count": 2
+      },
+      {
         "term": "gustavo",
         "count": 2
       },
@@ -15147,6 +15118,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Simplificación tributaria municipal: qué dispone la ordenanza aprobada por el Concejo",
+        "link": "https://informatesalta.com.ar/legislativa/simplificacion-tributaria-municipal--que-dispone-la-ordenanza-aprobada-por-el-concejo_a6b231b27d642ae6fefe25bc0",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "La Unidad Tributaria aumenta desde enero, costará $890",
         "link": "https://informatesalta.com.ar/legislativa/la-unidad-tributaria-aumenta-desde-enero--costara--890_a6b231b27d642ae6fefe25bc0",
@@ -15348,13 +15326,6 @@
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ1VOUmR3eWhBQzVLZzlhY0x4U0lZXy1kanNJTVJjXzh6WmJhbEc5WU9pZklhX1R5Z2RfdGRuM2M3cjlWc05vQzNIMWQ0djJjc25felljX25fS2ZURjVlYjFPN0dKNEVEMTA1VHZnNXJETVBmRUptaG5fdWtjVHZrdjBPQXhxMHhydWc2T3ZrTkpZWml1a1FYbEZPclJ4d3pMT3lkWlVwdTgwU2haWkhJOFU3VXpKN2FPZWNwWkdLNS1zM0lfbXpFV9IByAFBVV95cUxOZ1VOUmR3eWhBQzVLZzlhY0x4U0lZXy1kanNJTVJjXzh6WmJhbEc5WU9pZklhX1R5Z2RfdGRuM2M3cjlWc05vQzNIMWQ0djJjc25felljX25fS2ZURjVlYjFPN0dKNEVEMTA1VHZnNXJETVBmRUptaG5fdWtjVHZrdjBPQXhxMHhydWc2T3ZrTkpZWml1a1FYbEZPclJ4d3pMT3lkWlVwdTgwU2haWkhJOFU3VXpKN2FPZWNwWkdLNS1zM0lfbXpFVw?oc=5",
         "source": "Que Pasa Salta",
         "date": "Thu, 10 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Para Gustavo Farquharson, “Milei atrasa 200 años y eso es muy grave” - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZC15ZEJmcmpkcG5VeUhSV1l4ZDVUckNrNEdmSEdDbnN5eHdFTnpaY1cxZGJrM2gzMmFJd1djdU16b09qYVlEVXRtazJYRWhmbUhOZDlLZ09TWFFqcDJhT1Q0aDBwdzFzUHBjMkRtOGoyS3lqX2htOERvZmp3Mi1XVDl2cWFsZ3l3Y25BN3VCVzNnRWZsOGMzT3RpS0VPbDAyVGc?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Thu, 17 Oct 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -17022,16 +16993,16 @@
     "id": "concejal-laura-jorge-saravia",
     "name": "Laura Jorge Saravia",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 55,
+    "total_mentions": 56,
     "sentiment_breakdown": {
-      "positivo": 1,
+      "positivo": 2,
       "negativo": 17,
       "neutral": 37
     },
     "sentiment_by_day": {
       "2026-12-17": {
-        "total": 1,
-        "score_sum": 3
+        "total": 2,
+        "score_sum": 6
       },
       "2025-12-09": {
         "total": 1,
@@ -17220,6 +17191,10 @@
     },
     "top_topics": [
       {
+        "term": "tributaria",
+        "count": 2
+      },
+      {
         "term": "laura",
         "count": 2
       },
@@ -17343,6 +17318,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Simplificación tributaria municipal: qué dispone la ordenanza aprobada por el Concejo",
+        "link": "https://informatesalta.com.ar/legislativa/simplificacion-tributaria-municipal--que-dispone-la-ordenanza-aprobada-por-el-concejo_a6b231b27d642ae6fefe25bc0",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "La Unidad Tributaria aumenta desde enero, costará $890",
         "link": "https://informatesalta.com.ar/legislativa/la-unidad-tributaria-aumenta-desde-enero--costara--890_a6b231b27d642ae6fefe25bc0",
@@ -17545,13 +17527,6 @@
         "source": "Elintra.com.ar",
         "date": "Mon, 18 Mar 2024 19:36:57 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Agustina Álvarez aseguró que ahora es libertaria por “coherencia” - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYXpNT1M2QmtwRHZLbVd4RmoyNHVCSzZIX0ZvU2VkMHhGQlRCYWJDZnJ5SHpXaEc5aXB5UmFFaGNpVGxqemlsWGF4VFgtZ1oxVzJvQU8yS1kydGIyelc5aW5Ha3JDeXFYdERySXdvZW1mdmxKeFlwUUJ6eWoyaFZ2dkZ2UUdXUV80T1RCYmJPekVKMTZQTERzTXN2c1NtTlJYVWxudzZpcjJlNXZsOC1RUzNDZFhJbVFuWFFFRVNIUHEzWV9CcGVvbF930gHYAUFVX3lxTE5OblhsTDg3N3R5T3hqVUdSam9EeVJtU1VDY3RicENpWXk3Z1BQay1Ec2I1SmpNaFN3QXZ2c0gxeGFnMFpHay1oNmdBV29vYndNQ0IwVFVPZFNtUVFCMG9NR3drelh4eTU3TDZpc2lwY3N4WmJqV1ZnNDNzRHlnaFczVWZaWEpSMURsY2Y5YU1qVmhpdEFkX1l0MzdOTGhaTDRnVGs1ampINmtIQVhMVnVUNURRYVZhaVVZU1RiSXVhWFlxMGwtNW1icTRfMDdpalp0QWNuOHpnYw?oc=5",
-        "source": "Informate Salta",
-        "date": "Wed, 06 May 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -17628,16 +17603,16 @@
     "id": "concejal-maria-florencia-leon",
     "name": "María Florencia León",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 11,
+    "total_mentions": 12,
     "sentiment_breakdown": {
-      "positivo": 2,
+      "positivo": 3,
       "negativo": 3,
       "neutral": 6
     },
     "sentiment_by_day": {
       "2026-12-17": {
-        "total": 1,
-        "score_sum": 3
+        "total": 2,
+        "score_sum": 6
       },
       "2026-12-16": {
         "total": 1,
@@ -17680,7 +17655,16 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "tributaria",
+        "count": 2
+      },
+      {
+        "term": "municipal",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Hay medios que reciben más de 10 millones al mes",
@@ -17691,6 +17675,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Simplificación tributaria municipal: qué dispone la ordenanza aprobada por el Concejo",
+        "link": "https://informatesalta.com.ar/legislativa/simplificacion-tributaria-municipal--que-dispone-la-ordenanza-aprobada-por-el-concejo_a6b231b27d642ae6fefe25bc0",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "La Unidad Tributaria aumenta desde enero, costará $890",
         "link": "https://informatesalta.com.ar/legislativa/la-unidad-tributaria-aumenta-desde-enero--costara--890_a6b231b27d642ae6fefe25bc0",
@@ -17774,16 +17765,16 @@
     "id": "concejal-camila-lobo",
     "name": "Camila Lobo",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 13,
+    "total_mentions": 14,
     "sentiment_breakdown": {
-      "positivo": 2,
+      "positivo": 3,
       "negativo": 1,
       "neutral": 10
     },
     "sentiment_by_day": {
       "2026-12-17": {
-        "total": 1,
-        "score_sum": 3
+        "total": 2,
+        "score_sum": 6
       },
       "2026-11-12": {
         "total": 1,
@@ -17822,7 +17813,12 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "tributaria",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Salta Previene",
@@ -17833,6 +17829,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Simplificación tributaria municipal: qué dispone la ordenanza aprobada por el Concejo",
+        "link": "https://informatesalta.com.ar/legislativa/simplificacion-tributaria-municipal--que-dispone-la-ordenanza-aprobada-por-el-concejo_a6b231b27d642ae6fefe25bc0",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "La Unidad Tributaria aumenta desde enero, costará $890",
         "link": "https://informatesalta.com.ar/legislativa/la-unidad-tributaria-aumenta-desde-enero--costara--890_a6b231b27d642ae6fefe25bc0",
@@ -19723,16 +19726,16 @@
     "id": "concejal-angel-ortiz",
     "name": "Ángel Ortiz",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 57,
+    "total_mentions": 58,
     "sentiment_breakdown": {
-      "positivo": 6,
+      "positivo": 7,
       "negativo": 15,
       "neutral": 36
     },
     "sentiment_by_day": {
       "2026-12-17": {
-        "total": 1,
-        "score_sum": 3
+        "total": 2,
+        "score_sum": 6
       },
       "2026-12-16": {
         "total": 1,
@@ -19915,7 +19918,12 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "tributaria",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Los comercios reducen su personal al mínimo exigible",
@@ -20047,6 +20055,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Simplificación tributaria municipal: qué dispone la ordenanza aprobada por el Concejo",
+        "link": "https://informatesalta.com.ar/legislativa/simplificacion-tributaria-municipal--que-dispone-la-ordenanza-aprobada-por-el-concejo_a6b231b27d642ae6fefe25bc0",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "La Unidad Tributaria aumenta desde enero, costará $890",
         "link": "https://informatesalta.com.ar/legislativa/la-unidad-tributaria-aumenta-desde-enero--costara--890_a6b231b27d642ae6fefe25bc0",
@@ -20248,13 +20263,6 @@
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTWw4MkJyMTFCSll0QW1uSU1oajVNcnlzLXMtMFFLSUhJZGpUWWtsSndFX1FkTVE5QlF2LUd0by1YTUh1UFZqMEhmZWFGazN0b3lfa2ExaTFubXFkcTBFUVhyRXZYQXpGQVVHMk02U3poOVU0clNLcnJMaFBmaUFVSFlyRnJnZnF1RTZIaVg3ZXF3X0ljeVNLVnNtcHA4N0JQd0FMMkNsa2haMEVINzl4d1VJS2c2N2d1ZFJORlZUZklRRFlvb0NYLS0xcEpvakdrQjBCZkJMT3l5UERZS2RxUXZWTXVJNTgxamV0ZG9n0gH8AUFVX3lxTE52ZXQ1dWV6UlZ1N3ZVd2d4N2VZd2NDUXR1d2tzaTN0RjlsbDhnS2tSNEI3QjRwa1lzVFhFdnY2eDRjWXlRNHFOSXdYRTdtQXRoRU84VHF5bkN5SmxnSXlqVFpkUW83LW8wZGhyejNRVjUzc3ZiOElEWUl3ZmtiNllGSllHcDRvZW5Jd0FpOUVqbXdNUnQ4ZUo3dkNTd3NGVjNhc1hpRGJOT3JCODNQamtoYWZobjhJLWlnWmZIdEw2bUhkU1hyZ3RrVjRVNXV4dlpzQ3AwMUk1VGNsVWV5YXl6T2NRMXJkZkdjSEo2N28tUVI5M21QLVdlSGx2eA?oc=5",
         "source": "Informate Salta",
         "date": "Thu, 21 May 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Detuvieron a una pieza clave de la banda del \"Botudo\" - eltribuno.com",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbFU5RWJmWFlJeTBRT1RpMjY1THZBQ0VBbFBxMXFSYVRZOFpHeVFWaHJHWWlyMG81X0ZTSWRQWVFhODVWbldMMmk4UGlvVnFOdUJhNDJnZDVMSWlwRWhZZjNXTUxTTlB2LWYzaGVuRjFjNUJlYmpaVGNiYjVuRURDSV9YNmRPb1QtV2hXb21hbFM5ZThWMm9ZTkZRWi1TeDjSAaQBQVVfeXFMTjhkdG53al93LVRnZ1Zpa2tEMTBPNUVkNEkxaDlfVWRmSWMwSzFPd2dZSjdNRkRkUFMwV0ZUSUt4ZWFId1VSRzByNl91NVZuSGV3RHVEcWszRDJuZWdXdE53M1lnaDljOHI0ZmU4WFM5UzJrMGthNDM3RDRwQkNFRkg1d1RGbk9LUG9xN3JOa2kyMXJMQlV4a1h5ZDFIeWJCMDI1SkM?oc=5",
-        "source": "eltribuno.com",
-        "date": "Mon, 08 Oct 2018 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -27139,13 +27147,17 @@
     "id": "dip-griselda-edith-galleguillos",
     "name": "Griselda Edith Galleguillos",
     "role": "Diputado/a provincial por Rosario de Lerma",
-    "total_mentions": 34,
+    "total_mentions": 35,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 5,
-      "neutral": 28
+      "neutral": 29
     },
     "sentiment_by_day": {
+      "2025-05-11": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2025-03-25": {
         "total": 1,
         "score_sum": 0
@@ -27282,11 +27294,11 @@
     "top_topics": [
       {
         "term": "griselda",
-        "count": 2
+        "count": 3
       },
       {
         "term": "galleguillos",
-        "count": 2
+        "count": 3
       }
     ],
     "quotes": [
@@ -27360,6 +27372,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Rº de Lerma: Leonor Minetti fue reelecta como senadora y Griselda Galleguillos fue el bochorno electoral del domingo - El Expreso de Salta",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhTSDFzVjBQMl9ZRFZ2dWtRY1hxTUhkTGNPQ2hVSzlTSFBhdWROeXl1dnlZYWRweF9nZWY2WHpCV1BTUWRFc2plb3BJTmkySXQzNWJiZUNjSDlyRGIzaHh1VHJPTmZiNWpNQmR0NnBrbEVRTl9xTV9uX25PVFBGUXNsSkszRFJOMHJoV2RreG5wTzdVdGp2OHlPd29mZkNrMnlZQWZ3?oc=5",
+        "source": "El Expreso de Salta",
+        "date": "Sun, 11 May 2025 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Todos contra Griselda Galleguillos: unión de intendentes para ganarle a la cómica legisladora - Salta 4400",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYTV5NFZVM0pqOUpZUUlya0NwOVdfdHRuY1lET3R6bGRleDRiUDhpRjlBdjc2SUVlczlkc3BIeFQ4aHRXWjdoYUhrTFZNeE9zWjR4NUl4SjdHcnBrX1NpS01HWHJJQlZTaDRvakVOb2NzNnE3UmcwRUZSVnJITjdMdnF3ZHpXOFpFOS1XRVJPak5teXQtVG9YQS0wbU1EUzNabXRuUzRKTnRhdFIxR1dhcDZsNHdRSUxWSTVLb1VoSnJPeU52TmFSZ3Y3SzM4ZkJa0gHWAUFVX3lxTFBYbC1rVGNZdmg4VE9jSVFfWjRXMjJlME94c0gzYmJyQmo2RHBUVHRRWFhtVGlKeFQySkpOTnhRdGVLTGRXN2lLOGZBaER0dEdmZ3NKME11cEtYVkN4REFsYjFhOHhYbkViLU9xa25EN0VZa29MeTBWdjBLZjk3STJmRnpxcDdlaWIweHNwSTBPVEJ0bUVfZldwdzNvU3pmbDgxRFBpTWVBcXVXaGxyMzNvVTd6VnA2Q2xVdWZ4SW9UZmFaSEtReXFMcnc2WVgwYzNRcHRBSWc?oc=5",
@@ -27561,13 +27580,6 @@
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVmJFYUd1b3QxTDNDVGFoaV8wMUlsY19GTGEwMDR4bEpFbEpzbDJNRGkyamJQMXBWOGw5c21tc2hzMlZGVG9xTHQ4VURYb2RMYXp6aXR3UkVxS0xFSTdwSFhsb0ZPOEVRcWlPaXp0SVY0aW5hWldXUDhUY3pHSXhyRHhpWWtlNHJSYXZxQjBiUy1NQVNsS2wxQjNoeGd2REtpLXh0ZGMxSGNmenRpUUVFSnFCYVpPdms1eGJaejBJMHFleEM4emdZQkVqbmUzd9IB3AFBVV95cUxPem9PODJBVmI5UGcydVVOZkNIOXJHbFoteS1lbEdidXRCeWZyN253QUZqcnlfRmRlbDhiT3FNRUpGeXpkYVdqU0tZWDZtS3k1VGdFdVJtTVR1RVE2VnlUbVIzZjdfTFh6RWROVXNWbDdQUFRTdDJwRFpnMjJfbzAtWXVkRHN4RmVVcnAzNXExN2djcDlaNVdHdnFkUUxvWDE2Z2JLbjlUTXhOTGE5UUplbUlUZFRYb1VMbmhCYVpNNklfbll6U3g2ZEdSN3hCWDFRWUJHWGVQYXB3aEtt?oc=5",
         "source": "Informate Salta",
         "date": "Wed, 17 Dec 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Griselda Galleguillos rindió homenaje al árbol de paltas del fondo de su casa - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdVQ1pNSDJQWTBxMWpGRUgydWc2VWduNjlxNndBVlotcW5vSkJhMUpiQ0F2RDlzMmxybFZfRjBYR1BjcnU0TGM4MTFKZkVvbkxmRDFibUpGUnlOYjg0eDRNQmVpMXdzWGhXNzhtNmdWNXFWeHoxdVlTRk5Ib29LVGd3YUZ5MC04ZmhNdVBJb0RjX1Y3WmlBb25xblVoZVl1akdpUFh3Vl9xZ2VkVTBuSnBNS3dYUEVBTVlUd1RLQ3lSb0FXbk9feTc3REhJaERPTkZudlU3N3VnTElveUHSAewBQVVfeXFMUGFnSXY5SzBra1ZNMEJTbjd1emZGUlBTZnBXZE10aHhFZy1fTkp5cnplYVRYUGxsZk1TNEl0MzVsN3RtYmIyWmV0Sm1JMGozVGNYeS0tR0JTRVFtc0JZenhPeF9sX3NsUkZzYTFBYnRENWxoNkpuSTdfRW1NdWdUZXJYeXBOZ1E2R0VHTjVRUTh2YkZrVjMtS3lhTk1rdFJXYlNLaVdkQ0dGWl9PTEk2eDJha0NEekw5MU1QZzdQSUpuQ1RMMUxWaHFpa3VRU0FTc0ltS2dlSDJHUDQyeTVsbE1FVk93TzVTX1drXzU?oc=5",
-        "source": "Informate Salta",
-        "date": "Tue, 31 Mar 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
