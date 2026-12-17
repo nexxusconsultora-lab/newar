@@ -3,19 +3,19 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 609,
+    "total_mentions": 611,
     "sentiment_breakdown": {
-      "positivo": 187,
+      "positivo": 188,
       "negativo": 103,
-      "neutral": 319
+      "neutral": 320
     },
     "sentiment_by_day": {
       "2026-12-17": {
-        "total": 14,
-        "score_sum": 9
+        "total": 15,
+        "score_sum": 10
       },
       "2026-12-16": {
-        "total": 12,
+        "total": 13,
         "score_sum": 5
       },
       "2026-08-25": {
@@ -658,19 +658,23 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 46
+        "count": 48
       },
       {
         "term": "gustavo",
-        "count": 17
-      },
-      {
-        "term": "gobernador",
-        "count": 9
+        "count": 19
       },
       {
         "term": "informate",
-        "count": 8
+        "count": 10
+      },
+      {
+        "term": "gobernador",
+        "count": 10
+      },
+      {
+        "term": "reunió",
+        "count": 5
       },
       {
         "term": "colectivos",
@@ -682,10 +686,6 @@
       },
       {
         "term": "cambios",
-        "count": 4
-      },
-      {
-        "term": "nación",
         "count": 4
       }
     ],
@@ -791,6 +791,20 @@
     ],
     "recent_articles": [
       {
+        "title": "Operativo reelección: Gustavo Sáenz se reunió con Santilli y busca despejar el camino hacia 2027 - Informate Salta - Informate Salta",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaWU3UXBhcjIzRHg1Mjktb3hTNTVvSWw1WlpPNzJWempJQ21Ua1pTWXlKSVc1OVIxeW81TkVGYm5Yd0FqQzA1LUt4aFRQTjJOOGtZaUpFdVg0VHhneDFkY3Y0eGtWOXVOWlpSRWtVckJIaGRVNEduSDNneG5tMXVMUWJ6dm95MktCUjNIRXlnQl9rMDdMVm81bzR4eUM3ckxGWEdTSUdfZWpzSWJDMW1sZkgtbTZqbFktZEg0Y00zbl9QeXhEZVliZ19PbEoydndnZzJrYUFodkpSb3FMVEVtQVR3QTlGTGI4MlQyUWQwT1JGS2VLX0Vocm10ZDZiajlRSDVMU3doYndxQQ?oc=5",
+        "source": "Informate Salta",
+        "date": "Thu, 17 Dec 2026 14:39:43 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Gobernador Gustavo Sáenz - Informate Salta",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWUk4QnF3NDc0azY0dXU2akVKcUx0aWQ0cS1XWVhjWGZxZnB1RGc2ZTBSa1hoWVMwa1hHWkhEenNOV1djZm9YVGZwZE50dUFMa2o1aVctR29uRUhyQXZIckR3NENjaWVCYUlIWXNmb1FjWEVwdkcxdUpCNUw0U0tHWGI0SVVyMVlibF9QVi1oWGY?oc=5",
+        "source": "Informate Salta",
+        "date": "Wed, 16 Dec 2026 21:40:20 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
         "title": "Gustavo Sáenz anunció un nuevo programa de fútbol que llegará a los 60 municipios de Salta",
         "link": "https://www.vocescriticas.com/noticias/2026/12/17/230962-gustavo-saenz-anuncio-un-nuevo-programa-de-futbol-que-llegara-a-los-60-municipios-de-salta",
         "source": "Voces Críticas",
@@ -848,10 +862,10 @@
       },
       {
         "title": "Primer cambio confirmado: Mohr deja SAETA",
-        "link": "https://informatesalta.com.ar/sociedad/primer-cambio-confirmado--mohr-deja-saeta_a6b2406f91aa56c5981d518b7",
+        "link": "https://informatesalta.com.ar/gobierno/primer-cambio-confirmado--mohr-deja-saeta_a6b2406f91aa56c5981d518b7",
         "source": "Informate Salta",
         "date": "Thu, 17 Dec 2026 15:58:00 GMT",
-        "sentiment_label": "neutral"
+        "sentiment_label": "positivo"
       },
       {
         "title": "Sáenz reunió a los intendentes de Salta y recibió el respaldo de los 60 municipios",
@@ -985,20 +999,6 @@
         "source": "Informate Salta",
         "date": "Wed, 16 Dec 2026 00:31:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Emilia Orozco, la carta libertaria que inquieta al gobierno de Sáenz",
-        "link": "https://elintra.com.ar/2026/12/15/salta-emilia-orozco-carta-libertaria-inquieta-gobierno-saenz/",
-        "source": "El Intra",
-        "date": "Tue, 15 Dec 2026 16:48:13 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Convencionales de LLA piden a Sáenz vetar los cambios de la Carta Municipal",
-        "link": "https://elintra.com.ar/2026/12/15/legislatura-convencionales-lla-piden-saenz-vetar-cambios-carta-municipal/",
-        "source": "El Intra",
-        "date": "Tue, 15 Dec 2026 16:49:13 +0000",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -4123,11 +4123,11 @@
     "id": "sen-jorge-soto",
     "name": "Jorge Pablo Soto",
     "role": "Senador/a provincial por La Viña",
-    "total_mentions": 45,
+    "total_mentions": 43,
     "sentiment_breakdown": {
-      "positivo": 8,
+      "positivo": 7,
       "negativo": 5,
-      "neutral": 32
+      "neutral": 31
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -4285,14 +4285,6 @@
       "2018-08-06": {
         "total": 1,
         "score_sum": -2
-      },
-      "2023-05-16": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2016-05-06": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -4320,12 +4312,6 @@
         "source": "informatesalta.com.ar",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTXltYTFaYTdRMTdrZkVSQTZ0RHhuZ2Y5YWpJWTZwVVhBMUVxWjIxWGpxVXluSXhHcHMtbE5VNjNVYXRLbmpzOUFHNHRseHhsQWVWbGctZm1zUnBHQzhTRVlrTERGRXRibHBqSnRPeXNJUHNBTFlYYnFVOS1mYnFwUzNfcFF3Q0tOWk5iN3NweHZiMkNBSU1Id0U0MWRRY2t3TUd4NFBwUmxHbFpmVHRWdmZxVkFhemRuOHozQUhBeXlCb2k4VlBHYWY1N0FTdUw3OTRMONIB4wFBVV95cUxObU1pU3FrZ3pQSjhTSXFwUHY0WFoxdVctLVNpc3N6NUNkMTROdkQ5bVdoLTJhRjFxdnMzTnk3cHFuUFdCaUlYc3ZfVFRESnJrOUF6Rm04OXRDaVhLZzkzVFJVemFQektTM25oSE5hZGR4YlM1cjFmTFg1RE54MkZzSWpneTdfYkw4aEpTeG04X3hBMkhSZ0czU2c4WGV2cm5aTzJFc01BQS1BY0FWRzU2MEZLakxybW5FcEtzUkZOa3pDVGdsQ0MxTmFTelR4NjIzVmRLYkR6T3lXNF9ySmFwVTA0WQ?oc=5",
         "date": "Mon, 29 Jun 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "La gente ratifica su apoyo y cree en este gobernador",
-        "source": "informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSkNKMGY5eWhJS3IxMXI4bkR3ZUxrRC1ZQ2lYV3hFX1hQcWl6Sjg5b1RJUHRQSGF4TTVHQkNmc2Rzb183RVBJbVhMSVV2ZHVDU0pUOUxfRXZOOGZUcllzNmNaRFhDLTlCTlVqMlNVdXlLb3JtLXZkVlhqb2pJY0puaVRXcEkyU1ZQaklMM19zNEVQYXRlOU5nUDZjcVhiUmJJUExnc2dfZ0pXckUtaUdscG9uTG9lVWxOUFpfTjlON3IyT3kycWJ0Tkl0WTNhWHBRTzhDalVR0gHkAUFVX3lxTFBoYVF6QWY1aDZHMmtWSHgxdzJnWkpkOE55aTVlX0pJUlJBdk5DZUlBRFZIWV91azdFZWx3R09FV0JCNXJUdTVCUlRiNFd3a1ZBU2w3R3daMS1CeU5Qb2FzRFdlU0xmTTg5YTRSa0xyVUwzUWhvSDN2S3pSRldSdnJvenBfMW1vMnIxYU5ISG5wREZfek9DUEtlemt0ek5SSGJxSlB4NWFhbnlnUnB1c3VjRlFNUERZSG9uemNDSXBxR193MmNvM21MTm90OTJfR01MbWRiMUtPYkRhOFBSWFRpQm83OQ?oc=5",
-        "date": "Tue, 16 May 2023 07:00:00 GMT"
       }
     ],
     "legal_mentions": [

@@ -11,7 +11,39 @@
     "source": "El Tribuno",
     "published": "Thu, 17 Dec 2026 14:34:00 GMT",
     "published_iso": "2026-12-17T14:34:00+00:00",
-    "collected_at": "2026-12-17T16:24:16.878236+00:00",
+    "collected_at": "2026-12-17T16:28:24.736868+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
+    "id": "34c6168dafffed1f",
+    "match_in": "titulo",
+    "politician_id": "gustavo-saenz",
+    "politician_name": "Gustavo Sáenz",
+    "title": "Operativo reelección: Gustavo Sáenz se reunió con Santilli y busca despejar el camino hacia 2027 - Informate Salta - Informate Salta",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaWU3UXBhcjIzRHg1Mjktb3hTNTVvSWw1WlpPNzJWempJQ21Ua1pTWXlKSVc1OVIxeW81TkVGYm5Yd0FqQzA1LUt4aFRQTjJOOGtZaUpFdVg0VHhneDFkY3Y0eGtWOXVOWlpSRWtVckJIaGRVNEduSDNneG5tMXVMUWJ6dm95MktCUjNIRXlnQl9rMDdMVm81bzR4eUM3ckxGWEdTSUdfZWpzSWJDMW1sZkgtbTZqbFktZEg0Y00zbl9QeXhEZVliZ19PbEoydndnZzJrYUFodkpSb3FMVEVtQVR3QTlGTGI4MlQyUWQwT1JGS2VLX0Vocm10ZDZiajlRSDVMU3doYndxQQ?oc=5",
+    "source": "Informate Salta",
+    "published": "Thu, 17 Dec 2026 14:39:43 GMT",
+    "published_iso": "2026-12-17T14:39:43+00:00",
+    "collected_at": "2026-12-17T16:27:42.383497+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
+    "id": "79ee1b92bc1fbfb8",
+    "match_in": "titulo",
+    "politician_id": "gustavo-saenz",
+    "politician_name": "Gustavo Sáenz",
+    "title": "Gobernador Gustavo Sáenz - Informate Salta",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWUk4QnF3NDc0azY0dXU2akVKcUx0aWQ0cS1XWVhjWGZxZnB1RGc2ZTBSa1hoWVMwa1hHWkhEenNOV1djZm9YVGZwZE50dUFMa2o1aVctR29uRUhyQXZIckR3NENjaWVCYUlIWXNmb1FjWEVwdkcxdUpCNUw0U0tHWGI0SVVyMVlibF9QVi1oWGY?oc=5",
+    "source": "Informate Salta",
+    "published": "Wed, 16 Dec 2026 21:40:20 GMT",
+    "published_iso": "2026-12-16T21:40:20+00:00",
+    "collected_at": "2026-12-17T16:27:42.382399+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -27,7 +59,7 @@
     "source": "Voces Críticas",
     "published": "Thu, 17 Dec 2026 10:10:12 GMT",
     "published_iso": "2026-12-17T10:10:12+00:00",
-    "collected_at": "2026-12-17T16:23:26.649744+00:00",
+    "collected_at": "2026-12-17T16:27:39.940365+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -43,7 +75,7 @@
     "source": "Voces Críticas",
     "published": "Thu, 17 Dec 2026 10:13:46 GMT",
     "published_iso": "2026-12-17T10:13:46+00:00",
-    "collected_at": "2026-12-17T16:23:26.640394+00:00",
+    "collected_at": "2026-12-17T16:27:39.925056+00:00",
     "sentiment_score": 1,
     "sentiment_label": "positivo"
   },
@@ -59,7 +91,7 @@
     "source": "Voces Críticas",
     "published": "Thu, 17 Dec 2026 11:56:56 GMT",
     "published_iso": "2026-12-17T11:56:56+00:00",
-    "collected_at": "2026-12-17T16:23:26.575540+00:00",
+    "collected_at": "2026-12-17T16:27:39.818348+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -75,7 +107,7 @@
     "source": "Voces Críticas",
     "published": "Thu, 17 Dec 2026 11:56:56 GMT",
     "published_iso": "2026-12-17T11:56:56+00:00",
-    "collected_at": "2026-12-17T16:23:26.575502+00:00",
+    "collected_at": "2026-12-17T16:27:39.818309+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -91,7 +123,7 @@
     "source": "Voces Críticas",
     "published": "Thu, 17 Dec 2026 14:16:43 GMT",
     "published_iso": "2026-12-17T14:16:43+00:00",
-    "collected_at": "2026-12-17T16:23:26.465570+00:00",
+    "collected_at": "2026-12-17T16:27:39.638466+00:00",
     "sentiment_score": 2,
     "sentiment_label": "positivo"
   },
@@ -107,7 +139,7 @@
     "source": "Voces Críticas",
     "published": "Thu, 17 Dec 2026 14:44:35 GMT",
     "published_iso": "2026-12-17T14:44:35+00:00",
-    "collected_at": "2026-12-17T16:23:26.433174+00:00",
+    "collected_at": "2026-12-17T16:27:39.584985+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -123,7 +155,7 @@
     "source": "Voces Críticas",
     "published": "Thu, 17 Dec 2026 14:47:25 GMT",
     "published_iso": "2026-12-17T14:47:25+00:00",
-    "collected_at": "2026-12-17T16:23:26.425184+00:00",
+    "collected_at": "2026-12-17T16:27:39.571597+00:00",
     "sentiment_score": 1,
     "sentiment_label": "positivo"
   },
@@ -139,7 +171,7 @@
     "source": "Informate Salta",
     "published": "Thu, 17 Dec 2026 14:15:00 GMT",
     "published_iso": "2026-12-17T14:15:00+00:00",
-    "collected_at": "2026-12-17T16:23:25.054934+00:00",
+    "collected_at": "2026-12-17T16:27:37.302003+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -155,7 +187,7 @@
     "source": "Informate Salta",
     "published": "Thu, 17 Dec 2026 14:15:00 GMT",
     "published_iso": "2026-12-17T14:15:00+00:00",
-    "collected_at": "2026-12-17T16:23:25.054909+00:00",
+    "collected_at": "2026-12-17T16:27:37.301965+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -171,7 +203,7 @@
     "source": "Informate Salta",
     "published": "Thu, 17 Dec 2026 14:45:00 GMT",
     "published_iso": "2026-12-17T14:45:00+00:00",
-    "collected_at": "2026-12-17T16:23:24.900084+00:00",
+    "collected_at": "2026-12-17T16:27:37.041740+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -187,7 +219,7 @@
     "source": "Informate Salta",
     "published": "Thu, 17 Dec 2026 15:29:00 GMT",
     "published_iso": "2026-12-17T15:29:00+00:00",
-    "collected_at": "2026-12-17T16:23:24.611331+00:00",
+    "collected_at": "2026-12-17T16:27:36.561937+00:00",
     "sentiment_score": -1,
     "sentiment_label": "negativo"
   },
@@ -203,25 +235,25 @@
     "source": "Informate Salta",
     "published": "Thu, 17 Dec 2026 15:29:00 GMT",
     "published_iso": "2026-12-17T15:29:00+00:00",
-    "collected_at": "2026-12-17T16:23:24.611304+00:00",
+    "collected_at": "2026-12-17T16:27:36.561896+00:00",
     "sentiment_score": -1,
     "sentiment_label": "negativo"
   },
   {
-    "id": "8fc7f1a0a454be46",
+    "id": "36f4dffa91fde41e",
     "match_in": null,
     "politician_id": "gustavo-saenz",
     "politician_name": "Gustavo Sáenz",
     "title": "Primer cambio confirmado: Mohr deja SAETA",
     "quote": null,
     "legal_signal": false,
-    "link": "https://informatesalta.com.ar/sociedad/primer-cambio-confirmado--mohr-deja-saeta_a6b2406f91aa56c5981d518b7",
+    "link": "https://informatesalta.com.ar/gobierno/primer-cambio-confirmado--mohr-deja-saeta_a6b2406f91aa56c5981d518b7",
     "source": "Informate Salta",
     "published": "Thu, 17 Dec 2026 15:58:00 GMT",
     "published_iso": "2026-12-17T15:58:00+00:00",
-    "collected_at": "2026-12-17T16:23:24.450047+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral"
+    "collected_at": "2026-12-17T16:27:36.291051+00:00",
+    "sentiment_score": 1,
+    "sentiment_label": "positivo"
   },
   {
     "id": "21c4d3c08c2ad0a0",
@@ -235,7 +267,7 @@
     "source": "El Intra",
     "published": "Thu, 17 Dec 2026 12:35:53 +0000",
     "published_iso": "2026-12-17T12:35:53+00:00",
-    "collected_at": "2026-12-17T16:23:24.150649+00:00",
+    "collected_at": "2026-12-17T16:27:35.790230+00:00",
     "sentiment_score": 3,
     "sentiment_label": "positivo"
   },
@@ -251,7 +283,7 @@
     "source": "El Intra",
     "published": "Thu, 17 Dec 2026 13:45:17 +0000",
     "published_iso": "2026-12-17T13:45:17+00:00",
-    "collected_at": "2026-12-17T16:23:24.094401+00:00",
+    "collected_at": "2026-12-17T16:27:35.696769+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -267,7 +299,7 @@
     "source": "El Intra",
     "published": "Thu, 17 Dec 2026 15:00:22 +0000",
     "published_iso": "2026-12-17T15:00:22+00:00",
-    "collected_at": "2026-12-17T16:23:24.078400+00:00",
+    "collected_at": "2026-12-17T16:27:35.669588+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -283,7 +315,7 @@
     "source": "El Intra",
     "published": "Thu, 17 Dec 2026 15:00:22 +0000",
     "published_iso": "2026-12-17T15:00:22+00:00",
-    "collected_at": "2026-12-17T16:23:24.078373+00:00",
+    "collected_at": "2026-12-17T16:27:35.669547+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -299,7 +331,7 @@
     "source": "El Tribuno - Salta",
     "published": "Thu, 17 Dec 2026 15:14:00 GMT",
     "published_iso": "2026-12-17T15:14:00+00:00",
-    "collected_at": "2026-12-17T16:23:23.585028+00:00",
+    "collected_at": "2026-12-17T16:27:34.849022+00:00",
     "sentiment_score": 0,
     "sentiment_label": "neutral"
   },
@@ -62162,35 +62194,5 @@
     "sentiment_score": -2,
     "sentiment_label": "negativo",
     "published_iso": "2018-08-06T07:00:00+00:00"
-  },
-  {
-    "id": "5672302fae1e65cf",
-    "politician_id": "sen-jorge-soto",
-    "politician_name": "Jorge Pablo Soto",
-    "title": "Jorge Soto: \"La gente ratifica su apoyo y cree en este gobernador\" - informatesalta.com.ar",
-    "quote": "La gente ratifica su apoyo y cree en este gobernador",
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSkNKMGY5eWhJS3IxMXI4bkR3ZUxrRC1ZQ2lYV3hFX1hQcWl6Sjg5b1RJUHRQSGF4TTVHQkNmc2Rzb183RVBJbVhMSVV2ZHVDU0pUOUxfRXZOOGZUcllzNmNaRFhDLTlCTlVqMlNVdXlLb3JtLXZkVlhqb2pJY0puaVRXcEkyU1ZQaklMM19zNEVQYXRlOU5nUDZjcVhiUmJJUExnc2dfZ0pXckUtaUdscG9uTG9lVWxOUFpfTjlON3IyT3kycWJ0Tkl0WTNhWHBRTzhDalVR0gHkAUFVX3lxTFBoYVF6QWY1aDZHMmtWSHgxdzJnWkpkOE55aTVlX0pJUlJBdk5DZUlBRFZIWV91azdFZWx3R09FV0JCNXJUdTVCUlRiNFd3a1ZBU2w3R3daMS1CeU5Qb2FzRFdlU0xmTTg5YTRSa0xyVUwzUWhvSDN2S3pSRldSdnJvenBfMW1vMnIxYU5ISG5wREZfek9DUEtlemt0ek5SSGJxSlB4NWFhbnlnUnB1c3VjRlFNUERZSG9uemNDSXBxR193MmNvM21MTm90OTJfR01MbWRiMUtPYkRhOFBSWFRpQm83OQ?oc=5",
-    "source": "informatesalta.com.ar",
-    "published": "Tue, 16 May 2023 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:29.728315+00:00",
-    "sentiment_score": 2,
-    "sentiment_label": "positivo",
-    "published_iso": "2023-05-16T07:00:00+00:00"
-  },
-  {
-    "id": "a31f9bacbc9efeb6",
-    "politician_id": "sen-jorge-soto",
-    "politician_name": "Jorge Pablo Soto",
-    "title": "#Auditoría: El pliego de Ferraris irá a audiencia pública - informatesalta.com.ar",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSy1ZLXo5X2xrY0dFaV96WUdaT1pHRGp4WW9BUXc0S0ViYWM5YlpqaWxUZmhfTlJlMHhtTEc3bGhqb3BCampncDkyUWNYZ252a0g1cmlEZldtekhNLXZhOUpad2ZlWUxCSzZHbkwzVGl6MTJYWkxseWFxQmhQZ3hRNTJGLWxjeWtHbTZPTFVvZmdrZkVScXdfLUZNdjF5VWxOQWJudXNJd2tjZFRLdlVZUzBJeHRQZlBkSTdkckFIU0hjbWs?oc=5",
-    "source": "informatesalta.com.ar",
-    "published": "Fri, 06 May 2016 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:29.728267+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2016-05-06T07:00:00+00:00"
   }
 ]

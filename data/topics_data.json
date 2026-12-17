@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-17T16:25:35.043836+00:00",
+  "generated_at": "2026-12-17T16:29:34.179061+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 858,
+      "total_mentions": 862,
       "sentiment_breakdown": {
         "positivo": 64,
-        "negativo": 77,
-        "neutral": 717
+        "negativo": 79,
+        "neutral": 719
       },
       "sentiment_by_day": {
+        "2026-12-16": {
+          "total": 14,
+          "score_sum": 0
+        },
+        "2026-12-15": {
+          "total": 16,
+          "score_sum": -2
+        },
         "2026-12-17": {
           "total": 3,
           "score_sum": 0
         },
         "2026-11-05": {
           "total": 8,
-          "score_sum": 2
-        },
-        "2026-12-16": {
-          "total": 12,
-          "score_sum": 0
-        },
-        "2026-12-15": {
-          "total": 14,
           "score_sum": 2
         },
         "2026-12-14": {
@@ -460,7 +460,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 146
+          "count": 150
         },
         {
           "term": "presupuesto",
@@ -598,6 +598,34 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "La salteña Sol Tiratel brilló y fue podio en el Mundial de Pole Sport - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOG9NM3FPV0FYejVEdFhjRmM3bW1YOW4wb1FqNkRLaXZNbVZhWDJheDcwRjdBSXBQcFNyXzlEU0VDemRjWjlCUUhZemhKeWlRNWNWRTN1dHlnT3FkbzM3UVVLay1GbFBjcHk1TDlBZVhUUmZGNWJ4dTJRWjRwU2dNNmozRHlEcEs3OVotd1kxbnhEalRGcUctczByWWNVaXRaZGp3bFFtWHVLTThoT04wWVluWTcwZzhwVk42VFVOWjI?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 16 Dec 2026 05:22:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Conflicto en SAETA: duro comunicado de los empresarios del transporte - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1l2UWNIcU1Sa2hIUERnUDJ4dFhKNGN1WTBZVXdRM3BTMHk3Xzl0dzEyRnFBYldIUml4MFBsVTJSa1VEdk9GUFFDcEhneER4Rm1aanpaYU5PWEJLYnRIN2VfZy1ZUG9zMHFTeWo0MURncXRLbUZtdmtlbG96ZFY0TWc4R1hLRGNrOEpTYV9UczF3cTE2UjBJOENJOGo0U2Y1RUZJOUZMVktSRFhCSUYwRjdMZFlkeGVhcXkzU1g0UG90elNQdjJoNURsZXbSAdIBQVVfeXFMTUJLdjFmMGpYZlpCSl90MGsxaVJMQ2FWOFRMekJJcmxwVlRrSHVtTHROazhfaU9tdXg4SG5IVlZMUkdleGtBNjdlT3RoOWUtZnRkaURFdXBtQ0R3dUN1WGYxU0VOZXUzaWI2YVdEbUhhamZjdi1wa0lkWWhDRGZfd0p4V1Z0QUpfM3dTdndvclBXLWtNU2JXNWJROFJjajhtaUpTcXdMYlZDQUNxLXh5a3dMSGpLaFFTZlgwNWRZSXZ3eEE3R1FTT3BwOGdxQjBtVzh3?oc=5",
+          "source": "El Tribuno",
+          "date": "Tue, 15 Dec 2026 13:44:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Crisis en SAETA: la AMT calificó de “extorsiva” la medida y advirtió que podría quitarles la concesión a las empresas - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZlJUb3AtU1BXR1dTa1JDQlVBSWNvRmV2Zmk0Rkp6RUVfeU5KdFVxVVdMNDhVU21MZWo1WFJ3aHRGbUppOVNsOGRRUTVnTTlvMWprYUswOVZFZTNnblNaTDhZR2wzNlJzdGhQSXMwOG9Ba3RFQ1gtdUJzVVpyUHdjYWZubTRrM2FBa3I5QVd0REpPS3hoVlpEaHhiZEg5Umt2Y2F2WUFVU0Z5ZXl5TmRUckZUeW5ZYVZuVUZ1UE8yMHdSZWpkYVpRZTBjbEdRc3ZUeGtwWl9wNHJpR0JQcnpKZTNEcDFSNl9xd19SS0oxQm80RGtSWF9aTg?oc=5",
+          "source": "El Tribuno",
+          "date": "Tue, 15 Dec 2026 13:42:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Polémica por las Malvinas: Chile pone en discusión su respaldo histórico - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2xFX3drMndMX1FLRS1pYzdrWS04aUFDT3V0U3NGSS16MmQzOC13cU1VRWcwbnZFWVBwMzBIUjhuSC0wNzhCbFM1YjNRSVZsa25jSFgyaW1YZnNpa1pLRndHNG43UmtDam8xQzdvbzVNTEtYa3Q0ajBzc0ZMUy1kanYxaC1FMzFxNEdtazVaVG1LLVRDcnA1VmlGY1dBM09nTTVhWFBZM0lPekx2UldQSmsyRmhpNVctd292UnFIcV95OFnSAcgBQVVfeXFMT1NlRnN6eDUtQ2ZoYmFxQmluZ2VBdm53WlZ1UGdVaVpXQ0Y0UW0zamhPaUxzODUzWVRUbkRBNDNRTkRsWW13a21MNnp0R3p3UUVpaTYzdGhLNllNYXE2VXRJY1lUdkJwQlVBVlF4ODRqYVpKTkwxZUhEU3E5YVdONmJWbWJwalVQRDRtQjBfa04yT3BZR1FuSTUxR1ZxWENpeUJRM2NPd3BpTG1qVnpfMmhia3RjaTd6d3VRZjdzN2JBWmIya3UwWXA?oc=5",
+          "source": "El Tribuno",
+          "date": "Wed, 16 Dec 2026 05:22:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Más pavimento, iluminación y plazas: el camino hacia una Salta más moderna - Que Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VbHFpWHlJOEVpUnNmUkdXWkR5YUwzNm1KMmFvR3MxT0hJbEVEY3VOREM3bGQySk1UdFROVXROamw2LTBGRFpycy1NU2VBVC1CZU1zdkNRODctanVTMVJXNzFNWHZnNXczZ1JNTVJRMkJWTDRMVU5OY2dnQkNvWFHSAX9BVV95cUxPVWxxaVh5SThFaVJzZlJHV1pEeWFMMzZtSjJhb0dzMU9ISWxFRGN1TkRDN2xkMkpNVHRUTlV0TmpsNi0wRkRacnMtTVNlQVQtQmVNc3ZDUTg3LWp1UzFSVzcxTVh2ZzV3M2dSTU1SUTJCVkw0TFVOTmNnZ0JDb1hR?oc=5",
@@ -779,34 +807,6 @@
           "source": "El Tribuno",
           "date": "Wed, 16 Dec 2026 01:18:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diputados dio media sanción del Presupuesto 2027 de Salta: las principales cifras - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUjFCa0dkQjU2MGZkT3pVT1ZOZ1d2T0dQNzNfd2Zha1c0Ymtsdy1jeGwwMW1pX2kyVkNFLWRic0MyX3VQSUVKQXAzT3pndGg4aGNfdDMxb2FGU3VSWDI1aFJ3cE0yZktsQzNMY19iU01qU0ZGMDhKVkRKQi1mQjhYVG5iVEdyRFBXUEQ1bVk4bER2dk1pTDVTVVdSOWUwS2xkWVdLa3VGempvY0N0NHNQalNxbWtrWXNzNmRFVzB6d25RU01PWUJCaG9NZw?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 15 Dec 2026 23:35:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Angustia en Metán por el crimen de Macarena: todavía no pueden trasladar sus restos a Salta - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd1dXb2YxMTdxUEF3TWVrX3NrSUFWN3NWaWVCb3ZyeFhWQmltbFhrR3M5M180Y01YR2RaaUR2dFpiaGhfeVQ1bnZIRllsb3doQl9TalFNdHJHWjREQ1BfcTZab1dWUFFySnU3SkVFSllpTnc0UEtpcExYVXBKcjVYNHNVeEVwSUJLdzJ5Sy1UbjU4d2xsTlVyQ1FHR21vaXJqenBKdjRRU3NDUDBLb3VuT3kxUEVYVlZpWnZMSGpaX0hsOXJXLUt6cVpGUTlPY0J3NFRyQlFxck5wNExP0gHiAUFVX3lxTE9XcmpMc0tfVm42Q3JxSXpJMzEtdVJlZTZ5cjdHMTdKNW9BSi1xWmNIMDg0ZC1LUUxGWXhidmo1MDlZUDNUMFZ4eTlLSk91d3c1TXBiMGJST1VJb1dzS1JRdDdfNEY3SDZNTFhhTkJWN0lYTDM3blFSZXE2N0ZYdmR2WC01S2MyRHFURDJoQ0VtUTJsZmxEd1dWcFJzeFpydndUVlFDc21saFRDV0JmSEYzMHd5Q3JZMV9DNjZmRnNEQTZLTFNIYjFkbFpKMkE0LW9yUXBFbHV3N18tdDVlQ1Mxb0E?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 21:31:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "ALTO NOA vive la magia de la Navidad con shows en vivo, regalos y actividades para toda la familia - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPazd4Z2FUZG1YblFFOU5VOVFuM1BsaENsWU00Skl2YXJkZW9UeXhLdDY3UnRDWmdsc3QwMGlhVnFDRFJvTTJHZnJ3UTh2cm1XMEwxQ3FaZWZIR09yaUhscks0SW5SaURWb2drYkEwU2ZEbFFrUFRKNTMzLVNTOFJvN0lROEZPNXBVdkVJWVF2T3ZNaGUxZDZxczNuX2FpXzF1dHZhT2pxaHF0QlVtc3hqNjVJTnBHeG1lZTV1bFJLcGdTMGI3a2xrVlhsY3J1YVNINWxxUWVRSnVKZ0FyeGptRTFR?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 20:10:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El FET pierde US$50 millones al año y los productores, en crisis - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU5SV3pTNGJ4OTdnY056dU9IVUcwVllZcW9wdHpyekY3bGlxOW9yN1pXTU9SYmg5Nno0b2RBWXBxeU1xdlJjdld3bE1zN0o3NFFDdzc3LUdPQ1ZXM2ZieGVBdmg3bmFmNXZ0V3gxdTVQTm83QWtTVjk1b3VEWkUtQUNZeFg0QWNUNk1EWm5MWDgzNi1tS3dSRTZlZDZ1dW56RFZ1T0pVTVBOZW1oTm9ST2Jn0gG3AUFVX3lxTE1BOUlfT3g0U3oyeVNwd2ZNcUQxenZFY053cy1SQ0VvejBQdDNOSnJkZVZQY0lhY3lGSnRpa19hcVlMVXFUZ05Ta2lUd0RRS3FvNEhjMlNKcElJT2RpWVFOeWVjUkhvc0FuX2xfNGEycHVTOXhzSnVBWEJiY0ViQjFaR081Wlg0aVR2dlA4X3BwQVRwWktkWl9HZzAwc0RQcnZSNy1JMm1iWk12NHhwbHg2cVpBR0Zudw?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 15 Dec 2026 04:42:00 GMT",
-          "sentiment_label": "negativo"
         }
       ]
     },

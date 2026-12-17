@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:25:34.191210+00:00",
+  "generated_at": "2026-12-17T16:29:33.160300+00:00",
   "by_politician": {
     "snac-emilia-orozco": {
       "total": 155,
@@ -9,11 +9,11 @@
       "score_sum": -46
     },
     "gustavo-saenz": {
-      "total": 609,
-      "positivo": 187,
+      "total": 611,
+      "positivo": 188,
       "negativo": 103,
-      "neutral": 319,
-      "score_sum": 259
+      "neutral": 320,
+      "score_sum": 260
     },
     "concejal-rodrigo-alfredo-perez-quinteros": {
       "total": 25,
@@ -128,11 +128,11 @@
       "score_sum": 8
     },
     "sen-jorge-soto": {
-      "total": 45,
-      "positivo": 8,
+      "total": 43,
+      "positivo": 7,
       "negativo": 5,
-      "neutral": 32,
-      "score_sum": 9
+      "neutral": 31,
+      "score_sum": 7
     },
     "sen-juan-cruz-cura": {
       "total": 33,
@@ -954,8 +954,8 @@
         "score_sum": 0
       },
       "gustavo-saenz": {
-        "total": 14,
-        "score_sum": 9
+        "total": 15,
+        "score_sum": 10
       },
       "concejal-rodrigo-alfredo-perez-quinteros": {
         "total": 1,
@@ -1006,106 +1006,14 @@
         "score_sum": -1
       }
     },
-    "2025-05-11": {
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-leonor-minetti": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 4,
-        "score_sum": 0
-      },
-      "sen-roque-cornejo-avellaneda": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "sen-enrique-cornejo-saravia": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "dnac-pablo-outes": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-juan-jose-esteban": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-claudio-jose-cansino": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-guillermo-alejandro-kripper": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-omar-exeni-arminana": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-dario-madile": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-rodrigo-alfredo-perez-quinteros": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-pablo-emanuel-lopez": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "concejal-maria-florencia-leon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-carlos-maximiliano-casasola": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-jorge-miguel-restom": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-05-03": {
-      "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
     "2026-12-16": {
+      "gustavo-saenz": {
+        "total": 13,
+        "score_sum": 5
+      },
       "dip-jose-miguel-gauffin": {
         "total": 1,
         "score_sum": -4
-      },
-      "gustavo-saenz": {
-        "total": 12,
-        "score_sum": 5
       },
       "concejal-agustina-alvarez-eichele": {
         "total": 1,
@@ -1220,6 +1128,98 @@
         "score_sum": 0
       },
       "concejal-angel-ortiz": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2025-05-11": {
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-leonor-minetti": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-flavia-royon": {
+        "total": 4,
+        "score_sum": 0
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "sen-enrique-cornejo-saravia": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "dnac-pablo-outes": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-juan-jose-esteban": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-bernardo-biella": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-claudio-jose-cansino": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-guillermo-alejandro-kripper": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-omar-exeni-arminana": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-dario-madile": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-pablo-emanuel-lopez": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "concejal-maria-florencia-leon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-gustavo-farquharson": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-carlos-maximiliano-casasola": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-gustavo-orlando-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-jorge-miguel-restom": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-05-03": {
+      "eje-cristina-fiore": {
         "total": 1,
         "score_sum": -2
       }
@@ -4036,10 +4036,6 @@
       "sen-enrique-cornejo-saravia": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 2
       }
     },
     "2026-11-25": {
@@ -15757,12 +15753,6 @@
         "total": 1,
         "score_sum": 2
       }
-    },
-    "2016-05-06": {
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
-      }
     }
   },
   "politicians": [
@@ -19616,7 +19606,11 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 32
+      "count": 34
+    },
+    {
+      "term": "gustavo",
+      "count": 15
     },
     {
       "term": "diputados",
@@ -19649,10 +19643,6 @@
     {
       "term": "trámites",
       "count": 14
-    },
-    {
-      "term": "gustavo",
-      "count": 13
     },
     {
       "term": "elintra",
