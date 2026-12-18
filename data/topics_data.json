@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T05:02:49.679118+00:00",
+  "generated_at": "2026-12-18T11:13:41.837460+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 875,
+      "total_mentions": 876,
       "sentiment_breakdown": {
-        "positivo": 67,
+        "positivo": 68,
         "negativo": 80,
         "neutral": 728
       },
       "sentiment_by_day": {
         "2026-12-18": {
-          "total": 5,
-          "score_sum": 4
+          "total": 6,
+          "score_sum": 6
         },
         "2026-12-16": {
           "total": 15,
@@ -464,7 +464,7 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 152
+          "count": 150
         },
         {
           "term": "presupuesto",
@@ -484,7 +484,7 @@
         },
         {
           "term": "pasa",
-          "count": 27
+          "count": 28
         },
         {
           "term": "senado",
@@ -602,6 +602,13 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Se aprobó el Presupuesto 2027 con más fondos para universidades - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmtlaDQzb09kLUJORHdOdXVmRWJlbFp1TmhRVk5FZ0s3Vk9fSDJjd3Y5dTBySjd0akpGeGhHZ1Z5RXFoV3h1SFdNaFZrNXpScy1GMUk4VTJhZ2JNSmZwYjNVT0U3RHRYd0FpSzRtamdDUmxObm1WTktUeTlMYzRNYkFNdWJJc3RWczlYdEM2MHhJMVAwWFR1b05rSzFOQ3N5TjkxMnVIVW8zUXRTYm9oV0pQNjM0YnpFTnNkQ1ZlOHFfdGdoWnZ30gHHAUFVX3lxTE1Sa2VoNDNvT2QtQk5Ed051dWZFYmVsWnVOaFFWTkVnSzdWT19IMmN3djl1MHJKN3RqSkZ4aEdnVnlFcWhXeHVIV01oVms1elJzLUYxSThVMmFnYk1KZnBiM1VPRTdEdFh3QWlLNG1qZ0NSbE5ubVZOS1R5OUxjNE1iQU11YklzdFZzOVh0QzYweEkxUDBYVHVvTmtLMU5Dc3lOOTEydUhVbzNRdFNib2hXSlA2MzRiekVOc2RDVmU4cV90Z2hadnc?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Fri, 18 Dec 2026 00:54:55 GMT",
+          "sentiment_label": "positivo"
+        },
         {
           "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei - Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdEFNMEdhS2w5cEVZcEk3WTM4OEZfRXNYZW5GSXF2VHBEUXptdFFPRUNrMS04cG05bHhac1RETmpobWdMS3dGM2J2WUZoOGV6Nm9jQzhBRloxNXRMTDB3RVlpaGtrNk5vRVRaOUh6UFpySk9KdmlNTUFPdmJMWnduMGIxd3FDUGxKNmY3ZUVGUXFSNWdUdWhxeWN3djVrRWtIRFBsQnBpa29xXzFXOXVFZGxHdU05c3BkVVVmZEI5YzRHU1AxR2EtZGY1c05qNk5kdzlqNVNxNG0xR05wdnFGcjZOcmttRDBOY3Brdll5NWlBNXlfenRRWURpa9IBigJBVV95cUxPN0dlU3hDM2d0eUdCNkpFeTd6X0l2SVd4LWh5Qm9GRGE3LTlmQ0c3Rk9hTFh1elBDUENGWjVXTXZSVngxcjNBVC1STGVySEI2dXNDTlFUbkxzZXd6ZmMxR0tKRFlkTmZWTjh5Rnc3SnY3NUNQLV9OWElJeFJZcFdjSWo1VGpVZVU3b1EtWHUySTZvTjhFbU1ZLTVGT3NkX3c2cWh6RmtKdFJlV0YtNjhkQUZVVmFEcmdNMFRoZUJQZkdFR01EbGxBWFlBWFVhZGhDUkR3TERBYTh6SGlYaU83em9vTE8wSk9mYVcwTWt3aWtlYmRadHloYnBSbDl0VzMwaDJ3aHRYYlVOdw?oc=5",
@@ -803,13 +810,6 @@
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOE1vN0VFU3J3WXUzUjZCeHNuNmotdmM5SFk4RmJNMnVzQVVHSHVvak9Ub01CV1V2Y0ZHc3lNelRaTmRKT3VBVWppR2lHM2ZKcEZKd1g3REt1Y0VFR2RFSkFFZHdXOU5NWWtFbnZaXzBvbG5jTHlrR2F3ZTMtaE1iY0k5MlN2ZjdQMWhhMWs2UFZTdkxuV1Z5LVN6ODBTb2NfQV9fM2wyTW1WM3VZQ1dCWXlicHFQUkxOaG1hMTFWYXdwdFQxOGpyQllaVmRrVGVYdnc?oc=5",
           "source": "Elintra.com.ar",
           "date": "Wed, 16 Dec 2026 14:40:07 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027 en Salta: $5,2 billones sin recorte del gasto estatal - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXd4NjVHTUk2RTlLTGdub0VfVnM1V3pEYnhRNUlUeUJlRHF0YVlXWUw3SnQwNm9VN3JUbDFRZHg1a0o1ZU5MUjFOdk9LMWFNX2QyZmY1eVBiME8xd2hTZGh5NGlqd2hpaEY4ZjBIY1l6YTBDN1prVFpUbVU1b2RBa0xIaVFZTFl1aWNWSkJhcDcxZElvbkk1RU1yVQ?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Wed, 16 Dec 2026 15:29:19 GMT",
           "sentiment_label": "neutral"
         }
       ]
