@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:47:25+00:00",
+  "generated_at": "2026-12-18T21:57:30+00:00",
   "items": [
     {
       "id": "bora-primera-734cc280b519",
@@ -821,7 +821,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-9164194b8a47",
@@ -841,7 +841,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-ed61bd9856c5",
@@ -861,7 +861,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "bora-primera-5541f4ae157a",
@@ -1281,7 +1281,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-78c97c09451c",
@@ -1301,7 +1301,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "csjn-buscador-9b68e6901bb0",
@@ -1439,7 +1439,8 @@
       "fecha_observacion": "2026-12-18T17:44:56+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-00a8391fb074",
@@ -1460,7 +1461,8 @@
       "fecha_observacion": "2026-12-18T17:44:58+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-0aea817b63c5",
@@ -1479,7 +1481,8 @@
       "fecha_observacion": "2026-12-18T17:44:59+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-91f550005b2e",
@@ -1498,7 +1501,8 @@
       "fecha_observacion": "2026-12-18T17:45:01+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-11a327299598",
@@ -1519,7 +1523,8 @@
       "fecha_observacion": "2026-12-18T17:45:03+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-3306c48ad3b8",
@@ -1540,7 +1545,8 @@
       "fecha_observacion": "2026-12-18T17:45:04+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-40a0c58b9dd4",
@@ -1561,7 +1567,8 @@
       "fecha_observacion": "2026-12-18T17:45:05+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-14d958a1eff3",
@@ -1580,7 +1587,8 @@
       "fecha_observacion": "2026-12-18T17:45:07+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-2b44141d4e40",
@@ -1599,7 +1607,8 @@
       "fecha_observacion": "2026-12-18T17:45:08+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-8fd9548783be",
@@ -1618,7 +1627,8 @@
       "fecha_observacion": "2026-12-18T17:45:13+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-5ced57db5d64",
@@ -1638,6 +1648,47 @@
       "menciona_salta": false,
       "first_seen": "2026-12-18T17:45:14+00:00",
       "fecha_observacion": "2026-12-18T17:45:14+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "csjn-buscador-025acdb604d8",
+      "titulo": "18 de diciembre de 2026 La OVD certificó normas de calidad La Oficina de Violencia Doméstica de la Corte Suprema de Justicia de la Nación obtuvo la certificación de su sistema de gestión de calidad conforme a la norma IRAM-ISO 9001:2015.",
+      "url": "https://www.csjn.gov.ar/novedades/detalle/16215",
+      "fuente": "Corte Suprema de Justicia de la Nación — novedades",
+      "organismo": "Corte Suprema de Justicia de la Nación",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-18",
+      "fecha_origen": "titulo",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-18T21:55:33+00:00",
+      "fecha_observacion": "2026-12-18T21:55:33+00:00",
+      "fuente_id": "NAC-JUD-CSJN",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "gobsalta-prensa-8c72858fb366",
+      "titulo": "Ruta de los Diques: Sáenz supervisó la puesta en valor de Las Lomitas, que contará con nuevos espacios turísticos y recreativos en el verano",
+      "url": "https://www.salta.gob.ar/prensa/noticias/ruta-de-los-diques-saenz-superviso-la-puesta-en-valor-de-las-lomitas-que-contara-con-nuevos-espacios-turisticos-y-recreativos-en-el-verano-111668",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz"
+      ],
+      "contexto": "rísticos y recreativos en el verano El gobernador Gustavo Sáenz recorrió este viernes las obras de puesta en valo",
+      "menciona_salta": false,
+      "first_seen": "2026-12-18T21:56:04+00:00",
+      "fecha_observacion": "2026-12-18T21:56:04+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C"
@@ -10617,7 +10668,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-9e23cb400ead",
@@ -10637,7 +10688,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-75de2617f26c",
@@ -10657,7 +10708,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-2c6fccacaada",
@@ -10677,7 +10728,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-1803c5e57cb2",
@@ -10697,7 +10748,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-bd189ac290f0",
@@ -10717,7 +10768,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-e8a7c6a37e8a",
@@ -10737,7 +10788,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-85dc1b6e2fb6",
@@ -10757,7 +10808,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-81e9d50c4ff8",
@@ -10777,7 +10828,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-b82a38a86bc4",
@@ -10797,7 +10848,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-6eae3e9e660d",
@@ -10817,7 +10868,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-3e9e07806efc",
@@ -10837,7 +10888,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-fea2d91a4843",
@@ -10857,7 +10908,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-2bf3d9e4b83a",
@@ -10877,7 +10928,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-505bc19cc080",
@@ -10897,7 +10948,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-caeaa850c14f",
@@ -10917,7 +10968,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-ebb9c6c408ea",
@@ -10937,7 +10988,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-05652bfbed85",
@@ -10957,7 +11008,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-5635270f7d46",
@@ -10977,7 +11028,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-1559766d7a20",
@@ -10997,7 +11048,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-e5296b51ce09",
@@ -11017,7 +11068,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-712865921667",
@@ -11037,7 +11088,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-90560903778a",
@@ -11057,7 +11108,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-5bad2c9f5bd3",
@@ -11077,7 +11128,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-f881f5bca3ca",
@@ -11097,7 +11148,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-38bb0c09fc05",
@@ -11117,7 +11168,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-b0b6e0500ca0",
@@ -11137,7 +11188,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-9c66cc695b63",
@@ -11157,7 +11208,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-3291c165916e",
@@ -11177,7 +11228,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-0c9a54ea7578",
@@ -11197,7 +11248,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-7acec4bba78c",
@@ -11217,7 +11268,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-9363b743c67d",
@@ -11237,7 +11288,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-465db067f045",
@@ -11256,7 +11307,8 @@
       "fecha_observacion": "2026-12-14T22:31:30+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-28c85255f51c",
@@ -11275,7 +11327,8 @@
       "fecha_observacion": "2026-12-14T22:31:31+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-bb9b6ad54831",
@@ -11294,7 +11347,8 @@
       "fecha_observacion": "2026-12-14T22:31:33+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-aa0a3c2aa702",
@@ -11313,7 +11367,8 @@
       "fecha_observacion": "2026-12-14T22:31:34+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-4f1007e8b2bd",
@@ -11332,7 +11387,8 @@
       "fecha_observacion": "2026-12-14T22:31:36+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-986c6177f379",
@@ -11351,7 +11407,8 @@
       "fecha_observacion": "2026-12-14T22:31:38+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-6fbc3cd49492",
@@ -11370,7 +11427,8 @@
       "fecha_observacion": "2026-12-14T22:31:39+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-4670c205f267",
@@ -11389,7 +11447,8 @@
       "fecha_observacion": "2026-12-14T22:31:41+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "senadosalta-484d5e4fc13a",
@@ -11505,7 +11564,8 @@
       "fecha_observacion": "2026-12-14T22:31:59+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-7c52b3cc6ce7",
@@ -11526,7 +11586,8 @@
       "fecha_observacion": "2026-12-14T22:32:00+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-d622b1d7e1bd",
@@ -51888,38 +51949,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-27T16:37:35+00:00"
-    },
-    {
-      "id": "gobsalta-prensa-bd2db8e7d4ff",
-      "titulo": "Educación para jóvenes y adultos, la modalidad celebró su semana con caminata, arte y muestra anual",
-      "url": "https://www.salta.gob.ar/prensa/noticias/educacion-para-jovenes-y-adultos-la-modalidad-celebro-su-semana-con-caminata-arte-y-muestra-anual-110791",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-27T16:37:39+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-d78d7029ce75",
-      "titulo": "En noviembre se realizará una jornada sobre producción regenerativa en Salta",
-      "url": "https://www.salta.gob.ar/prensa/noticias/en-noviembre-se-realizara-una-jornada-sobre-produccion-regenerativa-en-salta-110790",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-27T16:37:40+00:00",
-      "fecha_intentos": 3
     }
   ]
 }
