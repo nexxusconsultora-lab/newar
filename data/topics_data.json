@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-17T23:59:28.414220+00:00",
+  "generated_at": "2026-12-18T05:02:49.679118+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 870,
+      "total_mentions": 875,
       "sentiment_breakdown": {
-        "positivo": 65,
+        "positivo": 67,
         "negativo": 80,
-        "neutral": 725
+        "neutral": 728
       },
       "sentiment_by_day": {
+        "2026-12-18": {
+          "total": 5,
+          "score_sum": 4
+        },
         "2026-12-16": {
           "total": 15,
           "score_sum": 0
@@ -460,11 +464,11 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 151
+          "count": 152
         },
         {
           "term": "presupuesto",
-          "count": 124
+          "count": 126
         },
         {
           "term": "informate",
@@ -472,11 +476,11 @@
         },
         {
           "term": "intransigente",
-          "count": 48
+          "count": 50
         },
         {
           "term": "diputados",
-          "count": 33
+          "count": 32
         },
         {
           "term": "pasa",
@@ -484,7 +488,7 @@
         },
         {
           "term": "senado",
-          "count": 18
+          "count": 20
         },
         {
           "term": "debate",
@@ -494,7 +498,7 @@
       "politicians_involved": [
         {
           "name": "Gustavo Sáenz",
-          "count": 7
+          "count": 8
         },
         {
           "name": "Roberto Antonio Dib Ashur",
@@ -506,6 +510,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "La señal de un país maduro",
+          "source": "El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVJCZ2NWZ1RlcjFVeUlCSlEyRklfQ1NKQW1XZkRJZkhXaUVRamRlanhJOHZBT3NrSUVhNVZVLXphNUQ2LU1yVW9LdkM4Y1NPX00wVGFsUmJGYTVqWnI0MWdYVzQ0bUtsWnNsb2tWZnBTY2dyT1pFa2o2LWlaMnhqa1JZVzVmaGFYdHppODM0V185NTR1WXFlM0NNd3F0dWZIS3RyajRIS0ZlbHVIeVIyNzJLcEFsUW5zRUdVSw?oc=5",
+          "date": "Fri, 18 Dec 2026 02:32:20 GMT"
+        },
         {
           "quote": "Le arruinó la vida a los argentinos",
           "source": "El Intransigente",
@@ -589,15 +599,44 @@
           "source": "Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDNNMzBDX1B6eG14UXFLV3pQOGF2QlJHZ09zYUhLT0xIQ2swUEdQNzN6NWFVZWMxd0NkbG1tRnZUbUcyVkZLUjJfV1hsa3FvRTlQRkkwa3ZoSVdTMEdzVGxicDBRVm1ucTVTalJpTml4Ym9seERBeDdxZ0RxUVRrLUVPQ1pLUndaN0pGTXpyeHhYV0djV1RSNzZKajdMV3pvSmJBYl9ZZFJOdWdaV2F5eFVsZ2RMUnNZM09WODZMUEVnYnVydlNWS193SXXSAdsBQVVfeXFMTUFIdEhHaXlzcXdFSFVPd1lmM08zM2FHWkJIdzMySEhVaTM5WDJEeGVEWWN0U2RYVkpGXzhjaGhGXzg3aDE1X0F0SFFzOE43WTk0X1B0VFFVMWJhcG5WZno2YmxNNmpsVHB5MnZoTDJhY2tGN05HMm55bmtJWlE1OWMwUTd5TGJNTzlzUVQyLWlOU2lUV2JGSFo5ajJBb0ZFc01jMnp2UFl2RUJkN3JtZk1uZVpTbUJZTXRER3FPYm9YXzMyeXoteEMyZ3JkTHBIY2E3amdHVzJaSUJN?oc=5",
           "date": "Thu, 03 Dec 2026 22:30:00 GMT"
-        },
-        {
-          "quote": "Síndromes Clínicos en Medicina Interna",
-          "source": "El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNldLbUlyOXRkekZySjdveDJ0b1ZnVFRuUFN0aEZxSnZxUkVCYTlEd0JqY3ptWG5MVk0ySnhzZWZGX3ZyQ0Z3Z0owUXVWTWpBbjJXTW03S2pUREI2UXZxSERqN3NUNDltOWRuNlFiVXZCdGNnZXBSVUZ2WnRiNTRWMUFPR3hfWW1UYXhWNmhGWE9EdndfX2czOUh1bUtOaGVvZGd2bV85U05QU1FjeXBlRlRDRDhsMWN4Y09ocGZGOUJ4OXJN0gHKAUFVX3lxTE15QWpyelJ5b3NqRGtKS0l4LVBjZTB3TGUyZks1ZHU1NUtWRGRPd0VNN3VfY2hpbXp3U19pcTB4YWhfZDNKX25RZHRmSWNhNV82VGNBWFE2Y3FtX3VubGY4bkZrX2lVanRyQWI5QXY3MzBJOWlpUU9haWU4ZmEtM2V2bl9iMkRtNGZVTEVpbjN5MkNBU1V1ejRZUVVxeGxrMVRjQThjV2w3TWptZnZaSEtEcF9XRWN5UW4yYlR4NENKc3AxeEFENTNkTGc?oc=5",
-          "date": "Fri, 04 Dec 2026 01:50:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdEFNMEdhS2w5cEVZcEk3WTM4OEZfRXNYZW5GSXF2VHBEUXptdFFPRUNrMS04cG05bHhac1RETmpobWdMS3dGM2J2WUZoOGV6Nm9jQzhBRloxNXRMTDB3RVlpaGtrNk5vRVRaOUh6UFpySk9KdmlNTUFPdmJMWnduMGIxd3FDUGxKNmY3ZUVGUXFSNWdUdWhxeWN3djVrRWtIRFBsQnBpa29xXzFXOXVFZGxHdU05c3BkVVVmZEI5YzRHU1AxR2EtZGY1c05qNk5kdzlqNVNxNG0xR05wdnFGcjZOcmttRDBOY3Brdll5NWlBNXlfenRRWURpa9IBigJBVV95cUxPN0dlU3hDM2d0eUdCNkpFeTd6X0l2SVd4LWh5Qm9GRGE3LTlmQ0c3Rk9hTFh1elBDUENGWjVXTXZSVngxcjNBVC1STGVySEI2dXNDTlFUbkxzZXd6ZmMxR0tKRFlkTmZWTjh5Rnc3SnY3NUNQLV9OWElJeFJZcFdjSWo1VGpVZVU3b1EtWHUySTZvTjhFbU1ZLTVGT3NkX3c2cWh6RmtKdFJlV0YtNjhkQUZVVmFEcmdNMFRoZUJQZkdFR01EbGxBWFlBWFVhZGhDUkR3TERBYTh6SGlYaU83em9vTE8wSk9mYVcwTWt3aWtlYmRadHloYnBSbDl0VzMwaDJ3aHRYYlVOdw?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027: cómo votaron los senadores y qué bloques apoyaron el proyecto - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMko0TE81Q2NtT1dWd0ZkdlNHTV9QbG16R3NSX1UtOGJLWXhabkdHUDVLdjZRRlFZUzdfTXdiV3BoLWhDUzNReWk2dnVESThxc3RuVGg1QUZ0VlNyMnd1Y0JBbFBMSmliaUlpR2lkZjl1OUVrRTVuYm5LQVRGdHRIdzJoRHpSTzROWUtPR2dHRDluMjFJMHlBVXhuR014d0IwT2h4RzBlSkk?oc=5",
+          "source": "El Intransigente",
+          "date": "Fri, 18 Dec 2026 04:54:37 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Patricia Bullrich defendió el apoyo de los gobernadores al Presupuesto 2027: \"La señal de un país maduro\" - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVJCZ2NWZ1RlcjFVeUlCSlEyRklfQ1NKQW1XZkRJZkhXaUVRamRlanhJOHZBT3NrSUVhNVZVLXphNUQ2LU1yVW9LdkM4Y1NPX00wVGFsUmJGYTVqWnI0MWdYVzQ0bUtsWnNsb2tWZnBTY2dyT1pFa2o2LWlaMnhqa1JZVzVmaGFYdHppODM0V185NTR1WXFlM0NNd3F0dWZIS3RyajRIS0ZlbHVIeVIyNzJLcEFsUW5zRUdVSw?oc=5",
+          "source": "El Intransigente",
+          "date": "Fri, 18 Dec 2026 02:32:20 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Presupuesto 2027: el Senado aprobó el proyecto con 44 votos a favor y 27 en contra - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUxWQWNsY3N6aU02ZE5ZYkhnbU9JZjNSaHNJTVo2ZXhkdmRjY05sU0ZpUnBQM2ZIeFR0dGt1NlBrZ3ExMGp2WFNPcWdaWkcycWxIN3JPcFJuTmlVdVZUT0Z2N2UyQ0pxOWt4SlJoc0pLNS1vRzRZV2tCSEpBWlM5UjBleHJoREN3OG1mckVBcVJIbGNWWk5KMWFYODZhU3JfWDFFSXZ6OA?oc=5",
+          "source": "El Intransigente",
+          "date": "Fri, 18 Dec 2026 00:41:23 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "El Senado de Salta sancionó el Presupuesto 2027 con un solo voto en contra - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckpWd0tjR2NDZ1JQOHB3OUU3eWJDRVRTdjZ5U2ltbUJZYml2QjJuUXpRSkhBWjM0Y0hYTjU1LWttSHJuSS1KTGM3R1IzbWNFbHRJWkl3LUpCRF9OeGN0eXJBVU4zQWJhS1l5T3VCUG91OWdqdVRKcndaajV4R0k0cXBzSkRmbXk0dkJrMEh0WFRaM1p3NFVfalE0X0Vub01GZUNIdmxzQ0l5aXpwSkkyb2ZScWNRZHE3anljcWtUcUU1d9IBxwFBVV95cUxPcDhiSW84YTEtUVFXMmRTVTlHcEs3MC16ampVWWdLVEU3OTFKdFFMZ2NhUkRKU1ZlR092RVVRNmhBelhCVENLUDlxZTBndV9vbFl0ZF9iay1XOGMteWR6RFJjeVBEOF9uSG1XQmhvZTlsX1dUZFhkRlBRVTNoVnVhWVRLcW9WTFpfQnlZMExPY3oxbHdwSGxyRE9lemNDZDZWMkxReWNpQWJkRllIYUwxRk1DNDdLNzFncXRRa2VkbzJuN0s0SnpF?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 18 Dec 2026 04:24:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Estuvo 10 horas y no emitió palabra: quién es el diputado salteño que se durmió en plena sesión - Que Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2J3cEdaQXZtZXJvNklLUVE0Y0w1UURPSXVfczVTUjZwQVhlNlVlZExCc2lFcWRrMm9zVHdJdXVUNHpidk9oSEphV1IycE9CNzdwc2dqZ1B0M1lZOUhiZFhKUUhJbWdMRVZtLWxyRmVmN2ItVkY3czlWNVR0ME1jcXRNVHNzY29Wa18zb3dldlVnbGVKMHM5Z2pqalh3c2xoM1ZTVjFJUGNFV1VyUHM4NWZzNlU1cEtKbDBsaUc2dVFtZklWaVBKMUpvaEEzbWdwblHSAdIBQVVfeXFMTVNid3BHWkF2bWVybzZJS1FRNGNMNVFET0l1X3M1U1I2cEFYZTZVZWRMQnNpRXFkazJvc1R3SXV1VDR6YnZPaEhKYVdSMnBPQjc3cHNnamdQdDNZWTlIYmRYSlFISW1nTEVWbS1sckZlZjdiLVZGN3M5VjVUdDBNY3F0TVRzc2NvVmtfM293ZXZVZ2xlSjBzOWdqampYd3NsaDNWU1YxSVBjRVdVclBzODVmczZVNXBLSmwwbGlHNnVRbWZJVmlQSjFKb2hBM21ncG5R?oc=5",
@@ -771,41 +810,6 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXd4NjVHTUk2RTlLTGdub0VfVnM1V3pEYnhRNUlUeUJlRHF0YVlXWUw3SnQwNm9VN3JUbDFRZHg1a0o1ZU5MUjFOdk9LMWFNX2QyZmY1eVBiME8xd2hTZGh5NGlqd2hpaEY4ZjBIY1l6YTBDN1prVFpUbVU1b2RBa0xIaVFZTFl1aWNWSkJhcDcxZElvbkk1RU1yVQ?oc=5",
           "source": "Elintra.com.ar",
           "date": "Wed, 16 Dec 2026 15:29:19 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diputados aprobó las cuentas de Salta de 2024 y 2025 - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNE9za210Uk1FTFRuYlJyanJkSzJiUUFVOGN4VHoyNzRudk1yZGhrcTd4NDVrcHpFSnFXajBDMDV1NGRRWHI0QlFudEtFQmhiWk9KUFJGczNROURqVnpEZmQ5aGk2Z2ROcGxFdHRIYnZ2aTExNUdkVDFlWDNKSTJqVHZnVXFoTlFiNTdxNzJyeEk0RGd3UDVLVFpySVh3WHdHbXVVcmJ5SVItM3BDM2JFT0tsY0VrM2lpaGdhaNIBywFBVV95cUxQa09Sd0llcWdwQnpCSVQyM0RGRm9aV1JLVHVWRTZOUG91Yk50amlZQWNFdzZ6djVpVEJGSWJSSXhaVWxuUVN2REo4M1pyVEFLc0pvTEUwR0RHeVQ0VmxlY1FXOG1MYmxmN05jc1dPQzlBV2F1SFFrV1ctNVh3cmpWdWlIalB3MkRCeGFSb2FYQTZDRHYxYXNHM3hibEJjVzVfcy1BLW5uZmdTNk1lU0p5YlF6NDdOMzd0dFQxcDd1OG5lb3IxeXJCcDZSaw?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 15 Dec 2026 21:30:00 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Polémica por los millonarios anticipos y cruces por la Auditoría General de la Provincia - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDk0a3ZJZ29PRFBKTWhTd05IRU1WWXJ4ZDN4NWI1cEFOaWhKclRvYW1HNEc5TFNha01nWW5zU0pRTUV6NjFocm1uVEt5SUROb2ItaFFsT1NxTWR0NkZPQXU0V0dyT09MVE1FcWNSWVBlTVAxQ2NTSjQ0QktaVEdwVnZ6TlVrS056UG9aeVVIUndUd3FNZ2JiRUZZM1V2Rk1WTDVpUkY1ZnJvLTB4ZGxmUWtKck1TaWkzUUJ1NHBmR1JFUjduN3I3cmtwS19mSWtRT0Jj?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 16 Dec 2026 05:22:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "De Presupuesto 2027 a Juventud Antoniana: los temas que tratarán hoy en el Concejo - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUUVYMEgtbEl0QTY5VU10NDFabU5NUlN3SEdTQ0xaaEpsck42V0N6Znd0MkNTWnNDeVMyS2tnLVZZNzh4cFR2RS1fUmsxLVpndEVNbmhxVWJsWXZ3RUpvdG8tT1p1N2ZBckVnT2hLRG1ndzBEeTdPejJHZldsVDdsbS1HNUYtSXdGZ3BLWGc4bVlnSWRQTUpHMklENlU0Vks5b3dZSG9GeXlxMERSRllPcVMxR2hqS05kWHhpcVp5Tk9xOXJxcEdkcnNtYUVzR29OTzl1blpTc3V6RkpYQ3FULWJ0R1TSAfMBQVVfeXFMTThvMXZKWEpqTEpGMkFtVGRrNHBPekhlaFg0ZzNZaEYwSDhkeFJ3UnNWd1VQbmhTZ0t1djVxNEFrbTQzMTdyLUdmcXRncV9nSXFVRTNMQVMyNHl1c2ltUjZPV2pwelZwalpmbFNIOFZmMUJ2d3pxMEtXdUNCeVUzd0JpTkNFODFyYkRCcDNjbUdyNGtTMHBqbDV3NGE5ZXVCTDlHWkNYMXJyeUpma3ZnQXNSTllZLUZHWnptb1NqdXRVUFV1YThpYjJKQi1xSGFNd05tTlFoaC1YQWxxMGE4OER2cVduM1o2VGJudXhOcURpQlpV?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 16 Dec 2026 11:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Sin finales y con paro: el conflicto universitario vuelve a complicar el calendario académico de la UNSa - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUVpYYXpIc1FJUWtQcllCYl80cGxKcnkxY1c5aUJvUXM2OEktVXYtckg4ekhTUWRkR2JBYjB1b0tiQWFKS2xvRjBLODhHSWJhVVpLM0FVTldnenltOTRTNG04TVdKWWdMZWNpcmpKT09sNUx3MG0xMGZnWjM3MTFVZU8yRGFuZFRQRjlqUENIMUFUREFsTUdxdUFfRUtCcmQyOHg3RzJwVjNveXlGTkM0SURtRGdDc2pvNDhPVlo2TGZUd09YYTRTY2VtOHV1dWZETTlyOHFQT2JhYWFIU18xdVE4VVVmZVZadl9hZjhsbGo4MkRfY0xDLVdpblplN0HSAY4CQVVfeXFMTkJWMjFBcFVTcEF5cG5pakJpN3NnVDB2b1pnWElSdmFKMzRvQTZUWnduQnFBM0RDVDV6MFBaV2lCQ1VNQ25Uczl3eG9fRnpBVUUyb0ZTUXRvZnd1WmdCRHR5cnFaNGdBY0JJVmktQVIzYm9tSVZCYVBENlZod3g3a3FQc1RDN3NfcDgzZE9fcXo1dlRFUGVVVk9TY3NKTXluMnFfYU0wWWktcHU5dVFRaUtzQ2tPUnE0R2EwWnJmbTV3ejM2c0FmaW84WUVGSDlKaWtPZ05iUmt4emd0QWxKT3F2dWhGX29GZW5CU1Nicmt4MkFIa1J4aUFuaURtOHlHaDFTQUN2cUFyalI2T1hn?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 15 Dec 2026 22:30:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "La sesión no está divertida, un diputado se durmió durante el debate del presupuesto - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbG1KZ0NoQ2tqbkZYbGZsN1A5bHZ2WTVlb1RueDVFZVUtUTFZZ24zRWxHbVBUb1pFc1c2QzdyZHlXQ0FLUW5BWmdSYklSV3NvSldqSll6WVRyMVB0YWw2QTBZcFBRN01KUWVXc1NBVUFyQ2lDa2Z6cTlMRXo5NG90cUdWZ2ptVDlJSXdGRzFOMm9JclNrZWlkblFKOVZLT1k2QUFvdE9RalNYMjdjYTJjcGNUVG5KMUJxMUo4OWhCdnhhVHp4UDFtTWRuVTJ3RHJhSjhIOWFYLWtmSXd4ZVN2b0ppem5kZVnSAfYBQVVfeXFMTVlIS185dk40NkNHQ2M4dGNjSjBTd1VqaFhzcFRsTFVGN2RsekVYcDRTNTZEa3BUMFVERUJfSDN1NEtYYkNyWlpha3MtWmFNbFBPRzNlUjFiTk12NGJ5RE54eVJkeVJlRFcxUFJQRkFNNW5EUklXa0Ewc01UekVHSUUxY2lTdXlBTnUydjlxemxvaXY3LS0wUEt6T0VucVc5SjMyTEJOR25zZXB0ZlFXZ1VrWGlWbUZKX2lzdTRQOC1NTTFiU1Z3Ykw2TU8tUUpBQTZ6eGN5YlAtbWViU1lELTJQYlVGNTNZR1d0ZW5aSm5VbUJpNUdB?oc=5",
-          "source": "Informate Salta",
-          "date": "Tue, 15 Dec 2026 19:15:00 GMT",
           "sentiment_label": "neutral"
         }
       ]

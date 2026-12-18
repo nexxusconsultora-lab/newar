@@ -1,12 +1,68 @@
 {
-  "generated_at": "2026-12-17T23:59:27.334339+00:00",
+  "generated_at": "2026-12-18T05:02:48.668333+00:00",
   "by_politician": {
+    "eje-sergio-camacho": {
+      "total": 52,
+      "positivo": 18,
+      "negativo": 6,
+      "neutral": 28,
+      "score_sum": 50
+    },
     "gustavo-saenz": {
-      "total": 616,
-      "positivo": 188,
-      "negativo": 106,
-      "neutral": 322,
-      "score_sum": 255
+      "total": 620,
+      "positivo": 190,
+      "negativo": 107,
+      "neutral": 323,
+      "score_sum": 257
+    },
+    "dnac-yolanda-vega": {
+      "total": 32,
+      "positivo": 6,
+      "negativo": 5,
+      "neutral": 21,
+      "score_sum": 3
+    },
+    "dnac-pablo-outes": {
+      "total": 35,
+      "positivo": 2,
+      "negativo": 5,
+      "neutral": 28,
+      "score_sum": -6
+    },
+    "dnac-bernardo-biella": {
+      "total": 58,
+      "positivo": 14,
+      "negativo": 9,
+      "neutral": 35,
+      "score_sum": 12
+    },
+    "concejal-maria-florencia-leon": {
+      "total": 13,
+      "positivo": 4,
+      "negativo": 3,
+      "neutral": 6,
+      "score_sum": 4
+    },
+    "concejal-laura-jorge-saravia": {
+      "total": 57,
+      "positivo": 3,
+      "negativo": 17,
+      "neutral": 37,
+      "score_sum": -28
+    },
+    "concejal-agustina-alvarez-eichele": {
+      "total": 80,
+      "positivo": 7,
+      "negativo": 19,
+      "neutral": 54,
+      "score_sum": -26
+    },
+    "sen-roque-cornejo-avellaneda": {
+      "total": 66,
+      "positivo": 13,
+      "negativo": 14,
+      "neutral": 39,
+      "score_sum": 4
     },
     "eje-ignacio-jarsun": {
       "total": 68,
@@ -15,26 +71,12 @@
       "neutral": 43,
       "score_sum": 2
     },
-    "sen-roque-cornejo-avellaneda": {
-      "total": 64,
-      "positivo": 12,
-      "negativo": 13,
-      "neutral": 39,
-      "score_sum": 2
-    },
     "dnac-carlos-raul-zapata": {
       "total": 62,
       "positivo": 6,
       "negativo": 9,
       "neutral": 47,
       "score_sum": -8
-    },
-    "concejal-agustina-alvarez-eichele": {
-      "total": 79,
-      "positivo": 6,
-      "negativo": 19,
-      "neutral": 54,
-      "score_sum": -29
     },
     "snac-emilia-orozco": {
       "total": 155,
@@ -70,20 +112,6 @@
       "negativo": 1,
       "neutral": 10,
       "score_sum": 5
-    },
-    "concejal-maria-florencia-leon": {
-      "total": 12,
-      "positivo": 3,
-      "negativo": 3,
-      "neutral": 6,
-      "score_sum": 1
-    },
-    "concejal-laura-jorge-saravia": {
-      "total": 56,
-      "positivo": 2,
-      "negativo": 17,
-      "neutral": 37,
-      "score_sum": -31
     },
     "concejal-gustavo-farquharson": {
       "total": 74,
@@ -135,11 +163,11 @@
       "score_sum": 8
     },
     "sen-jorge-soto": {
-      "total": 30,
-      "positivo": 5,
-      "negativo": 4,
-      "neutral": 21,
-      "score_sum": 5
+      "total": 17,
+      "positivo": 3,
+      "negativo": 3,
+      "neutral": 11,
+      "score_sum": 3
     },
     "sen-juan-cruz-cura": {
       "total": 33,
@@ -252,27 +280,6 @@
       "negativo": 3,
       "neutral": 8,
       "score_sum": 1
-    },
-    "dnac-yolanda-vega": {
-      "total": 31,
-      "positivo": 5,
-      "negativo": 5,
-      "neutral": 21,
-      "score_sum": 0
-    },
-    "dnac-pablo-outes": {
-      "total": 34,
-      "positivo": 1,
-      "negativo": 5,
-      "neutral": 28,
-      "score_sum": -9
-    },
-    "dnac-bernardo-biella": {
-      "total": 57,
-      "positivo": 13,
-      "negativo": 9,
-      "neutral": 35,
-      "score_sum": 9
     },
     "dnac-eliana-bruno": {
       "total": 23,
@@ -455,13 +462,6 @@
       "negativo": 2,
       "neutral": 24,
       "score_sum": 2
-    },
-    "eje-sergio-camacho": {
-      "total": 51,
-      "positivo": 17,
-      "negativo": 6,
-      "neutral": 28,
-      "score_sum": 49
     },
     "concejal-erica-yanina-castro-nieva": {
       "total": 5,
@@ -948,6 +948,44 @@
     }
   },
   "by_day": {
+    "2026-12-18": {
+      "eje-sergio-camacho": {
+        "total": 1,
+        "score_sum": 1
+      },
+      "gustavo-saenz": {
+        "total": 4,
+        "score_sum": 2
+      },
+      "dnac-yolanda-vega": {
+        "total": 1,
+        "score_sum": 3
+      },
+      "dnac-pablo-outes": {
+        "total": 1,
+        "score_sum": 3
+      },
+      "dnac-bernardo-biella": {
+        "total": 1,
+        "score_sum": 3
+      },
+      "concejal-maria-florencia-leon": {
+        "total": 1,
+        "score_sum": 3
+      },
+      "concejal-laura-jorge-saravia": {
+        "total": 1,
+        "score_sum": 3
+      },
+      "concejal-agustina-alvarez-eichele": {
+        "total": 1,
+        "score_sum": 3
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 2,
+        "score_sum": 2
+      }
+    },
     "2026-12-17": {
       "gustavo-saenz": {
         "total": 20,
@@ -1414,10 +1452,6 @@
       "dip-juan-esteban-romero": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-07-27": {
@@ -1636,10 +1670,6 @@
       "concejal-ines-bennassar": {
         "total": 1,
         "score_sum": -2
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-12-13": {
@@ -4800,10 +4830,6 @@
       "snac-flavia-royon": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 2
       }
     },
     "2016-05-04": {
@@ -5850,10 +5876,6 @@
         "score_sum": 0
       },
       "dip-matias-monteagudo": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
       }
@@ -10210,10 +10232,6 @@
       "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2019-11-13": {
@@ -12238,10 +12256,6 @@
       "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 2,
-        "score_sum": -2
       }
     },
     "2024-11-20": {
@@ -15428,10 +15442,6 @@
       "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-12-09": {
@@ -15442,10 +15452,6 @@
     },
     "2024-03-14": {
       "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
       }
@@ -15464,10 +15470,6 @@
     },
     "2024-01-14": {
       "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
       }
@@ -15700,24 +15702,6 @@
       "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2026-03-26": {
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2016-02-14": {
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2019-12-06": {
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 2
       }
     }
   },
@@ -19572,7 +19556,7 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 37
+      "count": 46
     },
     {
       "term": "gustavo",
@@ -19615,6 +19599,10 @@
       "count": 14
     },
     {
+      "term": "congreso",
+      "count": 12
+    },
+    {
       "term": "tributaria",
       "count": 12
     },
@@ -19623,19 +19611,15 @@
       "count": 11
     },
     {
-      "term": "jarsún",
+      "term": "legisladores",
       "count": 10
-    },
-    {
-      "term": "presupuesto",
-      "count": 9
     }
   ],
   "comentions": [
     {
       "a": "Sergio Darío Camacho",
       "b": "Gustavo Sáenz",
-      "count": 16
+      "count": 17
     },
     {
       "a": "Gonzalo Nieva",
@@ -19669,13 +19653,13 @@
     },
     {
       "a": "Agustina Álvarez Eichele",
-      "b": "Gustavo Farquharson",
+      "b": "Laura Jorge Saravia",
       "count": 10
     },
     {
       "a": "Agustina Álvarez Eichele",
-      "b": "Laura Jorge Saravia",
-      "count": 9
+      "b": "Gustavo Farquharson",
+      "count": 10
     },
     {
       "a": "Roberto Antonio Dib Ashur",

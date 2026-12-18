@@ -3,13 +3,17 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 616,
+    "total_mentions": 620,
     "sentiment_breakdown": {
-      "positivo": 188,
-      "negativo": 106,
-      "neutral": 322
+      "positivo": 190,
+      "negativo": 107,
+      "neutral": 323
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 4,
+        "score_sum": 2
+      },
       "2026-12-17": {
         "total": 20,
         "score_sum": 5
@@ -658,7 +662,7 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 51
+        "count": 53
       },
       {
         "term": "gustavo",
@@ -681,15 +685,21 @@
         "count": 6
       },
       {
-        "term": "cambios",
+        "term": "municipios",
         "count": 5
       },
       {
-        "term": "reunió",
+        "term": "cambios",
         "count": 5
       }
     ],
     "quotes": [
+      {
+        "quote": "Desde el punto de vista jurídico, Sáenz está habilitado para una reelección",
+        "source": "El Tribuno - Salta",
+        "link": "https://www.eltribuno.com/salta/2026-12-18-0-0-0-armando-cazon-desde-el-punto-de-vista-juridico-saenz-esta-habilitado-para-una-reeleccion",
+        "date": "Fri, 18 Dec 2026 04:24:12 GMT"
+      },
       {
         "quote": "La solución es que nos den el subsidio al transporte como al AMBA",
         "source": "Que Pasa Salta",
@@ -773,12 +783,6 @@
         "source": "Voces Críticas",
         "link": "https://www.vocescriticas.com/noticias/2026/11/30/228567-flavia-royon-participo-del-acuerdo-por-los-ramales-c-14-y-c-15-es-una-oportunidad-estrategica-para-salta",
         "date": "Tue, 01 Dec 2026 00:51:18 GMT"
-      },
-      {
-        "quote": "Está destrozada",
-        "source": "Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0FkS0szN2Uwa0N5QzB0eTJJYlVyOFFKT0gtLXJ0cHN4S01QWWtpdnNJMURTZk1qMHp5RGxHMzFWZEtPUXJDSDd5VFoyTEkwNnlBRTZzd1l0ZVFOSGZtZnVvdEZvZGFzcEptTEt2TWs4ajFTdWthampoZk5QanpKUWRyM0w4YWZLMGV0dk1Yc9IBjwFBVV95cUxNS0FkS0szN2Uwa0N5QzB0eTJJYlVyOFFKT0gtLXJ0cHN4S01QWWtpdnNJMURTZk1qMHp5RGxHMzFWZEtPUXJDSDd5VFoyTEkwNnlBRTZzd1l0ZVFOSGZtZnVvdEZvZGFzcEptTEt2TWs4ajFTdWthampoZk5QanpKUWRyM0w4YWZLMGV0dk1Ycw?oc=5",
-        "date": "Wed, 17 Jun 2026 07:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -790,6 +794,34 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Salta Fútbol: lanzan en los 60 municipios un programa para formar una selección provincial",
+        "link": "https://informatesalta.com.ar/deportes/salta-futbol--lanzan-en-los-60-municipios-un-programa-para-formar-una-seleccion-provincial_a6b24750e1aa56c5981e06f94",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
+        "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Mohr deja SAETA pero eso no garantiza una salida a la crisis",
+        "link": "https://www.eltribuno.com/salta/2026-12-18-0-0-0-mohr-deja-saeta-pero-eso-no-garantiza-una-salida-a-la-crisis",
+        "source": "El Tribuno - Salta",
+        "date": "Fri, 18 Dec 2026 04:24:12 GMT",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "Armando Cazón: \"Desde el punto de vista jurídico, Sáenz está habilitado para una reelección\"",
+        "link": "https://www.eltribuno.com/salta/2026-12-18-0-0-0-armando-cazon-desde-el-punto-de-vista-juridico-saenz-esta-habilitado-para-una-reeleccion",
+        "source": "El Tribuno - Salta",
+        "date": "Fri, 18 Dec 2026 04:24:12 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Sáenz por la crisis en SAETA: \"La solución es que nos den el subsidio al transporte como al AMBA\" - Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU0tDV1c1MFhTaGFndnJXODRxYXVYZTZQbjlVTFFOSW1oWktZendmQU5mdlYwbUw1M0R0T3dVcjZncXUtejZOeHBNOHNMNmdMZGJwYjBWRUtETHpZZndRUmFualFuNFhTa2NSSlhLU1MzZDhlSVRDTXotRE1URlh5a0Z2REk4dTRILWJST1ZtUHJLY1JIa0h6ZVZlemtsRXV6LWJlNEpqMDE4VVFPY19DWHlfeFVXWFlxTldla1RQcUM4ZkEtaWRDT0RUVWpJWjRfZEHSAdIBQVVfeXFMT1NLQ1dXNTBYU2hhZ3ZyVzg0cWF1WGU2UG45VUxRTkltaFpLWXp3ZkFOZnZWMG1MNTNEdE93VXI2Z3F1LXo2TnhwTThzTDZnTGRicGIwVkVLREx6WWZ3UVJhbmpRbjRYU2tjUkpYS1NTM2Q4ZUlUQ016LURNVEZYeWtGdkRJOHU0SC1iUk9WbVByS2NSSGtIemVWZXprbEV1ei1iZTRKajAxOFVRT2NfQ1h5X3hVV1hZcU5XZWtUUHFDOGZBLWlkQ09EVFVqSVo0X2RB?oc=5",
@@ -971,34 +1003,6 @@
         "source": "El Intra",
         "date": "Wed, 16 Dec 2026 18:56:40 +0000",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz reunió a los intendentes de Salta y destacó las 2.906 obras inauguradas y en ejecución",
-        "link": "https://www.eltribuno.com/salta/2026-12-16-19-7-0-gustavo-saenz-reunio-a-los-intendentes-de-salta-y-destaco-las-2-906-obras-inauguradas-y-en-ejecucion",
-        "source": "El Tribuno - Salta",
-        "date": "Wed, 16 Dec 2026 22:07:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Respaldo de Pettovello a Sáenz ante los libertarios: \"El que lo maltrate, se las verá conmigo\" - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ1N3NFRfNEZYcHp1RjExcGxmTmNXb0c5NEJKcklCN1hDU1VkMkVrakF4UGxXQXF6OERqd19SQ1FkXzBQdU1sMlBTdU1xbkdzdkNROUpTcGZWcWIwNW5mdTdZOWJyTWZCRERBWDJUVHdSY1hBRjJfdHhTV2xWRW9lUmctQmpIVU5naGlCbERsQThsOW5hODJkVk9ObWlhcDhvV0paNllPZi1oZmhFb2hyeU9pTzdtall2RmYxWnV6Q0lmb0kyb2lybTUyeEU5NTI2cV9tSW9R0gHbAUFVX3lxTE5pZ3JuTWpVZkFUM1hrS2hBRlBLMC1YcEltc0JqWkFVWEZHU3J1X0dZRm1oa2phX0c4bHBBc2x3Qkk5RmZPVGdZOUNaQi1mWVYtYi1fdGNpMVlGZTB1YmxJclNYTFBMTXV4Z1JiWTM3eXZWQ2JHdnR0UEpHbFI1ZElPOXBoa2VIZ0VKSXJFQkNHSEhHTnhKcWZsUXkyeTU0OUNFX0N0V3lSUF9CN0N0S19Ib1h1eXQ0WU5EenFBa1pmYmdoajg2aDk0ZHNOZm9zSGlpOHVldVE5eVlDWQ?oc=5",
-        "source": "El Tribuno",
-        "date": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Intervino el gobernador Sáenz, y se restableció el servicio de colectivos con normalidad - Informate Salta - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQURxQ3R3bE5sYW56Q2dCZXJaNWVzalZ6X3hwckZZbno1MUVGTVFEbTR0SXBpcjFrMXpONF85Uk1yM2JOMWItWm1OLXVteWFuY0pyd2Zpcno4cjcyZGxjMHMxTGs0eGRKMW5EMFFWUDZuYVlhVVZ2aG9hTmJyUFRIWk1kc3RVb1FUdXJCd2ZqcTJLT2hYZVpmVVkyX3poYndlaGtaZUZVNk5DZy03QzBzN2p0VVN5WDctRkpSQmpYaENTQjFoTjBMMnI0bDM4OHBuWjNhdmZtLXVrMzRJa0dSZVlPTlZ1LWktQVBUZVV4UExrZk82QW9mS05pbzIxSGM?oc=5",
-        "source": "Informate Salta",
-        "date": "Wed, 16 Dec 2026 12:36:36 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Uno por uno, los cerebros de la reforma constitucional de Gustavo Sáenz",
-        "link": "https://elintra.com.ar/2026/12/16/uno-por-uno-los-cerebros-de-la-reforma-constitucional-de-gustavo-saenz/",
-        "source": "El Intra",
-        "date": "Wed, 16 Dec 2026 12:06:01 +0000",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -1436,13 +1440,17 @@
     "id": "sen-roque-cornejo-avellaneda",
     "name": "Roque Ramón Cornejo Avellaneda",
     "role": "Senador/a provincial por Capital",
-    "total_mentions": 64,
+    "total_mentions": 66,
     "sentiment_breakdown": {
-      "positivo": 12,
-      "negativo": 13,
+      "positivo": 13,
+      "negativo": 14,
       "neutral": 39
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 2,
+        "score_sum": 2
+      },
       "2026-12-17": {
         "total": 1,
         "score_sum": 1
@@ -1672,7 +1680,16 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "senado",
+        "count": 2
+      },
+      {
+        "term": "presupuesto",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "El análisis del Fondo de Reparación debería estar a cargo de legisladores de departamentos afectados",
@@ -1774,6 +1791,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
+        "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "El Senado de Salta sancionó el Presupuesto 2027 con un solo voto en contra",
+        "link": "https://www.eltribuno.com/salta/2026-12-18-0-48-0-el-senado-de-salta-sanciono-el-presupuesto-2027-con-un-solo-voto-en-contra",
+        "source": "El Tribuno - Salta",
+        "date": "Fri, 18 Dec 2026 04:24:12 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "El Senado le dio la media sanción que faltaba y hay presupuesto para el  2027  en Salta",
         "link": "https://informatesalta.com.ar/legislativa/el-senado-le-dio-la-media-sancion-que-faltaba-y-hay-presupuesto-para-el--2027--en-salta_a6b244abc1aa56c5981dcb571",
@@ -1969,20 +2000,6 @@
         "source": "Elintra.com.ar",
         "date": "Fri, 14 Nov 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "El Senado modificó la reforma de la Carta Municipal",
-        "link": "https://www.eltribuno.com/salta/2026-10-30-0-0-0-el-senado-modifico-la-reforma-de-la-carta-municipal",
-        "source": "El Tribuno - Salta",
-        "date": "Fri, 30 Oct 2026 04:10:11 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "El Senado aprobó con modificaciones la Carta Orgánica de Salta Capital",
-        "link": "https://informatesalta.com.ar/legislativa/el-senado-aprobo-con-modificaciones-la-carta-organica-de-salta-capital_a6ae3ab7a052cad7d0185d5fc",
-        "source": "Informate Salta",
-        "date": "Thu, 29 Oct 2026 21:00:00 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -4127,11 +4144,11 @@
     "id": "sen-jorge-soto",
     "name": "Jorge Pablo Soto",
     "role": "Senador/a provincial por La Viña",
-    "total_mentions": 30,
+    "total_mentions": 17,
     "sentiment_breakdown": {
-      "positivo": 5,
-      "negativo": 4,
-      "neutral": 21
+      "positivo": 3,
+      "negativo": 3,
+      "neutral": 11
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -4195,54 +4212,6 @@
         "score_sum": 0
       },
       "2014-04-09": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-12-19": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2025-11-07": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-03-26": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-03": {
-        "total": 2,
-        "score_sum": -2
-      },
-      "2024-10-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2016-02-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2019-12-06": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2026-04-17": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-03-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-03-04": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-05-10": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-01-14": {
         "total": 1,
         "score_sum": 0
       }
@@ -4387,97 +4356,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWVZvZnJEU2MyNnhiQWs4TEtmalhKOWY1ZTZESjZTVkMzcWoycS1oVFc3RlVUdUxPYktDWHRNS3pXQmM3Y0ZOeUk3aE5zTDZjazl3NGRrR3ZkVFU4R2dUNVBmeEl6WEU?oc=5",
         "source": "El Tribuno",
         "date": "Wed, 09 Apr 2014 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Trapitos: El Senado aprobó el proyecto del intendente Emiliano Durand para agravar las penas - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeXZWRGFOdzBOek91WUlCU3FNeWlvdnQyMTV2ZTVzOWMtdF83UUMwSHA4bzhUQUdYaU5vdVBaT3RXWjUtZmd0S19xcDBUdmFIbU93TXhKdVBfMWM5QWpha05GTURZWlVkQ2xlMGRPamQtVk5Cc3FacU1RcV9udFpzcFA1TWp2eTdEclp2NHBGdmY4aDVjVjFQZ2RmNTdLdzlFUXlXZ1F1ZWwtR2tCZ2FlWXRlNV80YjhTQ2FzcWpuMGw1OXJuSk1ITFNXNUlGczFITU1tOFFJb21ZeXJrSnlHeEFKS2FRd0JsSzZaTXkzbnZFUdIBgAJBVV95cUxPT1ViY1JPU2poNTBNdWd2UWstWDFZdkktc3I5WUdsREJpYjhWTmFMdld6N1loVHdYaTYtZ1NiS281WnRLQTZ4aUk3X2c2Tm1Bb2VLdEhfR2Y3TktwazlvaU1pNjg2OFpoUk8tS1QtMUtSTnpEcDEzbHpMcE5vandYZzNPX24tZWhJRHFRNlJXVnFFeVloV2J2VGZWWnljNVlLS0hYVGdocGU1bmRKUzBzMVlTQTR6QnZRMmxCQ2xWYXdiNXFxRkxidFZCUUU4bXlCWlVOWHhfT3lIM3dLVEM2YVp0NjJOcldzZUtyY09wLTFXQjZ5eFg5WVg2VEpJbnBS?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Fri, 19 Dec 2025 08:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Alarma por deserción escolar en la secundaria: llega al 14% - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnRJUm9WYko0UEhXX2dMemtYVXppOEpnR091azdmZVZ5bkJZMFhoYU9oZ1pueHJaSDkydFYxYzg1Ym9uRnp3cWMydHA1ZHVBMWY2OFdPcWh1OWt3VmZjNmk0ZXByZ0dZa2JidUdTTmgzR0R4cTVhdm80WGtkRDVSWnlIVWxfRGdFNzI4Vm1BTmw1VkNyUDdFRmsyOUk2VkxCU1gtSEQxbmPSAa4BQVVfeXFMTnVHOFZCYnI4NjJDc24ta0tuMXVNQnFjS1g1UHByOG9QMmNVc2VEYWlXOUVWVDVhbmdmSEtWcWFVZzNGWUZXNWQ5cXhMSDkzUXRHYXZXR0hjTUVHOWZRTUFvczR2Mnl0VnJxWWp4eGJQbjlES0pib0xrUHFnQmZoRlJSQUpUQ3VVU0NKR1RfUW82RkJNNkNDNk56b0xLUjBfUmdtcTJtUGd3amEtemZ3?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 07 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Este viernes se pone en marcha el sistema rondín entre Guachipas, La Viña y Coronel Moldes - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOHdFTFl4WU5sZ2VKNlBSeTQ3cExDeFNuUURBRXdaU0xxRUsyZUktZ24yb2dsdTdRZEtScmY1S3hrenotZmxCQzVIUEZoMWpQeVJ6SHNkZ0xsTXJoTmR2YUxiREI3ZnFBc084X1l6NzRVTkJZM1Z3RG9Zd0FFaHlnZzBVVy00TThoWWtsaE1aNk9tYVpFa0FzbWktZkIweE8tUm9hb0toM01WMjI2N1JwNDlCNThDOEh4RzVoVm5VNTJIUEFtMzdhVzJ3T0tHRXJ5Y1NVbGd30gHbAUFVX3lxTE56Zmx0Um5IVlJoWVRRckFZYzFHYVh5ODNvS3I4aHo0WWd3RzV2UE5iODlxbDZQX1V6Ulp5c0I2Vlc0VzVPQ1pJMGRTZzd1a1JKSExZbjkzaGc3Z3VVVHc1SFpNRlZtZmxwNjlIb1d0a0E4dl9ST3ZQanJHYkRVU0Qxc1JORWVaOVZocnZrMm1STTRKNEhWUDFyRGRka3NMTmJ4TlB4UDc0OTF2R3hSVmVqU0U4WFRjRmloVXg2YlZqU3hIRFRYOVk3ekNJTnJEWnJpQTlKemQ1M2l4aw?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 26 Mar 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El 14% de los alumnos del secundario abandona sus estudios en Salta - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSll1MkxTVDQ1MXBYWHpfeW5fMV8wblJhR2lrSzdZMFJBeGxvXzBfRUl5SkVkX0FUYzFjNjg4ZUF1Z0U2OW1WTlVuWHg5bWYzdnlkd3VDaGVXazhIdlhiQnBTaVctQjB5QWZ1enlWdUhGSHdpMWN3Zkg0OVJ5TEJQblV5TjJQMTFOcHljQl9UaUJLNmRQYk1nQ0RQTkZRU0FtN0JFLTRFa3BXRkZac2NsczA5bnYwVFXSAbwBQVVfeXFMTVgzUEZ2UmM0V0k3U1lVWWE5d2ZmWV9Cb2JMbVNKWWJBMzEtMVRoSXAtdTV1aUp1Z180aU9UbEhqQXRBdW9MVXJQTl81b0t5cF9EbG5IZlItRU9hTmZCdlNOdkg3M0dpTlZPMVBkQi1IdXhnb1Zib2swbHRsM3pXZkF2XzhsREJuR1pFWVRFaTBfbWdiTWlUanZMdTJJcURZNUItcjQ4bURsclFsQjZjV1VSRzFIeHhOakowM2g?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Detienen al juez Parisi mientras el jury avanza en la investigación - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeHlPQ0pLVFY2ODRjY29wbkhsdVZFMHdvVHRkTHdPMW1XbDFvNkhJRVVNN0dUTzNkeldldmdBZDRKTE5PZ3pRX0NSVHlkWHRfOWx3OTB0Q3MyTGJBbUZ3b2tXQkVFc0ttT2g3QXpid2JsQkNwNnJGaGlTVGRRcG02UGY3MF8yWFYyTXhPTjIwY3hTRVBmWEFPV0htWXNVVGs3eWo3aVRZdVJPT0FjMDlYRnZDT3pWd9IBuwFBVV95cUxPdTR1UmlrMDV4bjJSUWROS2txMXpDM2kwcmpVYUFlRVdmdXdoTmpEeDFzUDRkbHRqQWFEMTVaQWVoSW5EX3lHc0FmcDIwb1hGNTFBQktCOHd3enhlZmwwcUZXVEtEZGxjWmhUcnJNQ0NEX1RJc0ZBZlZRazRhODZITjJIUVFsNmhuZ0MxMWY4Qkc3ZVdtQmVBWkhaTk4tdUI4bVU3bXNSTTllT1FmV2VEYU53RmhJeDlMLXZ3?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Deportes expuso su gestión 2024 ante los senadores provinciales - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmhWWGJFWGVka2VlR0dnXzd2YTVnSzM5VnNqZUd0MGlrOWRHaHBPMmdvT2xLbTdvUFYwUWVINm1OMkhCT0ZISzVJOGRkdjF0T241a0YxYVVtOG84ZFlqMm5zel9tMU1ZQ0xNaWZFVXIxRnprLUtpTHNtMnMxUkhuSkU2LWthUlVsQlhXSHBiWWUyeF9ZUC1RdnFWUUpSc3dubzFYM3dfNC1XaWt6U3JPaDFkdElyazVZ?oc=5",
-        "source": "El Tribuno",
-        "date": "Mon, 14 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Los hermanos Urtubey dejan volar la imaginación - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTnhiZzdWcnJJREFlOGItNnhpdEM3bWtkTjdIZGRnQWsxNHlNX2hocHBObk9VVFplMHcxdUpEUGxwLURTOFRNcTg4Vm54ekg4bnA3b0NNaE0wcFhqNjlhWW0tTDQ0bE51a2U2Vl9JUUJVVlNRbGp3d0QtNkdpZjE0a2J2SU9XZGg5MlJBMTFtNFNvNHFLTE95LWpabw?oc=5",
-        "source": "El Tribuno",
-        "date": "Sun, 14 Feb 2016 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Soto destacó que habrá mayor celeridad a los pedidos de informe sin el Jefe de Gabinete - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYVlnbFhZaXg1QXhEQ0RweU15U3BOeGN0LWlyR0tOLVkzZ1FZZUhpdXNwQXVBWWU2VE1DcGVhSzF2ZVFWNWVvOHBjeGY2d3JaZ0FjY1lvMlpKRW50bC0wb2FJdkNZZjBlUDcxeTVMTndUZ240M0VTcEN3LWRla2lyQUxIU1JPdkp0VVp2bmZqelo1MkllS2tYYWVIRWZjM1dOb2JVYlRGQVFtUG1SaFp2LTJpQkdYcWRyNEQ1a3VHV0FjM0NJY2VQT09RSDY2c0F5b1h1aVVWSnk4M3V0dWdzNklHRVdVZEdBLTA00gH6AUFVX3lxTE5fcVcxbWE4bXVjendMTlBkbWN5LU1zTFo2WjJfaFFMcDczNmJoZ3NCWXJYd1YwYUxrdms1a3NwcjlEQ21IVmk3cGxHQjZ0MmQ0Z1h4VHBfdFZUZ19hVDhzS01EU2ZDMVU3VEU4TWZMdi1kc3ItT2NQQ0k4MVZpTGVBZEs4V283c2dIcXNYbHowLTAxOXVlR0Vua1RnYV94T2hib0dBTWhBaEJab3RUbGlGUnFsalJWLS1IaU9wMGdrS2ZUNUxjeXYwTjgtbko5TnFvTjdyOWJUNDdSZkRZX0RHT3BtZ1Q0QXhpNEowdmliblEyRTVRVjZrb2c?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Fri, 06 Dec 2019 08:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Cambios en la ley de partidos políticos - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnhhTzYtSTZ6eG9kSVY4TV9KcWZqbmVNY3RCQk9rek5nRF9TWWJpTWgtMUZpbVFHN2poX1U4WUlFTHVpc0pIZlJ3VW10TDE4SGp6XzZ1OGZWVzV4UXJLd1pBejVhV1ZwS09OX1ZyZllfOHpOWEZ6Y1VJTWdtV2FLaFpMaEJKdjhhRjh6aXV4V0Y?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 17 Apr 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El 65 por ciento de los alumnos abandona sus estudios en las técnicas - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZG9LM2JfSlRLZDFwQTN0aEc4SXVpaG4zc0laUWY2VDRnZk9rM2ZGT29xdW5sWTluSXRIbkl4Y0YzZXRjdlhpU3owN3NBdVZVVnYyYUZab1hQWlZnRzNCbmNOdFF5RnZUa0x6NzlXSlNsQmFGSTFRTnZIVWRGYlRJejR0ZlV4dDJXZzBtbDNXOXJ6YW15OVZjcTZaR1BCejFYaHRDQTBtNVZ5QVlPaXJBTGx5U0ljNjQx0gG-AUFVX3lxTE9rVC1aV0VMdl8tbDBUaTM4ck44TGotT3pUeUtNUmR2NG1FUFdxMWozaFdXTWQtVU9YR0NnX0RnSkRvVjQwdFZUWGZ1ZTkwNGpISGJPbXBBZmMzWDc5azJ5M2JLMUZIOUtXTDBvNDV6QmlJdXkwRzlnUS01WVFvRTFTS29aS2JFc1h6NGVVNF9RYkNDVnE3NXoyTWkxdVZLZUJYd1NMdGtsVEl4ekZQUlBpelY2dEw4RVBLMjRsVlE?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 14 Mar 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Pablo López Viñals - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50MUNNTWJobThHOF9WMUtWSUZzNG1fbVlnRGVWNHhHX3NKcUtseGJkU3owbDJYMndEVkFYcWZ3c3ZZUld0TGNvTUs0RktQaEx5dTFrZDdmaHZPR2U3RzI0WmxHUlFpd3AtM3BaUVh6c2xpSjNPa0Qzb2xVbVBxenM?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Wed, 04 Mar 2026 17:57:40 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Rechazan el pedido de destitución de dos jueces acusados de mal desempeño en el caso de las turistas francesas - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaWVsRWYxT2ZtTWFBTjFZNldHMWJZc1VkbVRXZ2s3ZHQ3ZHlQYWRUVGNuSVBtdndDUUtxNTlyZ1ZmUWliZUQyU1A1b25zUnliVG5XOXpHa2RjRXFJbFh1TWpIZXN4SEFvR01ZT0VGU3JIVS1EQldjbG1SZFJvWE9OYnJFUDNPOXJ2d1F1TnJNTkhmM0dYZTAzdVA0TDJGRjJ6SjU1TXZEaDl4d2RGMmJPbHA2SExJRnU3WHpxOTlMT2lZZmwySGVSSUR1TElsenlXeVc5SXl1WXpXMkcxcko0WTRoMFhDRy1pbVE1VXBEMEdodVhVZk1n?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 10 May 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Mayoría oficialista casi absoluta en el Senado provincial - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUktJRU1US3N2NHlydUtZR1lEU3h2cWExVnI1ZUo3cDNLbnpUNkhMNjJmdU1IdTZySkQ1ZnNjSHRodnhxYWZ5aDJhOE55YzlIU1ZQNFBWTGw0X0RRMDZ1NU9pMkx6M0tJbTM4U3k2eTJFZjlnTmU5bEo5U3NRMTk3OGFkVUFpNmFRMTlKWjZyUndwZzI3OEVmbzlzRVlRdXNMV2hjNUZMdljSAa4BQVVfeXFMTTRWaTZibTE1ai1zY2JobHBEN2l6ZkNTWXI3ZnZUT0JMdVNRN3BaS2xCcWhESzgyUzFJOUpCNmJPaXZlNHpkUUI3VzlkNkdiY2Fabm9DcXlNdW84UTN0X2huN2Z1cU5jQTRyYkZHbEQ4NXBZckVTY1RVUWNEVF9iUUY5alBkZ19SVHFzV0JfOGxRZVdkLTZOanNOUGlvZ1hlR1hZNzBaN2hVSVhEWWpB?oc=5",
-        "source": "El Tribuno",
-        "date": "Sun, 14 Jan 2024 08:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -13039,13 +12917,17 @@
     "id": "concejal-agustina-alvarez-eichele",
     "name": "Agustina Álvarez Eichele",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 79,
+    "total_mentions": 80,
     "sentiment_breakdown": {
-      "positivo": 6,
+      "positivo": 7,
       "negativo": 19,
       "neutral": 54
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 1,
+        "score_sum": 3
+      },
       "2026-12-17": {
         "total": 3,
         "score_sum": 3
@@ -13435,6 +13317,13 @@
     ],
     "recent_articles": [
       {
+        "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
+        "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
         "title": "Polémica en Salta: Agustina Álvarez se puso una burka en plena sesión y recibió una dura respuesta",
         "link": "https://elintra.com.ar/2026/12/17/polemica-en-salta-agustina-alvarez-se-puso-una-burka-en-plena-sesion-y-recibio-una-dura-respuesta/",
         "source": "El Intra",
@@ -13636,13 +13525,6 @@
         "source": "Elintra.com.ar",
         "date": "Thu, 27 Aug 2026 07:00:00 GMT",
         "sentiment_label": "negativo"
-      },
-      {
-        "title": "Agustina Álvarez manifestó su intención de liderar el PRO Salta - Aries On Line",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSG8tVzhHb214bVhFNHFqQ3d1SzVpQ3QyUU1RWHA2cUNJNWFsYUFZN085OGRsUEsyc1NuWlpFTGpIcDdONWlxSW5FWThFbTZHUmVZb1cwak1KTWd1TDhKSUlrT2I2UmZRQVBTVVVWQS1UaWRfUHRBYVBySS03Q1I4djVOd0wyR3Z5SXAwQlU4WUNBUEI4eEJJMzJHODN1ektIMnFUd0JfenkycTDSAaMBQVVfeXFMTjBSdEJ5ZEt1Njg1ZEZwMms0aHk5SlpoeXhuOW96dGY2TEpQdGdURl9FLUU0T3Z6b0czcktQTmdvYXhrRWp0bXVpUWpXRWNnZEdBV0x1THhpcHNMdTZ3S1NkOVdncjIyYlVQbTdLc1I1dnVqaWt4cnlJMDJ0azNMYmF3VU5YUjVXMHNGQXRGX1FJMzRzNExCdFVoQUVKclRiVlh4Yw?oc=5",
-        "source": "Aries On Line",
-        "date": "Tue, 01 Jul 2025 23:19:21 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -16850,13 +16732,17 @@
     "id": "concejal-laura-jorge-saravia",
     "name": "Laura Jorge Saravia",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 56,
+    "total_mentions": 57,
     "sentiment_breakdown": {
-      "positivo": 2,
+      "positivo": 3,
       "negativo": 17,
       "neutral": 37
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 1,
+        "score_sum": 3
+      },
       "2026-12-17": {
         "total": 2,
         "score_sum": 6
@@ -17176,6 +17062,13 @@
     ],
     "recent_articles": [
       {
+        "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
+        "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
         "title": "Simplificación tributaria municipal: qué dispone la ordenanza aprobada por el Concejo",
         "link": "https://informatesalta.com.ar/legislativa/simplificacion-tributaria-municipal--que-dispone-la-ordenanza-aprobada-por-el-concejo_a6b231b27d642ae6fefe25bc0",
         "source": "Informate Salta",
@@ -17377,13 +17270,6 @@
         "source": "Informate Salta",
         "date": "Mon, 17 Feb 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Laura Jorge Saravia archivos - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BTHVpeGRFQjVUM0duaU5HMmkzNXVTX1kwOGFXVVVRNkZTT0tiOEdmRzM2QlAzenhSaDhZUXFzaUZCTC0wZEowOW1QdnMwNDlUZ3BPVkdnVnZvSFE?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Mon, 18 Mar 2024 19:36:57 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -17460,13 +17346,17 @@
     "id": "concejal-maria-florencia-leon",
     "name": "María Florencia León",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 12,
+    "total_mentions": 13,
     "sentiment_breakdown": {
-      "positivo": 3,
+      "positivo": 4,
       "negativo": 3,
       "neutral": 6
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 1,
+        "score_sum": 3
+      },
       "2026-12-17": {
         "total": 2,
         "score_sum": 6
@@ -17532,6 +17422,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
+        "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Simplificación tributaria municipal: qué dispone la ordenanza aprobada por el Concejo",
         "link": "https://informatesalta.com.ar/legislativa/simplificacion-tributaria-municipal--que-dispone-la-ordenanza-aprobada-por-el-concejo_a6b231b27d642ae6fefe25bc0",
@@ -24353,13 +24250,17 @@
     "id": "dnac-bernardo-biella",
     "name": "Bernardo Biella",
     "role": "Diputado/a nacional por Salta",
-    "total_mentions": 57,
+    "total_mentions": 58,
     "sentiment_breakdown": {
-      "positivo": 13,
+      "positivo": 14,
       "negativo": 9,
       "neutral": 35
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 1,
+        "score_sum": 3
+      },
       "2026-12-16": {
         "total": 1,
         "score_sum": 2
@@ -24658,6 +24559,13 @@
     "legal_mentions": [],
     "recent_articles": [
       {
+        "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
+        "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
         "title": "Suspensión de las PASO ¿cómo votaron los diputados salteños?",
         "link": "https://informatesalta.com.ar/legislativa/suspension-de-las-paso--como-votaron-los-diputados-saltenos-_a6b22f5b9d642ae6fefdec060",
         "source": "Informate Salta",
@@ -24859,13 +24767,6 @@
         "source": "Elintra.com.ar",
         "date": "Mon, 06 May 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Bernardo Biella defendió la nueva Ley de Discapacidad: «Es mucho mejor»",
-        "link": "https://elintra.com.ar/2026/10/22/bernardo-biella-defendio-la-nueva-ley-de-discapacidad-es-mucho-mejor/",
-        "source": "El Intra",
-        "date": "Thu, 22 Oct 2026 18:29:08 +0000",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -24873,13 +24774,17 @@
     "id": "dnac-pablo-outes",
     "name": "Pablo Outes",
     "role": "Diputado/a nacional por Salta",
-    "total_mentions": 34,
+    "total_mentions": 35,
     "sentiment_breakdown": {
-      "positivo": 1,
+      "positivo": 2,
       "negativo": 5,
       "neutral": 28
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 1,
+        "score_sum": 3
+      },
       "2026-12-16": {
         "total": 1,
         "score_sum": 2
@@ -25007,6 +24912,10 @@
     },
     "top_topics": [
       {
+        "term": "legisladores",
+        "count": 2
+      },
+      {
         "term": "pablo",
         "count": 2
       },
@@ -25107,6 +25016,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
+        "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Suspensión de las PASO ¿cómo votaron los diputados salteños?",
         "link": "https://informatesalta.com.ar/legislativa/suspension-de-las-paso--como-votaron-los-diputados-saltenos-_a6b22f5b9d642ae6fefdec060",
@@ -25309,13 +25225,6 @@
         "source": "El Tribuno",
         "date": "Thu, 25 Jan 2024 08:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Pablo Outes se ubica como el gran candidato para diputado nacional - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRml6VjhWYnpRbHdnWW12MFhJdTV1WU1qeXdNQWs1SDdFN19YcVpHT0FJT2F3WUFQSTh5TWFNWTdrV0l2Z1o4MTk5VjZ6anNBVDJkTXhuTF95ZjlBRFQ2X1VYSk83WnBnZ08wOXdIZ3AzUHNjX01ZMDhpclV4ckFITlpuQVl6eXg4MWJJS0VBTUUyZy1ZdDFkUVNwaGZISUgtc29j?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Tue, 13 Jun 2023 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -25323,13 +25232,17 @@
     "id": "dnac-yolanda-vega",
     "name": "Yolanda Vega",
     "role": "Diputado/a nacional por Salta",
-    "total_mentions": 31,
+    "total_mentions": 32,
     "sentiment_breakdown": {
-      "positivo": 5,
+      "positivo": 6,
       "negativo": 5,
       "neutral": 21
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 1,
+        "score_sum": 3
+      },
       "2026-12-16": {
         "total": 1,
         "score_sum": 2
@@ -25447,7 +25360,16 @@
         "score_sum": 2
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "gobernabilidad",
+        "count": 2
+      },
+      {
+        "term": "milei",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "gobernabilidad",
@@ -25501,6 +25423,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
+        "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Suspensión de las PASO ¿cómo votaron los diputados salteños?",
         "link": "https://informatesalta.com.ar/legislativa/suspension-de-las-paso--como-votaron-los-diputados-saltenos-_a6b22f5b9d642ae6fefdec060",
@@ -25702,13 +25631,6 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80a2FKYzRkZ0tXeW9INXhsMndOSXF4RUtpTVFkZ2MxZDhJTlZCZzNNV19xbFVTSlYzRGd1aHJNNnh1MENhc090a21PUVptMmxyZTA4bTlGN0hsQWxReXcwWEZjbUdDRDViQUlURE80dHpHNkxGZXREdFZIcWlvd0k?oc=5",
         "source": "cuartopodersalta.com.ar",
         "date": "Sat, 12 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Yolanda Vega, la diputada que más utilizó los viajes en avión del Congreso - nuevodiariodesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHoyRVNtczZZNENzVmdUQUxVLTI5RDhwemRuUXJXdmxCT29qUlljNHJuYkZxZ0pUWTlCN0oyYXhDR3c1TERqd2U3SG8xcDRnOE1Udi1lRWdrMmRCek5naHRWZ3NWZUJOMmpyc1F2dGZJdF95MGFlbkR6VkFyb1NRUGl5M2M1OEJFMzc0ckVzT2VOQUNxR1VRd2NCY0lWNXpEVmxMZGNEOF9rd0pF?oc=5",
-        "source": "nuevodiariodesalta.com.ar",
-        "date": "Wed, 04 Sep 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -30179,13 +30101,17 @@
     "id": "eje-sergio-camacho",
     "name": "Sergio Darío Camacho",
     "role": "Jefe de Gabinete de Ministros",
-    "total_mentions": 51,
+    "total_mentions": 52,
     "sentiment_breakdown": {
-      "positivo": 17,
+      "positivo": 18,
       "negativo": 6,
       "neutral": 28
     },
     "sentiment_by_day": {
+      "2026-12-18": {
+        "total": 1,
+        "score_sum": 1
+      },
       "2026-12-11": {
         "total": 1,
         "score_sum": 0
@@ -30376,6 +30302,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Salta Fútbol: lanzan en los 60 municipios un programa para formar una selección provincial",
+        "link": "https://informatesalta.com.ar/deportes/salta-futbol--lanzan-en-los-60-municipios-un-programa-para-formar-una-seleccion-provincial_a6b24750e1aa56c5981e06f94",
+        "source": "Informate Salta",
+        "date": "Fri, 18 Dec 2026 02:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Corredor Bioceánico en Salta: anuncios y promesas que no se traducen en obras para el norte",
         "link": "https://elintra.com.ar/2026/12/11/corredor-bioceanico-salta-anuncios-promesas-no-traducen-obras-norte/",
@@ -30577,13 +30510,6 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUTNnM2xrOGFVT1RUSi0tQ0pmTEdQbGhkVnJxbFZ6dVFpcjlRRVRkRndrR0hIam9YaEhZVkdpTzR4emZXNEhoT3lOS2JYMHI0Z1VZTmZMeEI1Y2l4UGdsYUdxNUZOQlZnX0lZQy0ydXZqR0tFQWwydHh4WUNhcXFWZFlLSWlISVdPdG9BTjdkcjM2UdIBkgFBVV95cUxPUTNnM2xrOGFVT1RUSi0tQ0pmTEdQbGhkVnJxbFZ6dVFpcjlRRVRkRndrR0hIam9YaEhZVkdpTzR4emZXNEhoT3lOS2JYMHI0Z1VZTmZMeEI1Y2l4UGdsYUdxNUZOQlZnX0lZQy0ydXZqR0tFQWwydHh4WUNhcXFWZFlLSWlISVdPdG9BTjdkcjM2UQ?oc=5",
         "source": "Que Pasa Salta",
         "date": "Fri, 23 Oct 2026 18:27:19 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sergio Camacho aseguró que Sáenz «va a estar encima» de Nación para garantizar inversiones en el Belgrano Cargas",
-        "link": "https://elintra.com.ar/2026/10/22/sergio-camacho-aseguro-que-saenz-va-a-estar-encima-de-nacion-para-garantizar-inversiones-en-el-belgrano-cargas/",
-        "source": "El Intra",
-        "date": "Thu, 22 Oct 2026 15:19:34 +0000",
         "sentiment_label": "neutral"
       }
     ]
