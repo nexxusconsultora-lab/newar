@@ -1,26 +1,33 @@
 {
-  "generated_at": "2026-12-17T20:46:00.550002+00:00",
+  "generated_at": "2026-12-17T23:59:27.334339+00:00",
   "by_politician": {
+    "gustavo-saenz": {
+      "total": 616,
+      "positivo": 188,
+      "negativo": 106,
+      "neutral": 322,
+      "score_sum": 255
+    },
+    "eje-ignacio-jarsun": {
+      "total": 68,
+      "positivo": 12,
+      "negativo": 13,
+      "neutral": 43,
+      "score_sum": 2
+    },
+    "sen-roque-cornejo-avellaneda": {
+      "total": 64,
+      "positivo": 12,
+      "negativo": 13,
+      "neutral": 39,
+      "score_sum": 2
+    },
     "dnac-carlos-raul-zapata": {
       "total": 62,
       "positivo": 6,
       "negativo": 9,
       "neutral": 47,
       "score_sum": -8
-    },
-    "gustavo-saenz": {
-      "total": 615,
-      "positivo": 188,
-      "negativo": 106,
-      "neutral": 321,
-      "score_sum": 255
-    },
-    "eje-ignacio-jarsun": {
-      "total": 64,
-      "positivo": 12,
-      "negativo": 9,
-      "neutral": 43,
-      "score_sum": 11
     },
     "concejal-agustina-alvarez-eichele": {
       "total": 79,
@@ -128,11 +135,11 @@
       "score_sum": 8
     },
     "sen-jorge-soto": {
-      "total": 36,
-      "positivo": 6,
+      "total": 30,
+      "positivo": 5,
       "negativo": 4,
-      "neutral": 26,
-      "score_sum": 7
+      "neutral": 21,
+      "score_sum": 5
     },
     "sen-juan-cruz-cura": {
       "total": 33,
@@ -182,13 +189,6 @@
       "negativo": 11,
       "neutral": 24,
       "score_sum": -20
-    },
-    "sen-roque-cornejo-avellaneda": {
-      "total": 63,
-      "positivo": 11,
-      "negativo": 13,
-      "neutral": 39,
-      "score_sum": 1
     },
     "sen-diego-cari": {
       "total": 8,
@@ -948,20 +948,18 @@
     }
   },
   "by_day": {
-    "2024-07-11": {
-      "dnac-carlos-raul-zapata": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2026-12-17": {
       "gustavo-saenz": {
-        "total": 19,
+        "total": 20,
         "score_sum": 5
       },
       "eje-ignacio-jarsun": {
-        "total": 4,
-        "score_sum": -2
+        "total": 8,
+        "score_sum": -11
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 1,
+        "score_sum": 1
       },
       "concejal-agustina-alvarez-eichele": {
         "total": 3,
@@ -1010,6 +1008,12 @@
       "dnac-maria-gabriela-flores": {
         "total": 1,
         "score_sum": -1
+      }
+    },
+    "2024-07-11": {
+      "dnac-carlos-raul-zapata": {
+        "total": 1,
+        "score_sum": 0
       }
     },
     "2026-12-16": {
@@ -5850,7 +5854,7 @@
         "score_sum": 0
       },
       "sen-jorge-soto": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       }
     },
@@ -9788,10 +9792,6 @@
       "dnac-eliana-bruno": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 2
       }
     },
     "2026-02-24": {
@@ -13372,10 +13372,6 @@
       "dip-griselda-edith-galleguillos": {
         "total": 1,
         "score_sum": -2
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-03-08": {
@@ -13672,10 +13668,6 @@
         "score_sum": 0
       },
       "dip-esteban-amat-lacroix": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
       }
@@ -14936,10 +14928,6 @@
       "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-jorge-soto": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2011-07-30": {
@@ -15158,10 +15146,6 @@
         "score_sum": 0
       },
       "dip-ana-laura-cordoba": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-jorge-soto": {
         "total": 1,
         "score_sum": 0
       }
@@ -19588,7 +19572,7 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 36
+      "count": 37
     },
     {
       "term": "gustavo",
@@ -19635,16 +19619,16 @@
       "count": 12
     },
     {
-      "term": "colectivos",
+      "term": "ignacio",
+      "count": 11
+    },
+    {
+      "term": "jarsún",
+      "count": 10
+    },
+    {
+      "term": "presupuesto",
       "count": 9
-    },
-    {
-      "term": "paso",
-      "count": 8
-    },
-    {
-      "term": "municipal",
-      "count": 8
     }
   ],
   "comentions": [
