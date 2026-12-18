@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T11:13:41.837460+00:00",
+  "generated_at": "2026-12-18T16:51:11.942205+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 876,
+      "total_mentions": 879,
       "sentiment_breakdown": {
-        "positivo": 68,
+        "positivo": 69,
         "negativo": 80,
-        "neutral": 728
+        "neutral": 730
       },
       "sentiment_by_day": {
         "2026-12-18": {
-          "total": 6,
-          "score_sum": 6
+          "total": 9,
+          "score_sum": 8
         },
         "2026-12-16": {
           "total": 15,
@@ -468,11 +468,11 @@
         },
         {
           "term": "presupuesto",
-          "count": 126
+          "count": 129
         },
         {
           "term": "informate",
-          "count": 76
+          "count": 77
         },
         {
           "term": "intransigente",
@@ -488,7 +488,7 @@
         },
         {
           "term": "senado",
-          "count": 20
+          "count": 21
         },
         {
           "term": "debate",
@@ -602,6 +602,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "El Senado de Salta aprobó el Presupuesto provincial para 2027 por $ 5,2 billones - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWtBM3ZTcWEtR1lHMTlJR0h0bjZVdHNxd1Nsb3gwUi1XakRRNWZJbGdGRlc3Q1FpQWxMajd0RTFXSlhjR1p4V1FVMHVXZE4xWUJ3RGN6N29ZNlNkbThnbEg3UlBzc2prSmVUQ1ZRN005M0o2UlRMczhGbmtma2tIYXl1elVSMi1BUVdKU1p1aGphQWtmR1NfTkR0VnB3cXVnQi1ReE4yZDMtWHlqbEE4ejVn?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Fri, 18 Dec 2026 15:10:05 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Presupuesto 2027 y Súper RIGI: así votaron los senadores nacionales por Salta - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDk2U0RfNjFCR2hJTjdoVjJWRzlyeDBCbDUzeUNmYlZkTGVJVi05cU9ZUVE1ZGU1ZG9MMms1MHFTdTV4eUhiTmlHNkxFUldNRTByMGw2ejc2MDlGSzZLRUh3Mmtic1AwckZQN0pncEpHV3BTaWVxcnZvSzc2aDdxbVpWLUp0VzR6VXpicmRJQ3dlZ2ZFLV9MalYxYlM5RFVOSDczTU9VSVRRaDhod3loRw?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Fri, 18 Dec 2026 16:30:05 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027 y Súper RIGI: Cómo votaron los tres senadores por Salta - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY2RiTnBDeEtEcklDVFJGaDUtMDVqV2EwRDF1ZEcxUFdoeFZyMmlNcFlSMmlBYUNnMDRrUmNtQ2xFOENEZXRSUHFYOUx1aVNjaEREZ0NyWXFFM245NlptSHhuaEpiV19odGZtRWwzWmNhcDNDZnBxOEFWeHVFaTdlWHNSLTBpS0R3czJ4YkoxU1dNdWJXWFJ6dE5rZmxzOXhuSUhCMEtCR2lZZ3BJYzRjbDc3S2tNdHBTUml1OFBSOGFpa0ZCQUJMeVp1UHBkbGZSQTZhRy1Sd9IB5gFBVV95cUxObFRsYi1IOXNTUWpVY2ZuMWJuUnFmbVFyTkdIY1BsNjRJV25Qa2ZBaEd6bThfYXEwNE9RVUJXTzlhS3FuVVdxcXBxeUJnRTc1bHd0cXFwa3hzeHdHN3J3YkgzZEE5bUE2MmxTR3RoZFljc0RUdUlnNm43bTk4OXBoSlE4RWFXNXRqeWNnVV9xcG1lREg3N0NpelJ5M1VINVM4QjVkZnVxTk9YeE1IQlpudWd6RWN2SENibkJBZGJIeGdZS1dodDZqcjFZdVk0RDRMQVdhZnR4SFhWWFMwejRCYnNEVFZmQQ?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 18 Dec 2026 12:30:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Se aprobó el Presupuesto 2027 con más fondos para universidades - Que Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmtlaDQzb09kLUJORHdOdXVmRWJlbFp1TmhRVk5FZ0s3Vk9fSDJjd3Y5dTBySjd0akpGeGhHZ1Z5RXFoV3h1SFdNaFZrNXpScy1GMUk4VTJhZ2JNSmZwYjNVT0U3RHRYd0FpSzRtamdDUmxObm1WTktUeTlMYzRNYkFNdWJJc3RWczlYdEM2MHhJMVAwWFR1b05rSzFOQ3N5TjkxMnVIVW8zUXRTYm9oV0pQNjM0YnpFTnNkQ1ZlOHFfdGdoWnZ30gHHAUFVX3lxTE1Sa2VoNDNvT2QtQk5Ed051dWZFYmVsWnVOaFFWTkVnSzdWT19IMmN3djl1MHJKN3RqSkZ4aEdnVnlFcWhXeHVIV01oVms1elJzLUYxSThVMmFnYk1KZnBiM1VPRTdEdFh3QWlLNG1qZ0NSbE5ubVZOS1R5OUxjNE1iQU11YklzdFZzOVh0QzYweEkxUDBYVHVvTmtLMU5Dc3lOOTEydUhVbzNRdFNib2hXSlA2MzRiekVOc2RDVmU4cV90Z2hadnc?oc=5",
@@ -789,27 +810,6 @@
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVnZzTTJUMmNhVjhKM1A4U0Uzb09kcjMxV085aFR2dmtvOEJPQUtJc0xVbjlNUkQ2TmpxZV92TkZHbFZxYlZOakNGSVVqdi1qVlluUDdiU1A2OC1idnVaMzVDZzZJWm1pMW4yRXdzd3gxUWZRYzNZ?oc=5",
           "source": "El Tribuno",
           "date": "Wed, 16 Dec 2026 05:37:11 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Hay quorum en Diputados y el Congreso debate si suspende las PASO 2027 - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcTBicURhOUlodXBXT2VVN0RHb1N1ZFpCYmNTNkFQRE9EaUZ5NmRvY1R0SHhZYWpyZ1FfNmp3aEgwV1daY3ZXcHdOTDQzb1ZTT1R5ZDU1TjJxSU16N05NRDhIZEVYaHMxazFyNXpvSGxXWUlqdERDa3BOUFJ0Si10RENybWduSVFqMF8xR1dWQXM4RnhXVDVwYW9jZmtQckI5T0VJQjRuaGVVaXg2LThqVGM1M0NESkVMTWpvUXdaVWZiZS1RTm9LWnkzcG1xTWxCUHRYVNIB4wFBVV95cUxPTjhKQXZud3B1cXRHMkk1UTNhcEN1TXBIVVprQU52Wkh1dmNIU3VpYXJQYVJFWU1oa3FSbnVBQWloWHNjM1VVaUc2TXVtQjVNTXFfdW1GSHF2bFhxaTlBMlJrYkk4SGhYdGx1V2ZuN05XRHRhdzNFd244Y0E4ZnB6djVYMDlJV0RvMzYzb2RSbm9Pd0tFNGN3U216OFhMUEh4N3I5WTduSVFDem1DVUtkcktZZWk1aXhZMXRnZFlleTNaYlRqUXFocTh4cHlUQklmYTZjM1RWX2RkWkNpZDZfclB3cw?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 16 Dec 2026 16:29:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "patricia hu - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZUldaUTZrOXpuUHNtY3lMenpRak5hdzN5NFNKZ24xOGdnRmV1eFFFTUg2a05paW9CNzZfNFNVQXJpQ2hLQ2diemlLV0pZS1RXbnNpd1ZaT1lucHAtWWg2eEJqekJTOU9Lb2NjV2ZDWHNqOTB6U2c?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 16 Dec 2026 05:16:34 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Emiliano Durand insiste en recaudar más: el Concejo debate el Presupuesto 2027 y la presión tributaria - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOE1vN0VFU3J3WXUzUjZCeHNuNmotdmM5SFk4RmJNMnVzQVVHSHVvak9Ub01CV1V2Y0ZHc3lNelRaTmRKT3VBVWppR2lHM2ZKcEZKd1g3REt1Y0VFR2RFSkFFZHdXOU5NWWtFbnZaXzBvbG5jTHlrR2F3ZTMtaE1iY0k5MlN2ZjdQMWhhMWs2UFZTdkxuV1Z5LVN6ODBTb2NfQV9fM2wyTW1WM3VZQ1dCWXlicHFQUkxOaG1hMTFWYXdwdFQxOGpyQllaVmRrVGVYdnc?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Wed, 16 Dec 2026 14:40:07 GMT",
           "sentiment_label": "neutral"
         }
       ]

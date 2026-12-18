@@ -1,27 +1,23 @@
 {
-  "generated_at": "2026-12-18T11:14:06.754670+00:00",
+  "generated_at": "2026-12-18T16:51:37.829491+00:00",
   "events": [
     {
-      "id": "50643b1186d9b797",
-      "title": "Megasesión en el Senado: El Gobierno logró la aprobación del Presupuesto 2027 y retrocedió con el financiamiento a las universidades",
-      "items_count": 190,
+      "id": "ed019d76044bde9a",
+      "title": "Confirmado: Javier Milei le dará una entrevista en vivo a Pedro Rosemblat la próxima semana",
+      "items_count": 144,
       "politicians": [
         "Agustina Álvarez Eichele",
         "Carlos Raúl Zapata",
         "Eduardo José Virgili",
         "Emilia Orozco",
-        "Esteban Amat Lacroix",
         "Gastón Guillermo Galíndez",
         "Gonzalo Guzmán Coraita",
-        "Gonzalo Nieva",
-        "Griselda Edith Galleguillos",
-        "Guillermo Alejandro Kripper",
         "Gustavo Sáenz",
         "Ignacio Jarsún",
         "José Miguel Gauffín",
         "Juan Cruz Curá",
         "Laura Deolinda Cartuccia",
-        "Oriana Névora",
+        "María Florencia León",
         "Pablo Emanuel López",
         "Pablo Outes",
         "Roberto Antonio Dib Ashur",
@@ -35,10 +31,6 @@
         "Presupuesto 2027"
       ],
       "sources": [
-        "A24.com",
-        "Cadena 3 Argentina",
-        "El Ancasti",
-        "El Expreso de Salta",
         "El Intra",
         "El Intransigente",
         "El Tribuno",
@@ -46,276 +38,362 @@
         "Elintra.com.ar",
         "FM Alba",
         "Gente de Salta",
-        "INSTITUTO PROVINCIAL DE VIVIENDA »",
-        "Infocielo",
         "Informate Salta",
-        "La Gaceta",
         "La Hora de Salta",
-        "La Nación",
-        "La Voz del Interior",
-        "Nuevo Diario de Salta",
         "Que Pasa Salta",
         "Salta 4400",
-        "Voces Críticas",
-        "a24.com"
-      ],
-      "first_seen": "2026-12-15T11:14:31.594846+00:00",
-      "last_seen": "2026-12-18T11:14:05.942650+00:00",
-      "items": [
-        {
-          "title": "Megasesión en el Senado: El Gobierno logró la aprobación del Presupuesto 2027 y retrocedió con el financiamiento a las universidades",
-          "link": "https://www.gentedesalta.com/politica/megasesion-senado-gobierno-logro-aprobacion-presupuesto-2027-retrocedio-financiamiento-universidades-n15130",
-          "source": "Gente de Salta",
-          "date": "Thu, 17 Dec 2026 18:09:00 -0300"
-        },
-        {
-          "title": "De qué murió Daniel Rossi, argentino y ex de Madonna",
-          "link": "https://www.gentedesalta.com/sociedad/de-murio-daniel-rossi-argentino-ex-madonna-n15089",
-          "source": "Gente de Salta",
-          "date": "Wed, 16 Dec 2026 15:19:00 -0300"
-        },
-        {
-          "title": "Mauro Icardi y la China Suárez, en la dulce espera",
-          "link": "https://www.gentedesalta.com/espectaculos/mauro-icardi-china-suarez-dulce-espera-n15099",
-          "source": "Gente de Salta",
-          "date": "Wed, 16 Dec 2026 19:12:00 -0300"
-        },
-        {
-          "title": "Hospital Zonal: nueva denuncia por mala praxis y hacia tres médicos",
-          "link": "https://fmalba.com.ar/hospital-zonal-nueva-denuncia-por-mala-praxis-y-hacia-tres-medicos/",
-          "source": "FM Alba",
-          "date": "Wed, 16 Dec 2026 20:24:03 +0000"
-        },
-        {
-          "title": "Suspensión de las PASO: diputados convirtieron en Ley la Reforma Electoral Integral",
-          "link": "https://www.lahoradesalta.com.ar/suspension-de-las-paso-diputados-convirtieron-en-ley-la-reforma-electoral-integral/",
-          "source": "La Hora de Salta",
-          "date": "Wed, 16 Dec 2026 22:18:46 +0000"
-        },
-        {
-          "title": "Así le reveló Wanda Nara a sus hijas el embarazo de la China Suárez y Mauro Icardi: cuál fue su reacción",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231088-asi-le-revelo-wanda-nara-a-sus-hijas-el-embarazo-de-la-china-suarez-y-mauro-icardi-cual-fue-su-reaccion",
-          "source": "Voces Críticas",
-          "date": "Thu, 17 Dec 2026 21:24:30 GMT"
-        },
-        {
-          "title": "|VOCES CRÍTICAS TV| Emiliano Durand: \"Tres años después, ya estamos transformando la ciudad\"",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231091-voces-crticas-tv-emiliano-durand-tres-anos-despues-ya-estamos-transformando-la-ciudad",
-          "source": "Voces Críticas",
-          "date": "Thu, 17 Dec 2026 21:46:01 GMT"
-        },
-        {
-          "title": "|VOCES CRÍTICAS TV| Emiliano Durand: “Nosotros no estamos comprando macetas, estamos haciendo calles”",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231094-voces-crticas-tv-emiliano-durand-nosotros-no-estamos-comprando-macetas-estamos-haciendo-calles",
-          "source": "Voces Críticas",
-          "date": "Thu, 17 Dec 2026 21:52:51 GMT"
-        },
-        {
-          "title": "|VOCES CRÍTICAS TV| Emiliano Durand anunció nuevas políticas para 2027: \"La educación nos importa\"",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231097-voces-crticas-tv-emiliano-durand-anuncio-nuevas-politicas-para-2027-la-educacion-nos-importa",
-          "source": "Voces Críticas",
-          "date": "Thu, 17 Dec 2026 22:02:26 GMT"
-        },
-        {
-          "title": "|VOCES CRÍTICAS TV| Emiliano Durand a los libertarios: “No pueden quedar los salteños presos de si sos de tal partido o tal otro”",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231100-voces-crticas-tv-emiliano-durand-a-los-libertarios-no-pueden-quedar-los-saltenos-presos-de-si-sos-de-tal-partido-o-tal-otro",
-          "source": "Voces Críticas",
-          "date": "Thu, 17 Dec 2026 22:08:42 GMT"
-        },
-        {
-          "title": "|VOCES CRÍTICAS TV| Emiliano Durand habló del futuro político: \"Queremos terminar de concretar la transformación\"",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231103-voces-crticas-tv-emiliano-durand-hablo-del-futuro-politico-queremos-terminar-de-concretar-la-transformacion",
-          "source": "Voces Críticas",
-          "date": "Thu, 17 Dec 2026 22:14:41 GMT"
-        },
-        {
-          "title": "La Justicia habría dispuesto otra multa a Yanina Latorre tras los comentarios sobre el embarazo de la China Suárez",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231121-la-justicia-habria-dispuesto-otra-multa-a-yanina-latorre-tras-los-comentarios-sobre-el-embarazo-de-la-china-suarez",
-          "source": "Voces Críticas",
-          "date": "Thu, 17 Dec 2026 23:23:06 GMT"
-        },
-        {
-          "title": "El Senado aprobó el Presupuesto 2027 con cambios: cuánto dinero recibirán las universidades",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231160-el-senado-aprobo-el-presupuesto-2027-con-cambios-cuanto-dinero-recibiran-las-universidades",
-          "source": "Voces Críticas",
-          "date": "Fri, 18 Dec 2026 10:24:58 GMT"
-        },
-        {
-          "title": "Quinteros contra Olmedo y Orozco: “No representan a Milei ni a LLA”",
-          "link": "https://informatesalta.com.ar/lup-94-7-salta/quinteros-contra-olmedo-y-orozco---no-representan-a-milei-ni-a-lla-_a6b240c501aa56c5981d5fb17",
-          "source": "Informate Salta",
-          "date": "Thu, 17 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "title": "El BCRA suspendió al Banco MasVentas ¿qué pasará con las cuentas?",
-          "link": "https://informatesalta.com.ar/economia/el-bcra-suspendio-al-banco-masventas--que-pasara-con-las-cuentas-_a6b246f631aa56c5981dfbd86",
-          "source": "Informate Salta",
-          "date": "Thu, 17 Dec 2026 23:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "eda329307888faf0",
-      "title": "Cortes programados de EDESA: qué localidades estarán sin luz este viernes 18 de diciembre",
-      "items_count": 7,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "La Nación",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-18T11:14:01.086070+00:00",
-      "last_seen": "2026-12-18T11:14:05.941006+00:00",
+      "first_seen": "2026-12-16T05:05:24.820748+00:00",
+      "last_seen": "2026-12-18T16:51:36.852148+00:00",
       "items": [
         {
-          "title": "Cortes programados de EDESA: qué localidades estarán sin luz este viernes 18 de diciembre",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231142-cortes-programados-de-edesa-que-localidades-estaran-sin-luz-este-viernes-18-de-diciembre",
-          "source": "Voces Críticas",
-          "date": "Fri, 18 Dec 2026 09:55:42 GMT"
+          "title": "Confirmado: Javier Milei le dará una entrevista en vivo a Pedro Rosemblat la próxima semana",
+          "link": "https://www.gentedesalta.com/politica/confirmado-javier-milei-le-dara-una-entrevista-vivo-pedro-rosemblat-proxima-semana-n15143",
+          "source": "Gente de Salta",
+          "date": "Fri, 18 Dec 2026 08:17:00 -0300"
         },
         {
-          "title": "Clima en Salta: así estará el tiempo este viernes 18 de diciembre",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231145-clima-en-salta-asi-estara-el-tiempo-este-viernes-18-de-diciembre",
-          "source": "Voces Críticas",
-          "date": "Fri, 18 Dec 2026 09:59:13 GMT"
+          "title": "Gerardo Morales volvió a Jujuy y abrió una guerra por el poder: Cuestionó a Sadir, pidió internas y no descartó volver a competir",
+          "link": "https://www.gentedesalta.com/politica/gerardo-morales-volvio-jujuy-abrio-una-guerra-poder-cuestiono-sadir-pidio-internas-descarto-volver-competir-n15115",
+          "source": "Gente de Salta",
+          "date": "Thu, 17 Dec 2026 11:58:00 -0300"
         },
         {
-          "title": "Día del Empleado Público: qué organismos de Salta no atenderán este viernes 18 de diciembre",
-          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231151-dia-del-empleado-publico-que-organismos-de-salta-no-atenderan-este-viernes-18-de-diciembre",
-          "source": "Voces Críticas",
-          "date": "Fri, 18 Dec 2026 10:10:07 GMT"
-        },
-        {
-          "title": "Clima en Yonkers, New York hoy: cuál es el pronóstico del tiempo para el fin de semana - La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQm8xWjNWcUtTbHdJTUhDdnhVY0pXZ2ZFeHZxMjIyakZKaWdlWFlWa3ltdjZwajFXcHhFUVZPS3ZXSXpfOVh2NGp0NEVYMVNRZlVrMW14azh5cUh3Uk45Und3VjlTcDdKM0lVZVQ0WENTVEpBX21SeDhOeFBKX2w2TWptdkpIOVNqZVJrTU1XbXpwV1haT0NUbW9KRnVhVlB6RDZBLWlWN05HZjFOUF9oVno0QXk0eEJGOEFSLTRveUY5eDQ1R2tLNndDZ3c5c0RCeGtkQU0yWTNVYlZReExJRThnN2g2QQ?oc=5",
-          "source": "La Nación",
-          "date": "Fri, 18 Dec 2026 03:31:00 GMT"
-        },
-        {
-          "title": "Clima en Naperville, Illinois hoy: cuál es el pronóstico del tiempo para el fin de semana - La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQWpEWkRybDdvU3VJRWJjRVpycFJjYmJ6N05QQXcxNk1MMlEwMVdaaEUzM200enNhNzU5Q0hhbVRLbDV1a0VzZnhMRkl2NlZYaHpjbks0UGFsR1kteEg0Z3Zwbi1zMkNhWUN3STZnSW9EdXAza0lJSzRtOFhWTHlQSmEtcGJISUVkeURld0k0blhaTmlRTDBZeV9DU1R4eWRmcFU3M0wyUmlwMm1PN1VZV1l2M1BsT1NNRy13ckhvY1BqWWhod2FPVWUwVXJRYWdkLTBUdnZwOWR0djhzX1J5elR1Tmt2ajQ?oc=5",
-          "source": "La Nación",
-          "date": "Fri, 18 Dec 2026 03:31:00 GMT"
-        },
-        {
-          "title": "Clima en Rockford, Illinois hoy: cuál es el pronóstico del tiempo para el fin de semana - La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ0lJd3NLb1VTY2xvLUpQVkpKakFDNmNtU1NqWFZXR2ZSRkVxcUhsaEk5c0tZdVRhN0hsbW9VZy0yLVJCeHhuaHhQejVsVjAzdzhmY1NhYUFSZ0M0TTNyUENIZjYyazU3LTNES2xGRVA1amhCZ0xDS09TVkhLTzVEZlplVkxsMzdqUFRsYldqY1ZoSFFFT0I3cndIcVRvQkNTZEgyLVU3V25QYnVhMGgxTDNBQmxqT2xpRDRQenRvZmd4SENiZXpuaHJPZ19CcTQ3U2E2ZUdTOExhY2ZfbURUanlYdTA?oc=5",
-          "source": "La Nación",
-          "date": "Fri, 18 Dec 2026 03:31:00 GMT"
-        },
-        {
-          "title": "Clima en Santa Ana, California hoy: cuál es el pronóstico del tiempo para el fin de semana - La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDlkaTUzN0pMeGtKbUZ2YVBEaXI1cE00c1lQblNGUDUzTm5TbTNGa1E3N3RjWndKOGx4RkszZi1tYkVjcEFrUDlhTHlEV0NJeUxZX1lySzN2RW4zemp6bkYyMmF2dlRURWtqZ1I3MXRDekl0c0t6dTVJejd3VjIyc3lKbjN1UHNQTThGdjYwUVdIOFBRMGRaT09jWTN6NmhscS1DR0JrdDlDV2c5NnlsUTEyNGpFS2NtSV84MTJDZ1BIRm9lZFhMclZYQWRwdVA5czJic1NWaEZmdF9WbHF6R3N6YlR4MzJ0TkN3?oc=5",
-          "source": "La Nación",
-          "date": "Fri, 18 Dec 2026 03:31:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "189c4238e1d7d799",
-      "title": "El Senado de la Nación ratificó cinco acuerdos y busca fortalecer la relación entre Argentina y Estados Unidos",
-      "items_count": 4,
-      "politicians": [
-        "Esteban Amat Lacroix"
-      ],
-      "topics": [],
-      "sources": [
-        "El Intransigente",
-        "La Nación",
-        "Salta 4400",
-        "Tiempo Argentino"
-      ],
-      "first_seen": "2026-12-15T11:14:14.679420+00:00",
-      "last_seen": "2026-12-18T11:14:05.940658+00:00",
-      "items": [
-        {
-          "title": "El Senado de la Nación ratificó cinco acuerdos y busca fortalecer la relación entre Argentina y Estados Unidos",
-          "link": "https://elintransigente.com/2026/12/18/senado-nacion-ratifico-cinco-acuerdos-busca-fortalecer-relacion-argentina-estados-unidos/",
-          "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 05:14:03 +0000"
-        },
-        {
-          "title": "Arrancó la gira de Milei por Estados Unidos: cumbre del G20, premios en Florida y la búsqueda de una reunión - Tiempo Argentino",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOE13bjZUQm5EakxRT2pSUUJReHJ2ZnlLamtNWFdPMG1aN1c1WjhWM09MRHA2U3U2cnJtdDF4elpoRzNEdlE2Zk1yaS1uc1RmQkQ0UWpkNFo1eklkTDQ3bERCaFZJV0xNUWpmMi03WFQtU2VKWlpOVXdxYm14OUQwSzJYTWlvaW5jeGh6S2hacks1UER3bWZNWjBsZ2UzLXRISFdtTkhhVkdTWklXamVWZTVKTFRVaHQ0blo3RGN6UXUydUFaaHQ0TjFXdVNQMFVnMjJaWWJDTmY0MzR5ZmpDRFBTc0Vzd2VZN1gtZtIB8gFBVV95cUxNTHZoTnpMdkM0NXJhMi11SWh4bU50dUxwSVdudTM0dllPeG15YV9rMnZCMEpseEFsNzFBbDhkQXZVX19QaS1Za0hDUG9fbWtpNUw5ZGZLZUZJbThkbWZZQ2h6U1ZiV0EyVjM0eUZ2YkY3OF9IR0RWa0JlWkhHTnRsU3VGdDhtdWJGdHhha0UyeTl6c3BtNXlRMlk3N25jWXV6TUlOVnkyRU9BRVVWVUhvZ1pjMjRvYUE2Mzhzb2xpZHk4MkdRbnJta2FQd1A2QjBNbVNHZDh2UGs0d0RvX3lfNmpBV2JfR0NkRElXN1BQc3Jydw?oc=5",
-          "source": "Tiempo Argentino",
-          "date": "Mon, 14 Dec 2026 14:15:14 GMT"
-        },
-        {
-          "title": "Más allá de las pastas: cinco restaurantes que están cambiando la manera de comer italiano en Buenos Aires - La Nación",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZmdCazFRcDIyd1hYTzVTSjdxVTdmNmRBUjBLYkk1cFhPaHUtVmxqREVGb3Axa0lGSVZqN25vUzZQRjI0UGI4QlhHQmpLMHpsRmRLdmJ1ckhaLThBVzRLY3pMOUp4YW4tR2YxQ3ZXTXQxQ3lTZmI3ai1Ja2dOTXlmdXBlZ25JaE1rcVRkeDN6Z1kyYVdTYktzWWphSDlTejRod1FsWEV2aW5LWXVJMjVUdEt3RE1Td0w5eHRyV3M0d0cydHR1bEdRTXUydmJveTgyRm85QWIyQmwwbXl6T3pvbUJDWQ?oc=5",
-          "source": "La Nación",
-          "date": "Thu, 17 Dec 2026 21:12:00 GMT"
-        },
-        {
-          "title": "Eliminación de las PASO: Esteban Amat aseguró que el Gobierno Provincial busca fortalecer las internas de los partidos - Salta 4400",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdW91ckpOOVpOTFk2RXJGSVNLZjRDQTYyOFZtd2FnZXZtWFNYc1FZTG5lWFo0QVhpRDZUOGNzTnhrNTlWQ29MVm44N3ljZ05oZ0JkcjJIeHF6QVR5YXZLc0lMOExGWTE3dHVwck9uaURpSnVTdWowZFQtLWZYMy1aa1VLa1ZJenRHRmVzRmxFT25GRE8xQ2xvZUpKNmpMZ2FSeTR2ZU1qS0JkeU00TzNqOWdWWEtmdzlZVFl3OExpd2lLYjNYUl9neDVZbklaV2pxalpDcHlOUElSbEJxMWJWMHhUeDU2dlFIb3VqdUlmdTZVd9IB9wFBVV95cUxOWDA2RWM3Skk0c2h2Ym1oOUtWX1FFQ28xX2xjalhLNlNDc3lNWXZ3blJTRFRWR0VtUTVuazVIWkVnMi1IUURRN2VoeEdicTU0b3NXZzhEUDZsaWhsVHJra3Z5S1djaFRDUEpWUWZQZ3AxdExxMmNLVkpQem94MnZncXJvMEdfM25uSEJsVF9tMzNfZ3daclp1N2JTQ3BCRGZHTWtZMEdDeU5rdFBMeTRPcjJjY2hQSThaMjczMmk4SkRSTHRleFRmVml3U1p5c3BmNUQ4OFREbk1OUVFCNlNDd2o0a0liLURXYUxPcmNMUXp3TFBKdmhF?oc=5",
+          "title": "Colectivos en Salta: demoras de hasta 40 minutos por un conflicto entre SAETA y las empresas",
+          "link": "https://salta4400.com/sociedad/2026/12/15/colectivos-en-salta-demoras-de-hasta-40-minutos-por-un-conflicto-entre-saeta-y-las-empresas/",
           "source": "Salta 4400",
-          "date": "Thu, 28 Apr 2022 07:00:00 GMT"
+          "date": "Tue, 15 Dec 2026 18:41:03 +0000"
+        },
+        {
+          "title": "Reforma Electoral: Diputados aprueba cambios, elimina las PASO e incorpora la Ficha Limpia",
+          "link": "https://fmalba.com.ar/reforma-electoral-diputados-aprueba-cambios-elimina-las-paso-e-incorpora-la-ficha-limpia/",
+          "source": "FM Alba",
+          "date": "Thu, 17 Dec 2026 01:36:27 +0000"
+        },
+        {
+          "title": "Tartagal: el presupuesto 2027 supera los 54.760 millones de pesos, con centro en la obra pública",
+          "link": "https://fmalba.com.ar/tartagal-el-presupuesto-2027-supera-los-54-760-millones-de-pesos-con-centro-en-la-obra-publica/",
+          "source": "FM Alba",
+          "date": "Thu, 17 Dec 2026 02:26:35 +0000"
+        },
+        {
+          "title": "Desde enero \"Salta Fútbol\", el programa provincial que busca incentivar el deporte infanto-juvenil y detectar talentos",
+          "link": "https://www.lahoradesalta.com.ar/desde-enero-salta-futbol-el-programa-provincial-que-busca-incentivar-el-deporte-infanto-juvenil-y-detectar-talentos/",
+          "source": "La Hora de Salta",
+          "date": "Thu, 17 Dec 2026 13:56:09 +0000"
+        },
+        {
+          "title": "Senadores nacionales aprobaron el Presupuesto 2027 con modificaciones y vuelve a diputados",
+          "link": "https://www.lahoradesalta.com.ar/senadores-nacionales-aprobaron-el-presupuesto-2027-con-modificaciones-y-vuelve-a-diputados/",
+          "source": "La Hora de Salta",
+          "date": "Fri, 18 Dec 2026 15:30:09 +0000"
+        },
+        {
+          "title": "La boda de Tini Stoessel y Rodrigo de Paul: los secretos mejor guardados de la ceremonia, la fiesta y los looks que impactarán",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231139-la-boda-de-tini-stoessel-y-rodrigo-de-paul-los-secretos-mejor-guardados-de-la-ceremonia-la-fiesta-y-los-looks-que-impactaran",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 00:58:48 GMT"
+        },
+        {
+          "title": "Presupuesto 2027: el Senado de Salta aprobó el proyecto y definió los gastos para el próximo año",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/17/231136-presupuesto-2027-el-senado-de-salta-aprobo-el-proyecto-y-definio-los-gastos-para-el-proximo-ano",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 01:51:19 GMT"
+        },
+        {
+          "title": "Súper RIGI: todas las claves del régimen de inversiones que aprobó el Senado y los cambios que deberá definir Diputados",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231175-super-rigi-todas-las-claves-del-regimen-de-inversiones-que-aprobo-el-senado-y-los-cambios-que-debera-definir-diputados",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 12:18:54 GMT"
+        },
+        {
+          "title": "Fans de Tini Stoessel lanzaron un contundente mensaje frente a la casa de sus padres a horas de su boda con Rodrigo De Paul",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231190-fans-de-tini-stoessel-lanzaron-un-contundente-mensaje-frente-a-la-casa-de-sus-padres-a-horas-de-su-boda-con-rodrigo-de-paul",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 13:22:12 GMT"
+        },
+        {
+          "title": "Juventud Antoniana celebra su asamblea y Juan Carlos Segura se encamina a una reelección por cuatro años",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231211-juventud-antoniana-celebra-su-asamblea-y-juan-carlos-segura-se-encamina-a-una-reeleccion-por-cuatro-anos",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 14:47:28 GMT"
+        },
+        {
+          "title": "¿Una dedicatoria para De Paul? la canción que Tini Stoessel eligió a horas de llegar al altar",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231229-una-dedicatoria-para-de-paul-la-cancion-que-tini-stoessel-eligio-a-horas-de-llegar-al-altar",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 15:44:28 GMT"
+        },
+        {
+          "title": "Franco Colapinto y la maniobra que la Fórmula 1 destacó entre sus mejores de 2026",
+          "link": "https://elintransigente.com/2026/12/18/franco-colapinto-maniobra-formula-1-destaco-mejores-2026/",
+          "source": "El Intransigente",
+          "date": "Fri, 18 Dec 2026 16:00:03 +0000"
+        },
+        {
+          "title": "Primera baja de Villada: Claudio Mohr deja SAETA tras la crisis del transporte",
+          "link": "https://elintra.com.ar/2026/12/17/primera-baja-de-villada-claudio-mohr-deja-saeta-tras-la-crisis-del-transporte/",
+          "source": "El Intra",
+          "date": "Thu, 17 Dec 2026 17:15:34 +0000"
         }
       ]
     },
     {
-      "id": "a9505b0a0aea8abe",
-      "title": "Qué es lo que sucedió: Un apagón masivo afectó a Salta y otras cinco provincias del norte argentino",
-      "items_count": 3,
+      "id": "98f4ede54fa26279",
+      "title": "Salta: tercer viernes de diciembre, Día del Empleado Público Provincial",
+      "items_count": 5,
       "politicians": [],
       "topics": [],
       "sources": [
         "FM Alba",
-        "Gente de Salta"
+        "La Hora de Salta",
+        "Voces Críticas"
       ],
-      "first_seen": "2026-12-18T11:14:05.941769+00:00",
-      "last_seen": "2026-12-18T11:14:05.942760+00:00",
+      "first_seen": "2026-12-18T16:51:36.848735+00:00",
+      "last_seen": "2026-12-18T16:51:36.849968+00:00",
       "items": [
         {
-          "title": "Qué es lo que sucedió: Un apagón masivo afectó a Salta y otras cinco provincias del norte argentino",
-          "link": "https://www.gentedesalta.com/sociedad/que-lo-sucedio-apagon-masivo-afecto-salta-otras-cinco-provincias-norte-argentino-n15124",
-          "source": "Gente de Salta",
-          "date": "Thu, 17 Dec 2026 17:32:00 -0300"
-        },
-        {
-          "title": "Presos en el norte salteño hicieron un boquete durante cinco días, escaparon y ahora seis policías serán juzgado acusados de favorecer la fuga",
-          "link": "https://www.gentedesalta.com/policiales/presos-norte-salteno-hicieron-boquete-durante-cinco-dias-escaparon-ahora-seis-policias-seran-juzgado-acusados-favorecer-fuga-n15139",
-          "source": "Gente de Salta",
-          "date": "Fri, 18 Dec 2026 01:55:00 -0300"
-        },
-        {
-          "title": "Extenso y masivo corte de energía en las provincias del norte argentino",
-          "link": "https://fmalba.com.ar/extenso-y-masivo-corte-de-energia-en-las-provincias-del-norte-argentino/",
+          "title": "Salta: tercer viernes de diciembre, Día del Empleado Público Provincial",
+          "link": "https://fmalba.com.ar/salta-tercer-viernes-de-diciembre-dia-del-empleado-publico-provincial/",
           "source": "FM Alba",
-          "date": "Thu, 17 Dec 2026 22:07:47 +0000"
+          "date": "Fri, 18 Dec 2026 01:11:29 +0000"
+        },
+        {
+          "title": "Pagos de la ANSES para el viernes 18 de diciembre",
+          "link": "https://www.lahoradesalta.com.ar/pagos-de-la-anses-para-el-viernes-18-de-diciembre/",
+          "source": "La Hora de Salta",
+          "date": "Fri, 18 Dec 2026 15:13:44 +0000"
+        },
+        {
+          "title": "Horóscopo de hoy, viernes 18 de diciembre de 2026: qué le deparan los astros a cada signo del zodiaco",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231166-horoscopo-de-hoy-viernes-18-de-diciembre-de-2026-que-le-deparan-los-astros-a-cada-signo-del-zodiaco",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 12:11:05 GMT"
+        },
+        {
+          "title": "Dólar hoy: a cuánto cotiza el oficial y los distintos tipos de cambio este viernes 18 de diciembre",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231205-dolar-hoy-a-cuanto-cotiza-el-oficial-y-los-distintos-tipos-de-cambio-este-viernes-18-de-diciembre",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 14:40:05 GMT"
+        },
+        {
+          "title": "Día del Empleado Público en Salta: cómo funcionará el Registro Civil y qué trámites se podrán realizar",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231208-dia-del-empleado-publico-en-salta-como-funcionara-el-registro-civil-y-que-tramites-se-podran-realizar",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 14:45:28 GMT"
         }
       ]
     },
     {
-      "id": "25065e75ba6b40c6",
-      "title": "Nakis eligió al reemplazante de Jadson Viera y no estaba en los planes de Independiente",
+      "id": "3a47c99fb39d9788",
+      "title": "Por qué el Banco Central suspendió al salteño Banco Masventas: Qué pasará con sus depósitos",
+      "items_count": 4,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "El Tribuno - Salta",
+        "Gente de Salta",
+        "La Hora de Salta"
+      ],
+      "first_seen": "2026-12-18T16:51:36.842302+00:00",
+      "last_seen": "2026-12-18T16:51:36.851366+00:00",
+      "items": [
+        {
+          "title": "Por qué el Banco Central suspendió al salteño Banco Masventas: Qué pasará con sus depósitos",
+          "link": "https://www.gentedesalta.com/economia/por-banco-central-suspendio-salteno-banco-masventas-pasara-sus-depositos-n15137",
+          "source": "Gente de Salta",
+          "date": "Thu, 17 Dec 2026 20:47:00 -0300"
+        },
+        {
+          "title": "El Banco Galicia garantizará la atención en Salta y Jujuy tras la suspensión del Banco Masventas",
+          "link": "https://www.lahoradesalta.com.ar/el-banco-galicia-garantizara-la-atencion-en-salta-y-jujuy-tras-la-suspension-del-banco-masventas/",
+          "source": "La Hora de Salta",
+          "date": "Fri, 18 Dec 2026 16:13:40 +0000"
+        },
+        {
+          "title": "El Banco Central suspendió al Masventas y el Galicia asumirá sus depósitos",
+          "link": "https://www.eltribuno.com/salta/2026-12-17-23-14-0-el-banco-central-suspendio-al-masventas-y-el-galicia-asumira-sus-depositos",
+          "source": "El Tribuno - Salta",
+          "date": "Fri, 18 Dec 2026 02:14:00 GMT"
+        },
+        {
+          "title": "VIDEO. Incertidumbre y largas filas de clientes en Banco Masventas: “Nadie sale a darnos tranquilidad”",
+          "link": "https://www.eltribuno.com/salta/2026-12-18-11-10-0-incertidumbre-y-largas-filas-en-banco-masventas-nadie-sale-a-darnos-tranquilidad",
+          "source": "El Tribuno - Salta",
+          "date": "Fri, 18 Dec 2026 14:10:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "0ed6bea0c2bf9915",
+      "title": "La China Suárez no pudo ocultar su emoción: así reaccionó al hablar por primera vez de su bebé con Mauro Icardi",
+      "items_count": 4,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Voces Críticas"
+      ],
+      "first_seen": "2026-12-18T16:51:36.848531+00:00",
+      "last_seen": "2026-12-18T16:51:36.849012+00:00",
+      "items": [
+        {
+          "title": "La China Suárez no pudo ocultar su emoción: así reaccionó al hablar por primera vez de su bebé con Mauro Icardi",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231184-la-china-suarez-no-pudo-ocultar-su-emocion-asi-reacciono-al-hablar-por-primera-vez-de-su-bebe-con-mauro-icardi",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 12:58:03 GMT"
+        },
+        {
+          "title": "Un famoso vidente lanzó una inesperada predicción sobre la China Suárez y anticipó un 2027 complicado",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231193-un-famoso-vidente-lanzo-una-inesperada-prediccion-sobre-la-china-suarez-y-anticipo-un-2027-complicado",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 13:50:39 GMT"
+        },
+        {
+          "title": "La China Suárez y Mauro Icardi tendrían las valijas preparadas: el motivo que los alejaría de Argentina",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231202-la-china-suarez-y-mauro-icardi-tendrian-las-valijas-preparadas-el-motivo-que-los-alejaria-de-argentina",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 14:24:28 GMT"
+        },
+        {
+          "title": "China Suárez no imaginaba lo que vendría: el antiguo video que anticipó cómo sería su familia",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231223-china-suarez-no-imaginaba-lo-que-vendria-el-antiguo-video-que-anticipo-como-seria-su-familia",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 15:22:30 GMT"
+        }
+      ]
+    },
+    {
+      "id": "b30e0b5f6bc63982",
+      "title": "La campaña de promoción personal del ministro Mario Mimessi - Iruya.com",
+      "items_count": 3,
+      "politicians": [
+        "Mario René Mimessi"
+      ],
+      "topics": [],
+      "sources": [
+        "Elintra.com.ar",
+        "Iruya.com"
+      ],
+      "first_seen": "2026-12-16T15:58:40.553109+00:00",
+      "last_seen": "2026-12-18T16:50:34.616096+00:00",
+      "items": [
+        {
+          "title": "La campaña de promoción personal del ministro Mario Mimessi - Iruya.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeENxN3p3UmwzWEFqbXRTTGVJWUJIRXR4MXNaN2dNZ1JLblFaZEJsME4xRGRLOGZ2alVDbl8wUG5vbmI0ZGlIZjk2amZRajZ5M0dsRHRJV2ExdldGeHlWaGI1Vl95RGRFQm50QnBYQ2pfVzY3N2lhVW52WUtXVXVKREVmOEluNEVMQ1J2dG5qa0FNdFdjbGdmc2pzcHRuU2d0OUpvZXFkOE1wc0JwZFFn?oc=5",
+          "source": "Iruya.com",
+          "date": "Sat, 06 Jan 2024 08:00:00 GMT"
+        },
+        {
+          "title": "La campera que usa Mario Mimessi cuesta más que alquilar en Salta - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeTJoekYxUVlvOUthaWpXbWZzT2N6cTBhbGUwekJxbUN2V0ozb1JaZHlVVk1yZmtzc0RHX0tkdUZIOVpha1BQSHNfcGJNVGpoZTlvdmwzbDdvVkN5ZHdJSjF2U0RGR3ExV0NlcGxYb0l6TVl1WHM5V0N3SHR5SEhzVjU2T005dkw2RVFmMlJ0U3FIVGp4eV95ZUZZOUJNQ1RaQ1E?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Thu, 21 Jul 2022 07:00:00 GMT"
+        },
+        {
+          "title": "En ronda y con todas: así celebró Mario Mimessi el Día de la Madre - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLU1yaFFoVldSY3NfZjZHeGpjVDJzeE5WU19hV2E1aDZra1BUTE1tY2xYbVhXS3lYYXRUYnZaYjVpVkFNVmE3N2tibWhXZXM0bTVDMEEwLWJ2bVlzS0hCT3VRT1h3SUwxanlWZkxuYzI5cEN4QTJ4cC04LU5wNGlOUXRsU2R4RXhLTEpaV0JfakRpSHRyVDlLYV8ydTJ6WkcwQVE?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Mon, 24 Oct 2022 07:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "e74430304b79da4d",
+      "title": "Cesantearon a un enfermero del Hospital Ragone tras una denuncia por acoso sexual: qué dijo el gerente",
+      "items_count": 3,
+      "politicians": [
+        "Federico Alejandro Javier Mangione"
+      ],
+      "topics": [],
+      "sources": [
+        "Informate Salta",
+        "Salta 4400",
+        "Voces Críticas"
+      ],
+      "first_seen": "2026-12-16T23:00:12.438496+00:00",
+      "last_seen": "2026-12-18T16:51:36.848317+00:00",
+      "items": [
+        {
+          "title": "Cesantearon a un enfermero del Hospital Ragone tras una denuncia por acoso sexual: qué dijo el gerente",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231235-cesantearon-a-un-enfermero-del-hospital-ragone-tras-una-denuncia-por-acoso-sexual-que-dijo-el-gerente",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 16:17:02 GMT"
+        },
+        {
+          "title": "Cesantearon a un enfermero del Ragone por acoso sexual, el Gerente habló del caso",
+          "link": "https://informatesalta.com.ar/sociedad/cesantearon-a-un-enfermero-del-ragone-por-acoso-sexual--el-gerente-hablo-del-caso-_a6b253b721aa56c5981ec5133",
+          "source": "Informate Salta",
+          "date": "Fri, 18 Dec 2026 14:45:00 GMT"
+        },
+        {
+          "title": "Echaron a un enfermero del hospital Ragone tras denuncias de abuso y acoso a pacientes",
+          "link": "https://salta4400.com/sociedad/2026/12/16/echaron-a-un-enfermero-del-hospital-ragone-tras-denuncias-de-abuso-y-acoso-a-pacientes/",
+          "source": "Salta 4400",
+          "date": "Wed, 16 Dec 2026 19:56:40 +0000"
+        }
+      ]
+    },
+    {
+      "id": "d2bb258892dec784",
+      "title": "Homicidio en Salta: Mataron a un joven de 27 años tras una pelea en barrio San Justo y hay dos detenidos",
       "items_count": 3,
       "politicians": [],
       "topics": [],
       "sources": [
-        "El Intransigente"
+        "Gente de Salta",
+        "Informate Salta",
+        "Voces Críticas"
       ],
-      "first_seen": "2026-12-18T11:14:05.940387+00:00",
-      "last_seen": "2026-12-18T11:14:05.940627+00:00",
+      "first_seen": "2026-12-18T16:51:36.845333+00:00",
+      "last_seen": "2026-12-18T16:51:36.851135+00:00",
       "items": [
         {
-          "title": "Nakis eligió al reemplazante de Jadson Viera y no estaba en los planes de Independiente",
-          "link": "https://elintransigente.com/2026/12/18/nakis-eligio-reemplazante-jadson-viera-no-estaba-planes-independiente/",
-          "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 09:01:02 +0000"
+          "title": "Homicidio en Salta: Mataron a un joven de 27 años tras una pelea en barrio San Justo y hay dos detenidos",
+          "link": "https://www.gentedesalta.com/policiales/homicidio-salta-mataron-joven-27-anos-tras-una-pelea-barrio-san-justo-hay-dos-detenidos-n15150",
+          "source": "Gente de Salta",
+          "date": "Fri, 18 Dec 2026 12:04:00 -0300"
         },
         {
-          "title": "Vélez eligió al reemplazante de Guillermo Barros Schelotto y concretó el retorno de un DT ganador",
-          "link": "https://elintransigente.com/2026/12/18/velez-eligio-reemplazante-guillermo-barros-schelotto-concreto-retorno-dt-ganador/",
-          "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 09:15:02 +0000"
+          "title": "Conmoción en el barrio San Justo: un hombre murió tras recibir una puñalada",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231199-conmocion-en-el-barrio-san-justo-un-hombre-murio-tras-recibir-una-punalada",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 14:20:57 GMT"
         },
         {
-          "title": "Nakis denunció que la anterior dirigencia de Independiente renovó sin aviso al sponsor hasta 2028",
-          "link": "https://elintransigente.com/2026/12/18/nakis-denuncio-anterior-dirigencia-independiente-renovo-sin-aviso-sponsor-2028/",
-          "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 10:40:26 +0000"
+          "title": "Mataron a un joven en la zona sudeste de Salta: Hay dos detenidos",
+          "link": "https://informatesalta.com.ar/policiales/mataron-a-un-joven-en-la-zona-sudeste-de-salta--hay-dos-detenidos_a6b2550bf1aa56c5981efe581",
+          "source": "Informate Salta",
+          "date": "Fri, 18 Dec 2026 15:38:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "3d4fa063bff5c68a",
+      "title": "Habilitaron la ampliación del Centro de Contraventores Sur, que podrá alojar hasta 50 personas",
+      "items_count": 2,
+      "politicians": [
+        "Nicolás Avellaneda"
+      ],
+      "topics": [],
+      "sources": [
+        "El Tribuno - Salta",
+        "Informate Salta"
+      ],
+      "first_seen": "2026-12-18T16:48:52.456462+00:00",
+      "last_seen": "2026-12-18T16:51:36.842344+00:00",
+      "items": [
+        {
+          "title": "Habilitaron la ampliación del Centro de Contraventores Sur, que podrá alojar hasta 50 personas",
+          "link": "https://www.eltribuno.com/salta/2026-12-18-10-42-0-habilitaron-la-ampliacion-del-centro-de-contraventores-sur-que-podra-alojar-hasta-50-personas",
+          "source": "El Tribuno - Salta",
+          "date": "Fri, 18 Dec 2026 13:42:00 GMT"
+        },
+        {
+          "title": "Habilitaron las obras de refacción y ampliación del Centro de Contraventores Sur",
+          "link": "https://informatesalta.com.ar/gobierno/habilitaron-las-obras-de-refaccion-y-ampliacion-del-centro-de-contraventores-sur_a6b255ef71aa56c5981f1ad93",
+          "source": "Informate Salta",
+          "date": "Fri, 18 Dec 2026 16:23:00 GMT"
         }
       ]
     },
@@ -349,215 +427,349 @@
       ]
     },
     {
-      "id": "76e8e8cad21573aa",
-      "title": "La campera que usa Mario Mimessi cuesta más que alquilar en Salta - Elintra.com.ar",
+      "id": "8a8e98fcf39a3076",
+      "title": "El verano arranca con todo en Salta: Anuncian máximas de 34°C y hasta 40°C en el norte",
       "items_count": 2,
       "politicians": [
-        "Mario René Mimessi"
+        "Manuela Arancibia"
       ],
       "topics": [],
       "sources": [
-        "Elintra.com.ar"
+        "El Tribuno - Salta",
+        "Informate Salta"
       ],
-      "first_seen": "2026-12-16T15:58:40.553109+00:00",
-      "last_seen": "2026-12-16T15:58:40.554305+00:00",
+      "first_seen": "2026-12-16T05:05:24.347419+00:00",
+      "last_seen": "2026-12-18T16:51:36.846473+00:00",
       "items": [
         {
-          "title": "La campera que usa Mario Mimessi cuesta más que alquilar en Salta - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeTJoekYxUVlvOUthaWpXbWZzT2N6cTBhbGUwekJxbUN2V0ozb1JaZHlVVk1yZmtzc0RHX0tkdUZIOVpha1BQSHNfcGJNVGpoZTlvdmwzbDdvVkN5ZHdJSjF2U0RGR3ExV0NlcGxYb0l6TVl1WHM5V0N3SHR5SEhzVjU2T005dkw2RVFmMlJ0U3FIVGp4eV95ZUZZOUJNQ1RaQ1E?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Thu, 21 Jul 2022 07:00:00 GMT"
+          "title": "El verano arranca con todo en Salta: Anuncian máximas de 34°C y hasta 40°C en el norte",
+          "link": "https://informatesalta.com.ar/sociedad/el-verano-arranca-con-todo-en-salta--anuncian-maximas-de-34-c-y-hasta-40-c-en-el-norte_a6b253ac81aa56c5981ec3054",
+          "source": "Informate Salta",
+          "date": "Fri, 18 Dec 2026 14:30:00 GMT"
         },
         {
-          "title": "En ronda y con todas: así celebró Mario Mimessi el Día de la Madre - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLU1yaFFoVldSY3NfZjZHeGpjVDJzeE5WU19hV2E1aDZra1BUTE1tY2xYbVhXS3lYYXRUYnZaYjVpVkFNVmE3N2tibWhXZXM0bTVDMEEwLWJ2bVlzS0hCT3VRT1h3SUwxanlWZkxuYzI5cEN4QTJ4cC04LU5wNGlOUXRsU2R4RXhLTEpaV0JfakRpSHRyVDlLYV8ydTJ6WkcwQVE?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Mon, 24 Oct 2022 07:00:00 GMT"
+          "title": "Verano en Salta: anuncian más de 1.900 actividades para la temporada",
+          "link": "https://www.eltribuno.com/salta/2026-12-15-13-5-0-verano-en-salta-anuncian-mas-de-1-900-actividades-para-la-temporada",
+          "source": "El Tribuno - Salta",
+          "date": "Tue, 15 Dec 2026 16:05:00 GMT"
         }
       ]
     },
     {
-      "id": "580797b77a7c1c81",
-      "title": "El padre de El Noba acudió a la Justicia en medio de la disputa por los restos del cantante - El Tribuno",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "El Tribuno"
-      ],
-      "first_seen": "2026-12-15T14:40:30.241805+00:00",
-      "last_seen": "2026-12-18T11:14:04.407555+00:00",
-      "items": [
-        {
-          "title": "El padre de El Noba acudió a la Justicia en medio de la disputa por los restos del cantante - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSGFESEhqdWQxdGxvNXZxbnp3cjU1YWowbmRvNjh4N0NXaVQ5bzFhbGF1OS05SUpmdUQ2MklLUjBSN18yb2dfTlQzeXZrRTJ0QVFpdjNQTHloQmZlV194VjJET2N1cTFnUFZvX0c5b2E3emtBTWY2TWZIWXgyZFo2ZVZaQ0c5NmdNOHFlODBKN0VoNVp2N0N6S09RdC1oQWRabEtGMDdTR1pzYVZ6NFkxR3l4Q2hxbC1WazZNSmdpdTdtNWRCZk5ScjVrcUdSRWFpTUxrOUcwaFhwZmR4aGw1MTRn?oc=5",
-          "source": "El Tribuno",
-          "date": "Sun, 13 Dec 2026 21:00:00 GMT"
-        },
-        {
-          "title": "Angustia en Metán por el crimen de Macarena: todavía no pueden trasladar sus restos a Salta - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd1dXb2YxMTdxUEF3TWVrX3NrSUFWN3NWaWVCb3ZyeFhWQmltbFhrR3M5M180Y01YR2RaaUR2dFpiaGhfeVQ1bnZIRllsb3doQl9TalFNdHJHWjREQ1BfcTZab1dWUFFySnU3SkVFSllpTnc0UEtpcExYVXBKcjVYNHNVeEVwSUJLdzJ5Sy1UbjU4d2xsTlVyQ1FHR21vaXJqenBKdjRRU3NDUDBLb3VuT3kxUEVYVlZpWnZMSGpaX0hsOXJXLUt6cVpGUTlPY0J3NFRyQlFxck5wNExP0gHiAUFVX3lxTE9XcmpMc0tfVm42Q3JxSXpJMzEtdVJlZTZ5cjdHMTdKNW9BSi1xWmNIMDg0ZC1LUUxGWXhidmo1MDlZUDNUMFZ4eTlLSk91d3c1TXBiMGJST1VJb1dzS1JRdDdfNEY3SDZNTFhhTkJWN0lYTDM3blFSZXE2N0ZYdmR2WC01S2MyRHFURDJoQ0VtUTJsZmxEd1dWcFJzeFpydndUVlFDc21saFRDV0JmSEYzMHd5Q3JZMV9DNjZmRnNEQTZLTFNIYjFkbFpKMkE0LW9yUXBFbHV3N18tdDVlQ1Mxb0E?oc=5",
-          "source": "El Tribuno",
-          "date": "Mon, 14 Dec 2026 21:31:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "200acfbc75a00afd",
-      "title": "Boca ya sabe cuándo jugará con Palmeiras",
+      "id": "ef3bb0b05f09977c",
+      "title": "Grecia Ledesma Alzogaray, la futbolista salteña que cumplió su sueño",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
-        "El Intransigente",
         "Gente de Salta"
       ],
-      "first_seen": "2026-12-18T11:14:05.940412+00:00",
-      "last_seen": "2026-12-18T11:14:05.942253+00:00",
+      "first_seen": "2026-12-18T16:51:36.851604+00:00",
+      "last_seen": "2026-12-18T16:51:36.851852+00:00",
       "items": [
         {
-          "title": "Boca ya sabe cuándo jugará con Palmeiras",
-          "link": "https://www.gentedesalta.com/deportes/boca-ya-sabe-cuando-jugara-palmeiras-n15133",
+          "title": "Grecia Ledesma Alzogaray, la futbolista salteña que cumplió su sueño",
+          "link": "https://www.gentedesalta.com/deportes/grecia-ledesma-alzogaray-futbolista-saltena-cumplio-su-sueno-n14201",
           "source": "Gente de Salta",
-          "date": "Thu, 17 Dec 2026 19:14:00 -0300"
+          "date": "Fri, 20 Nov 2026 16:56:00 -0300"
         },
         {
-          "title": "Cambio de fecha: cuándo jugará Boca contra Palmeiras la Recopa Sudamericana",
-          "link": "https://elintransigente.com/2026/12/18/cambio-fecha-cuando-jugara-boca-contra-palmeiras-recopa-sudamericana/",
-          "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 10:20:11 +0000"
+          "title": "La salteñita Margarita Ponce cumplió su sueño: compró su casa",
+          "link": "https://www.gentedesalta.com/espectaculos/la-saltenita-margarita-ponce-cumplio-su-sueno-compro-su-casa-n15076",
+          "source": "Gente de Salta",
+          "date": "Wed, 16 Dec 2026 09:40:00 -0300"
         }
       ]
     },
     {
-      "id": "9bebdf75059c4872",
-      "title": "Fracasó como manager de Belgrano y Ponzio le abrió la puerta en River para que sea su ayudante",
+      "id": "1a429091dc5236fe",
+      "title": "Miguel Martínez, el salteño que recorrió la Argentina en su bici y ahora busca llegar a Alaska",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Gente de Salta",
+        "La Hora de Salta"
+      ],
+      "first_seen": "2026-12-18T16:51:36.849642+00:00",
+      "last_seen": "2026-12-18T16:51:36.851647+00:00",
+      "items": [
+        {
+          "title": "Miguel Martínez, el salteño que recorrió la Argentina en su bici y ahora busca llegar a Alaska",
+          "link": "https://www.gentedesalta.com/sociedad/miguel-martinez-salteno-recorrio-argentina-su-bici-ahora-busca-llegar-alaska-n14966",
+          "source": "Gente de Salta",
+          "date": "Sun, 13 Dec 2026 11:32:00 -0300"
+        },
+        {
+          "title": "El piloto salteño Baltazar Frezze Pissoni llevará por primera vez una marca argentina de motos al Dakar 2027",
+          "link": "https://www.lahoradesalta.com.ar/el-piloto-salteno-baltazar-frezze-pissoni-llevara-por-primera-vez-una-marca-argentina-de-motos-al-dakar-2027/",
+          "source": "La Hora de Salta",
+          "date": "Fri, 18 Dec 2026 15:30:32 +0000"
+        }
+      ]
+    },
+    {
+      "id": "61159f9fa565349b",
+      "title": "Festejo trunco: Desactivaron un paquete con explosivos en la sede central de YPF, mientras se aprestaban a celebrar fin de año",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Gente de Salta",
+        "Voces Críticas"
+      ],
+      "first_seen": "2026-12-18T16:51:36.848976+00:00",
+      "last_seen": "2026-12-18T16:51:36.851274+00:00",
+      "items": [
+        {
+          "title": "Festejo trunco: Desactivaron un paquete con explosivos en la sede central de YPF, mientras se aprestaban a celebrar fin de año",
+          "link": "https://www.gentedesalta.com/policiales/festejo-trunco-desactivaron-paquete-explosivos-sede-central-ypf-mientras-aprestaban-celebrar-fin-ano-n15146",
+          "source": "Gente de Salta",
+          "date": "Fri, 18 Dec 2026 08:32:00 -0300"
+        },
+        {
+          "title": "Conmoción en YPF: encontraron un paquete con explosivos dirigido a su presidente",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231187-conmocion-en-ypf-encontraron-un-paquete-con-explosivos-dirigido-a-su-presidente",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 13:17:46 GMT"
+        }
+      ]
+    },
+    {
+      "id": "370c95ed01ffe28f",
+      "title": "Rematan por $312 millones una estación de servicio abandonada sobre el Corredor Bioceánico",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "FM Alba",
+        "Salta 4400"
+      ],
+      "first_seen": "2026-12-18T16:51:36.850106+00:00",
+      "last_seen": "2026-12-18T16:51:36.850788+00:00",
+      "items": [
+        {
+          "title": "Rematan por $312 millones una estación de servicio abandonada sobre el Corredor Bioceánico",
+          "link": "https://salta4400.com/salta/2026/11/27/rematan-por-312-millones-una-estacion-de-servicio-abandonada-sobre-el-corredor-bioceanico/",
+          "source": "Salta 4400",
+          "date": "Fri, 27 Nov 2026 17:52:43 +0000"
+        },
+        {
+          "title": "Corredor Bioceánico Capricornio: refuerzan vigilancia epidemiológica regional en su traza",
+          "link": "https://fmalba.com.ar/corredor-bioceanico-capricornio-refuerzan-vigilancia-epidemiologica-regional-en-su-traza/",
+          "source": "FM Alba",
+          "date": "Thu, 17 Dec 2026 01:16:08 +0000"
+        }
+      ]
+    },
+    {
+      "id": "d5b436c6ca24c62b",
+      "title": "Tartagal: condenaron a una mujer que cobraba $ 20.000 por conseguir turnos en un hospital público",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Informate Salta",
+        "Salta 4400"
+      ],
+      "first_seen": "2026-12-18T16:51:36.846589+00:00",
+      "last_seen": "2026-12-18T16:51:36.850488+00:00",
+      "items": [
+        {
+          "title": "Tartagal: condenaron a una mujer que cobraba $ 20.000 por conseguir turnos en un hospital público",
+          "link": "https://salta4400.com/policiales/2026/12/15/tartagal-condenaron-a-una-mujer-que-cobraba-20-000-por-conseguir-turnos-en-un-hospital-publico/",
+          "source": "Salta 4400",
+          "date": "Tue, 15 Dec 2026 18:33:48 +0000"
+        },
+        {
+          "title": "Robaron y mataron a una abuelo en su casa en Tartagal, condenaron a un hombre",
+          "link": "https://informatesalta.com.ar/justicia/robaron-y-mataron-a-una-abuelo-en-su-casa-en-tartagal--condenaron-a-un-hombre-_a6b2534111aa56c5981eb42fd",
+          "source": "Informate Salta",
+          "date": "Fri, 18 Dec 2026 14:15:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "8e2fd177fecf7fee",
+      "title": "Georgina Rodríguez sorprende con su nuevo desafío en Prime Video: quiénes son los 10 famosos que competirán en LOL",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "Voces Críticas"
+      ],
+      "first_seen": "2026-12-18T16:51:36.848347+00:00",
+      "last_seen": "2026-12-18T16:51:36.848628+00:00",
+      "items": [
+        {
+          "title": "Georgina Rodríguez sorprende con su nuevo desafío en Prime Video: quiénes son los 10 famosos que competirán en LOL",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231217-georgina-rodriguez-sorprende-con-su-nuevo-desafio-en-prime-video-quienes-son-los-10-famosos-que-competiran-en-lol",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 14:56:48 GMT"
+        },
+        {
+          "title": "Conoce el extravagante conjunto de Georgina Rodríguez que supera los 1.000 euros",
+          "link": "https://www.vocescriticas.com/noticias/2026/12/18/231232-conoce-el-extravagante-conjunto-de-georgina-rodriguez-que-supera-los-1000-euros",
+          "source": "Voces Críticas",
+          "date": "Fri, 18 Dec 2026 15:55:03 GMT"
+        }
+      ]
+    },
+    {
+      "id": "d57b79a3b1405648",
+      "title": "Arruabarrena aclaró el retó a Flores y negó retarlo sin jugar ante Rosario Central",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
         "El Intransigente"
       ],
-      "first_seen": "2026-12-18T11:14:05.940466+00:00",
-      "last_seen": "2026-12-18T11:14:05.940494+00:00",
+      "first_seen": "2026-12-18T16:51:36.847967+00:00",
+      "last_seen": "2026-12-18T16:51:36.848002+00:00",
       "items": [
         {
-          "title": "Fracasó como manager de Belgrano y Ponzio le abrió la puerta en River para que sea su ayudante",
-          "link": "https://elintransigente.com/2026/12/18/fracaso-como-manager-belgrano-ponzio-le-abrio-puerta-river-sea-ayudante/",
+          "title": "Arruabarrena aclaró el retó a Flores y negó retarlo sin jugar ante Rosario Central",
+          "link": "https://elintransigente.com/2026/12/18/arruabarrena-aclaro-reto-flores-nego-retarlo-sin-jugar-rosario-central/",
           "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 09:30:02 +0000"
+          "date": "Fri, 18 Dec 2026 15:50:02 +0000"
         },
         {
-          "title": "La diferencia de cotización entre River y Belgrano antes del Trofeo de Campeones",
-          "link": "https://elintransigente.com/2026/12/18/diferencia-cotizacion-river-belgrano-antes-trofeo-campeones/",
+          "title": "El volante ex Rosario Central que fue ofrecido y gusta en San Lorenzo para 2027",
+          "link": "https://elintransigente.com/2026/12/18/volante-ex-rosario-central-fue-ofrecido-gusta-san-lorenzo-2027/",
           "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 10:00:10 +0000"
+          "date": "Fri, 18 Dec 2026 15:50:29 +0000"
         }
       ]
     },
     {
-      "id": "74acbb772dcaee53",
-      "title": "Boca negocia por Tiago Palacios: qué pide Estudiantes para venderlo en este mercado",
+      "id": "8998532c8df26610",
+      "title": "Riquelme ya tiene la lista: los tres refuerzos que pidió Arruabarrena en Boca",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
         "El Intransigente"
       ],
-      "first_seen": "2026-12-18T11:14:05.940304+00:00",
-      "last_seen": "2026-12-18T11:14:05.940439+00:00",
+      "first_seen": "2026-12-18T16:51:36.847621+00:00",
+      "last_seen": "2026-12-18T16:51:36.847934+00:00",
       "items": [
         {
-          "title": "Boca negocia por Tiago Palacios: qué pide Estudiantes para venderlo en este mercado",
-          "link": "https://elintransigente.com/2026/12/18/boca-negocia-tiago-palacios-pide-estudiantes-venderlo-este-mercado/",
+          "title": "Riquelme ya tiene la lista: los tres refuerzos que pidió Arruabarrena en Boca",
+          "link": "https://elintransigente.com/2026/12/18/riquelme-ya-tiene-lista-tres-refuerzos-pidio-arruabarrena-boca/",
           "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 10:10:10 +0000"
+          "date": "Fri, 18 Dec 2026 15:54:53 +0000"
         },
         {
-          "title": "Boca pretende a Tiago Palacios: los detalles del interés",
-          "link": "https://elintransigente.com/2026/12/18/boca-pretende-tiago-palacios-detalles-interes/",
+          "title": "Arruabarrena amplió el pedido a Boca y solicitó dos laterales a Riquelme",
+          "link": "https://elintransigente.com/2026/12/18/arruabarrena-amplio-pedido-boca-solicito-dos-laterales-riquelme/",
           "source": "El Intransigente",
-          "date": "Fri, 18 Dec 2026 10:50:13 +0000"
+          "date": "Fri, 18 Dec 2026 16:15:03 +0000"
         }
       ]
     },
     {
-      "id": "fc5fb99128198c95",
-      "title": "Sancionarán a los presos influencers tras la viralización del video en Villa Las Rosas",
+      "id": "71b25fa01318d8eb",
+      "title": "Mercado de pases en Boca: el refuerzo de Brasil que pidió el Vasco y una renovación",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
+        "El Intransigente"
+      ],
+      "first_seen": "2026-12-18T16:51:36.847726+00:00",
+      "last_seen": "2026-12-18T16:51:36.847761+00:00",
+      "items": [
+        {
+          "title": "Mercado de pases en Boca: el refuerzo de Brasil que pidió el Vasco y una renovación",
+          "link": "https://elintransigente.com/2026/12/18/mercado-pases-boca-refuerzo-brasil-pidio-vasco-renovacion/",
+          "source": "El Intransigente",
+          "date": "Fri, 18 Dec 2026 16:04:18 +0000"
+        },
+        {
+          "title": "Mercado de pases: los futbolistas que llamó Insúa para jugar en San Lorenzo",
+          "link": "https://elintransigente.com/2026/12/18/mercado-pases-futbolistas-llamo-insua-jugar-san-lorenzo/",
+          "source": "El Intransigente",
+          "date": "Fri, 18 Dec 2026 16:05:21 +0000"
+        }
+      ]
+    },
+    {
+      "id": "388cd3a9810a31da",
+      "title": "Mercatus abre sus puertas: Cafayate suma un nuevo paseo comercial de la mano de NEOS",
+      "items_count": 2,
+      "politicians": [],
+      "topics": [],
+      "sources": [
+        "El Tribuno - Municipios",
         "Informate Salta"
       ],
-      "first_seen": "2026-12-18T11:14:05.939090+00:00",
-      "last_seen": "2026-12-18T11:14:05.940147+00:00",
+      "first_seen": "2026-12-18T16:51:36.843162+00:00",
+      "last_seen": "2026-12-18T16:51:36.846798+00:00",
       "items": [
         {
-          "title": "Sancionarán a los presos influencers tras la viralización del video en Villa Las Rosas",
-          "link": "https://informatesalta.com.ar/sociedad/sancionaran-a-los-presos-influencers-tras-la-viralizacion-del-video-en-villa-las-rosas_a6b244e4a1aa56c5981dcf90f",
+          "title": "Mercatus abre sus puertas: Cafayate suma un nuevo paseo comercial de la mano de NEOS",
+          "link": "https://informatesalta.com.ar/real-estate/mercatus-abre-sus-puertas--cafayate-suma-un-nuevo-paseo-comercial-de-la-mano-de-neos_a6b253abe1aa56c5981ec2d54",
           "source": "Informate Salta",
-          "date": "Thu, 17 Dec 2026 22:45:00 GMT"
+          "date": "Fri, 18 Dec 2026 14:02:50 GMT"
         },
         {
-          "title": "El tradicional pesebre de Villa Las Rosas celebra 60 años con una edición especial",
-          "link": "https://informatesalta.com.ar/sociedad/el-tradicional-pesebre-de-villa-las-rosas-celebra-60-anos-con-una-edicion-especial_a6b2468671aa56c5981df27c9",
-          "source": "Informate Salta",
-          "date": "Fri, 18 Dec 2026 10:42:00 GMT"
+          "title": "Mercatus abre sus puertas: nuevo paseo comercial de la mano de NEOS",
+          "link": "https://www.eltribuno.com/municipios/2026-12-18-0-0-0-mercatus-abre-sus-puertas-nuevo-paseo-comercial-de-la-mano-de-neos",
+          "source": "El Tribuno - Municipios",
+          "date": "Fri, 18 Dec 2026 03:00:00 GMT"
         }
       ]
     },
     {
-      "id": "a0906e2522ef0f1c",
-      "title": "Además de Salta ¿cuáles son las provincias que pagarán un bono a los empleados públicos?",
+      "id": "4c2ea6b897f2b873",
+      "title": "¡Noche de terror en Río Piedras! Un ser sin rostro habría atacado a un sereno",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
+        "El Tribuno - Municipios",
         "Informate Salta"
       ],
-      "first_seen": "2026-12-18T11:14:05.939143+00:00",
-      "last_seen": "2026-12-18T11:14:05.939320+00:00",
+      "first_seen": "2026-12-18T16:51:36.843245+00:00",
+      "last_seen": "2026-12-18T16:51:36.845835+00:00",
       "items": [
         {
-          "title": "Además de Salta ¿cuáles son las provincias que pagarán un bono a los empleados públicos?",
-          "link": "https://informatesalta.com.ar/economia/ademas-de-salta--cuales-son-las-provincias-que-pagaran-un-bono-a-los-empleados-publicos-_a6b245f321aa56c5981de4a72",
+          "title": "¡Noche de terror en Río Piedras! Un ser sin rostro habría atacado a un sereno",
+          "link": "https://informatesalta.com.ar/interior/-noche-de-terror-en-rio-piedras--un-ser-sin-rostro-habria-atacado-a-un-sereno_a6b25511c1aa56c5981efeedc",
           "source": "Informate Salta",
-          "date": "Fri, 18 Dec 2026 10:30:00 GMT"
+          "date": "Fri, 18 Dec 2026 15:30:00 GMT"
         },
         {
-          "title": "¿Quiénes trabajan y quiénes no? Hoy hay asueto para empleados públicos en Salta",
-          "link": "https://informatesalta.com.ar/gobierno/-quienes-trabajan-y-quienes-no--hoy-hay-asueto-para-empleados-publicos-en-salta_a6b246aac1aa56c5981df572f",
-          "source": "Informate Salta",
-          "date": "Fri, 18 Dec 2026 10:39:00 GMT"
+          "title": "Río Piedras: el sereno de una finca aseguró que lo atacó un extraño ser sin rostro",
+          "link": "https://www.eltribuno.com/municipios/2026-12-17-8-10-0-rio-piedras-el-sereno-de-una-finca-aseguro-que-lo-ataco-un-extrano-ser-sin-rostro",
+          "source": "El Tribuno - Municipios",
+          "date": "Thu, 17 Dec 2026 11:10:00 GMT"
         }
       ]
     },
     {
-      "id": "4d9d30b8831359f7",
-      "title": "Joaco López vs. Renzo Pantich, en Párense de Manos 2026: horario y cómo ver en vivo - TyC Sports",
+      "id": "315128b531d6abde",
+      "title": "Apagón total en Salta y el NOA: cinco provincias afectadas y 1.685 megavatios comprometidos",
       "items_count": 2,
       "politicians": [],
       "topics": [],
       "sources": [
-        "TyC Sports"
+        "El Tribuno - Salta"
       ],
-      "first_seen": "2026-12-18T11:14:03.829576+00:00",
-      "last_seen": "2026-12-18T11:14:03.829636+00:00",
+      "first_seen": "2026-12-18T16:51:36.842714+00:00",
+      "last_seen": "2026-12-18T16:51:36.842884+00:00",
       "items": [
         {
-          "title": "Joaco López vs. Renzo Pantich, en Párense de Manos 2026: horario y cómo ver en vivo - TyC Sports",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHdqbGZDZ2NmU2JDUGQ3RWR2aWRhUlZUbHVzSlNhQS1wNHVseXNYUXk0UENkWFVaaHNnNTM5ZUZCdE9iRFVtdXhQSklTQ1JlZURCQjFnZzJlTmp0dmpDcXpvYnV3VEk1TFFlX3AzNVlweVdjcVZwdUhrTGRPT2pxUFBJYlBMQ0dXTDVveHU1c2JLOHE1SUVMMHA1U04taUxHZ05ON0VIaHFxaTNjVVQ0bTNCMkZfNV9YX19INHoxWUR5akJoN3c?oc=5",
-          "source": "TyC Sports",
-          "date": "Fri, 18 Dec 2026 10:00:52 GMT"
+          "title": "Apagón total en Salta y el NOA: cinco provincias afectadas y 1.685 megavatios comprometidos",
+          "link": "https://www.eltribuno.com/salta/2026-12-17-14-58-0-masivo-corte-de-luz-en-salta-reportan-interrupciones-en-capital-guemes-metan-y-cerrillos",
+          "source": "El Tribuno - Salta",
+          "date": "Thu, 17 Dec 2026 17:58:00 GMT"
         },
         {
-          "title": "Quién es Balanza, el streamer que peleará contra Bauleti en Párense de Manos 2026 - TyC Sports",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMWV6VllEQ3VlN1BUT1lxZy14Y0hCRmo5OG5uOUE2LVg2YnBZamdjODNhM05FVkttTll4T0NURnN1UW9qS25GYTJFTGNFbk5zZl8wTUVjVzJfUFFvUlBqWWZjS3QtYV9lMk12eWV5LW9QY21iNm9EVHFwNWxwTi1NQ05XX1p6MnBOenk2OUM1N2JWcnNMZGxrZDM5YWlXRWNpckhaZ0VhSUU1Q2RvRmU5WmxqTl96TXE3RklfV3dKX2lJSE8xUlE?oc=5",
-          "source": "TyC Sports",
-          "date": "Wed, 16 Dec 2026 14:40:56 GMT"
+          "title": "Apagón en Salta: la falla en un solo punto dejó sin luz a cinco provincias",
+          "link": "https://www.eltribuno.com/salta/2026-12-18-0-0-0-la-falla-en-un-solo-punto-dejo-sin-luz-a-cinco-provincias",
+          "source": "El Tribuno - Salta",
+          "date": "Fri, 18 Dec 2026 03:00:00 GMT"
         }
       ]
     }
