@@ -4621,11 +4621,11 @@
     "id": "sen-daniel-moreno-ovalle",
     "name": "Daniel Roberto Moreno Ovalle",
     "role": "Senador/a provincial por La Caldera",
-    "total_mentions": 41,
+    "total_mentions": 38,
     "sentiment_breakdown": {
       "positivo": 5,
       "negativo": 2,
-      "neutral": 34
+      "neutral": 31
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -4767,18 +4767,6 @@
       "2026-04-09": {
         "total": 1,
         "score_sum": 0
-      },
-      "2025-08-06": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-09-11": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-06-15": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -4806,12 +4794,6 @@
         "source": "Voces Criticas - Salta",
         "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObjJYMkQzM2JSSDR3d09VUFplSTVoeVZGa19RVjliNy1sRUoyMlZfdUVDb0F2UzVqM1R0S1ZsSzRlMkhyZ09RQm5jREFUN29WZ1FYeE80SGhvRGNCTjY2UjEzUWxvM2xNVHdvX3hFTGk3cjFKTVF4dVo4QTQwRkxDSVUxb0d3RTM0d3JfTnExSENWWHhmbXByNEF5aWtZVW1rTjE3Y2pyMkF2TWQxLWVpMm9tOEdjZm1DcWNuYkZfeUVEQU9sLUVSaGpaeGMwVWMwLU5aZU1VUjhBRm1oRkdhbkx6Y1ZYNE9YRmZZZ3BpV0QtaGRJQTZDZdIB_gFBVV95cUxQMWxsczZkTWJVRmVxbkNJZW9fOS1tWDBfNDJGZGhvQUVMSUlSeXZCY2FLdmJBRTZVUTRUU19IdDh2bjQ2ZFJrcU80cFZBWFl2U1NBSmEzZ3U4R3R4QnNNcy0zb1VuaGVnMDFVN0dBTmI1T0hCTW1Za1dnMjZRYWFHbnlBV05xTkdURHVtdXZTZHFFUWRqTEM1Nm9Bd3FkVWZ6Q3d4UGd1QmpNU3NLNU5feF80a0JsQmNJN012STJieU9oMjRwVm5CRWFUc3hyNk5UczQ2V2ZuOFE1RkR3T3NoTzljYWdLbnVISkZKbXNOVmhBcV9GelpKVEdLQm8wdw?oc=5",
         "date": "Tue, 21 Jul 2020 07:00:00 GMT"
-      },
-      {
-        "quote": "reactivar pozos es facultad del gobierno provincial",
-        "source": "El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYTVsUDhqdnlNMXl4SHZuQl9wOC14bGRFdFJ6a25lUE9GYzVJZHJlS3ZJdmo3MDI5UnlKcndUVTBTbDF3cktZMGluQVhtSldNdjRWVnpPOG1hdzdHcWJlNld2X1A2b3ZPQXdZMnNYbnJEb1NYWlRIX1FxS3FlTzhNcFFXYW9xSElHWlJCVWExNGptSVUzQUtBQnYxRjVnTHIxcUFBRC05bmJfN1FS0gGyAUFVX3lxTE9xVWtTN1JQMkJiR0s5bm96ckZTOE1hVkZjeVFyRERTb2hZbl9xTG1zdjhVUTB1azJVMEw3Sjg2UWZmX1ItTE1VNDJpcjYxRGE3Q3ZMdlpvVFpCRTRsMi1sTS01OWZCWHNmc2hXRDVCTWNRQU5WN2EwQ2JDS29XMWFDZFVmNC1TMk9wSjVlNXBhVml5WGxCdXdlbVpjWFJkT2ZCdTZ2cjhPV2sycnJmYzNGc2c?oc=5",
-        "date": "Mon, 15 Jun 2026 07:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -19680,13 +19662,17 @@
     "id": "concejal-rodrigo-alfredo-perez-quinteros",
     "name": "Rodrigo Alfredo Pérez Quinteros",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 26,
+    "total_mentions": 27,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 7,
-      "neutral": 18
+      "neutral": 19
     },
     "sentiment_by_day": {
+      "2026-02-20": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-08-21": {
         "total": 1,
         "score_sum": 0
@@ -19779,14 +19765,28 @@
     "top_topics": [
       {
         "term": "rodrigo",
-        "count": 3
+        "count": 4
       },
       {
         "term": "quinteros",
-        "count": 3
+        "count": 4
+      },
+      {
+        "term": "contra",
+        "count": 2
+      },
+      {
+        "term": "elintra",
+        "count": 2
       }
     ],
     "quotes": [
+      {
+        "quote": "Este 2027 es el último año de mandato",
+        "source": "Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY19CanNZbm45eXduaXYwM2dZRDltVDBQX2FHS3NCcDVnVi1zZ3QwWnItWWJ4d3ZSZDF1cFVUaDluTmFGam1LTDI2MHQ5UHI1TEROa3pmNGFHMmhwdi1fd290cDg0Z1J0UVVaYVlpWTFUZldKMWR2T0dIRGpkdHgtbnlURURobUVvU0lhZXpPYUtTV09qR2NNSlJpWGR1ejdyM3R3SE1EQkpLcTBla2lGNnZ4b3VNVzNzLWsxbExn?oc=5",
+        "date": "Fri, 20 Feb 2026 08:00:00 GMT"
+      },
       {
         "quote": "Se los advertí",
         "source": "Elintra.com.ar",
@@ -19833,6 +19833,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Rodrigo Quinteros volvió a apuntar contra Durand: \"Este 2027 es el último año de mandato\" - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY19CanNZbm45eXduaXYwM2dZRDltVDBQX2FHS3NCcDVnVi1zZ3QwWnItWWJ4d3ZSZDF1cFVUaDluTmFGam1LTDI2MHQ5UHI1TEROa3pmNGFHMmhwdi1fd290cDg0Z1J0UVVaYVlpWTFUZldKMWR2T0dIRGpkdHgtbnlURURobUVvU0lhZXpPYUtTV09qR2NNSlJpWGR1ejdyM3R3SE1EQkpLcTBla2lGNnZ4b3VNVzNzLWsxbExn?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Fri, 20 Feb 2026 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "«Voy a votar donde esté Milei»: Rodrigo Quinteros ratificó su acompañamiento al presidente - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMjNfQWxpejZMNnhTUTFRZlV5Y3BTd2xJSWd1QVJlaXB4d3Vha0ZGRVE5YV9HT3lKclg0REtkTEpGLUpWZjliY245eTY3a1p5MlFNTkE4NXljNTZBZklILTV1V0FhUnJZVWRFZFBwTFlsaWpuak9IeEJsdUpOYktyWnpRSHhlbTk4R1NPeE5YNVV4NWJfTFA0bUZyQ21BQ2FBbkc3RUNBOERQdWswZ1pNaUNoVFJLMDFFRl9aakkxSQ?oc=5",
@@ -20197,13 +20204,17 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 175,
+    "total_mentions": 176,
     "sentiment_breakdown": {
       "positivo": 23,
       "negativo": 22,
-      "neutral": 130
+      "neutral": 131
     },
     "sentiment_by_day": {
+      "2026-12-01": {
+        "total": 3,
+        "score_sum": 1
+      },
       "2026-08-08": {
         "total": 2,
         "score_sum": -4
@@ -20283,10 +20294,6 @@
       "2026-12-02": {
         "total": 4,
         "score_sum": 5
-      },
-      "2026-12-01": {
-        "total": 2,
-        "score_sum": 1
       },
       "2025-10-29": {
         "total": 2,
@@ -20692,15 +20699,23 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 16
+        "count": 17
       },
       {
         "term": "royón",
-        "count": 15
+        "count": 16
       },
       {
         "term": "minería",
-        "count": 4
+        "count": 5
+      },
+      {
+        "term": "salteña",
+        "count": 3
+      },
+      {
+        "term": "secretaria",
+        "count": 3
       },
       {
         "term": "elintra",
@@ -20713,14 +20728,6 @@
       {
         "term": "javier",
         "count": 3
-      },
-      {
-        "term": "milei",
-        "count": 3
-      },
-      {
-        "term": "reforma",
-        "count": 2
       }
     ],
     "quotes": [
@@ -20842,6 +20849,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Nación designa a la salteña Flavia Royón como secretaria de Minería - FM Noticias 88.1 Salta",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVpmS25aSHNMTzI3VHliYmNnMWFGbVRsdXFqems3eHFOY05BVWp6YUtsNk1JTGs0N2pWZGRyVFBMRUVyQTRnTnVrVU5BRDhOX2FDWHhoY1JpbXVHblZseE4yeTg1bG5lSG5SeWZ3dENDRWdMLXJZdzlPLXVyZGg0bVE1akV2eDRfUEsxeVRfVnVOZWZyX2FDSW5NY2FHaUNpWmZoeXdR0gGmAUFVX3lxTE4xWmZLblpIc0xPMjdUeWJiY2cxYUZtVGx1cWp6azd4cU5jTkFVanphS2w2TUlMazQ3alZkZHJUUExFRXJBNGdOdWtVTkFEOE5fYUNYeGhjUmltdUduVmx4TjJ5ODVsbmVIblJ5Znd0Q0NFZ0wtcll3OU8tdXJkaDRtUTVqRXZ4NF9QSzF5VF9WdU5lZnJfYUNJbk1jYUdpQ2laZmh5d1E?oc=5",
+        "source": "FM Noticias 88.1 Salta",
+        "date": "Tue, 01 Dec 2026 04:36:14 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Reforma tributaria y previsional, las urgencias que reclama Flavia Royón - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMnhNekVxZkp2S1JkTGZ1Rlkxek9zUUw4VHRDR3Nua2F3MDI5RnZlMVpHZnAyQ19JX1Ffc1VVVHBmbzkxQWphZEc5TC1pdWJFbEFCUlhTdnRqdGN3X3l4aEczaDNXSzhqVk1qc2IzdXRrZFJEelE5X0RWaEpEaWp3SnlVZGkwUQ?oc=5",
@@ -21044,13 +21058,6 @@
         "source": "Voces Críticas",
         "date": "Tue, 01 Dec 2026 00:51:18 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Se conoció quién reemplazaría a Flavia Royón en la Legislatura Provincial - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hOU5xM2xFdjNnSnZiZ2paVlNFeDVPSk5XYnpRQWk5WUFvQzZQV3M4Nl8tdnJBYllVSzZwMkNKY0phQ3Z6MHlHd1dwWnpxUmZKYThwZExhQVc4S1VaOUFzUWoyUmhzbWRFZVRYajB1SXZXaXhIZFgzYmh2aTg4U2vSAX9BVV95cUxOYTlOcTNsRXYzZ0p2YmdqWlZTRXg1T0pOV2J6UUFpOVlBb0M2UFdzODZfLXZyQWJZVUs2cDJDSmNKYUN2ejB5R3dXcFp6cVJmSmE4cGRMYUFXOEtVWjlBc1FqMlJoc21kRWVUWGowdUl2V2l4SGRYM2Jodmk4OFNr?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Wed, 29 Oct 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -21058,13 +21065,17 @@
     "id": "snac-emilia-orozco",
     "name": "Emilia Orozco",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 158,
+    "total_mentions": 159,
     "sentiment_breakdown": {
       "positivo": 10,
       "negativo": 33,
-      "neutral": 115
+      "neutral": 116
     },
     "sentiment_by_day": {
+      "2025-05-11": {
+        "total": 2,
+        "score_sum": 0
+      },
       "2026-12-18": {
         "total": 2,
         "score_sum": 0
@@ -21497,10 +21508,6 @@
         "total": 1,
         "score_sum": 1
       },
-      "2025-05-11": {
-        "total": 1,
-        "score_sum": 0
-      },
       "2024-01-16": {
         "total": 1,
         "score_sum": 0
@@ -21601,11 +21608,15 @@
     "top_topics": [
       {
         "term": "emilia",
-        "count": 13
+        "count": 14
       },
       {
         "term": "orozco",
-        "count": 13
+        "count": 14
+      },
+      {
+        "term": "maría",
+        "count": 4
       },
       {
         "term": "elintra",
@@ -21620,19 +21631,21 @@
         "count": 3
       },
       {
-        "term": "maría",
-        "count": 3
-      },
-      {
-        "term": "seminario",
+        "term": "elecciones",
         "count": 2
       },
       {
-        "term": "malvinas",
+        "term": "tribuno",
         "count": 2
       }
     ],
     "quotes": [
+      {
+        "quote": "Empezó la era del León en la Provincia",
+        "source": "El Tribuno",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeTczRG5VX0lrczliWV9BclNPWWpzZ28ybFNGS1pQRUtIMjA4UlpZdl9haTB6eGZYdU1WVjFtYldldUNfYmZ3UW5seE55a1JCN1lFekRFa0EtNDdTMlJPcElPQlNVM1Z3VkUzYWk2emNuc1BIbHQ5b0ZtYVdiRVhVSUlqbTVlcU9Oc1JiSXgzcXRnRWR3WWhEVkVnRjRGRDgteVdET3ZZcFlzV3VBa1FhQ2tSREJyUHBGTlJZd2hR?oc=5",
+        "date": "Sun, 11 May 2025 07:00:00 GMT"
+      },
       {
         "quote": "Es un triunfo netamente de La Libertad Avanza",
         "source": "Elintra.com.ar",
@@ -21716,12 +21729,6 @@
         "source": "Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXpoUWVCdXpHQVpkTUVmYVZPbVN6djVnVUZ0NzBXSXFGQjl6RXQyZ0d6ZWtubklleGk0TU1VYzRQWkdwRmVGWEFQT09zQ25aRTVUYnZBUnluY3NzQjBpdUU2TW1PU3ZkUEJBRlliQUlhLU0tdXp5amFwbl9QTnEwV1RXaWM3QUVKbzdnbWpTZ2pPRFJ5ek9OaTlHV3pKaGdQS2ZFMnNCbmJjV3hIZHl0RnhKX1ZMWFd1bW9CN0N2MHNUWWpsd3JvV1Vn?oc=5",
         "date": "Sat, 09 May 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "hay muchas dudas",
-        "source": "Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkQtZHE2MDMyVVo2TE4ybXExRWJUcG0yX1NoZC1ZQWxtWV9NN0ptXzdyRGhkRWZGS3VuOTcyYWxpUE9xc2F2TDRFSEZ2YXMyUzBZNGJ6N0M2NUdXX2pUdGJZZXdMak1EQmxmMHd0MGw2TmtzRUxkRUhKdmtGbWo3aExldTAybjdmZzdpbE8xSEp2UGxtbkFfQ2dRWjFiU2EybEdEOEtaS3JmcGpQclRxZnZIczFpVWFuRXBVbkRmOTIxT081dHROanVqWWxmRVNTaFd3NGlqZlo?oc=5",
-        "date": "Sat, 30 Dec 2023 08:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -21775,6 +21782,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Elecciones Legislativas en Salta: \"Empezó la era del León en la Provincia\", dijo María Emilia Orozco - El Tribuno",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeTczRG5VX0lrczliWV9BclNPWWpzZ28ybFNGS1pQRUtIMjA4UlpZdl9haTB6eGZYdU1WVjFtYldldUNfYmZ3UW5seE55a1JCN1lFekRFa0EtNDdTMlJPcElPQlNVM1Z3VkUzYWk2emNuc1BIbHQ5b0ZtYVdiRVhVSUlqbTVlcU9Oc1JiSXgzcXRnRWR3WWhEVkVnRjRGRDgteVdET3ZZcFlzV3VBa1FhQ2tSREJyUHBGTlJZd2hR?oc=5",
+        "source": "El Tribuno",
+        "date": "Sun, 11 May 2025 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Emilia Orozco fue al seminario de semillas y reavivó el debate sobre sus prioridades",
         "link": "https://elintra.com.ar/2026/12/18/emilia-orozco-fue-seminario-semillas-reavivo-debate-sobre-prioridades/",
@@ -21976,13 +21990,6 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlpfSkFTX0NUbzJieVlLNUl1Nm03VFI1OVEtTUNCUlVuTEhET3A0YnYzNjlaa3BJWXR3c1JOM3dtdDBzekNieEZ0ajYwOTVqU3Jib2hoYUdBU1dwLXNjQjh3VnlrbTN6ekNHSnRreXo5Q0xQT1FNUDZqdE5IR09ZajdKTWNaQ2VDVE9VeHp5Qm5KVDQzT0hyOU1Nc3JEY3hqdk5ZQjFNTXU?oc=5",
         "source": "Elintra.com.ar",
         "date": "Tue, 21 Oct 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Pese a la crisis en las Fuerzas Armadas, Emilia Orozco destacó el nuevo suplemento por título - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcEotSDFGM1FjUl9FSXllVjNLVGFWTFdPNE9TTm1Cd3hKWGZBS3U0eUdpaFRJWjJYcVJ2WFhCZS1SMXVLeUNSNVVWUUY3TkZMN0Ezc0VzWElqS3QtUURUQXlmNDV6Q2pBVmxNd3pabXR0eWpxTFVIb0o0dV9VaU1IUHJKdVB0c0lWR2NGblpKakl1RjJwcW5ESU9CYlp6MUUxSklyS2QyejlkbEtOWHB4eFJGZDE4NWVvTUxIMGVNVkdmb2VULWc?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Fri, 19 Jun 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]

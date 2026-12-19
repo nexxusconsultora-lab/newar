@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-19T10:46:27.725246+00:00",
+  "generated_at": "2026-12-19T15:39:49.782269+00:00",
   "by_politician": {
+    "snac-emilia-orozco": {
+      "total": 159,
+      "positivo": 10,
+      "negativo": 33,
+      "neutral": 116,
+      "score_sum": -46
+    },
+    "snac-flavia-royon": {
+      "total": 176,
+      "positivo": 23,
+      "negativo": 22,
+      "neutral": 131,
+      "score_sum": 13
+    },
+    "concejal-rodrigo-alfredo-perez-quinteros": {
+      "total": 27,
+      "positivo": 1,
+      "negativo": 7,
+      "neutral": 19,
+      "score_sum": -9
+    },
     "concejal-dario-madile": {
       "total": 84,
       "positivo": 5,
@@ -21,13 +42,6 @@
       "negativo": 3,
       "neutral": 12,
       "score_sum": -2
-    },
-    "snac-flavia-royon": {
-      "total": 175,
-      "positivo": 23,
-      "negativo": 22,
-      "neutral": 130,
-      "score_sum": 13
     },
     "sen-luciano-elvira": {
       "total": 9,
@@ -63,13 +77,6 @@
       "negativo": 0,
       "neutral": 2,
       "score_sum": 0
-    },
-    "snac-emilia-orozco": {
-      "total": 158,
-      "positivo": 10,
-      "negativo": 33,
-      "neutral": 115,
-      "score_sum": -46
     },
     "eje-mario-mimessi": {
       "total": 54,
@@ -126,13 +133,6 @@
       "negativo": 7,
       "neutral": 37,
       "score_sum": 1
-    },
-    "concejal-rodrigo-alfredo-perez-quinteros": {
-      "total": 26,
-      "positivo": 1,
-      "negativo": 7,
-      "neutral": 18,
-      "score_sum": -9
     },
     "eje-sergio-camacho": {
       "total": 52,
@@ -226,10 +226,10 @@
       "score_sum": -52
     },
     "sen-daniel-moreno-ovalle": {
-      "total": 41,
+      "total": 38,
       "positivo": 5,
       "negativo": 2,
-      "neutral": 34,
+      "neutral": 31,
       "score_sum": 8
     },
     "sen-carlos-guitian": {
@@ -948,6 +948,156 @@
     }
   },
   "by_day": {
+    "2025-05-11": {
+      "snac-emilia-orozco": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-leonor-minetti": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-flavia-royon": {
+        "total": 4,
+        "score_sum": 0
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "sen-enrique-cornejo-saravia": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "dnac-pablo-outes": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-juan-jose-esteban": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-bernardo-biella": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-claudio-jose-cansino": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-guillermo-alejandro-kripper": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-omar-exeni-arminana": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-dario-madile": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-pablo-emanuel-lopez": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "concejal-maria-florencia-leon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-gustavo-farquharson": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-carlos-maximiliano-casasola": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-gustavo-orlando-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-jorge-miguel-restom": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-01": {
+      "snac-flavia-royon": {
+        "total": 3,
+        "score_sum": 1
+      },
+      "eje-roberto-dib-ashur": {
+        "total": 4,
+        "score_sum": -1
+      },
+      "snac-emilia-orozco": {
+        "total": 2,
+        "score_sum": -2
+      },
+      "gustavo-saenz": {
+        "total": 6,
+        "score_sum": 6
+      },
+      "sen-juan-cruz-cura": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-luis-fernando-albeza": {
+        "total": 1,
+        "score_sum": 7
+      },
+      "dip-luis-gerardo-mendana": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "dip-monica-gabriela-juarez": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "eje-cristina-fiore": {
+        "total": 2,
+        "score_sum": 1
+      },
+      "dip-gaston-guillermo-galindez": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-nicolas-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-sergio-camacho": {
+        "total": 1,
+        "score_sum": 3
+      }
+    },
+    "2026-02-20": {
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-daniel-moreno-ovalle": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2019-12-03": {
       "concejal-dario-madile": {
         "total": 1,
@@ -1340,92 +1490,6 @@
       "concejal-angel-ortiz": {
         "total": 1,
         "score_sum": -2
-      }
-    },
-    "2025-05-11": {
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-leonor-minetti": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 4,
-        "score_sum": 0
-      },
-      "sen-roque-cornejo-avellaneda": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "sen-enrique-cornejo-saravia": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "dnac-pablo-outes": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-juan-jose-esteban": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-claudio-jose-cansino": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-guillermo-alejandro-kripper": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-omar-exeni-arminana": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-dario-madile": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-rodrigo-alfredo-perez-quinteros": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-pablo-emanuel-lopez": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "concejal-maria-florencia-leon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-carlos-maximiliano-casasola": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-jorge-miguel-restom": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-05-03": {
@@ -2298,10 +2362,6 @@
       "concejal-dario-madile": {
         "total": 1,
         "score_sum": 2
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-10-14": {
@@ -3088,60 +3148,6 @@
       "eje-mario-mimessi": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2026-12-01": {
-      "eje-roberto-dib-ashur": {
-        "total": 4,
-        "score_sum": -1
-      },
-      "snac-emilia-orozco": {
-        "total": 2,
-        "score_sum": -2
-      },
-      "gustavo-saenz": {
-        "total": 6,
-        "score_sum": 6
-      },
-      "snac-flavia-royon": {
-        "total": 2,
-        "score_sum": 1
-      },
-      "sen-juan-cruz-cura": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-luis-fernando-albeza": {
-        "total": 1,
-        "score_sum": 7
-      },
-      "dip-luis-gerardo-mendana": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "dip-monica-gabriela-juarez": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "concejal-rodrigo-alfredo-perez-quinteros": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "eje-cristina-fiore": {
-        "total": 2,
-        "score_sum": 1
-      },
-      "dip-gaston-guillermo-galindez": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-nicolas-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-sergio-camacho": {
-        "total": 1,
-        "score_sum": 3
       }
     },
     "2024-03-03": {
@@ -7088,10 +7094,6 @@
       "dip-juan-esteban-romero": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-06-05": {
@@ -10572,10 +10574,6 @@
     },
     "2026-06-15": {
       "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
         "total": 1,
         "score_sum": 0
       }
@@ -15631,12 +15629,6 @@
         "total": 1,
         "score_sum": 0
       }
-    },
-    "2026-02-20": {
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
-      }
     }
   },
   "politicians": [
@@ -15672,7 +15664,7 @@
       "ambito": "Provincial",
       "distrito": "Santa Victoria",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Compromiso por Salta",
@@ -15698,7 +15690,7 @@
       "ambito": "Provincial",
       "distrito": "Cachi",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Compromiso por Salta",
@@ -15725,7 +15717,7 @@
       "ambito": "Provincial",
       "distrito": "Cerrillos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "17 de Junio",
@@ -15751,7 +15743,7 @@
       "ambito": "Provincial",
       "distrito": "Guachipas",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Compromiso por Salta",
@@ -15779,7 +15771,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "La Libertad Avanza",
@@ -15806,7 +15798,7 @@
       "ambito": "Provincial",
       "distrito": "General Güemes",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Unidad",
@@ -15832,7 +15824,7 @@
       "ambito": "Provincial",
       "distrito": "Iruya",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Compromiso por Salta",
@@ -15859,7 +15851,7 @@
       "ambito": "Provincial",
       "distrito": "Chicoana",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "department": "Chicoana",
@@ -15885,7 +15877,7 @@
       "ambito": "Provincial",
       "distrito": "Rivadavia",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Compromiso por Salta",
@@ -15911,7 +15903,7 @@
       "ambito": "Provincial",
       "distrito": "Rosario de Lerma",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Compromiso por Salta",
@@ -15936,7 +15928,7 @@
       "ambito": "Provincial",
       "distrito": "Anta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "department": "Anta",
@@ -15963,7 +15955,7 @@
       "ambito": "Provincial",
       "distrito": "La Poma",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Compromiso por Salta",
@@ -15989,7 +15981,7 @@
       "ambito": "Provincial",
       "distrito": "General José de San Martín",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Unidad",
@@ -16015,7 +16007,7 @@
       "ambito": "Provincial",
       "distrito": "Cafayate",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "bloque": "Unidos por Salta",
@@ -16041,7 +16033,7 @@
       "ambito": "Provincial",
       "distrito": "La Candelaria",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "bloque": "Compromiso por Salta",
@@ -16068,7 +16060,7 @@
       "ambito": "Provincial",
       "distrito": "San Carlos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "department": "San Carlos",
@@ -16094,7 +16086,7 @@
       "ambito": "Provincial",
       "distrito": "Orán",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "department": "Orán",
@@ -16120,7 +16112,7 @@
       "ambito": "Provincial",
       "distrito": "La Viña",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "department": "La Viña",
@@ -16148,7 +16140,7 @@
       "ambito": "Provincial",
       "distrito": "Los Andes",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "department": "Los Andes",
@@ -16175,7 +16167,7 @@
       "ambito": "Provincial",
       "distrito": "Molinos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "department": "Molinos",
@@ -16203,7 +16195,7 @@
       "ambito": "Provincial",
       "distrito": "Metán",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2023",
       "term_end": "2027",
       "department": "Metán",
@@ -16229,7 +16221,7 @@
       "ambito": "Provincial",
       "distrito": "Rosario de la Frontera",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2027",
       "department": "Rosario de la Frontera",
@@ -16254,7 +16246,7 @@
       "ambito": "Provincial",
       "distrito": "La Caldera",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "term_start": "2025",
       "term_end": "2029",
       "department": "La Caldera",
@@ -16282,7 +16274,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-alejandra-beatriz-navarro",
@@ -16300,7 +16292,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-hector-orlando-escobar",
@@ -16318,7 +16310,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-federico-miguel-canizares",
@@ -16336,7 +16328,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-patricio-penalba-arias",
@@ -16355,7 +16347,7 @@
       "ambito": "Provincial",
       "distrito": "Cafayate",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16378,7 +16370,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-laura-deolinda-cartuccia",
@@ -16398,7 +16390,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16421,7 +16413,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-isabel-marcelina-de-vita",
@@ -16439,7 +16431,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-omar-exeni-arminana",
@@ -16458,7 +16450,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16481,7 +16473,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-maria-cristina-frisoli",
@@ -16499,7 +16491,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-monica-gabriela-juarez",
@@ -16518,7 +16510,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Dr. René Favaloro",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16541,7 +16533,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-david-jesus-leiva",
@@ -16559,7 +16551,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-julieta-estefania-perdigon-weber",
@@ -16577,7 +16569,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-noelia-cecilia-rigo-barea",
@@ -16595,7 +16587,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-juan-esteban-romero",
@@ -16613,7 +16605,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-juan-carlos-francisco-roque-posse",
@@ -16631,7 +16623,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-maria-victoria-saicha-ibanez",
@@ -16649,7 +16641,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-enrique-daniel-sansone",
@@ -16667,7 +16659,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-sofia-sierra",
@@ -16685,7 +16677,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-adrian-alfredo-valenzuela-giantomasi",
@@ -16705,7 +16697,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16729,7 +16721,7 @@
       "ambito": "Provincial",
       "distrito": "Capital",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16753,7 +16745,7 @@
       "ambito": "Provincial",
       "distrito": "Cerrillos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16776,7 +16768,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-maria-del-socorro-lopez",
@@ -16794,7 +16786,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-german-dario-ralle",
@@ -16813,7 +16805,7 @@
       "ambito": "Provincial",
       "distrito": "Gral. Güemes",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16838,7 +16830,7 @@
       "ambito": "Provincial",
       "distrito": "Gral. Güemes",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Guachipas Y Por General Güemes",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16861,7 +16853,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-franco-esteban-francisco-hernandez-berni",
@@ -16879,7 +16871,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-matias-monteagudo",
@@ -16897,7 +16889,7 @@
       "ambito": "Provincial",
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Unión Salteña - Ucr",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16920,7 +16912,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-jorge-miguel-restom",
@@ -16939,7 +16931,7 @@
       "ambito": "Provincial",
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -16962,7 +16954,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-ernesto-gerardo-guanca",
@@ -16980,7 +16972,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-ricardo-german-vargas",
@@ -16998,7 +16990,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-gustavo-javier-pantaleon",
@@ -17016,7 +17008,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-francisco-fabio-rodriguez",
@@ -17034,7 +17026,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-roberto-angel-bonifacio",
@@ -17052,7 +17044,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-esteban-amat-lacroix",
@@ -17071,7 +17063,7 @@
       "ambito": "Provincial",
       "distrito": "La Viña",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -17094,7 +17086,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-gustavo-bernardo-dantur",
@@ -17113,7 +17105,7 @@
       "ambito": "Provincial",
       "distrito": "Metán",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -17136,7 +17128,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-antonio-sebastian-otero",
@@ -17154,7 +17146,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-fabio-enrique-lopez",
@@ -17173,7 +17165,7 @@
       "ambito": "Provincial",
       "distrito": "Molinos",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -17196,7 +17188,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-patricia-del-carmen-hucena",
@@ -17215,7 +17207,7 @@
       "ambito": "Provincial",
       "distrito": "Orán",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -17238,7 +17230,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-martin-miguel-perez",
@@ -17256,7 +17248,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-teodora-ramona-riquelme",
@@ -17274,7 +17266,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-claudia-gloria-seco",
@@ -17292,7 +17284,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-moises-justiniano-balderrama",
@@ -17310,7 +17302,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-rogelio-guaipo-segundo",
@@ -17329,7 +17321,7 @@
       "ambito": "Provincial",
       "distrito": "Rivadavia",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -17352,7 +17344,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-gustavo-orlando-orozco",
@@ -17371,7 +17363,7 @@
       "ambito": "Provincial",
       "distrito": "R. de la Frontera",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
@@ -17394,7 +17386,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-mabel-veronica-janeth-barboza",
@@ -17412,7 +17404,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-elena-nahir-diaz",
@@ -17430,7 +17422,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "dip-osvaldo-francisco-acosta",
@@ -17448,7 +17440,7 @@
       "vigencia": "ex",
       "cargo": "Diputado/a provincial",
       "ambito": "Provincial",
-      "verificado_en": "2026-12-18"
+      "verificado_en": "2026-12-19"
     },
     {
       "id": "concejal-agustina-alvarez-eichele",
@@ -17465,7 +17457,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17490,7 +17482,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Yo Participo",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/04/16/madile-en-el-acto-por-la-fundacion-de-salta-realizar-la-ceremonia-en-el-barrio-permite-que-los-vecinos-sean-parte-de-esta-fiesta/",
       "bloque_fecha": "2026-04-16",
@@ -17515,7 +17507,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Memoria y Movilización",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17539,7 +17531,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Gustavo Sáenz Conducción",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17564,7 +17556,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17590,7 +17582,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17614,7 +17606,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17637,7 +17629,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17661,7 +17653,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Yo Participo",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17685,7 +17677,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Vamos Salta",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/05/15/la-comision-de-disciplina-del-cd-emitio-hoy-dictamen-en-relacion-a-la-situacion-del-concejal-carlos-casasola/",
       "bloque_fecha": "2026-05-15",
@@ -17709,7 +17701,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Pulso Colectivo",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/04/16/madile-en-el-acto-por-la-fundacion-de-salta-realizar-la-ceremonia-en-el-barrio-permite-que-los-vecinos-sean-parte-de-esta-fiesta/",
       "bloque_fecha": "2026-04-16",
@@ -17734,7 +17726,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17758,7 +17750,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17782,7 +17774,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17805,7 +17797,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17829,7 +17821,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Libertad y Progreso",
       "bloque_fuente": "https://cuartopodersalta.com.ar/que-siga-el-show-concejales-y-diputados-que-supimos-conseguir/",
       "bloque_fecha": "2025-12",
@@ -17852,7 +17844,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17875,7 +17867,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Juntos",
       "bloque_fuente": "https://cuartopodersalta.com.ar/que-siga-el-show-concejales-y-diputados-que-supimos-conseguir/",
       "bloque_fecha": "2025-12",
@@ -17898,7 +17890,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Unión Cívica Radical",
       "bloque_fuente": "https://cdsalta.gob.ar/index.php/2026/04/16/madile-en-el-acto-por-la-fundacion-de-salta-realizar-la-ceremonia-en-el-barrio-permite-que-los-vecinos-sean-parte-de-esta-fiesta/",
       "bloque_fecha": "2026-04-16",
@@ -17925,7 +17917,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17948,7 +17940,7 @@
       "ambito": "Municipal",
       "distrito": "Ciudad de Salta",
       "vigencia": "vigente",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "bloque_fuente": "https://www.vocescriticas.com/noticias/2025/12/16/190252-de-esta-manera-quedo-conformado-el-concejo-de-salta",
       "bloque_fecha": "2025-12",
@@ -17976,7 +17968,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Senador/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "department": "Salta",
       "fuente_id": "NAC-LEG-SEN",
       "recurso_id": "REC-NAC-SEN-JSON-SENADORES",
@@ -18001,7 +17993,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Senador/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "department": "Salta",
       "fuente_id": "NAC-LEG-SEN",
       "recurso_id": "REC-NAC-SEN-JSON-SENADORES",
@@ -18026,7 +18018,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Senador/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "department": "Salta",
       "fuente_id": "NAC-LEG-SEN",
       "recurso_id": "REC-NAC-SEN-JSON-SENADORES",
@@ -18048,7 +18040,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
       "fuente_id": "NAC-LEG-HCDN",
       "recurso_id": "REC-NAC-HCDN-BLOQUES",
@@ -18071,7 +18063,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
       "fuente_id": "NAC-LEG-HCDN",
       "recurso_id": "REC-NAC-HCDN-BLOQUES",
@@ -18094,7 +18086,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
       "fuente_id": "NAC-LEG-HCDN",
       "recurso_id": "REC-NAC-HCDN-BLOQUES",
@@ -18117,7 +18109,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
       "fuente_id": "NAC-LEG-HCDN",
       "recurso_id": "REC-NAC-HCDN-BLOQUES",
@@ -18139,7 +18131,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
       "fuente_id": "NAC-LEG-HCDN",
       "recurso_id": "REC-NAC-HCDN-BLOQUES",
@@ -18161,7 +18153,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
       "fuente_id": "NAC-LEG-HCDN",
       "recurso_id": "REC-NAC-HCDN-BLOQUES",
@@ -18183,7 +18175,7 @@
       "distrito": "Salta",
       "vigencia": "vigente",
       "role": "Diputado/a nacional por Salta",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "source_url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
       "fuente_id": "NAC-LEG-HCDN",
       "recurso_id": "REC-NAC-HCDN-BLOQUES",
@@ -18205,7 +18197,7 @@
       "distrito": "Anta",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18229,7 +18221,7 @@
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -18253,7 +18245,7 @@
       "distrito": "Los Andes",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -18277,7 +18269,7 @@
       "distrito": "Chicoana",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18301,7 +18293,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -18325,7 +18317,7 @@
       "distrito": "Rivadavia",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18349,7 +18341,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -18373,7 +18365,7 @@
       "distrito": "Santa Victoria",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -18397,7 +18389,7 @@
       "distrito": "Iruya",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18422,7 +18414,7 @@
       "distrito": "Anta",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18447,7 +18439,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -18471,7 +18463,7 @@
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -18495,7 +18487,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -18520,7 +18512,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Conservador Popular",
       "term_start": "2023",
       "term_end": "2027",
@@ -18544,7 +18536,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -18568,7 +18560,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -18592,7 +18584,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Unión Cívica Radical",
       "term_start": "2023",
       "term_end": "2027",
@@ -18617,7 +18609,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18641,7 +18633,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18665,7 +18657,7 @@
       "distrito": "Rosario de Lerma",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Griselda Galleguillos",
       "term_start": "2023",
       "term_end": "2027",
@@ -18689,7 +18681,7 @@
       "distrito": "Metán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18713,7 +18705,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Partido De La Reconquista",
       "term_start": "2023",
       "term_end": "2027",
@@ -18737,7 +18729,7 @@
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18761,7 +18753,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Salta Independiente",
       "term_start": "2025",
       "term_end": "2029",
@@ -18786,7 +18778,7 @@
       "distrito": "Cerrillos",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -18810,7 +18802,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18835,7 +18827,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18859,7 +18851,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -18883,7 +18875,7 @@
       "distrito": "Metán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -18907,7 +18899,7 @@
       "distrito": "R. de la Frontera",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -18931,7 +18923,7 @@
       "distrito": "La Caldera",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -18955,7 +18947,7 @@
       "distrito": "Gral. San Martín",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -18979,7 +18971,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -19003,7 +18995,7 @@
       "distrito": "Anta",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -19028,7 +19020,7 @@
       "distrito": "Guachipas",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Guachipas Y Por General Güemes",
       "term_start": "2023",
       "term_end": "2027",
@@ -19052,7 +19044,7 @@
       "distrito": "La Candelaria",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -19077,7 +19069,7 @@
       "distrito": "Cachi",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -19101,7 +19093,7 @@
       "distrito": "Rosario de Lerma",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -19125,7 +19117,7 @@
       "distrito": "La Poma",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -19148,7 +19140,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -19173,7 +19165,7 @@
       "distrito": "Orán",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2025",
       "term_end": "2029",
@@ -19197,7 +19189,7 @@
       "distrito": "San Carlos",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "Todos Por Salta",
       "term_start": "2023",
       "term_end": "2027",
@@ -19221,7 +19213,7 @@
       "distrito": "Capital",
       "vigencia": "vigente",
       "source_url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "verificado_en": "2026-12-18",
+      "verificado_en": "2026-12-19",
       "bloque": "La Libertad Avanza",
       "term_start": "2025",
       "term_end": "2029",
@@ -19505,6 +19497,10 @@
       "count": 10
     },
     {
+      "term": "elintra",
+      "count": 9
+    },
+    {
       "term": "acompaña",
       "count": 9
     },
@@ -19515,10 +19511,6 @@
     {
       "term": "legisladores",
       "count": 9
-    },
-    {
-      "term": "elintra",
-      "count": 8
     },
     {
       "term": "gobernabilidad",
@@ -19541,11 +19533,11 @@
       "count": 7
     },
     {
-      "term": "cambios",
+      "term": "emilia",
       "count": 6
     },
     {
-      "term": "saeta",
+      "term": "orozco",
       "count": 6
     }
   ],
