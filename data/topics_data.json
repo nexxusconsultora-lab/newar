@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T05:03:26.149263+00:00",
+  "generated_at": "2026-12-19T10:46:28.511433+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 884,
+      "total_mentions": 885,
       "sentiment_breakdown": {
-        "positivo": 70,
+        "positivo": 71,
         "negativo": 82,
         "neutral": 732
       },
       "sentiment_by_day": {
         "2026-12-18": {
-          "total": 14,
-          "score_sum": 4
+          "total": 15,
+          "score_sum": 6
         },
         "2026-12-16": {
           "total": 15,
@@ -464,11 +464,11 @@
       "top_topics": [
         {
           "term": "tribuno",
-          "count": 141
+          "count": 140
         },
         {
           "term": "presupuesto",
-          "count": 132
+          "count": 133
         },
         {
           "term": "informate",
@@ -480,7 +480,7 @@
         },
         {
           "term": "diputados",
-          "count": 33
+          "count": 32
         },
         {
           "term": "pasa",
@@ -488,7 +488,7 @@
         },
         {
           "term": "senado",
-          "count": 22
+          "count": 23
         },
         {
           "term": "debate",
@@ -602,6 +602,13 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "El Senado aprobó el Presupuesto 2027 con más fondos para universidades - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY1hKSkhndkwyd1pCM04zQXh4bTEtZFNxa3dYdHM3NU04bmY3Y1hNWlBYQmFEYk5OSmdnZFZWS0VXa2c2c1dZNkZpSmxoS1FUenJsQXJLc09YMEhRbDJfUUFEY0QwWURPSG1qdEVHM3FWRjJYa0tTNUFNSmR4RjA1ZEFqd2tCaUtkclNLTTJOWUNyOElfZi04RW5VdjgwVkc0d1F5SUlRZnNFT1Z5TU9COXZsd3BsYnluSl9pcjlsNll1cHcyc0VSRFRDalEtNE8wNTB5YVdwWWdLZ9IB5wFBVV95cUxPeDNFTHhYcUdRNjQ1c3U5RElYM0pZdnZ1VVgxeDhFRUUzRl9UeUhtc191aGdRZ0lyREVPd0UwSzNtdnN1a005SjBfMEs2Y0VyRmc1amxDcWdRbkJxSlNTYlVaUnBGZ3pmUHVHTjVZR0tOS1g2NHBnMlYtOVVZeVgybm5YeEtkWDZKbUZWR1B5RWM0cTlYN1VCdmt3dlBqa0xqV0x0QzZEVmZ2Uk1Fd29yb29ON0NQR0dOamliaXNNX1d5MS1QNDJwQXgxU2xMYThNNEkxY1pXYjJWeXE1dHpEcWw3dGtxV3M?oc=5",
+          "source": "El Tribuno",
+          "date": "Fri, 18 Dec 2026 01:57:00 GMT",
+          "sentiment_label": "positivo"
+        },
         {
           "title": "El Senado de la Nación volvería a sesionar antes que termine el año - Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa295VG5kY2p5QUdhMHJoTXJyV1R3aUFqR29XUDFFeFl1eHY4Y1IxUUFjMVJ1ZjBnNzFUekZOVDJ2eWpfSHV1dFU5OGI1cy01WXg1Z3phQTFGRndhSm9UR08xaDl0MzZoTVdlZE56SEdOQkh1MHpmbHZTbXB3WWZQUWFXUEVINFBMNU81Nkc0ek5saG15SmVmT2V4RlBrNUFQcnZ5VDFSZ2ZtdnY4NjdmVnQ1UlZGelZ6S04xWF9HSEluRW02eXRvdjBCVHFTSUJ50gHfAUFVX3lxTE05OUNpUGZNakQtLWhXclh6RS0zUWhKOGs2S2pQcWZWTDQ3NTAtT3ZuSm1vZzZUdXJoaFVwUHdVTXg0Z2ZEcUNHdWIwVHNNcDB3RHFuU1BZemxxMjUwSlBLbHhEaE5pY2dJNGgzVGNSN2JXbU9wdVNvQ0FlRTdBU3dpdnA2dFZmOWt2TWkteHAzQW9LSFI0dFRRVk4wVE5WQmJtd1V5UEhtQzJwTFFtOW5jWi1zTUN2VWVHc2Y0Y1c2WDJ3M1JvM19RanBGak1saE1tS0ZmVlFNLTJuMlFSeFE?oc=5",
@@ -803,13 +810,6 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0ZXRzkwSTNlZW1oWkdPZHdURnoteG1uOEItdC1WTGZVVU9rZXo3ZXFBMlB1ODRBNlNJZzB1UWlWbkF6TUhaeWVGdVc1NlNycEdhNFhkcEpfVldodkdiU3dpUEFoLWlWX3NhMHktVlJSaTVNOEhfTk91ZUxuSVd5Q0pzcW10Z3gxSV84djRvb0tTOGNZajNKSmdrWWR4Tm1oVlc5czFlVXB2c3lqVHRHcHVqVXd3cFdCWjUtMg?oc=5",
           "source": "El Tribuno",
           "date": "Thu, 17 Dec 2026 04:57:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Bósques de Palermo - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xRnVTUlVCQVd6WkJmNUF3bHJtZFc2SmduVndhWVBmcGxaRU5xLUFRSksxV2dkUDhqcUlVV29tTWlnR1gwYnY1OGZBeDNGMDkzdW5lNHNkS1A4LVQ4LWJuQ2NOUUwtU1E4RjdaX25ndzZ0SndCZ25Yam5VVS1iNE0?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 05 Nov 2026 08:00:00 GMT",
           "sentiment_label": "neutral"
         }
       ]

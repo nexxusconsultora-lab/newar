@@ -4621,11 +4621,11 @@
     "id": "sen-daniel-moreno-ovalle",
     "name": "Daniel Roberto Moreno Ovalle",
     "role": "Senador/a provincial por La Caldera",
-    "total_mentions": 42,
+    "total_mentions": 41,
     "sentiment_breakdown": {
       "positivo": 5,
       "negativo": 2,
-      "neutral": 35
+      "neutral": 34
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -4777,10 +4777,6 @@
         "score_sum": 0
       },
       "2026-06-15": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-06-05": {
         "total": 1,
         "score_sum": 0
       }
@@ -17936,13 +17932,17 @@
     "id": "concejal-dario-madile",
     "name": "Darío Madile",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 83,
+    "total_mentions": 84,
     "sentiment_breakdown": {
       "positivo": 5,
       "negativo": 13,
-      "neutral": 65
+      "neutral": 66
     },
     "sentiment_by_day": {
+      "2019-12-03": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-04-17": {
         "total": 2,
         "score_sum": -4
@@ -18367,6 +18367,13 @@
     ],
     "recent_articles": [
       {
+        "title": "Últimas noticias de Darío Madile hoy - Que Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xQzBibnNFdzBxVkJhdUtkWDZZaXVZbjV5SFpIRXUwaTJtV0lNZE1HSlJsN0NYQlZ2TFc1TUxCMHNjWllIT1hxVXdnN3hfby1PNTR4bVlnYzJSZ0lpTERhUk9LeUU?oc=5",
+        "source": "Que Pasa Salta",
+        "date": "Tue, 03 Dec 2019 14:47:42 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
         "title": "|VIDEO| Darío Madile defendió al Concejo y minimizó críticas: “Un foco o una vereda también cambian la vida” - Voces Criticas - Salta",
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZWotQmhMb2RmYldDTlVWSXU2UVN5dzQwdjJOY0NZLXhuZ1ZKeUQ4TksySmdUNkZYWXlPaVNYR2NuSUlhM0hKWURJQjZnWnBhaWlXUFRNVm9tN1JZVGtuV05KajVRRTgtSHpSTURhRkZtaHRNQ3ozd21pVXRLRzZGMjZ6Yk1KaWtyMGUxZXNNSzJSVUhHR0lyeDhma0RaVldNZnlnbWZxZXV2X2hqVV8wMUtaZWpBUHVZc2J4VzhxOGUtR3E0dTNQcGxzOEVFLVJJMzNpZHkwX2UyVGlaTXAyNE05dS1wWjhmQVF3a204ajUzQdIB9wFBVV95cUxNS2NDOUdZMjNzSUlWdHN4MHNQNnk3ZlZtUUZpQTlhUk1vMjhkYzlldDRwYk9wWVlwVWthd1hXR0NkUDJLek9lWkZfTWFObTdocEFVcGptNnZzTGxxUkh3NWt3VVJNd0pBQmlIVUx3R2FMQXhiX2M2Q0ZuVUZlN1VhSGZIZ2pSTWdiaEJzaVZjYnVyNzdPbl9mTXVHQ0I0dTNzRjRzQTJqYk5HM1d4emgtR2NFeXpYdUtxeS02RTlUbTNnazNScXV0MUdwcXZadjFYc3pQTEl3a1htcElySjF1V1cxOEs0anMwdllpYnNldjZLUm9NYWRv?oc=5",
         "source": "Voces Criticas - Salta",
@@ -18567,13 +18574,6 @@
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNGR2bUlyanhjM2RheU0xc1VQOWNLSmt1S3pySy0tR2NlOWxYTjhwYWRiTHpIbVZSTElXUmJmUnM3MnJmQXRtWVFRZ0w5dWtFSVViRUhEbVQyT2NQa2w2VUF2d1N1QjYxT0VMRjJnVkxMRloxRXVWa2hLbzI5R2t0LTZ1c1R3RnFYN1VSdDBMQk91ZEszWmFWLW1ubTFsQzhjNFRXSDdJWTA2Nk90Q25zX2NIQlFvOEY4SzNnRTI2YXlYdnRubFNLQTc4MU9ub0tk0gHWAUFVX3lxTE8taW9jSUxGbmtlVDVtNXVxRnlUNHJCT3N5WHdhay1pOXBmU2FoWGxLZHN5cXdaQ0gtZmo2REJlLTd6ZjYzbEpPQnNoS0dzUG9YMkRrSFJrUGVMS0kwNFVvdWpyMVdYSGF1ZERpVVA2RVZ1bGNZSUthSG15S0dUM1drOVA0cmpTUXBVWGdUZ2c2bkZpeGVMNVNfbnYzZmtNbElxNFR1R25KRmdpWTVucVRKc2luT2hTSHlVTEJHOGxCWVBaMTNDSzdEeVVTeXFZaHVselBRZlE?oc=5",
         "source": "Voces Criticas - Salta",
         "date": "Thu, 12 Sep 2019 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Votó Darío Madile: \"Hay que priorizar los destinos de la ciudad de Salta\" - Voces Criticas - Salta",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMlhUaUJQT2NsS2N2bU5KNHo0Nnd5YmdGdnp2SlpoSUJyTENBTUlrQlBPM1YwZkt4ZEFubTByaXY2QXdMLTZXQndRZzZTalFyLTVJblpkOVVLVk1uc2RIMW9lR1I5ek5mUUt3U1YyYmJLa2h6Qndxa1hTdHJBX0JQQWFHZWxKZUhZdHBiWkxrOVVlUnQzVVFKamVPdjQyYVRFVTFTUmZZRmdRTVhwUUR0Tkc2ZzNHdFQ2UnpvMHI0OTVWZi1aWUHSAcsBQVVfeXFMTkdDY3FtWVVXdjcwU0N6dnFVdk1WdTkweWdmdURWa3k0Vklnekc0NEVmWFNxdlBPRnRkQkl0SmNnMlVScmxOX0w2T3RWX19xMS1hSy01REwzMVpWSXlSUEZDWHV1VTl3ekZ3dWdGR1ByRkNSZkRJUVltbTdUTW5ycmhWLXpTcjdGNFBQX2Y5SW5uay1tWEh5SkQ5TGo0RFBSRnFMOU1IeUZOWkZOaWtyUnEzNnphZGZNT2Zjb05maEY5azhVbmMwYWhRNUE?oc=5",
-        "source": "Voces Criticas - Salta",
-        "date": "Sun, 14 May 2023 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]

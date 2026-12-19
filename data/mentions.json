@@ -1,5 +1,21 @@
 [
   {
+    "id": "b48b55dfc39fba23",
+    "match_in": "titulo",
+    "politician_id": "concejal-dario-madile",
+    "politician_name": "Darío Madile",
+    "title": "Últimas noticias de Darío Madile hoy - Que Pasa Salta",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xQzBibnNFdzBxVkJhdUtkWDZZaXVZbjV5SFpIRXUwaTJtV0lNZE1HSlJsN0NYQlZ2TFc1TUxCMHNjWllIT1hxVXdnN3hfby1PNTR4bVlnYzJSZ0lpTERhUk9LeUU?oc=5",
+    "source": "Que Pasa Salta",
+    "published": "Tue, 03 Dec 2019 14:47:42 GMT",
+    "published_iso": "2019-12-03T14:47:42+00:00",
+    "collected_at": "2026-12-19T10:45:10.217583+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
     "id": "1630ef6af56d06da",
     "match_in": "titulo",
     "politician_id": "gustavo-saenz",
@@ -62241,20 +62257,5 @@
     "sentiment_score": 0,
     "sentiment_label": "neutral",
     "published_iso": "2026-06-15T07:00:00+00:00"
-  },
-  {
-    "id": "ff27251655aa8df8",
-    "politician_id": "sen-daniel-moreno-ovalle",
-    "politician_name": "Daniel Roberto Moreno Ovalle",
-    "title": "Uno por uno: cómo votó cada diputado salteño la suba de las jubilaciones y del bono extraordinario - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnJ6SGxENmc3VGMyMzhpVEEyb1RGUkowTUFqZ2g0QkFIal9DcnBvVmF6eW9STVN3VkJqaHpfb3NkZWNibmpOSGxnd2xaMUZpUGxsVHVOVjdKTkZUYXptMFltTVQxNFljWTNicjMzbFRmLVlLdjZtMWpUemhpVHlLSzBTcHNmRXFJck05N3p2MDFfSlgtRjRxWlZBczFGSVJQR1c0QWJQZE1qNUJaV2t4anRZV2RtNkhkVU5hTk1JZmRXMjZhSFcwMHl4UjQ3LVFmNm9GNHZsS3FvcVg2WFHSAeMBQVVfeXFMTWNtTk9WNjd0dnFkSkpSbU50RjNfSGcxRldGczF0SkdQdWVQOERFVnZLQ2Zmd3dNT1FnRkF6Q1Z1SlQzTEh3djd5MDN4dlhHem9OSVp2b3JkaEVfWkl3TW94S1FuTl9fZEE5NFIzRmh0YzNzOFNDMzZDczFuMnk3VU5oU3VWemxFOFNSRl9LSy1ULURoREJMcXROV3A5cmViUElQUkpVQ3Z0a054YjlKNkVQQl9zbmZMam5aaVhtTEtlRzlCWWpaUjJQT1FoSTd0VmVuS1NCYnJ3UzRSNUdxVXdjQVU?oc=5",
-    "source": "El Tribuno",
-    "published": "Thu, 05 Jun 2025 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:33.304019+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2025-06-05T07:00:00+00:00"
   }
 ]
