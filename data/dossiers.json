@@ -3,13 +3,17 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 633,
+    "total_mentions": 634,
     "sentiment_breakdown": {
-      "positivo": 193,
+      "positivo": 194,
       "negativo": 110,
       "neutral": 330
     },
     "sentiment_by_day": {
+      "2026-12-19": {
+        "total": 1,
+        "score_sum": 2
+      },
       "2026-12-18": {
         "total": 15,
         "score_sum": -3
@@ -662,7 +666,7 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 63
+        "count": 64
       },
       {
         "term": "gustavo",
@@ -794,6 +798,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Asadores, miradores y juegos: Sáenz anunció las mejoras que tendrá el dique Las Lomitas - Que Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUpLU29pdnpUdUFpN2pNdVNyWi1uM2xzQmh5Sk1UUDd4dGdfQnFLR1hNTG8yakQteVhaRndKdFAtT3YwTXUyT1VLc2E4YWtGc2NBRGVwUXZ1N1dMTHVTM0x0dEt1eFBSZ0JjRDNKRTFqekFlaUp3SnRYNW9RdXFOQXpzaDTSAYQBQVVfeXFMUHlKS1NvaXZ6VHVBaTdqTXVTclotbjNsc0JoeUpNVFA3eHRnX0JxS0dYTUxvMmpELXlYWkZ3SnRQLU92ME11Mk9VS3NhOGFrRnNjQURlcFF2dTdXTEx1UzNMdHRLdXhQUmdCY0QzSkUxanpBZWlKd0p0WDVvUXVxTkF6c2g0?oc=5",
+        "source": "Que Pasa Salta",
+        "date": "Sat, 19 Dec 2026 00:26:53 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Gustavo Sáenz supervisó las obras de renovación del dique Las Lomitas en Campo Quijano",
         "link": "https://www.vocescriticas.com/noticias/2026/12/18/231274-gustavo-saenz-superviso-las-obras-de-renovacion-del-dique-las-lomitas-en-campo-quijano",
@@ -996,13 +1007,6 @@
         "source": "Voces Críticas",
         "date": "Thu, 17 Dec 2026 14:47:25 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Elecciones provinciales 2027: “Confiamos que Gustavo Sáenz sea de nuevo candidato”",
-        "link": "https://informatesalta.com.ar/lup-94-7-salta/elecciones-provinciales-2027---confiamos-que-gustavo-saenz-sea-de-nuevo-candidato--_a6b23e760d642ae6fefefb163",
-        "source": "Informate Salta",
-        "date": "Thu, 17 Dec 2026 14:15:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -4493,11 +4497,11 @@
     "id": "sen-luciano-elvira",
     "name": "Luciano José Elvira",
     "role": "Senador/a provincial por Rosario de la Frontera",
-    "total_mentions": 10,
+    "total_mentions": 9,
     "sentiment_breakdown": {
       "positivo": 4,
       "negativo": 1,
-      "neutral": 5
+      "neutral": 4
     },
     "sentiment_by_day": {
       "2026-01-06": {
@@ -4535,10 +4539,6 @@
       "2026-07-09": {
         "total": 1,
         "score_sum": 2
-      },
-      "2025-12-17": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -4614,13 +4614,6 @@
         "source": "Nuevo Diario de Salta",
         "date": "Thu, 09 Jul 2026 07:00:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Cuál será la función de Javier Mónico como nuevo Secretario de Justicia de Salta - Expresión del Sur",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQUlQZElYZlZ6VzdmSFF4akw0T0xfLXN1ODVBbEFzQktUY1RlT0pMS2xyeGFmU3N5LUl6NENYWWlKa240SEVnSmpDa2pYZnZpY3hEWW9URGx0TXlXM3ZzcHdXck1lSnZZWlJnSnVQNUN4Y2NGTkpTempQZUpLTGtYOXhIVkU0aXhUZUVoWU9HSHFtUU1fbVVZczg0Z2daTVJfS2dEU2tGbGRGLS10TE5teFhpNVJIYXpPSVZuLWMxWTZzRHVDTWc?oc=5",
-        "source": "Expresión del Sur",
-        "date": "Wed, 17 Dec 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },

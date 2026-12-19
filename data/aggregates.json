@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-19T00:07:49.066188+00:00",
+  "generated_at": "2026-12-19T05:03:25.318465+00:00",
   "by_politician": {
+    "gustavo-saenz": {
+      "total": 634,
+      "positivo": 194,
+      "negativo": 110,
+      "neutral": 330,
+      "score_sum": 254
+    },
     "dip-sergio-mauricio-lopez": {
       "total": 17,
       "positivo": 2,
@@ -16,18 +23,11 @@
       "score_sum": 13
     },
     "sen-luciano-elvira": {
-      "total": 10,
+      "total": 9,
       "positivo": 4,
       "negativo": 1,
-      "neutral": 5,
+      "neutral": 4,
       "score_sum": 6
-    },
-    "gustavo-saenz": {
-      "total": 633,
-      "positivo": 193,
-      "negativo": 110,
-      "neutral": 330,
-      "score_sum": 252
     },
     "eje-juan-vilchez": {
       "total": 20,
@@ -948,6 +948,16 @@
     }
   },
   "by_day": {
+    "2026-12-19": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "eje-juan-vilchez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-12-17": {
       "dip-sergio-mauricio-lopez": {
         "total": 1,
@@ -1094,12 +1104,6 @@
       "sen-roque-cornejo-avellaneda": {
         "total": 2,
         "score_sum": 2
-      }
-    },
-    "2026-12-19": {
-      "eje-juan-vilchez": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-02-29": {
@@ -5720,10 +5724,6 @@
         "score_sum": 0
       },
       "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-luciano-elvira": {
         "total": 1,
         "score_sum": 0
       }
@@ -19492,63 +19492,63 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 39
+      "count": 37
     },
     {
       "term": "gustavo",
-      "count": 18
-    },
-    {
-      "term": "respuestas",
-      "count": 15
-    },
-    {
-      "term": "agilizar",
-      "count": 14
-    },
-    {
-      "term": "justicia",
-      "count": 14
-    },
-    {
-      "term": "proponen",
-      "count": 14
-    },
-    {
-      "term": "desburocratizar",
-      "count": 14
-    },
-    {
-      "term": "algunos",
-      "count": 14
-    },
-    {
-      "term": "trámites",
-      "count": 14
-    },
-    {
-      "term": "tributaria",
-      "count": 13
-    },
-    {
-      "term": "congreso",
-      "count": 12
+      "count": 17
     },
     {
       "term": "milei",
       "count": 11
     },
     {
-      "term": "acompaña",
-      "count": 10
-    },
-    {
       "term": "pero",
       "count": 10
     },
     {
-      "term": "elintra",
+      "term": "acompaña",
       "count": 9
+    },
+    {
+      "term": "congreso",
+      "count": 9
+    },
+    {
+      "term": "legisladores",
+      "count": 9
+    },
+    {
+      "term": "elintra",
+      "count": 8
+    },
+    {
+      "term": "gobernabilidad",
+      "count": 8
+    },
+    {
+      "term": "tributaria",
+      "count": 7
+    },
+    {
+      "term": "ignacio",
+      "count": 7
+    },
+    {
+      "term": "jarsún",
+      "count": 7
+    },
+    {
+      "term": "gabinete",
+      "count": 7
+    },
+    {
+      "term": "presupuesto",
+      "count": 7
+    },
+    {
+      "term": "cambios",
+      "count": 6
     }
   ],
   "comentions": [

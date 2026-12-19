@@ -1,5 +1,21 @@
 [
   {
+    "id": "1630ef6af56d06da",
+    "match_in": "titulo",
+    "politician_id": "gustavo-saenz",
+    "politician_name": "Gustavo Sáenz",
+    "title": "Asadores, miradores y juegos: Sáenz anunció las mejoras que tendrá el dique Las Lomitas - Que Pasa Salta",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUpLU29pdnpUdUFpN2pNdVNyWi1uM2xzQmh5Sk1UUDd4dGdfQnFLR1hNTG8yakQteVhaRndKdFAtT3YwTXUyT1VLc2E4YWtGc2NBRGVwUXZ1N1dMTHVTM0x0dEt1eFBSZ0JjRDNKRTFqekFlaUp3SnRYNW9RdXFOQXpzaDTSAYQBQVVfeXFMUHlKS1NvaXZ6VHVBaTdqTXVTclotbjNsc0JoeUpNVFA3eHRnX0JxS0dYTUxvMmpELXlYWkZ3SnRQLU92ME11Mk9VS3NhOGFrRnNjQURlcFF2dTdXTEx1UzNMdHRLdXhQUmdCY0QzSkUxanpBZWlKd0p0WDVvUXVxTkF6c2g0?oc=5",
+    "source": "Que Pasa Salta",
+    "published": "Sat, 19 Dec 2026 00:26:53 GMT",
+    "published_iso": "2026-12-19T00:26:53+00:00",
+    "collected_at": "2026-12-19T05:01:23.591331+00:00",
+    "sentiment_score": 2,
+    "sentiment_label": "positivo"
+  },
+  {
     "id": "8eed02a93116d743",
     "match_in": "titulo",
     "politician_id": "dip-sergio-mauricio-lopez",
@@ -62240,20 +62256,5 @@
     "sentiment_score": 0,
     "sentiment_label": "neutral",
     "published_iso": "2025-06-05T07:00:00+00:00"
-  },
-  {
-    "id": "bf8d132d0f5ca5d0",
-    "politician_id": "sen-luciano-elvira",
-    "politician_name": "Luciano José Elvira",
-    "title": "Cuál será la función de Javier Mónico como nuevo Secretario de Justicia de Salta - Expresión del Sur",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQUlQZElYZlZ6VzdmSFF4akw0T0xfLXN1ODVBbEFzQktUY1RlT0pMS2xyeGFmU3N5LUl6NENYWWlKa240SEVnSmpDa2pYZnZpY3hEWW9URGx0TXlXM3ZzcHdXck1lSnZZWlJnSnVQNUN4Y2NGTkpTempQZUpLTGtYOXhIVkU0aXhUZUVoWU9HSHFtUU1fbVVZczg0Z2daTVJfS2dEU2tGbGRGLS10TE5teFhpNVJIYXpPSVZuLWMxWTZzRHVDTWc?oc=5",
-    "source": "Expresión del Sur",
-    "published": "Wed, 17 Dec 2025 08:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:33.054084+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2025-12-17T08:00:00+00:00"
   }
 ]
