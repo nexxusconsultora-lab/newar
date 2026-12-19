@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-19T15:39:49.782269+00:00",
+  "generated_at": "2026-12-19T19:21:45.041877+00:00",
   "by_politician": {
+    "dnac-yolanda-vega": {
+      "total": 33,
+      "positivo": 6,
+      "negativo": 5,
+      "neutral": 22,
+      "score_sum": 3
+    },
+    "eje-manuela-arancibia": {
+      "total": 28,
+      "positivo": 14,
+      "negativo": 0,
+      "neutral": 14,
+      "score_sum": 55
+    },
+    "gustavo-saenz": {
+      "total": 635,
+      "positivo": 195,
+      "negativo": 110,
+      "neutral": 330,
+      "score_sum": 261
+    },
     "snac-emilia-orozco": {
       "total": 159,
       "positivo": 10,
@@ -28,13 +49,6 @@
       "negativo": 13,
       "neutral": 66,
       "score_sum": -20
-    },
-    "gustavo-saenz": {
-      "total": 634,
-      "positivo": 194,
-      "negativo": 110,
-      "neutral": 330,
-      "score_sum": 254
     },
     "dip-sergio-mauricio-lopez": {
       "total": 17,
@@ -99,13 +113,6 @@
       "neutral": 21,
       "score_sum": 15
     },
-    "eje-manuela-arancibia": {
-      "total": 27,
-      "positivo": 13,
-      "negativo": 0,
-      "neutral": 14,
-      "score_sum": 54
-    },
     "eje-gustavo-carrizo": {
       "total": 14,
       "positivo": 9,
@@ -140,13 +147,6 @@
       "negativo": 6,
       "neutral": 28,
       "score_sum": 50
-    },
-    "dnac-yolanda-vega": {
-      "total": 32,
-      "positivo": 6,
-      "negativo": 5,
-      "neutral": 21,
-      "score_sum": 3
     },
     "dnac-pablo-outes": {
       "total": 35,
@@ -226,10 +226,10 @@
       "score_sum": -52
     },
     "sen-daniel-moreno-ovalle": {
-      "total": 38,
+      "total": 35,
       "positivo": 5,
       "negativo": 2,
-      "neutral": 31,
+      "neutral": 28,
       "score_sum": 8
     },
     "sen-carlos-guitian": {
@@ -948,6 +948,50 @@
     }
   },
   "by_day": {
+    "2026-06-30": {
+      "dnac-yolanda-vega": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-daniel-alejandro-segura-gimenez": {
+        "total": 2,
+        "score_sum": -4
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-angel-ortiz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-dario-madile": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-lino-fernando-yonar": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-esteban-amat-lacroix": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-19": {
+      "eje-manuela-arancibia": {
+        "total": 1,
+        "score_sum": 1
+      },
+      "gustavo-saenz": {
+        "total": 2,
+        "score_sum": 9
+      },
+      "eje-juan-vilchez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2025-05-11": {
       "snac-emilia-orozco": {
         "total": 2,
@@ -1104,16 +1148,6 @@
         "score_sum": 0
       },
       "eje-roberto-dib-ashur": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-19": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "eje-juan-vilchez": {
         "total": 1,
         "score_sum": 0
       }
@@ -4434,32 +4468,6 @@
       "dip-monica-gabriela-juarez": {
         "total": 1,
         "score_sum": -2
-      }
-    },
-    "2026-06-30": {
-      "dip-daniel-alejandro-segura-gimenez": {
-        "total": 2,
-        "score_sum": -4
-      },
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-angel-ortiz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-dario-madile": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-lino-fernando-yonar": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-esteban-amat-lacroix": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-02-19": {
@@ -8266,10 +8274,6 @@
         "score_sum": 0
       },
       "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
         "total": 1,
         "score_sum": 0
       }
@@ -13864,7 +13868,7 @@
         "score_sum": 0
       },
       "sen-daniel-moreno-ovalle": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       }
     },
@@ -14041,10 +14045,6 @@
       },
       "dip-patricio-penalba-arias": {
         "total": 3,
-        "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
         "score_sum": 0
       }
     },
@@ -19482,23 +19482,19 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 37
+      "count": 24
     },
     {
-      "term": "gustavo",
-      "count": 17
-    },
-    {
-      "term": "milei",
-      "count": 11
+      "term": "elintra",
+      "count": 10
     },
     {
       "term": "pero",
       "count": 10
     },
     {
-      "term": "elintra",
-      "count": 9
+      "term": "milei",
+      "count": 10
     },
     {
       "term": "acompaña",
@@ -19506,26 +19502,18 @@
     },
     {
       "term": "congreso",
-      "count": 9
+      "count": 8
     },
     {
       "term": "legisladores",
-      "count": 9
+      "count": 8
     },
     {
       "term": "gobernabilidad",
       "count": 8
     },
     {
-      "term": "ignacio",
-      "count": 7
-    },
-    {
-      "term": "jarsún",
-      "count": 7
-    },
-    {
-      "term": "gabinete",
+      "term": "gustavo",
       "count": 7
     },
     {
@@ -19533,12 +19521,24 @@
       "count": 7
     },
     {
-      "term": "emilia",
-      "count": 6
+      "term": "pasa",
+      "count": 5
     },
     {
-      "term": "orozco",
-      "count": 6
+      "term": "ignacio",
+      "count": 5
+    },
+    {
+      "term": "jarsún",
+      "count": 5
+    },
+    {
+      "term": "saeta",
+      "count": 5
+    },
+    {
+      "term": "crisis",
+      "count": 5
     }
   ],
   "comentions": [

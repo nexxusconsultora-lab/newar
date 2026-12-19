@@ -3,16 +3,16 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 634,
+    "total_mentions": 635,
     "sentiment_breakdown": {
-      "positivo": 194,
+      "positivo": 195,
       "negativo": 110,
       "neutral": 330
     },
     "sentiment_by_day": {
       "2026-12-19": {
-        "total": 1,
-        "score_sum": 2
+        "total": 2,
+        "score_sum": 9
       },
       "2026-12-18": {
         "total": 15,
@@ -799,6 +799,13 @@
     ],
     "recent_articles": [
       {
+        "title": "Verano en Salta: el dique Las Lomitas suma miradores, asadores y espacios recreativos",
+        "link": "https://informatesalta.com.ar/gobierno/verano-en-salta--el-dique-las-lomitas-suma-miradores--asadores-y-espacios-recreativos_a6b26a20d1aa56c598102951e",
+        "source": "Informate Salta",
+        "date": "Sat, 19 Dec 2026 18:30:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
         "title": "Asadores, miradores y juegos: Sáenz anunció las mejoras que tendrá el dique Las Lomitas - Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUpLU29pdnpUdUFpN2pNdVNyWi1uM2xzQmh5Sk1UUDd4dGdfQnFLR1hNTG8yakQteVhaRndKdFAtT3YwTXUyT1VLc2E4YWtGc2NBRGVwUXZ1N1dMTHVTM0x0dEt1eFBSZ0JjRDNKRTFqekFlaUp3SnRYNW9RdXFOQXpzaDTSAYQBQVVfeXFMUHlKS1NvaXZ6VHVBaTdqTXVTclotbjNsc0JoeUpNVFA3eHRnX0JxS0dYTUxvMmpELXlYWkZ3SnRQLU92ME11Mk9VS3NhOGFrRnNjQURlcFF2dTdXTEx1UzNMdHRLdXhQUmdCY0QzSkUxanpBZWlKd0p0WDVvUXVxTkF6c2g0?oc=5",
         "source": "Que Pasa Salta",
@@ -1000,13 +1007,6 @@
         "source": "Voces Críticas",
         "date": "Thu, 17 Dec 2026 14:44:35 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz llamó a dejar de lado las divisiones, reivindicó a sus “60 infernales” y anunció más viviendas",
-        "link": "https://www.vocescriticas.com/noticias/2026/12/17/231037-gustavo-saenz-llamo-a-dejar-de-lado-las-divisiones-reivindico-a-sus-60-infernales-y-anuncio-mas-viviendas",
-        "source": "Voces Críticas",
-        "date": "Thu, 17 Dec 2026 14:47:25 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -4621,11 +4621,11 @@
     "id": "sen-daniel-moreno-ovalle",
     "name": "Daniel Roberto Moreno Ovalle",
     "role": "Senador/a provincial por La Caldera",
-    "total_mentions": 38,
+    "total_mentions": 35,
     "sentiment_breakdown": {
       "positivo": 5,
       "negativo": 2,
-      "neutral": 31
+      "neutral": 28
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -4757,14 +4757,6 @@
         "score_sum": -2
       },
       "2025-08-20": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "2025-07-03": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-04-09": {
         "total": 1,
         "score_sum": 0
       }
@@ -24925,13 +24917,17 @@
     "id": "dnac-yolanda-vega",
     "name": "Yolanda Vega",
     "role": "Diputado/a nacional por Salta",
-    "total_mentions": 32,
+    "total_mentions": 33,
     "sentiment_breakdown": {
       "positivo": 6,
       "negativo": 5,
-      "neutral": 21
+      "neutral": 22
     },
     "sentiment_by_day": {
+      "2026-06-30": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-18": {
         "total": 1,
         "score_sum": 3
@@ -25055,6 +25051,18 @@
     },
     "top_topics": [
       {
+        "term": "yolanda",
+        "count": 2
+      },
+      {
+        "term": "vega",
+        "count": 2
+      },
+      {
+        "term": "elintra",
+        "count": 2
+      },
+      {
         "term": "gobernabilidad",
         "count": 2
       },
@@ -25064,6 +25072,12 @@
       }
     ],
     "quotes": [
+      {
+        "quote": "Dicen por ahí",
+        "source": "Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQcUFkak1CdEJ0UURacDdVRk1QOGhjV2hTallkM0dRa0tMcU9WSUtNRXVYRUxIR0lxU3loZ19sUWVJY3AzMHRDdTJMSVZQcmV2bHBIR1Q2N2thNzduaDVhYWoyaDVSYmItZjAxRkhuOVR5Y1VWWVVUVEtwZGNlWDVXRE95Unl1NkJFYjVMdXJMdjBEeHp4b0tIZmhfY1cxLU45Mm1tV0h3alZHcy0wMGJ2NnVlS3FsY2RVRFV5SjhsVm8yMWwzQjJDbi1pZVBhamtjajRQUENyWWs5aWlvekRKeUFrcmo1TkpQeGxMZDNLM1BEUjVOdkxTb3hmZkhiNWZrV08xMUk2bkdlX010WmNnbUZ4MTExVlVpWE9lTlhRMGwtX25qYnE4ZTRjd2NpU2VRT2toSTVXVGJNQVU3UGItMmJUZk5vQW00Zko4UA?oc=5",
+        "date": "Tue, 30 Jun 2026 07:00:00 GMT"
+      },
       {
         "quote": "gobernabilidad",
         "source": "Elintra.com.ar",
@@ -25116,6 +25130,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "\"Dicen por ahí\": la revolución fit de Koky Juárez, el funcionario recién soltero que revoluciona el GB, pausa para las reuniones políticas de los miércoles y misterio por la ausencia de Yolanda Vega - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQcUFkak1CdEJ0UURacDdVRk1QOGhjV2hTallkM0dRa0tMcU9WSUtNRXVYRUxIR0lxU3loZ19sUWVJY3AzMHRDdTJMSVZQcmV2bHBIR1Q2N2thNzduaDVhYWoyaDVSYmItZjAxRkhuOVR5Y1VWWVVUVEtwZGNlWDVXRE95Unl1NkJFYjVMdXJMdjBEeHp4b0tIZmhfY1cxLU45Mm1tV0h3alZHcy0wMGJ2NnVlS3FsY2RVRFV5SjhsVm8yMWwzQjJDbi1pZVBhamtjajRQUENyWWs5aWlvekRKeUFrcmo1TkpQeGxMZDNLM1BEUjVOdkxTb3hmZkhiNWZrV08xMUk2bkdlX010WmNnbUZ4MTExVlVpWE9lTlhRMGwtX25qYnE4ZTRjd2NpU2VRT2toSTVXVGJNQVU3UGItMmJUZk5vQW00Zko4UA?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
         "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
@@ -25317,13 +25338,6 @@
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ2pCME9KZnFpTzYwOHJqOUlZTGhseVlzUmY0Qk41OXFwOFQ0N1N5Ml8yOThpeTJxXzc2el8yRUV3eHNnYUpmekVZcFFQUk84QkZRejJXa1JrZFlJakhnOHkwYlJDTGxYYTc3SzNmbW9ySDJqa2FMRFVtRllkcDA0WGVwVnVQdVNDNUkyUWpPbDZ0UkxrOThQc09uZUMwbG1FVEN0dmZXeWMwNzJ1Y1c4MEhiUkVGRDhXYUxsQW9xMlJ1bU9HaWhEOXBhQXVYS2RWcXNfZk02RFZadjczYlHSAeMBQVVfeXFMUG9JWEJQNFowWlhLc2tZX1VKOUFYSTJTQ1hOazQyWmk2VmdkNGF6SVd3WFlfTEhtcjJsZ1VRT0F6cm1hTVptRFV5VjA3WlpsbkREWHdSNEV0dUVtaHJ6NENnZE5nYXJ4ZWNMa1VFUHcxaF91MUtoNlJxOXhzUVZJak5talFuRGpjRHJ5aFhfdUxDblJMUTg5Sl82Y3pySFNiSDZaWFFiMFhVMG9LcGd0M1VRclU2QkMwOXlkSzFydlZOQzBzR3ZHNzVmVkdKU2kwUGR4LWxVSlNVZFJnZHB3bEpiWHM?oc=5",
         "source": "El Tribuno",
         "date": "Wed, 07 Feb 2024 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Diputada en oferta: Yolanda Vega se vendió - cuartopodersalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80a2FKYzRkZ0tXeW9INXhsMndOSXF4RUtpTVFkZ2MxZDhJTlZCZzNNV19xbFVTSlYzRGd1aHJNNnh1MENhc090a21PUVptMmxyZTA4bTlGN0hsQWxReXcwWEZjbUdDRDViQUlURE80dHpHNkxGZXREdFZIcWlvd0k?oc=5",
-        "source": "cuartopodersalta.com.ar",
-        "date": "Sat, 12 Oct 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -33308,13 +33322,17 @@
     "id": "eje-manuela-arancibia",
     "name": "Manuela Arancibia",
     "role": "Ministra de Turismo y Deportes",
-    "total_mentions": 27,
+    "total_mentions": 28,
     "sentiment_breakdown": {
-      "positivo": 13,
+      "positivo": 14,
       "negativo": 0,
       "neutral": 14
     },
     "sentiment_by_day": {
+      "2026-12-19": {
+        "total": 1,
+        "score_sum": 1
+      },
       "2026-12-18": {
         "total": 1,
         "score_sum": 2
@@ -33408,7 +33426,12 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "janeiro",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "Manuela Arancibia",
@@ -33449,6 +33472,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Aterrizó en Salta el primer vuelo de GOL desde Río de Janeiro: Salta concentra el 75% de la conectividad exterior operativa del NOA",
+        "link": "https://informatesalta.com.ar/turismo/aterrizo-en-salta-el-primer-vuelo-de-gol-desde-rio-de-janeiro--salta-concentra-el-75--de-la-conectividad-exterior-operativa-del-noa_a6b26a62d1aa56c598102ef5e",
+        "source": "Informate Salta",
+        "date": "Sat, 19 Dec 2026 16:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Salta ya vuela directo a Río de Janeiro y sueña con una conexión a Europa",
         "link": "https://informatesalta.com.ar/turismo/salta-ya-vuela-directo-a-rio-de-janeiro-y-suena-con-una-conexion-a-europa_a6b25492c1aa56c5981eedf33",
