@@ -4621,11 +4621,11 @@
     "id": "sen-daniel-moreno-ovalle",
     "name": "Daniel Roberto Moreno Ovalle",
     "role": "Senador/a provincial por La Caldera",
-    "total_mentions": 35,
+    "total_mentions": 33,
     "sentiment_breakdown": {
       "positivo": 5,
       "negativo": 2,
-      "neutral": 28
+      "neutral": 26
     },
     "sentiment_by_day": {
       "2026-12-16": {
@@ -4741,7 +4741,7 @@
         "score_sum": 0
       },
       "2026-05-21": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2026-06-24": {
@@ -4755,10 +4755,6 @@
       "2025-12-12": {
         "total": 1,
         "score_sum": -2
-      },
-      "2025-08-20": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -12535,13 +12531,17 @@
     "id": "concejal-agustina-alvarez-eichele",
     "name": "Agustina Álvarez Eichele",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 81,
+    "total_mentions": 82,
     "sentiment_breakdown": {
       "positivo": 7,
-      "negativo": 20,
+      "negativo": 21,
       "neutral": 54
     },
     "sentiment_by_day": {
+      "2024-11-22": {
+        "total": 1,
+        "score_sum": -2
+      },
       "2026-12-18": {
         "total": 2,
         "score_sum": -2
@@ -12814,11 +12814,15 @@
     "top_topics": [
       {
         "term": "agustina",
-        "count": 3
+        "count": 4
       },
       {
         "term": "álvarez",
-        "count": 3
+        "count": 4
+      },
+      {
+        "term": "elintra",
+        "count": 2
       },
       {
         "term": "plena",
@@ -12834,6 +12838,12 @@
       }
     ],
     "quotes": [
+      {
+        "quote": "preocupante la situación de Salta",
+        "source": "Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS2FDQVlhU3Ixd095VlRCeHI1V3ZrRVpZNmI4QzNmVjFvZ0twNUN1MFp1V3RnUERLeDZfMjRUSWpTVHNXQmQ5Q3VlV1p3V0FHSTBXRjZEY0M5eFlNbjFIcUdTZTJpQUhZeXk1WFN6a2dwN1NBUG0xVFd3aUZpRGFSaG1FQWxiRjdwVzhQZHBsdGczaVhDWGMwTkkxeWFHRDN1MHBoTllKMlZKbG1ZSGt6RV9nSHhtRi1hSkZ1bW9YZVlkSE1Ba0JhMk9EUnFtWTdHc3c?oc=5",
+        "date": "Fri, 22 Nov 2024 08:00:00 GMT"
+      },
       {
         "quote": "Hablan de los pobres y viven como ricos",
         "source": "El Intra",
@@ -12917,12 +12927,6 @@
         "source": "Informate Salta",
         "link": "https://informatesalta.com.ar/sociedad/salta-reclama-a-nacion-por-fondos-para-enfrentar-el-nino---nosotros-tambien-somos-argentinos-_a6ab50db4f24c6ff379670760",
         "date": "Thu, 24 Sep 2026 12:01:00 GMT"
-      },
-      {
-        "quote": "es una cuestión técnica",
-        "source": "Informate Salta",
-        "link": "https://informatesalta.com.ar/legislativa/alvarez-explico-por-que-salta-quedo-afuera-del-programa-por-el-super-nino---es-una-cuestion-tecnica--_a6ab4420867dbc0c38dfef74d",
-        "date": "Wed, 23 Sep 2026 21:30:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -12934,6 +12938,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Tras la renuncia de Benjamín Cruz, Agustina Álvarez reconoció que es “preocupante la situación de Salta” - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS2FDQVlhU3Ixd095VlRCeHI1V3ZrRVpZNmI4QzNmVjFvZ0twNUN1MFp1V3RnUERLeDZfMjRUSWpTVHNXQmQ5Q3VlV1p3V0FHSTBXRjZEY0M5eFlNbjFIcUdTZTJpQUhZeXk1WFN6a2dwN1NBUG0xVFd3aUZpRGFSaG1FQWxiRjdwVzhQZHBsdGczaVhDWGMwTkkxeWFHRDN1MHBoTllKMlZKbG1ZSGt6RV9nSHhtRi1hSkZ1bW9YZVlkSE1Ba0JhMk9EUnFtWTdHc3c?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Fri, 22 Nov 2024 08:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Agustina Álvarez rechazó el Presupuesto 2027 de Salta y cuestionó las facultades de Durand",
         "link": "https://elintra.com.ar/2026/12/18/agustina-alvarez-rechazo-el-presupuesto-2027-de-salta-y-cuestiono-las-facultades-de-durand/",
@@ -13135,13 +13146,6 @@
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdkhFVE1ucEVnQjNXYUVVaU43SWVIWVRiQk9JUlplQmxIU0pBMi1tU3YwdlFnVTBnWkJIMDNuMlQtMkhjOVowOTVFUzl1RTZycDdhLS1LeXdBYW5Bb2FoeVJMX0NIWEExbmtGRDZQc196bGV6WkdHV1V0RUI2SzRkYXFQb2hZS1o3c05FOUZuSHdWZHBlTjVXWGZVbGVrNDh6T2hCN1Flcmt2a2dSbTYwMGdRTzJ1UWJnT05IR2RrNjYya3JWQWV1R0FxZmxNbm9oZWx5OA?oc=5",
         "source": "Elintra.com.ar",
         "date": "Mon, 03 Mar 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Agustina Álvarez abandonó el PRO y se sumó a La Libertad Avanza en Salta - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZnpwYjBGZk5EbmxNMEZ6eGZzR2FteTJRZDVqYklEOG5JandPTGN3LVN3UkpodmNQY1JXY0YyMjAyUXJ2WFdNNTAwbjcyZ0dBMWNBTldOZTJSLThxRE10MDR6aDJ3clVzRm1rSUx1UkNhbnIyOExzZHQ0RWVFNGMybWJFenVlRXlqYXVneXlZQ3habFB0T3F1UV9leWgtcnF0MDliaW94TDFNOWdQZ045eTBNRnY?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Wed, 06 May 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -14691,13 +14695,17 @@
     "id": "concejal-jose-garcia-alcazar",
     "name": "José García Alcázar",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 54,
+    "total_mentions": 55,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 17,
-      "neutral": 35
+      "neutral": 36
     },
     "sentiment_by_day": {
+      "2018-10-18": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-13": {
         "total": 2,
         "score_sum": -11
@@ -14890,11 +14898,11 @@
     "top_topics": [
       {
         "term": "josé",
-        "count": 4
+        "count": 5
       },
       {
         "term": "garcía",
-        "count": 4
+        "count": 5
       },
       {
         "term": "usurpación",
@@ -15050,6 +15058,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "¡No te lo podes perder! / José García Alcázar se reencontrará con su público salteño - Salta Soy",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeVlUMEpkc0tzbkhHeElRckdxQXVLSWhOcUM1U04zYk5oNGJ4YTNqUGxjNm8xTmhkTHVvZFdUdXZpS3otVmVubzN6TDFxbHJTQUxobmlvaTF6SUdHN3J2ZFBRVk1NVjlkSmNoU2lENmZieHpZSzlyeGZtZ1BhWExFbndCblFjWWtyTGpFYjhSVWMxSzJnSkFjV2JYM1NSdDhCSDM3Nkg0Y2d3ZkU4U2tvU1VqZjBHUjBmT0MybFhXdTZTbGlFdndZYlMyUmR0UUlIbzJmRlFZN2xnTjBYTDZERg?oc=5",
+        "source": "Salta Soy",
+        "date": "Thu, 18 Oct 2018 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "VIDEOS Denunciaron por usurpación al hermano del concejal José García: También lo acusan por el robo de carteles",
         "link": "https://www.gentedesalta.com/policiales/videos-denunciaron-usurpacion-hermano-concejal-jose-garcia-tambien-lo-acusan-robo-carteles-n14980",
@@ -15252,13 +15267,6 @@
         "source": "Elintra.com.ar",
         "date": "Sun, 10 Aug 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Denunciado y bajo la lupa, José García apuntó contra la LLA en Salta: “Chupatrastes de Milei” - Informate Salta",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS1liMVZYZUZnLUpyWk1fdnhqSHBJV01LWDBNRGRDSFpqcHFCR2pxc2xXcHhsMXZDNjcwUmtacWdaUnhnQ20wYkp4VDBLcWpHYWo3aksyRlZrSjRLeWJ5ZXhQUDVrS0E3X01ydVBxcU90R0dmLTZRRG9NZjg0ZTZJakFZNURJRmdBZ21uSmMzd0xZdVRGUE5sY3BJRnpuY2JPY2g0YU5MbW9CSkdBWU9xeXpSb1lZZ251Y0UtNWY5UGVrejJjekVLVmFnUXRGSUNjc0k2ZDVrU2Y2bWpKZ3dMelUzR09FbzBhdDNWSGhjZ9IB_gFBVV95cUxPS0V0TmJIb1J6cndzaEtiS3JlcTFZVXBYb1JNeTk3YUtibDhpNDFURURrdnJrUmdCNFpqQjFmbnZnUTliVFZZcU9oVG1SRmFpb0xsUXkxYlg2NzdYWTc1dHlBRkNVTUloT254dW5LZ2tnY2FkeFhfRkxrQVJ4QXBnb0NQZUVfWXRjOFE0TEE5U2UwLVRaV0hpTkI3dEJ2bEd1ejVyc0F5MndPQ0NiTlpLOXdQWmNmdFFTSEJaQ3VyemNON2JmT1JCU3llemdudTJfeHloY3REYTBRNDRiREJRRnM4Qzd2YjBzMlJsRE9sWEpabi1RVUFJbV9RRHUxQQ?oc=5",
-        "source": "Informate Salta",
-        "date": "Thu, 13 Aug 2026 07:00:00 GMT",
-        "sentiment_label": "negativo"
       }
     ]
   },

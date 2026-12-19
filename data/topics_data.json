@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-19T19:21:45.895945+00:00",
+  "generated_at": "2026-12-19T22:29:54.845536+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 885,
+      "total_mentions": 886,
       "sentiment_breakdown": {
         "positivo": 71,
         "negativo": 82,
-        "neutral": 732
+        "neutral": 733
       },
       "sentiment_by_day": {
+        "2026-12-19": {
+          "total": 1,
+          "score_sum": 0
+        },
         "2026-12-18": {
           "total": 15,
           "score_sum": 6
@@ -468,7 +472,7 @@
         },
         {
           "term": "presupuesto",
-          "count": 131
+          "count": 132
         },
         {
           "term": "informate",
@@ -484,7 +488,7 @@
         },
         {
           "term": "pasa",
-          "count": 29
+          "count": 30
         },
         {
           "term": "senado",
@@ -602,6 +606,13 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Minería, energía y fondos universitarios: todos los detalles del Presupuesto 2027 y el Súper RIGI - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUUdqbXdROWwydXRfYVMxdUk2cmNPWjZHM0o1YVhhVE1GUEktZmtadms0OEdrZkVTTEIyQ0ZBUHF0cXJNa08xeGo0cWZlTU5UN0RnRUNfcDZ4eHJ1bUo5YnJXaGxtOWRZZ0VxX0xBMjM1Vlh0dXR4a3ViVHdKc1ZQSUJwdE1lZ29GempVZm9WSmNNMVBYU05qYTZDcUpjM0g4QVc4S2hpSGdkMWNydnVUVjk5SUdOYjRSem1zRGZWRmpWWDNtUFRjSDJhSWJsMXBlOEs00gHTAUFVX3lxTFBRR2ptd1E5bDJ1dF9hUzF1STZyY09aNkczSjVhWGFUTUZQSS1ma1p2azQ4R2tmRVNMQjJDRkFQcXRxck1rTzF4ajRxZmVNTlQ3RGdFQ19wNnh4cnVtSjlicldobG05ZFlnRXFfTEEyMzVWWHR1dHhrdWJUd0pzVlBJQnB0TWVnb0Z6alVmb1ZKY00xUFhTTmphNkNxSmMzSDhBVzhLaGlIZ2QxY3J2dVRWOTlJR05iNFJ6bXNEZlZGalZYM21QVGNIMmFJYmwxcGU4SzQ?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Sat, 19 Dec 2026 20:20:46 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "El Senado aprobó el Presupuesto 2027 con más fondos para universidades - El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY1hKSkhndkwyd1pCM04zQXh4bTEtZFNxa3dYdHM3NU04bmY3Y1hNWlBYQmFEYk5OSmdnZFZWS0VXa2c2c1dZNkZpSmxoS1FUenJsQXJLc09YMEhRbDJfUUFEY0QwWURPSG1qdEVHM3FWRjJYa0tTNUFNSmR4RjA1ZEFqd2tCaUtkclNLTTJOWUNyOElfZi04RW5VdjgwVkc0d1F5SUlRZnNFT1Z5TU9COXZsd3BsYnluSl9pcjlsNll1cHcyc0VSRFRDalEtNE8wNTB5YVdwWWdLZ9IB5wFBVV95cUxPeDNFTHhYcUdRNjQ1c3U5RElYM0pZdnZ1VVgxeDhFRUUzRl9UeUhtc191aGdRZ0lyREVPd0UwSzNtdnN1a005SjBfMEs2Y0VyRmc1amxDcWdRbkJxSlNTYlVaUnBGZ3pmUHVHTjVZR0tOS1g2NHBnMlYtOVVZeVgybm5YeEtkWDZKbUZWR1B5RWM0cTlYN1VCdmt3dlBqa0xqV0x0QzZEVmZ2Uk1Fd29yb29ON0NQR0dOamliaXNNX1d5MS1QNDJwQXgxU2xMYThNNEkxY1pXYjJWeXE1dHpEcWw3dGtxV3M?oc=5",
@@ -803,13 +814,6 @@
           "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVUNNVGprV3Byb0pNUXZuWldNVXFFXzI4a3RjRWpENzZoMjdJX0ZlYnpBeVpMQndHVHhhMFR4cFFNcjBkdGJyWnEySVMxOGxaVDl0aVpmUldKT2xoN0xTbWZsZ1UySXNCNTlvOG01Tmk3Qi1Ra2Nsb2hsRjQzZTJPLVRhVFZ4NTZpLXZ1VkZCNC1mTFBmb0VfNWZQdHN4eVdoRzE3cmYtbldyV2VsemRJSXMyYm00UXkzZmp3TFZSb2dmUWtCQVdLaHZFSXhSREtjWTFFbl9pWjhVSHRkaTh2Mzd4OWo3MktmeEZlNXJWUklJRzNRTG85M1ZpRjBpaUnSAY4CQVVfeXFMTS1mRmIyOVBKT2syeXUxWFYwWm1rR25tZl9VdmtDT3gyYVFfdW9SSDdqRHlfSkM3VzI1MENVdkw1dXd1QURwZ0RicG9JOWpVSjhqdGtKdU80UV91V3FfaHFEVjFQUmgtRDZfYmppOVN0SHppb2NwUTJhbmNBTGliRzRRTThuSVZfYlhwN0JCWlo4Z0M5NldpWVdrOTFraFVTWEVSV1IyMnU5VVJqQUhER3J4X0dUQzFueUhNSG4yQVZScUsxVjRtTFNPbEY3aHMxZEhFdlVCOU9IZmpXVFpBR3FoU1diZWYzNjktYTdyamxxWGpfTWxfSUVEVVVZSURBeVZlRnQ4ZkdVbndLampn?oc=5",
           "source": "Informate Salta",
           "date": "Thu, 17 Dec 2026 10:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Saeta: Provincia pasó de financiar 16% del sistema a proyectar 72% en 2027 - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0ZXRzkwSTNlZW1oWkdPZHdURnoteG1uOEItdC1WTGZVVU9rZXo3ZXFBMlB1ODRBNlNJZzB1UWlWbkF6TUhaeWVGdVc1NlNycEdhNFhkcEpfVldodkdiU3dpUEFoLWlWX3NhMHktVlJSaTVNOEhfTk91ZUxuSVd5Q0pzcW10Z3gxSV84djRvb0tTOGNZajNKSmdrWWR4Tm1oVlc5czFlVXB2c3lqVHRHcHVqVXd3cFdCWjUtMg?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 17 Dec 2026 04:57:00 GMT",
           "sentiment_label": "neutral"
         }
       ]

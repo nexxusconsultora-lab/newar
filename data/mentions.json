@@ -1,5 +1,37 @@
 [
   {
+    "id": "abe40f16e4f4b32f",
+    "match_in": "titulo",
+    "politician_id": "concejal-jose-garcia-alcazar",
+    "politician_name": "José García Alcázar",
+    "title": "¡No te lo podes perder! / José García Alcázar se reencontrará con su público salteño - Salta Soy",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeVlUMEpkc0tzbkhHeElRckdxQXVLSWhOcUM1U04zYk5oNGJ4YTNqUGxjNm8xTmhkTHVvZFdUdXZpS3otVmVubzN6TDFxbHJTQUxobmlvaTF6SUdHN3J2ZFBRVk1NVjlkSmNoU2lENmZieHpZSzlyeGZtZ1BhWExFbndCblFjWWtyTGpFYjhSVWMxSzJnSkFjV2JYM1NSdDhCSDM3Nkg0Y2d3ZkU4U2tvU1VqZjBHUjBmT0MybFhXdTZTbGlFdndZYlMyUmR0UUlIbzJmRlFZN2xnTjBYTDZERg?oc=5",
+    "source": "Salta Soy",
+    "published": "Thu, 18 Oct 2018 07:00:00 GMT",
+    "published_iso": "2018-10-18T07:00:00+00:00",
+    "collected_at": "2026-12-19T22:28:27.941001+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
+    "id": "c24c854c4cc32659",
+    "match_in": "titulo",
+    "politician_id": "concejal-agustina-alvarez-eichele",
+    "politician_name": "Agustina Álvarez Eichele",
+    "title": "Tras la renuncia de Benjamín Cruz, Agustina Álvarez reconoció que es “preocupante la situación de Salta” - Elintra.com.ar",
+    "quote": "preocupante la situación de Salta",
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS2FDQVlhU3Ixd095VlRCeHI1V3ZrRVpZNmI4QzNmVjFvZ0twNUN1MFp1V3RnUERLeDZfMjRUSWpTVHNXQmQ5Q3VlV1p3V0FHSTBXRjZEY0M5eFlNbjFIcUdTZTJpQUhZeXk1WFN6a2dwN1NBUG0xVFd3aUZpRGFSaG1FQWxiRjdwVzhQZHBsdGczaVhDWGMwTkkxeWFHRDN1MHBoTllKMlZKbG1ZSGt6RV9nSHhtRi1hSkZ1bW9YZVlkSE1Ba0JhMk9EUnFtWTdHc3c?oc=5",
+    "source": "Elintra.com.ar",
+    "published": "Fri, 22 Nov 2024 08:00:00 GMT",
+    "published_iso": "2024-11-22T08:00:00+00:00",
+    "collected_at": "2026-12-19T22:28:21.731701+00:00",
+    "sentiment_score": -2,
+    "sentiment_label": "negativo"
+  },
+  {
     "id": "d8a843b70af65de5",
     "match_in": "titulo",
     "politician_id": "dnac-yolanda-vega",
@@ -62233,35 +62265,5 @@
     "sentiment_score": -2,
     "sentiment_label": "negativo",
     "published_iso": "2025-12-12T08:00:00+00:00"
-  },
-  {
-    "id": "91b4a399db720778",
-    "politician_id": "sen-daniel-moreno-ovalle",
-    "politician_name": "Daniel Roberto Moreno Ovalle",
-    "title": "Régimen Zona Fría: Cómo votaron los diputados salteños - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0t1cENrYUZGNDNrS0k5OURIay1fUi1aUGtsS1lXTW1pSXpjbUM0amdicmU2bXcxSXU3aFVLeDF2bVAwdy1aNnE2V3ZWV05MSmdBWTVYUmxoSFM2aXpYcVZGNUtnaUJFMVdqWHBHX01rZ01nUThHeHpwaFJ2V0ZEZXQ1V1FjdTVDLV9jVmVKVXBfU3duaUdFbW80U0dLVVo5a3FlUNIBqgFBVV95cUxOUUNoV2MwOE1BRHNfdFZvUDlQbklYdFA3X2xsaFJhQTdCLVA5V1ZGb1I0SFZhaTYwaEJ1UEwzNmJpX1RucGRqS0ZubU53enJvNWg4OWE3Q2xxcGdvT0U4RlZoWVQybW5KU1JjQ0FHT29xclY1U0NEOUFndnV6R1I5V3cydlZNdVhURHRLYlZqUnRueU9Qc0pZMUcwMTVidWZyYUNGaHhnX3pzZw?oc=5",
-    "source": "El Tribuno",
-    "published": "Thu, 21 May 2026 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:33.304440+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2026-05-21T07:00:00+00:00"
-  },
-  {
-    "id": "cf83cf64f5176faf",
-    "politician_id": "sen-daniel-moreno-ovalle",
-    "politician_name": "Daniel Roberto Moreno Ovalle",
-    "title": "Uno por uno, cómo votaron los diputados salteños la caída del veto de Milei a la emergencia en discapacidad - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFpQVG82eExBd09hcEVld3dfQWU2ME1EcVY1U1UwVTkyaXQzb3VXQUI5Y050VXYyOUZrOWtuWEFoeFJUMkpNRExacmhqbXFtN2J3bENnYXhuMzdXeXNwYjAyc0FESUJKa0tfbi1WVmFwR3ZDdTR1UDI0djNXVGFpRlhDLVNMYUFVM2RHTE1fT014dVhESDRucnFCZ3QwbW5WNkxUVC15d0c0RGx3SkxZZ0hJbXE5dTl6OTlfWFI4emxTbFV0UVI5QWdEc3B1MnE4WWZZZDIyYkpkRkxv0gHiAUFVX3lxTFBWSE1CYnJPdXZBMzVoSWVFQ1NBWW5wZkxKWEJGVmEtVko4YmJ6Y1lqZ0VRM1RuT291bXFaX0dNblUtbF82MkZLZlZXcFRhYUpfM1FfX3ZhREg1TXpRa3VRZ2FsZ1U4LVhkdzZ2VWQzbTdsUTZJMFhqMUpzUURwWFA1b0FpUW9nVFY4d0FpZFlzUl9yVTVkTlA0SGNWckd1blktMUVFOXczeTZuRjRXeFlqQTlyVXVxRXpLNmNKTGEtWHdFajAyNHBNMFUyeDlpYmVWQ0tySWVwQk93VUxodWVtMlE?oc=5",
-    "source": "El Tribuno",
-    "published": "Wed, 20 Aug 2025 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:33.304390+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2025-08-20T07:00:00+00:00"
   }
 ]

@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-19T19:21:45.041877+00:00",
+  "generated_at": "2026-12-19T22:29:54.045940+00:00",
   "by_politician": {
+    "concejal-jose-garcia-alcazar": {
+      "total": 55,
+      "positivo": 2,
+      "negativo": 17,
+      "neutral": 36,
+      "score_sum": -39
+    },
+    "concejal-agustina-alvarez-eichele": {
+      "total": 82,
+      "positivo": 7,
+      "negativo": 21,
+      "neutral": 54,
+      "score_sum": -33
+    },
     "dnac-yolanda-vega": {
       "total": 33,
       "positivo": 6,
@@ -127,13 +141,6 @@
       "neutral": 15,
       "score_sum": 28
     },
-    "concejal-agustina-alvarez-eichele": {
-      "total": 81,
-      "positivo": 7,
-      "negativo": 20,
-      "neutral": 54,
-      "score_sum": -31
-    },
     "snac-gonzalo-guzman-coraita": {
       "total": 52,
       "positivo": 8,
@@ -226,10 +233,10 @@
       "score_sum": -52
     },
     "sen-daniel-moreno-ovalle": {
-      "total": 35,
+      "total": 33,
       "positivo": 5,
       "negativo": 2,
-      "neutral": 28,
+      "neutral": 26,
       "score_sum": 8
     },
     "sen-carlos-guitian": {
@@ -441,13 +448,6 @@
       "negativo": 3,
       "neutral": 46,
       "score_sum": -5
-    },
-    "concejal-jose-garcia-alcazar": {
-      "total": 54,
-      "positivo": 2,
-      "negativo": 17,
-      "neutral": 35,
-      "score_sum": -39
     },
     "eje-ana-paula-benavides": {
       "total": 30,
@@ -948,6 +948,22 @@
     }
   },
   "by_day": {
+    "2018-10-18": {
+      "concejal-jose-garcia-alcazar": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-11-22": {
+      "concejal-agustina-alvarez-eichele": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "dip-jose-miguel-gauffin": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-06-30": {
       "dnac-yolanda-vega": {
         "total": 1,
@@ -5786,7 +5802,7 @@
         "score_sum": 0
       },
       "sen-daniel-moreno-ovalle": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       }
     },
@@ -6376,12 +6392,6 @@
       "dnac-eliana-bruno": {
         "total": 1,
         "score_sum": -2
-      }
-    },
-    "2024-11-22": {
-      "dip-jose-miguel-gauffin": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-08-10": {
@@ -13866,10 +13876,6 @@
       "dip-omar-exeni-arminana": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-03-31": {
@@ -19482,7 +19488,7 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 24
+      "count": 22
     },
     {
       "term": "elintra",
@@ -19513,12 +19519,12 @@
       "count": 8
     },
     {
-      "term": "gustavo",
+      "term": "presupuesto",
       "count": 7
     },
     {
-      "term": "presupuesto",
-      "count": 7
+      "term": "gustavo",
+      "count": 6
     },
     {
       "term": "pasa",
@@ -19533,12 +19539,12 @@
       "count": 5
     },
     {
-      "term": "saeta",
-      "count": 5
+      "term": "senadores",
+      "count": 4
     },
     {
-      "term": "crisis",
-      "count": 5
+      "term": "saeta",
+      "count": 4
     }
   ],
   "comentions": [
