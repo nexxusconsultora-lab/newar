@@ -3,15 +3,15 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 632,
+    "total_mentions": 633,
     "sentiment_breakdown": {
       "positivo": 193,
       "negativo": 110,
-      "neutral": 329
+      "neutral": 330
     },
     "sentiment_by_day": {
       "2026-12-18": {
-        "total": 14,
+        "total": 15,
         "score_sum": -3
       },
       "2026-12-17": {
@@ -662,11 +662,11 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 62
+        "count": 63
       },
       {
         "term": "gustavo",
-        "count": 25
+        "count": 26
       },
       {
         "term": "informate",
@@ -794,6 +794,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Gustavo Sáenz supervisó las obras de renovación del dique Las Lomitas en Campo Quijano",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/18/231274-gustavo-saenz-superviso-las-obras-de-renovacion-del-dique-las-lomitas-en-campo-quijano",
+        "source": "Voces Críticas",
+        "date": "Fri, 18 Dec 2026 21:50:26 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Gustavo Sáenz reconoce que la economía no acompaña, pero los intendentes siguen esperando respuestas",
         "link": "https://elintra.com.ar/2026/12/18/gustavo-saenz-reconoce-economia-no-acompana-pero-intendentes-siguen-esperando-respuestas/",
@@ -995,13 +1002,6 @@
         "link": "https://informatesalta.com.ar/lup-94-7-salta/elecciones-provinciales-2027---confiamos-que-gustavo-saenz-sea-de-nuevo-candidato--_a6b23e760d642ae6fefefb163",
         "source": "Informate Salta",
         "date": "Thu, 17 Dec 2026 14:15:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz confirmó que habrá cambios en el Gabinete provincial antes de fin de año",
-        "link": "https://informatesalta.com.ar/politica/saenz-confirmo-que-habra-cambios-en-el-gabinete-provincial-antes-de-fin-de-ano_a6b23f3b2d642ae6feff1d666",
-        "source": "Informate Salta",
-        "date": "Thu, 17 Dec 2026 14:45:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -4493,13 +4493,17 @@
     "id": "sen-luciano-elvira",
     "name": "Luciano José Elvira",
     "role": "Senador/a provincial por Rosario de la Frontera",
-    "total_mentions": 14,
+    "total_mentions": 10,
     "sentiment_breakdown": {
-      "positivo": 5,
+      "positivo": 4,
       "negativo": 1,
-      "neutral": 8
+      "neutral": 5
     },
     "sentiment_by_day": {
+      "2026-01-06": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-16": {
         "total": 1,
         "score_sum": 1
@@ -4517,7 +4521,7 @@
         "score_sum": 3
       },
       "2025-12-15": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2026-01-07": {
@@ -4535,22 +4539,6 @@
       "2025-12-17": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-05-19": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-06-05": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-04-10": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-06-04": {
-        "total": 1,
-        "score_sum": 2
       }
     },
     "top_topics": [],
@@ -4564,6 +4552,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Luciano Elvira juró como senador por Rosario de la Frontera en reemplazo de Javier Mónico - Cámara de Senadores de Salta",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM0lYVWV6di1vZEg2MDNJYXVYZXJmdDk5LTBDNHhieEZ6NHU5c1dZTE5KREF2c05oRjJPYlMwZExGMnNhN0E5RUVDakF4UEFkWER1ZjNncDRzdlgwUzlqekRJVUdJb2t4TTZGS0lja0owMDlqcWlPZ2hGR1dBRnVpa3drTXdyNUNpX0lZdkkxQmt4TGhxcUQtWFpFcFhGYjlScGJweEh3WmZCRUQ1R1JmaUZRMjcza0lpeGRtaGE2M29CSW9Ubmc1SmN6Zjd6R2lwYUVOemFYem0?oc=5",
+        "source": "Cámara de Senadores de Salta",
+        "date": "Tue, 06 Jan 2026 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Para agilizar respuestas de la justicia, proponen desburocratizar algunos trámites",
         "link": "https://informatesalta.com.ar/justicia/para-agilizar-respuestas-de-la-justicia--proponen-desburocratizar-algunos-tramites-_a6b230f4cd642ae6fefe174b0",
@@ -4626,41 +4621,6 @@
         "source": "Expresión del Sur",
         "date": "Wed, 17 Dec 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Presentaron un proyecto para prohibir cortes de luz y agua a sectores vulnerables en Salta - Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbTE5XzlMNEhDT2cxTTE1VGFOTktKelhlMDBKUk9QOTdodWdxb3Q5TUpEcUdGX2w1NGpOZGUtdjRDZjdPSXdkWHkxWDRLcjR0VkNmTGFXVVVGLWJtdmIycVU5a250TGloQXIxVnVqLWpQUTE3RmlVTzN2TWx2dTAtSGtubWxoMVIxX1o0N3VKTy03X04yWkFtc1JNTU96aks2aGQ1V3RzdDVZY2tJOUZKQXFPQjkxVlhpWVYtMjNFY2lhMVk?oc=5",
-        "source": "Nuevo Diario de Salta",
-        "date": "Tue, 19 May 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El Senado movió una ficha clave y ratificó a dos juezas de la Corte - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91OGdnUnVFc2JUdGE2QkROY0owR0FGZEwtT3BEMjVYcjNmYmlRYnhHN0lRYnFDOEtlNGtXMnFnb1RiNGVWRkxLTW5GRVpfQ3lpODJIMUZ5QjZlVklhcmlJNl9CWVFZRTdrRFE?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Fri, 05 Jun 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Rosario de la Frontera sumará un nuevo senador tras la salida de Javier Mónico - Expresión del Sur",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGpKVFpkWXJhZnNkOGFiUkFmUW1iY1Z5anlBNEZqT0Q1VVYtM1RObG9CRnhYZ0FQOG10R1dsUkROXzB6ZGVFRnNWWm44TTdzMVdwS1dlalIxNGMtNlJPWXZNRTRrYjBwR0tsRlp5SXJydTRSYlVhbGJ6TlQzSy0wdzFUX3NjRnJuVElnTGoxZDY2U29jZ1dVT05QM1pJZXdCU3hoYXFBOEhmVzNicm1YNHlSa3lBaVEydW5uM2xvRXlsbFk?oc=5",
-        "source": "Expresión del Sur",
-        "date": "Mon, 15 Dec 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Ruta 9/34: senadores plantearon prioridades sobre la nueva concesión - Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSl9zeVNzMjF2TDhkZlRUOFAyZWgwblN0cHpCRFNvTkx5Vl9hOHBSSHA5OU5XLWw5YzlzeTBKRmxoQUpsNHV3eGQ3akdKc3ZSMzFfUUhOQjRULUFQemRCWjN5b0FIaVA0aG80d3RNVUZQb0JGYzFuX0pNbDV1NU56M3FKWXhkWk5lSTBLQ0xzYlNZcFBXV1FxZm43ZzBRSnpGNzJkOQ?oc=5",
-        "source": "Nuevo Diario de Salta",
-        "date": "Fri, 10 Apr 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El Senado aprobó los pliegos para la continuidad de dos juezas de la Corte - Página|12",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXdJLWpXMmd1Y0tyS21hYU5RTkxyNktRQk9QMnViZmprdU5XQThDY0d1N3VNdlBKT1pqLVBzY3NSSGJIWGVRbTktcVBmTHBBMG40ZllWRWpfTHY2TUJvaVZxN3NRbFFxUEpNeVk5WFpkNUxTb0RQMm1UZ2tjeGswbktQUmRTWXloUXVVTlVMMno0dGVaendzQ3REdlFVTWdVMjdRR0FiallVWmpwUGpQekxFbGE?oc=5",
-        "source": "Página|12",
-        "date": "Thu, 04 Jun 2026 07:00:00 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -20244,13 +20204,17 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 174,
+    "total_mentions": 175,
     "sentiment_breakdown": {
       "positivo": 23,
       "negativo": 22,
-      "neutral": 129
+      "neutral": 130
     },
     "sentiment_by_day": {
+      "2026-08-08": {
+        "total": 2,
+        "score_sum": -4
+      },
       "2026-12-18": {
         "total": 1,
         "score_sum": 0
@@ -20382,10 +20346,6 @@
       "2026-06-29": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-08-08": {
-        "total": 1,
-        "score_sum": -4
       },
       "2026-11-16": {
         "total": 1,
@@ -20739,15 +20699,19 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 15
+        "count": 16
       },
       {
         "term": "royón",
-        "count": 14
+        "count": 15
       },
       {
         "term": "minería",
         "count": 4
+      },
+      {
+        "term": "elintra",
+        "count": 3
       },
       {
         "term": "contra",
@@ -20762,11 +20726,7 @@
         "count": 3
       },
       {
-        "term": "impulsoras",
-        "count": 2
-      },
-      {
-        "term": "mercado",
+        "term": "reforma",
         "count": 2
       }
     ],
@@ -20889,6 +20849,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Reforma tributaria y previsional, las urgencias que reclama Flavia Royón - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMnhNekVxZkp2S1JkTGZ1Rlkxek9zUUw4VHRDR3Nua2F3MDI5RnZlMVpHZnAyQ19JX1Ffc1VVVHBmbzkxQWphZEc5TC1pdWJFbEFCUlhTdnRqdGN3X3l4aEczaDNXSzhqVk1qc2IzdXRrZFJEelE5X0RWaEpEaWp3SnlVZGkwUQ?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Sat, 08 Aug 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Presupuesto 2027 y Súper RIGI: así votaron los senadores nacionales por Salta",
         "link": "https://elintra.com.ar/2026/12/18/presupuesto-2027-y-super-rigi-asi-votaron-los-senadores-nacionales-por-salta/",
@@ -21091,13 +21058,6 @@
         "source": "Que Pasa Salta",
         "date": "Wed, 29 Oct 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Flavia Royón renunció a su banca de la Legislatura sin asumir: ¿quién la reemplazará? - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVVNdkZPRkpoWkxOeFBPb28wemJteklralh2TTA2VnNOWkxYZEhXWmdfLUpSMkxidUJuZUF2UVQyeVZXQjcxeFZWVFo4cEZVbGROd1RYam1iQ3ZDZ0lrMzk3OTVGV1NUcFNPVVo1Zl9icVVsQWN0Tm5ES05fNURVVFVxS3hMbnVfQ09TR3paQ1lva21oci1HVVNpVnYwdlI3OFhRcjlKbHFNNU9pR2xxekVqTmJTbFlV?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Wed, 19 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "negativo"
       }
     ]
   },
@@ -28248,13 +28208,17 @@
     "id": "dip-sergio-mauricio-lopez",
     "name": "Sergio Mauricio López",
     "role": "Diputado/a provincial por Metán",
-    "total_mentions": 16,
+    "total_mentions": 17,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 3,
-      "neutral": 11
+      "neutral": 12
     },
     "sentiment_by_day": {
+      "2026-12-17": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-11-27": {
         "total": 1,
         "score_sum": -2
@@ -28337,6 +28301,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "El Diputado Sergio López trató a las personas con discapacidad como una carga que «hay que bancar» - Salta Sur",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMjBBSjR5T1B5VU5DLW5iaG5aR2xzanBKTk05OXFEejJDYy1vd3pNajB5ekJqU3hPSFFyaUVKS283UnZ4ZFRsMG5XcjR4MW1HZHppUUQ1V2NqUFN4Z1FoNVhvclJrbXB0cTExSmkyN2dBVE4yN0FOMkVtektBcVVyN3VUZnU3eW5HT1JrM2sxT3lzYTRnYTBhZl85QnEzS0YyN0pkM3hZM2RNZ1dHc24yNkV4eHNyVy1jNFJJcEZR0gHDAUFVX3lxTE5Kc09VY2JQQ1ZTbVZHWEJIOTFuUW9hOFJzUnVrSVVLaFlNazVjTHlCUDhMZTU4dGVUUXNQNzdBWXN1TGFjYnNKSmRtbTdFZWVmRUVKaXNpeXl1cVUtVEhLYld2TWNDOFJndzYtTWNfV2E1R3ltUG1ELUFIS0xRbFo2Z01uLUZSZnoyR1hXMmxjWGFIMGNtcWhtOVF4VGh2WjJzczR4dVJJajN6T2pHM0JBZFBIbEFaUFl5eFlEbnNhY21jOA?oc=5",
+        "source": "Salta Sur",
+        "date": "Thu, 17 Dec 2026 12:19:46 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Tres meses sin respuestas: ¿por qué la Cámara de Diputados no avanza con la investigación contra Sergio Mauricio López? - Voces Criticas - Salta",
         "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOU3RpX1dFaDN5ZnpvbXdyc1owdldlbnhsbktHU2IwVWhFYWFhUXNvUkZ5RUM4OHpPcGMwcXYtaWlKemNzbG1MMHNOamZRMjhBbjZVcFNCSXNyNlRYTDJ2ZkhLZk5oUVZVX2ZMUm1sbEE4NUlodTlDYk1HSXBkaU5XZFAzRW4xLXJ0bmZXOHNHQlA3VmtJdGNyQ0gyNXhDYmo3NzFLQjRyRFRHQzFkMXFFdHMwZEhmYUNRVktVcGlJV2RaM1FtcXZia1NKV1A3WHQ3cXp3bm11YUtrV2NndWVLUFd4YXAwMmMwTnMyWjB6LUxtVDBLbFBZclg3dnVvanRWSUtn0gGIAkFVX3lxTE5VV3YxbWVMUGlOcjk0eUk3TFhuOXpROWxobmlpQ2wyQXBwTW8tRDZpeXJ1XzQwd2dnNGJYUTVJU2ZmMlNaQ3ljY1NQbmxBdVNYNWtUUDlkUWNQN1c1OGtDQXJkb1hQS0k0cXBXSFlsQnYzNG5uYTZXWS1PMnBVeWJtWG5lUVU5LVpJenljbWEzOU50ZzAxQ2VscU9ZVWFUR281amYxSnBNY1ByOHplWHlib0pMa3o5dkIzaXo5OTVtdXZEbWRPRWhjcHZXQTV3eGtaTXoyUWJvclJhNGotYXZ3TFBLTHV6Wm1ickpFSl9MOUk0ZXpDUDhYZXNUdmQ5alE1TWN5c3Jveg?oc=5",
@@ -34027,13 +33998,17 @@
     "id": "eje-juan-vilchez",
     "name": "Juan Ignacio Vilchez",
     "role": "Secretario de Seguridad",
-    "total_mentions": 19,
+    "total_mentions": 20,
     "sentiment_breakdown": {
       "positivo": 3,
       "negativo": 3,
-      "neutral": 13
+      "neutral": 14
     },
     "sentiment_by_day": {
+      "2026-12-19": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-07-08": {
         "total": 1,
         "score_sum": 0
@@ -34095,6 +34070,13 @@
     "quotes": [],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "La Policía incautó más de 37 animales sueltos en la última semana",
+        "link": "https://informatesalta.com.ar/policiales/la-policia-incauto-mas-de-37-animales-sueltos-en-la-ultima-semana_a6b25abe71aa56c5981f82757",
+        "source": "Informate Salta",
+        "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Ignacio Vilchez asumió con la mirada puesta en la salud mental de las fuerzas de seguridad - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnpRMjZEYVA5elR3M25Tcm1vZFpscGZiaHN0WTBsek1RSlJLS0NnVTN6bVpnZmJicTdnZGJFN3oxQjVtMEttS3FZUHZFdXR3Yjc5RnVQMHpHUGluZXhTcGJySm9IRjRYQ21EYnNMaVFNTUhtUXdhUTFxRERrUzkxT3RyOGJ1MzlWT1hXdE5ZVWt1NHNqQ1JFeGZSdEZGOWhuTzNxSHpLSURMOEtLM0lVLWY0TmFDbHk5Z2NSNThYdGxoTjg?oc=5",

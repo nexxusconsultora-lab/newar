@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T20:54:45.878126+00:00",
+  "generated_at": "2026-12-19T00:07:50.020291+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 881,
+      "total_mentions": 884,
       "sentiment_breakdown": {
         "positivo": 70,
-        "negativo": 81,
-        "neutral": 730
+        "negativo": 82,
+        "neutral": 732
       },
       "sentiment_by_day": {
         "2026-12-18": {
-          "total": 11,
-          "score_sum": 6
+          "total": 14,
+          "score_sum": 4
         },
         "2026-12-16": {
           "total": 15,
@@ -468,19 +468,19 @@
         },
         {
           "term": "presupuesto",
-          "count": 131
+          "count": 133
         },
         {
           "term": "informate",
-          "count": 77
+          "count": 78
         },
         {
           "term": "intransigente",
-          "count": 50
+          "count": 52
         },
         {
           "term": "diputados",
-          "count": 32
+          "count": 33
         },
         {
           "term": "pasa",
@@ -488,7 +488,7 @@
         },
         {
           "term": "senado",
-          "count": 22
+          "count": 23
         },
         {
           "term": "debate",
@@ -602,6 +602,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "El Senado de la Nación volvería a sesionar antes que termine el año - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa295VG5kY2p5QUdhMHJoTXJyV1R3aUFqR29XUDFFeFl1eHY4Y1IxUUFjMVJ1ZjBnNzFUekZOVDJ2eWpfSHV1dFU5OGI1cy01WXg1Z3phQTFGRndhSm9UR08xaDl0MzZoTVdlZE56SEdOQkh1MHpmbHZTbXB3WWZQUWFXUEVINFBMNU81Nkc0ek5saG15SmVmT2V4RlBrNUFQcnZ5VDFSZ2ZtdnY4NjdmVnQ1UlZGelZ6S04xWF9HSEluRW02eXRvdjBCVHFTSUJ50gHfAUFVX3lxTE05OUNpUGZNakQtLWhXclh6RS0zUWhKOGs2S2pQcWZWTDQ3NTAtT3ZuSm1vZzZUdXJoaFVwUHdVTXg0Z2ZEcUNHdWIwVHNNcDB3RHFuU1BZemxxMjUwSlBLbHhEaE5pY2dJNGgzVGNSN2JXbU9wdVNvQ0FlRTdBU3dpdnA2dFZmOWt2TWkteHAzQW9LSFI0dFRRVk4wVE5WQmJtd1V5UEhtQzJwTFFtOW5jWi1zTUN2VWVHc2Y0Y1c2WDJ3M1JvM19RanBGak1saE1tS0ZmVlFNLTJuMlFSeFE?oc=5",
+          "source": "Informate Salta",
+          "date": "Fri, 18 Dec 2026 21:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Florencia Arietto explicó por qué LLA rechazó el Presupuesto 2027 de Kicillof - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVldHLTdINTZmMVNNRUM0ZktYSXVRT2QzNV9fNjg3YnJtNWFNOVpCemx6RDNCQVowV29GV0NndklOcTBRMEtTNkFuMktJVlAtOVNYZFRvd3p2VUJjRzN1czRIUjlYSnJZVGU5b3ZUd0pwbWY1OGhIVklDLWRkVGN1YnZrWGNIQjZXWGRHMkxSaWVDYTNQNDVuUDlnRmJXb1V4djRoeWhR?oc=5",
+          "source": "El Intransigente",
+          "date": "Fri, 18 Dec 2026 23:44:47 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "La Cámara de Diputados tratará el Presupuesto 2027 y el Súper RIGI el martes 22 - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1FCa2U4MTN4Zk54SkU2ZnZPcmlzenlpS1I4cUdtMlZieVVpMHpiOGZrd1MwTXRGa1paTGxoam1ldjVDLTB5cXlPOFFzU3gwYkUxc0VFcXAtVFVQSjIweDJTaU1lTnZDX25zbVd1cjZmMDNiZW9yc1I2WmRLQS11ZWhYZUR1UTRPNDV4THNKaDZkOFBycnY5ZDVlSWRZRU96S2g5Wg?oc=5",
+          "source": "El Intransigente",
+          "date": "Fri, 18 Dec 2026 23:34:46 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Agustina Álvarez rechazó el Presupuesto 2027 de Salta y cuestionó las facultades de Durand - Elintra.com.ar",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXExWVV6TXVWSVlLUGJkYk5sX3RtODZVZ2h3YWgzeHBvckhyLU9rQkJyWkpIc01NYllqWmREOGl3VUpHYlp2bHF6eWdNZV9IZmFYYkJkM1RQVFFobXdzb1ZiYmE1VHNHb0dPM0gwZlp6UlBWSmZJZ3FNSDRJTnQ1ekRVMS1UMzBMSU1sT3otTUd4MzRtaWVjOXplN1VpUjdlSVlsbG1MZVFPSmhYRjBJalVmRjdIRTNfbTJXQkRIU0VrME0?oc=5",
@@ -790,27 +811,6 @@
           "source": "Informate Salta",
           "date": "Thu, 05 Nov 2026 08:00:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "Salud necesita 18.000 implantes al año para prevenir embarazos de niñas - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUZfVEtFS3dBQW5aNWg4Nng5TDdRZjF0OXVrdE54bWZhUlNTN2s4S3R4Q0lQaWtNcFlUMHJwTk9oOEpDazJFYThyN1AzM3RZOG9paDMzYVR4aV9sbnNrTE9oUlZwYnR4UjdPVFcwT0Y0YUVZQ3NHZ2FENEdnUHFOd1JQcWpxTE95N1NkeTJPQ2hGRDZiRlIxbWUxVjR4R0hXckhaQ0xsTTR6R0JBX2ZYUVlZUkxFUEJwR2xuetIBwgFBVV95cUxPMVM0NkJyTkJDeWl5RGdab1ZHb0cyYXdEbVRReXZ2cHl5RUE3WVdZS1dIanNKcXRNUjV2ME9HSmc0YnF0R1R2YlNBcXNMemV5d3kwTHVEZXBSWERZQ3VsZ3VZN3JmcDl3NjNIbDJhWEE0OEZvcG9NZ1VoLXlkWTV4Q0JmRjlZMmFNVnE1blE0LXBSd3lMNkgyUm5uY0FZWm5tOUEtbTBGeFNJS09KS0RFcFhKTkdzbGxiWU42Zk9xcjA2QQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 16 Dec 2026 05:22:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027 en Salta: media sanción de $5,2 billones tras casi 10 horas de debate - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblFlZmV3bnZxWFlpbVMyR3JrUUp4eG1aSUNDTjMwclFkOUNkOThmWTNqVkh5d2tOZTE5Qi1BLUwzVE9nb0NRcXo2WXd4dl9ua3BXU3dXZTBfSG1mUVpRaHBUYVNMOExCU194alF4dW93YXJ3V1pzXzBXU3pDVndWN2VpWUVDNXhaT3hqLVVUTVJDQzNaUkw2UnBrSk12R0J0QjlzakpkdEFFV05jbzkzR1pCeUp5WXBBZjFmVVFYczNsU1Iw0gHEAUFVX3lxTFBuUWVmZXdudnFYWWltUzJHcmtRSnh4bVpJQ0NOMzByUWQ5Q2Q5OGZZM2pWSHl3a05lMTlCLUEtTDNUT2dvQ1FxejZZd3h2X25rcFdTd1dlMF9IbWZRWlFocFRhU0w4TEJTX3hqUXh1b3dhcndXWnNfMFdTekNWd1Y3ZWlZRUM1eFpPeGotVVRNUkNDM1pSTDZScGtKTXZHQnRCOXNqSmR0QUVXTmNvOTNHWkJ5SnlZcEFmMWZVUVhzM2xTUjA?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Wed, 16 Dec 2026 00:21:34 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Diputados aprobó la reforma política y no habrá PASO en el 2027 - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdGdUM1VFWW1DcTFWR1lval9fTHd0QWs5VHhhQUZqN3dKdGFWT0JSdk9ZdE1Sb1RBcW81bWZQYU1fNlUtUGNHRlFua2pWRUpZTzFRZXIxY2lFcUxjUnBfX3duOE41SkZqaFdfbW4wQ0RhSFZ0eFQwOTBTcWxsTkJ4YkdsSlNteG9JSVFEemZYbVR4WW9MS0JmdHA5NEI4b1BSNGdVekRqdGlEcElJQm1Kc0x4MF9vR2hlR1BZdng1OU11TURtdG5VczJvZ9IB2gFBVV95cUxQNWp3MEFaS1JoQWdCellHLXgwRmJhT2VxbEloME0zSXY2Y25jUjJ2WnRydU5NN192OERiUGxLNXlvUVNLRzFGX194aHkyVVNOY1dFbW5LUXJ6U0JLZHFHLXRrR20ybUdCTGFqaFJmTkVGalctanU1d1pFVU9pSm94S3RRYzlUcEw3bU5Qem13VUxJQVh2VUJwSGtXb2RBclVoR1R6SVFETWdMaHB3NTI4Z0V1d2t0V2tQZ1FxcVVHWTJva1BTSHFROV9HN25HYVROUUsxRENFMV9hQQ?oc=5",
-          "source": "Informate Salta",
-          "date": "Wed, 16 Dec 2026 20:30:00 GMT",
-          "sentiment_label": "positivo"
         }
       ]
     },
