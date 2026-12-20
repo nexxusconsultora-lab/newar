@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T10:47:52+00:00",
+  "generated_at": "2026-12-20T16:07:42+00:00",
   "sources": {
     "bora-primera": {
       "name": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
       "url": "https://www.boletinoficial.gob.ar/seccion/primera",
-      "checked_at": "2026-12-20T10:47:01+00:00",
-      "fecha_observacion": "2026-12-20T10:47:01+00:00",
+      "checked_at": "2026-12-20T16:06:47+00:00",
+      "fecha_observacion": "2026-12-20T16:06:47+00:00",
       "fuente_id": "NAC-BO-BORA",
       "recurso_id": "REC-NAC-BO-PRIMERA",
       "confiabilidad_documental": "A",
@@ -18,8 +18,8 @@
     "csjn-buscador": {
       "name": "Corte Suprema de Justicia de la Nación — novedades",
       "url": "https://www.csjn.gov.ar/",
-      "checked_at": "2026-12-20T10:47:05+00:00",
-      "fecha_observacion": "2026-12-20T10:47:05+00:00",
+      "checked_at": "2026-12-20T16:06:51+00:00",
+      "fecha_observacion": "2026-12-20T16:06:51+00:00",
       "fuente_id": "NAC-JUD-CSJN",
       "confiabilidad_documental": "A",
       "state": "ok",
@@ -31,8 +31,8 @@
     "justicia-salta-prensa": {
       "name": "Poder Judicial de Salta — noticias de prensa",
       "url": "https://www.justiciasalta.gov.ar/es/prensa",
-      "checked_at": "2026-12-20T10:47:07+00:00",
-      "fecha_observacion": "2026-12-20T10:47:07+00:00",
+      "checked_at": "2026-12-20T16:06:53+00:00",
+      "fecha_observacion": "2026-12-20T16:06:53+00:00",
       "fuente_id": "SAL-JUD-PJ",
       "recurso_id": "REC-SAL-JUD-PRENSA",
       "confiabilidad_documental": "A",
@@ -45,8 +45,8 @@
     "bo-salta": {
       "name": "Boletín Oficial de la Provincia de Salta",
       "url": "https://boletinoficialsalta.gob.ar/boletin_suplemento.php",
-      "checked_at": "2026-12-20T10:47:13+00:00",
-      "fecha_observacion": "2026-12-20T10:47:13+00:00",
+      "checked_at": "2026-12-20T16:06:59+00:00",
+      "fecha_observacion": "2026-12-20T16:06:59+00:00",
       "fuente_id": "SAL-BO-PROV",
       "recurso_id": "REC-SAL-BO-SUPLEMENTO",
       "confiabilidad_documental": "A",
@@ -59,8 +59,8 @@
     "economiasalta-noticias": {
       "name": "Ministerio de Economía y Servicios Públicos de Salta — Noticias y comunicados",
       "url": "https://economiasalta.gob.ar/noticias/",
-      "checked_at": "2026-12-20T10:47:16+00:00",
-      "fecha_observacion": "2026-12-20T10:47:16+00:00",
+      "checked_at": "2026-12-20T16:07:02+00:00",
+      "fecha_observacion": "2026-12-20T16:07:02+00:00",
       "fuente_id": "SAL-EJ-ECON",
       "recurso_id": "REC-SAL-ECON-NOTICIAS",
       "confiabilidad_documental": "C",
@@ -73,8 +73,8 @@
     "municipalidadsalta-contrataciones": {
       "name": "Municipalidad de la Ciudad de Salta — Contrataciones y licitaciones",
       "url": "https://municipalidadsalta.gob.ar/contrataciones/",
-      "checked_at": "2026-12-20T10:47:20+00:00",
-      "fecha_observacion": "2026-12-20T10:47:20+00:00",
+      "checked_at": "2026-12-20T16:07:05+00:00",
+      "fecha_observacion": "2026-12-20T16:07:05+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-CONTRAT",
       "confiabilidad_documental": "A",
@@ -87,8 +87,8 @@
     "municipalidadsalta-boletin": {
       "name": "Municipalidad de la Ciudad de Salta — Boletín Oficial Municipal",
       "url": "https://municipalidadsalta.gob.ar/boletin-oficial/buscador/",
-      "checked_at": "2026-12-20T10:47:23+00:00",
-      "fecha_observacion": "2026-12-20T10:47:23+00:00",
+      "checked_at": "2026-12-20T16:07:07+00:00",
+      "fecha_observacion": "2026-12-20T16:07:07+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
@@ -101,8 +101,8 @@
     "senadosalta": {
       "name": "Cámara de Senadores de la Provincia de Salta",
       "url": "https://senadosalta.gob.ar/",
-      "checked_at": "2026-12-20T10:47:26+00:00",
-      "fecha_observacion": "2026-12-20T10:47:26+00:00",
+      "checked_at": "2026-12-20T16:07:11+00:00",
+      "fecha_observacion": "2026-12-20T16:07:11+00:00",
       "fuente_id": "SAL-LEG-SEN",
       "confiabilidad_documental": "A",
       "state": "ok",
@@ -114,8 +114,8 @@
     "diputadosalta": {
       "name": "Cámara de Diputados de la Provincia de Salta — Noticias",
       "url": "https://www.diputadosalta.gob.ar/",
-      "checked_at": "2026-12-20T10:47:34+00:00",
-      "fecha_observacion": "2026-12-20T10:47:34+00:00",
+      "checked_at": "2026-12-20T16:07:19+00:00",
+      "fecha_observacion": "2026-12-20T16:07:19+00:00",
       "fuente_id": "SAL-LEG-DIP",
       "confiabilidad_documental": "A",
       "state": "ok",
@@ -127,8 +127,8 @@
     "cdsalta": {
       "name": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
       "url": "https://cdsalta.gob.ar/",
-      "checked_at": "2026-12-20T10:47:41+00:00",
-      "fecha_observacion": "2026-12-20T10:47:41+00:00",
+      "checked_at": "2026-12-20T16:07:24+00:00",
+      "fecha_observacion": "2026-12-20T16:07:24+00:00",
       "fuente_id": "MUN-CAP-HCD",
       "confiabilidad_documental": "A",
       "state": "ok",
@@ -140,14 +140,14 @@
     "gobsalta-prensa": {
       "name": "Gobierno de Salta — Noticias de prensa",
       "url": "https://www.salta.gob.ar/prensa/noticias",
-      "checked_at": "2026-12-20T10:47:43+00:00",
-      "fecha_observacion": "2026-12-20T10:47:43+00:00",
+      "checked_at": "2026-12-20T16:07:25+00:00",
+      "fecha_observacion": "2026-12-20T16:07:25+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
       "state": "ok",
       "estado_disponibilidad": "disponible",
-      "message": "Sin publicaciones nuevas desde la última corrida (no es un error).",
+      "message": "2 publicación(es) nueva(s) en esta corrida.",
       "fallos_seguidos": 0,
       "avisado_caida": false
     }

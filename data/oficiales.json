@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:47:52+00:00",
+  "generated_at": "2026-12-20T16:07:42+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-c6748a951882",
@@ -19,7 +19,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-b1adda20efa0",
@@ -39,7 +39,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-9d171a8a82da",
@@ -59,7 +59,45 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
+    },
+    {
+      "id": "gobsalta-prensa-2a0845384669",
+      "titulo": "Intensificaron operativos preventivos sobre ruta provincial 30",
+      "url": "https://www.salta.gob.ar/prensa/noticias/intensificaron-operativos-preventivos-sobre-ruta-provincial-30-111674",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-20T16:07:31+00:00",
+      "fecha_observacion": "2026-12-20T16:07:31+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
+    {
+      "id": "gobsalta-prensa-7f9485fa830e",
+      "titulo": "Más de 120 policías realizaron un operativo de Protección Ciudadana en distintos puntos de Capital",
+      "url": "https://www.salta.gob.ar/prensa/noticias/mas-de-120-policias-realizaron-un-operativo-de-proteccion-ciudadana-en-distintos-puntos-de-capital-111673",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-20T16:07:37+00:00",
+      "fecha_observacion": "2026-12-20T16:07:37+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
     },
     {
       "id": "gobsalta-prensa-1e4291caf466",
@@ -52016,38 +52054,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-27T16:37:05+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-fe260d56b1d2",
-      "titulo": "Oran mas de tres anos a la carcel por penas unificadas tras amenazar a su expareja",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/oran-mas-de-tres-anos-a-la-carcel-por-penas-unificadas-tras-amenazar-a-su-expareja",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-27",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-27T16:37:06+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-75c9f52b5cf8",
-      "titulo": "Oran un ano y seis meses de prision efectiva por agredir y amenazar a su expareja",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/oran-un-ano-y-seis-meses-de-prision-efectiva-por-agredir-y-amenazar-a-su-expareja",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-27",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-27T16:37:07+00:00"
     }
   ]
 }
