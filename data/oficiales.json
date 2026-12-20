@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:07:42+00:00",
+  "generated_at": "2026-12-20T20:09:35+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-c6748a951882",
@@ -19,7 +19,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-b1adda20efa0",
@@ -39,7 +39,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-9d171a8a82da",
@@ -59,7 +59,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-2a0845384669",
@@ -78,7 +78,8 @@
       "fecha_observacion": "2026-12-20T16:07:31+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-7f9485fa830e",
@@ -97,7 +98,8 @@
       "fecha_observacion": "2026-12-20T16:07:37+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-1e4291caf466",
