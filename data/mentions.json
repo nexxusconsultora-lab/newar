@@ -1,5 +1,21 @@
 [
   {
+    "id": "366a5042892bd5e5",
+    "match_in": "titulo",
+    "politician_id": "dip-luis-fernando-albeza",
+    "politician_name": "Luis Fernando Albeza",
+    "title": "Con una remera de Fortnite, Luis Albeza volvió a los fierros - - Elintra.com.ar",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGpFLVk4SjhVcVJGazAxRHRCdG9wa1pEa1hIUUVTQVl3SFgxZUJNUmlQN0ktbTByNUFyem9tZllPRU9JQ1JhVzRLZlg3LU5RSHVuZmtTR1llZzdJZFNWeFVCWUc3c1Z4LXZvNWhRVWprSGQ5X1ktMGQ1eVlRNTNJTUFFNEtwZDF4Z1NIbkY4ZVpLdE9fU0tlZHVR?oc=5",
+    "source": "Elintra.com.ar",
+    "published": "Tue, 20 Sep 2022 07:00:00 GMT",
+    "published_iso": "2022-09-20T07:00:00+00:00",
+    "collected_at": "2026-12-20T01:19:38.879215+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
     "id": "abe40f16e4f4b32f",
     "match_in": "titulo",
     "politician_id": "concejal-jose-garcia-alcazar",
@@ -62250,20 +62266,5 @@
     "sentiment_score": 0,
     "sentiment_label": "neutral",
     "published_iso": "2026-02-20T08:00:00+00:00"
-  },
-  {
-    "id": "4dcf3040442ea81f",
-    "politician_id": "sen-daniel-moreno-ovalle",
-    "politician_name": "Daniel Roberto Moreno Ovalle",
-    "title": "Moreno juró y el Senado bloqueó una investigación - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTdhaDlwME1naHFWajlqd0p2ZHJKNTJvRVJKSjcyR0IwTEI5STMxVW8xeDRjQUl5enZ3MThGU1ZhUi1OdHZuUU1rRWFwZDk0aTRjN0Z1bXYzcmtHSVJpOFFBcUNSaVB5akw0Nzd5QkhfRmVFVmR1ZDM5dDRSUGJhOEtzMndVMk0yQ3JxeE1ubVk3RThHdWJnYjdHWnFuOHfSAaQBQVVfeXFMUF9hdjVZOFd2Y3BDYXB6bVFoZGVELUcydFE3SWpxeHpSdDNxNDZrWGRscTZNODY3cmd5NXJFdGowQ2pOMWhaU2hHcFlwTHdBUEYzTVF2eWJlR0hxOF9ueXV4M3hiTnpKM1VkN1A3bV9vT1RrQ29lVDR5UnlGSjJUZXZGaUhCVF9zazc3TTJ1SXJpREljVlUwQ1VuUXE1QXFRa2puTlk?oc=5",
-    "source": "El Tribuno",
-    "published": "Fri, 12 Dec 2025 08:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:33.304484+00:00",
-    "sentiment_score": -2,
-    "sentiment_label": "negativo",
-    "published_iso": "2025-12-12T08:00:00+00:00"
   }
 ]

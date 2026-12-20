@@ -4621,10 +4621,10 @@
     "id": "sen-daniel-moreno-ovalle",
     "name": "Daniel Roberto Moreno Ovalle",
     "role": "Senador/a provincial por La Caldera",
-    "total_mentions": 33,
+    "total_mentions": 32,
     "sentiment_breakdown": {
       "positivo": 5,
-      "negativo": 2,
+      "negativo": 1,
       "neutral": 26
     },
     "sentiment_by_day": {
@@ -4751,10 +4751,6 @@
       "2026-02-20": {
         "total": 1,
         "score_sum": 0
-      },
-      "2025-12-12": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "top_topics": [],
@@ -8204,13 +8200,17 @@
     "id": "dip-luis-fernando-albeza",
     "name": "Luis Fernando Albeza",
     "role": "Diputado/a provincial por Cerrillos",
-    "total_mentions": 20,
+    "total_mentions": 21,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 4,
-      "neutral": 14
+      "neutral": 15
     },
     "sentiment_by_day": {
+      "2022-09-20": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-15": {
         "total": 1,
         "score_sum": -7
@@ -8298,6 +8298,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Con una remera de Fortnite, Luis Albeza volvió a los fierros - - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGpFLVk4SjhVcVJGazAxRHRCdG9wa1pEa1hIUUVTQVl3SFgxZUJNUmlQN0ktbTByNUFyem9tZllPRU9JQ1JhVzRLZlg3LU5RSHVuZmtTR1llZzdJZFNWeFVCWUc3c1Z4LXZvNWhRVWprSGQ5X1ktMGQ1eVlRNTNJTUFFNEtwZDF4Z1NIbkY4ZVpLdE9fU0tlZHVR?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Tue, 20 Sep 2022 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Presupuesto 2027: Diputados debatirá cómo distribuir más de $5,2 billones en medio de los recortes nacionales",
         "link": "https://informatesalta.com.ar/legislativa/presupuesto-2027--diputados-debatira-como-distribuir-mas-de--5-2-billones-en-medio-de-los-recortes-nacionales_a6b206384431223b0c6a1ee8c",

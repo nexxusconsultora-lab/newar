@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-19T22:29:54.045940+00:00",
+  "generated_at": "2026-12-20T01:21:40.169417+00:00",
   "by_politician": {
+    "dip-luis-fernando-albeza": {
+      "total": 21,
+      "positivo": 2,
+      "negativo": 4,
+      "neutral": 15,
+      "score_sum": 0
+    },
     "concejal-jose-garcia-alcazar": {
       "total": 55,
       "positivo": 2,
@@ -233,11 +240,11 @@
       "score_sum": -52
     },
     "sen-daniel-moreno-ovalle": {
-      "total": 33,
+      "total": 32,
       "positivo": 5,
-      "negativo": 2,
+      "negativo": 1,
       "neutral": 26,
-      "score_sum": 8
+      "score_sum": 10
     },
     "sen-carlos-guitian": {
       "total": 6,
@@ -434,13 +441,6 @@
       "negativo": 2,
       "neutral": 12,
       "score_sum": 8
-    },
-    "dip-luis-fernando-albeza": {
-      "total": 20,
-      "positivo": 2,
-      "negativo": 4,
-      "neutral": 14,
-      "score_sum": 0
     },
     "dip-omar-exeni-arminana": {
       "total": 49,
@@ -948,6 +948,12 @@
     }
   },
   "by_day": {
+    "2022-09-20": {
+      "dip-luis-fernando-albeza": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2018-10-18": {
       "concejal-jose-garcia-alcazar": {
         "total": 1,
@@ -9554,10 +9560,6 @@
       "eje-javier-monico": {
         "total": 1,
         "score_sum": 0
-      },
-      "sen-daniel-moreno-ovalle": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "2023-09-25": {
@@ -19488,11 +19490,11 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 22
+      "count": 21
     },
     {
       "term": "elintra",
-      "count": 10
+      "count": 11
     },
     {
       "term": "pero",
@@ -19519,32 +19521,32 @@
       "count": 8
     },
     {
-      "term": "presupuesto",
-      "count": 7
-    },
-    {
       "term": "gustavo",
       "count": 6
     },
     {
+      "term": "presupuesto",
+      "count": 6
+    },
+    {
       "term": "pasa",
-      "count": 5
-    },
-    {
-      "term": "ignacio",
-      "count": 5
-    },
-    {
-      "term": "jarsún",
-      "count": 5
+      "count": 4
     },
     {
       "term": "senadores",
       "count": 4
     },
     {
-      "term": "saeta",
-      "count": 4
+      "term": "dique",
+      "count": 3
+    },
+    {
+      "term": "lomitas",
+      "count": 3
+    },
+    {
+      "term": "emilia",
+      "count": 3
     }
   ],
   "comentions": [
