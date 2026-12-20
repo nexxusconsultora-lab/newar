@@ -1,31 +1,67 @@
 {
-  "generated_at": "2026-12-20T01:21:41.391996+00:00",
+  "generated_at": "2026-12-20T06:43:52.670386+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 886,
+      "total_mentions": 900,
       "sentiment_breakdown": {
-        "positivo": 71,
+        "positivo": 74,
         "negativo": 82,
-        "neutral": 733
+        "neutral": 744
       },
       "sentiment_by_day": {
-        "2026-12-19": {
-          "total": 1,
-          "score_sum": 0
+        "2026-12-03": {
+          "total": 22,
+          "score_sum": -4
+        },
+        "2026-09-19": {
+          "total": 22,
+          "score_sum": 2
+        },
+        "2026-09-16": {
+          "total": 13,
+          "score_sum": 2
         },
         "2026-12-18": {
-          "total": 15,
-          "score_sum": 6
+          "total": 17,
+          "score_sum": 10
         },
-        "2026-12-16": {
-          "total": 15,
+        "2026-09-20": {
+          "total": 11,
           "score_sum": 0
         },
         "2026-12-17": {
-          "total": 10,
+          "total": 12,
+          "score_sum": 2
+        },
+        "2026-11-06": {
+          "total": 13,
+          "score_sum": -2
+        },
+        "2026-10-31": {
+          "total": 6,
+          "score_sum": 0
+        },
+        "2026-11-30": {
+          "total": 5,
+          "score_sum": 0
+        },
+        "2026-12-19": {
+          "total": 2,
+          "score_sum": 0
+        },
+        "2026-12-14": {
+          "total": 21,
+          "score_sum": -4
+        },
+        "2026-12-20": {
+          "total": 1,
+          "score_sum": 0
+        },
+        "2026-12-16": {
+          "total": 15,
           "score_sum": 0
         },
         "2026-12-15": {
@@ -35,10 +71,6 @@
         "2026-11-05": {
           "total": 8,
           "score_sum": 2
-        },
-        "2026-12-14": {
-          "total": 20,
-          "score_sum": -4
         },
         "2026-12-09": {
           "total": 14,
@@ -76,10 +108,6 @@
           "total": 8,
           "score_sum": 2
         },
-        "2026-12-03": {
-          "total": 21,
-          "score_sum": -4
-        },
         "2026-12-06": {
           "total": 6,
           "score_sum": 0
@@ -91,10 +119,6 @@
         "2026-12-01": {
           "total": 8,
           "score_sum": 2
-        },
-        "2026-11-30": {
-          "total": 4,
-          "score_sum": 0
         },
         "2026-11-27": {
           "total": 27,
@@ -156,10 +180,6 @@
           "total": 15,
           "score_sum": -4
         },
-        "2026-09-19": {
-          "total": 21,
-          "score_sum": 2
-        },
         "2026-11-16": {
           "total": 1,
           "score_sum": 0
@@ -204,10 +224,6 @@
           "total": 4,
           "score_sum": 0
         },
-        "2026-11-06": {
-          "total": 12,
-          "score_sum": -2
-        },
         "2026-11-03": {
           "total": 4,
           "score_sum": 0
@@ -220,15 +236,7 @@
           "total": 1,
           "score_sum": 0
         },
-        "2026-09-16": {
-          "total": 12,
-          "score_sum": 2
-        },
         "2026-11-04": {
-          "total": 5,
-          "score_sum": 0
-        },
-        "2026-10-31": {
           "total": 5,
           "score_sum": 0
         },
@@ -259,10 +267,6 @@
         "2026-10-30": {
           "total": 10,
           "score_sum": -4
-        },
-        "2026-09-20": {
-          "total": 10,
-          "score_sum": 0
         },
         "2018-01-10": {
           "total": 1,
@@ -467,12 +471,12 @@
       },
       "top_topics": [
         {
-          "term": "tribuno",
-          "count": 136
+          "term": "presupuesto",
+          "count": 142
         },
         {
-          "term": "presupuesto",
-          "count": 130
+          "term": "tribuno",
+          "count": 137
         },
         {
           "term": "informate",
@@ -483,20 +487,20 @@
           "count": 51
         },
         {
-          "term": "diputados",
-          "count": 32
+          "term": "pasa",
+          "count": 42
         },
         {
-          "term": "pasa",
-          "count": 29
+          "term": "diputados",
+          "count": 33
         },
         {
           "term": "senado",
-          "count": 23
+          "count": 24
         },
         {
-          "term": "debate",
-          "count": 17
+          "term": "aprobó",
+          "count": 19
         }
       ],
       "politicians_involved": [
@@ -514,6 +518,18 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "Se queda con el 70% de nuestros recursos",
+          "source": "Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOalN1Y3J1WlN3XzNGUEdCa3ZHbWZya3RDaldKcWozN1hPSFFYb184S3NSdW9zbE9ycnlCQkdhXzZVcXg5ajRjRmJwN0lVWnNaLUkzZlNWd0xjRnQyMVZGcS1ON0ZoV3J3c2F4V0NBYUFqVkN4UUhWUzZMZzJVY2t5LS1MTHV5amNFOXNRZ3FEWG1sV2x1bTVMMUF2WVB4clppbTRCOFgwSmtqVGNzcmFmV0dRVzdPSHFmcVNFbUhaWmY2ZGpfQ1p0UU9PbkVDS2xrcFhiUg?oc=5",
+          "date": "Thu, 03 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "quote": "No hay federalismo si no lo ejercemos",
+          "source": "Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcTlKOU9xc2dDYW13NVdidVlBel90ei1KTlpnQ0drMTRfTWJzV0JZYmpia0JHb09hTm54bkU1Ykw4c1F0QkI2SkxrRlhFSk1ZRkxxckVaYjBRX2s2U2E3SXZUM3pXRTFONGVJcGtTVnliX3lVenNYekp2czIwQmNYcHhjTUl4NUgzN0luYTFjUkNUQmNsWFByLXNPdGdqRno3OHEzY09KcDNkLTd3VWc?oc=5",
+          "date": "Fri, 06 Nov 2026 08:00:00 GMT"
+        },
         {
           "quote": "La señal de un país maduro",
           "source": "El Intransigente",
@@ -591,21 +607,107 @@
           "source": "El Intransigente",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEhMT1JvdTV6R042d1pjb0lRQ2IxaXN0dEJjWG5TeG05V2tQOGZOcmtRc0xPdWVNRThnTkNRb0NRc2RkSlFhQUZxUG9lbHVtdDloMEdGVms2YkxLdzc4TXJ0WE1aT1Rzb0RoOGFicnlvYU1vLVA3QW5MN1FpeTFWem9QcmJMOGVDSVhRa2F6WWV6WXZPbXZZUU00aE1JMG5qLWEwVzhFeVNtdFN6VjRDWVdLa193NE5Kd2pMdkx3?oc=5",
           "date": "Thu, 10 Dec 2026 22:33:22 GMT"
-        },
-        {
-          "quote": "90 minutos de libertad",
-          "source": "El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWVhcGRuNC1ZYnZPbml5ZjRnRWhlMVoza0h1SzlqU1FtUFZtQ0FQNWdGQnIteHV4QWF5cVRrWGpkeHMtLWlkVHM3NVVZUHFHTXhpTFFQNG5oSkk2MWYyS3dISXY4OWY3SHllRm5Sbno3Z3MwTWotRGVuN1BCNEh1b0RPSkt1TzRpTTBoUlNHMnNQTDFhTjBQbFVnb1pZbF8wMTFZb2hWS1dWMHJJX1VYRTI0dkxHX3ZQRk1fNy1n0gHDAUFVX3lxTE1FUl9kMTE4U2ZDaWJiUzZmbW5hdGh5Z096ak5BZklkeW9VOUZFSUVsVl92X0RUT0lhZWdYZ3RKdlhQRUJkWnlJaFFTdGVoQVM3empjY3dFbl9vSXlNRkJCMEtSOWh5eU5CRHBLME15YWd2Q0lDcVFwMGZQSUNtQ0JrdG1jT215TVI4OEY1dm0wOGdxaHJFWk9pdmRlRnBxVWVacFo1Z2NDcG1GY0FTREE1cHNCX0pYeXJOUEtmQU9zY2t4aw?oc=5",
-          "date": "Sat, 05 Dec 2026 13:21:00 GMT"
-        },
-        {
-          "quote": "Tenemos fe en que Cachi va a ganar",
-          "source": "Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDNNMzBDX1B6eG14UXFLV3pQOGF2QlJHZ09zYUhLT0xIQ2swUEdQNzN6NWFVZWMxd0NkbG1tRnZUbUcyVkZLUjJfV1hsa3FvRTlQRkkwa3ZoSVdTMEdzVGxicDBRVm1ucTVTalJpTml4Ym9seERBeDdxZ0RxUVRrLUVPQ1pLUndaN0pGTXpyeHhYV0djV1RSNzZKajdMV3pvSmJBYl9ZZFJOdWdaV2F5eFVsZ2RMUnNZM09WODZMUEVnYnVydlNWS193SXXSAdsBQVVfeXFMTUFIdEhHaXlzcXdFSFVPd1lmM08zM2FHWkJIdzMySEhVaTM5WDJEeGVEWWN0U2RYVkpGXzhjaGhGXzg3aDE1X0F0SFFzOE43WTk0X1B0VFFVMWJhcG5WZno2YmxNNmpsVHB5MnZoTDJhY2tGN05HMm55bmtJWlE1OWMwUTd5TGJNTzlzUVQyLWlOU2lUV2JGSFo5ajJBb0ZFc01jMnp2UFl2RUJkN3JtZk1uZVpTbUJZTXRER3FPYm9YXzMyeXoteEMyZ3JkTHBIY2E3amdHVzJaSUJN?oc=5",
-          "date": "Thu, 03 Dec 2026 22:30:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "Dib Ashur salió al cruce con Nación: \"Se queda con el 70% de nuestros recursos\" - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOalN1Y3J1WlN3XzNGUEdCa3ZHbWZya3RDaldKcWozN1hPSFFYb184S3NSdW9zbE9ycnlCQkdhXzZVcXg5ajRjRmJwN0lVWnNaLUkzZlNWd0xjRnQyMVZGcS1ON0ZoV3J3c2F4V0NBYUFqVkN4UUhWUzZMZzJVY2t5LS1MTHV5amNFOXNRZ3FEWG1sV2x1bTVMMUF2WVB4clppbTRCOFgwSmtqVGNzcmFmV0dRVzdPSHFmcVNFbUhaWmY2ZGpfQ1p0UU9PbkVDS2xrcFhiUg?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Nación repartirá $503 mil millones entre provincias, pero Salta no recibiría esos fondos: por qué - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUhDakV1VlJJTm40ZmNKcTJONVhwcno4N08yM2l5ZWEyY1VzeHZrUkZYU2RKLUh4R3NTcUpPVXdRaHlQcDRXcXlYYXUtaXlVbGlWbVRnSHlBcGpQYV9SZFJrSGJCZHJVNEJZWFBWT1lNZkFRSmd5OUgzSGhlM0hDNmFHdG1zbjljUEFMMVAwZVFCWm5QYUotdndxeE8yeUdzSWI2RUh5M1hUY3JDeHZReXJxX294X2JRNXNta3dn?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Sat, 19 Sep 2026 07:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027: cuánto recibirán las universidades y qué pasará con las pensiones por discapacidad - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NGN0lCemVRNVRMSnpabTU3dzVRV0xQbmdEV25xR19YY2RidEVKdEhOXzF6ZEdQcUg2TEhHakNIdTc3VnFiZjJuNnZuQUN3WXBPNy1lbGtTZmpBTUNfSlAteUVyZnIzNWJTVC1GWHFacnZhYzQ1S3plNEdCV2h4eGQ2dHNNWDZQY0RuLTJJRGpsSHc0N1ZDUE1ONDBVcGRVRTRqR2M1d05BOWdUMGJTUFpJNkk?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Senado aprobó el Presupuesto 2027: qué pasará con la Ley de Financiamiento Universitario - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2ZRSUJDMDRsT3BhY3NRb3RRRUF5bUdTc1FQTFNmZ3loVllWSTY4UVdpVUNyV2Z2QXRoSGd2V19va2NaX1BUWWY0ZW50dnFPc0VfODczSHcyOTVBSVppbjB2UXc4alc5VjBxZ2dvQmlNVnJDNmNqVWd4enZUU0FHQ3NhY2pUZVZXbV9xM0xKaUNyWXhkeVEtN1pjWk9YVmpvcURZ?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Fri, 18 Dec 2026 12:28:28 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Se aprobó el Presupuesto 2027 con más fondos para universidades - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0VMLWtFS0xXMXF4QmkwcG04ZWtheEhXRTJpVWlDSmdhMnR5TFJMRVkxaEQtNXVpX1I0WE53M1pKZEdyYzF4WFlObEt4U2VNNG40eUJHY0t1a3VRYm9UT0V3dk9LZzBRRmJxQnZETlh6elgxbnJYRWRvb3RhYl9JMXBVczB4R2JDUXZod3dpbUVUbEJFaHdWQ3ZSLWZsX04yZTl2cUQ1aEVnNzVrM1RPRjJ0R1lFemVWczltZE9YZ0xRM2h0UEMwclNyeUlpWjRUcWEtY0NxV1hWVEw0QngwajZ0Q3o?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Fri, 18 Dec 2026 02:33:23 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Presupuesto 2027: Sáenz recorrerá Salta para definir qué obras necesita cada municipio - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVVCTnpvUmc4Zm1Xb3Faa0UwbU1hWVhnM0xxNWtYYmtBZGN5WUZHeVJvQU1pYm5SZ2dLMnhKUkRNczZtdUdVMHJnT194ai1nckRpM0Q2cFJta1o4YzVVTk9MSWUwQXBaWGFVVWV6a3VFdTBCWGhRTmFZSDNmX3UtNm5YNGlJVDJHbnpmS0JIZjZQTXBRNDVkOTR5VGJnUkRUVHlhaEUzazMwcVk5bXhxRmJuM3JBYmVhSHNz?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Sun, 20 Sep 2026 07:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Concejales de Yrigoyen no quieren aprobar contratos y el Presupuesto 2027 - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSGMwWWFhdm13b2tycGJMYWplUFo2UXhPV0FtLXB1MV9hVEdUOXBLdU1yT3dMMXROTDk0czdoU0ZES3hVaXdjVkE4MWpFNkhsVmlwdGpxcmtkSXB2eWJ4MjlRbms2UXZYX3VBTGNPSnJEbWFwQ2NVbUduZUN1TVFaQmpzYWt2c2ZzVU1DYktrNDI2SjlZeUtMaDR1ZU9kWE1oMUtYbUhfcGd0N29jdmJHakgzdGQtQlYzSHRxc1lzdWFfLWU4cHRkM0NGYzlBUDVNU2RB?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Thu, 17 Dec 2026 14:57:29 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El Concejo aprobó el Presupuesto 2027: más de $116 mil millones para obras - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHFVdnZyd0NEeXJJLWtveUlKb3pSVEhQSnRkWTgxY3h4TWNPbGptbEFxa09ZazRnZHBxdW5MX1NuUV9pNzRWQ2hfWlpjZWVlZVc0MlEzRWVsUkRKUGFlQmN3dFBVanJBZ0hXU0lDRlJaZUlHZ0dGOU5VWmtrR0EwNVBYOVhPeXhGNmpzb201d3ZWVy1SdWFRZ3l6VE9Gd09iZmE3anVjY3pUZEJKMlIzVktZcnJaSlJqRmVn?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Thu, 17 Dec 2026 00:50:46 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Provincia reunió a intendentes por el Presupuesto 2027: \"No hay federalismo si no lo ejercemos\" - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcTlKOU9xc2dDYW13NVdidVlBel90ei1KTlpnQ0drMTRfTWJzV0JZYmpia0JHb09hTm54bkU1Ykw4c1F0QkI2SkxrRlhFSk1ZRkxxckVaYjBRX2s2U2E3SXZUM3pXRTFONGVJcGtTVnliX3lVenNYekp2czIwQmNYcHhjTUl4NUgzN0luYTFjUkNUQmNsWFByLXNPdGdqRno3OHEzY09KcDNkLTd3VWc?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Fri, 06 Nov 2026 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Presupuesto 2027: Salta define prioridades con intendentes y legisladores - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2ZtcTAwc2RZR3dRbVJzLWUxX0Z6Z2RkUFR3YkhBZEZaTUtpeVVtYjQyUUZpQWNSRGgxeHp1Z25IQ3dHSm5KMUk5Y0tCZEx1dWFJaDRCWkp0S2l0bkcyTURJamktWF9GSzRWeVlsZklTTVhTN3hhQzJHR20tYlQxMWJ3Wnc5UklCcTN0Vzg2ZE8xcXNtd0JhdDg5QURxZw?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Sat, 31 Oct 2026 07:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Salta aseguró hasta USD 90 millones en el Presupuesto 2027 para el tramo C15 del Belgrano Cargas - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTmVtdlI4MXZnMUV6RjdocDExZllOT3ZOeENLSnNaNHNpSUJDUExQQk80akNReG5KeEZkZG9la3JnXzZKb0VuQTA2bUJrdVZxQ1RRSG9xZjdqV085UzVrU0w4aEREMUVSXzIyNzRsVVZXazlnNlVNS0NXQ3dEMDNqWFhoY3pzalFlRjlxdDJlRmpjTnJIakNtSzhhVTdqSi1mV2Zxd1BDMlQ5cUVoRlpPbVloSmlPd29BaklKRnVDZHRhQk5KQkMyNVliOTFrbXc4a0s4M0d4RzcwWm0yTWlUcXI2MG8xZUxUVS10RGV0dHVVZw?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Minería, energía y fondos universitarios: todos los detalles del Presupuesto 2027 y el Súper RIGI - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVllYN2I2bW1OVGZiUnFqVHdrbnBRZVVGT1BjNGFLeUw2blA4OUlHQ1JYckNBeEJQU2QtUkNYUzRtbnFoRjV1NUFCRFRMQ09yazRUS2JNTnB2azNxYmFUVnFWU1BiV0wzWktpbm4yN21TSmpxZEdmQk5lY2ktcHctSU9uRzl3UUpaQ085ckh2YnVIOVQ3dGhDWTFVSDB6cnkxcnNpcUNCS3E2cnBUUnpBbHk3TGVxMmhabG9JYk4wTkZQaThuSmxJVHZHRTE5OG5SaGhNTjBBMktCeDNKbWRvajlGdmJTUFpZUXMwYWdCa1I?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Sat, 19 Dec 2026 20:20:46 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Diputados de Salta trata mañana el Presupuesto 2027 de la Provincia: qué más se vota - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR25EY0hJd05VRmw4ZnhYRXM5dU1GWG00TUN6M0daOUFiMjFTUEpyNDFOeXRpY0RiOEJJeXd5YVVsaW1RMVR6YjJJNlBjRzUyRnlOdzM2ei00VDFaZkFEZWFWRmM2a3BWWlU3RjE3U0Z0WU04aDY5SlYtczNMTlAxNzMwQ1ItclRRejc0TjhZTXU3c0xGVDdDUEVDdGNINzZwYXdTQkFOVWg3U1NJTU9zVXFmR2NEV29ibE5yQ19wUURobC15RzQ1RUI4UHdLZ3owQUdoeTkxTWM2S1loRmttdA?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Mon, 14 Dec 2026 13:30:27 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Del Pacto Fiscal de 2017 al Presupuesto 2027, la presión tributaria al comercio sigue igual - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcnpScGZXbEw0SnktVkk1czdQQjhEWWxJRVo5SkVjdVNyNzZ0dkplVXI4NHFBQnJzTUY1WkxtNjJfVGxNcGdIQTRGSEZsdFJZNWdpVFNlelFlU0J6WjVjeVRVQUt6ZTM5MVR5eVIzb1VSOHVNZmNJeGxJU1d0UVBUbjJnT2tRR0Z5X05rcjZLSkQ4b0lzUVpvYUhhWWZwcDMxdTBWb203MEVrQ2tVVjNnWmt1Q0xiZ1lyeG91ODc3VmhYX1FFbVYwemNCV0syeVY1dHhVWVJn?oc=5",
+          "source": "El Tribuno",
+          "date": "Sun, 20 Dec 2026 04:18:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Minería, energía y fondos universitarios: todos los detalles del Presupuesto 2027 y el Súper RIGI - Que Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUUdqbXdROWwydXRfYVMxdUk2cmNPWjZHM0o1YVhhVE1GUEktZmtadms0OEdrZkVTTEIyQ0ZBUHF0cXJNa08xeGo0cWZlTU5UN0RnRUNfcDZ4eHJ1bUo5YnJXaGxtOWRZZ0VxX0xBMjM1Vlh0dXR4a3ViVHdKc1ZQSUJwdE1lZ29GempVZm9WSmNNMVBYU05qYTZDcUpjM0g4QVc4S2hpSGdkMWNydnVUVjk5SUdOYjRSem1zRGZWRmpWWDNtUFRjSDJhSWJsMXBlOEs00gHTAUFVX3lxTFBRR2ptd1E5bDJ1dF9hUzF1STZyY09aNkczSjVhWGFUTUZQSS1ma1p2azQ4R2tmRVNMQjJDRkFQcXRxck1rTzF4ajRxZmVNTlQ3RGdFQ19wNnh4cnVtSjlicldobG05ZFlnRXFfTEEyMzVWWHR1dHhrdWJUd0pzVlBJQnB0TWVnb0Z6alVmb1ZKY00xUFhTTmphNkNxSmMzSDhBVzhLaGlIZ2QxY3J2dVRWOTlJR05iNFJ6bXNEZlZGalZYM21QVGNIMmFJYmwxcGU4SzQ?oc=5",
@@ -716,104 +818,6 @@
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckpWd0tjR2NDZ1JQOHB3OUU3eWJDRVRTdjZ5U2ltbUJZYml2QjJuUXpRSkhBWjM0Y0hYTjU1LWttSHJuSS1KTGM3R1IzbWNFbHRJWkl3LUpCRF9OeGN0eXJBVU4zQWJhS1l5T3VCUG91OWdqdVRKcndaajV4R0k0cXBzSkRmbXk0dkJrMEh0WFRaM1p3NFVfalE0X0Vub01GZUNIdmxzQ0l5aXpwSkkyb2ZScWNRZHE3anljcWtUcUU1d9IBxwFBVV95cUxPcDhiSW84YTEtUVFXMmRTVTlHcEs3MC16ampVWWdLVEU3OTFKdFFMZ2NhUkRKU1ZlR092RVVRNmhBelhCVENLUDlxZTBndV9vbFl0ZF9iay1XOGMteWR6RFJjeVBEOF9uSG1XQmhvZTlsX1dUZFhkRlBRVTNoVnVhWVRLcW9WTFpfQnlZMExPY3oxbHdwSGxyRE9lemNDZDZWMkxReWNpQWJkRllIYUwxRk1DNDdLNzFncXRRa2VkbzJuN0s0SnpF?oc=5",
           "source": "El Tribuno",
           "date": "Fri, 18 Dec 2026 04:24:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Estuvo 10 horas y no emitió palabra: quién es el diputado salteño que se durmió en plena sesión - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2J3cEdaQXZtZXJvNklLUVE0Y0w1UURPSXVfczVTUjZwQVhlNlVlZExCc2lFcWRrMm9zVHdJdXVUNHpidk9oSEphV1IycE9CNzdwc2dqZ1B0M1lZOUhiZFhKUUhJbWdMRVZtLWxyRmVmN2ItVkY3czlWNVR0ME1jcXRNVHNzY29Wa18zb3dldlVnbGVKMHM5Z2pqalh3c2xoM1ZTVjFJUGNFV1VyUHM4NWZzNlU1cEtKbDBsaUc2dVFtZklWaVBKMUpvaEEzbWdwblHSAdIBQVVfeXFMTVNid3BHWkF2bWVybzZJS1FRNGNMNVFET0l1X3M1U1I2cEFYZTZVZWRMQnNpRXFkazJvc1R3SXV1VDR6YnZPaEhKYVdSMnBPQjc3cHNnamdQdDNZWTlIYmRYSlFISW1nTEVWbS1sckZlZjdiLVZGN3M5VjVUdDBNY3F0TVRzc2NvVmtfM293ZXZVZ2xlSjBzOWdqampYd3NsaDNWU1YxSVBjRVdVclBzODVmczZVNXBLSmwwbGlHNnVRbWZJVmlQSjFKb2hBM21ncG5R?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Wed, 16 Dec 2026 14:31:47 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Senado le dio la media sanción que faltaba y hay presupuesto para el 2027 en Salta - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTzZJb3ZSQjBSbVRzSy1QTkpxVnhUdFZKdlZubk1tcjdqQk96YVRmaXI2V3VaUm1HRHRJSFloT0t6ZDhudFJuVV9ZZ2l0MUZJdUJLRDA2U0tnT2ZWakZaMXZzQ3c1LXBaMWstRmI5Uk56TXVMRnhCZThUa0w5dXZGbW5MWDQzSkIyMS1DWGo1MTMtVDc4QW9lZC1aTC1laUw5YWg5ZXJzb2M5Ni11VDdhMnRWN2JlLTBqS0M3dDk3QXFqTS1neXJHem1yR1AxazBPN3NrSzdnVTVzbVg3YUhuRkJUOXlEMlI2amc00gH6AUFVX3lxTE5OdXcwX2M5czdsX0xkRU9hTVVlZzFQM2pjdEhBUEZ4VUVlbFBrM3Z6eTY5STJRUERjRU8wd1dRWlBFWS1DbWhWV3hZSlB3SlU2MFJJckF6eExuOVZsS0c0amkzQURCcTZuUm02WTBoaEY4TzRNSk1ScmNqc3pVVUY3MkttTk1VUkZ6cksyTHpEb2U3VmVxTFlEUzJQTDAxalUyX3pMWTZvZjRNWHBXUkEtanNPWVhaUHluM3o2amx6S0czZ3JHcWJ1bFl5UFBvdGREYy1JMkNEMHVITXVOT1hkR2p6U0plMGY2SWdENHFtYnI5bkJJcG1fQlE?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 17 Dec 2026 21:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "José Mayans cargó contra Javier Milei durante el debate por el Presupuesto 2027: \"Le arruinó la vida a los argentinos\" - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR2VidnVMYnR0NG5tRlFxSnVOUDJtdk1PWmZyNWxRRzdpUEY4d1BKMzBidmttWmt3eW9RV3oxRjY1eENXNi1qWTJVQl8tZGRGWmRqX0kxUkdrTEhQVDJab0d6LVVuYVpuamZfcTVBU2RHUERqczdla1VXV1NLanV0UEd1TzJ0RUxiNlBsUmVVazlMTjdFdlVBTUkyX1hlUFplM0Z3Wjk0aDBSd2dPUjhsbk1SbDJ0emRkTnNtSWNCaV9saUhLRDU2N01Ud2pCT2pUNHc?oc=5",
-          "source": "El Intransigente",
-          "date": "Thu, 17 Dec 2026 23:46:33 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Eduardo de Pedro rechazó el Presupuesto 2027 por su impacto en la industria - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV3BaSFRKZ05mdWtwdmpyel8wS2x3ZkJyVGFrVm5GekxTSWFuRU9SeFN1QzZIZEE1VVA1WFpJOU16ci1hN3Q1dnluOTFTa1VTanpNZDR5S1dwMkdqcndldVdGYjZuRHlkNFZBU0p3SWxoZW9KcUo2OXdhYzRsRkFkYk5FS05aVzdYRUstOHpBSTAteTE4OVV3OU9peDA?oc=5",
-          "source": "El Intransigente",
-          "date": "Thu, 17 Dec 2026 23:55:25 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Presupuesto 2027: Flavio Fama comparó los fondos universitarios con otros gobiernos - El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFpPXzFHWnZJVXVEOU0zeHdISHVCNDZfY2RJaHlRbHgyUkRJSTJfdUVFQVRFR1REUTBNSWwtVEQxb2JXbGJRUHlMTnVvd1czVDRKQlktSHhjOTFmRk5OSFF3WWZIcmFXOWN5RkozMEY3ZmdYd18wUnhmMl9IOVd1cDhMcTBGeVJxUm51dHJsTE80enVrYmZGUkVmNWtuekI2QU14eHFHM01qN05pckRPS3VNRE9IVXlJc3VYb2dDMA?oc=5",
-          "source": "El Intransigente",
-          "date": "Thu, 17 Dec 2026 21:21:29 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "EN VIVO. El Senado debate el Presupuesto 2027 con un aumento de fondos para las universidades - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUktkRnlxWVZ2dlhPZkVicVNGUW5UT0NZZjhOa0ZZVldiYUlmYzhkeGwwQ3hNbHFlQVFlaEpBelh1c1FNeGdyOVhwclA1ekpmUmRyZ2hEUG93ME9USmtneHV4ZFFHV1lVSXZxS1NFMzVzOEJ6MkdKclo2bTFWY2FmQjZ5UnNGb01wUGlzVFRDck55OFNOelRHWkxpZll2dG5nOHQtR3IyUVBKWVl1c0Mwa2M4Z3UxV1FWYjVteklZdDAtcUxBaWpBTUpSQ0dvRDczVXN0bmJYZWdnOWVCMEhpazl30gHnAUFVX3lxTE94M0VMeFhxR1E2NDVzdTlESVgzSll2dnVVWDF4OEVFRTNGX1R5SG1zX3VoZ1FnSXJERU93RTBLM212c3VrTTlKMF8wSzZjRXJGZzVqbENxZ1FuQnFKU1NiVVpScEZnemZQdUdONVlHS05LWDY0cGcyVi05VVl5WDJublh4S2RYNkptRlZHUHlFYzRxOVg3VUJ2a3d2UGprTGpXTHRDNkRWZnZSTUV3b3Jvb043Q1BHR05qaWJpc01fV3kxLVA0MnBBeDFTbExhOE00STFjWldiMlZ5cTV0ekRxbDd0a3FXcw?oc=5",
-          "source": "El Tribuno",
-          "date": "Thu, 17 Dec 2026 20:45:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Concejales de Yrigoyen no quieren aprobar contratos y el Presupuesto 2027 - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcTJacV9mYmdySFdKOTRpV2RpMmtWN0hiMW1YWGlLbEpzWE1jdk5fYkIxUUFZeElreHJKS1JlWmttNVZsYl9Dc0ZWSE1QcmZHZ3d4ZmRSNHJhUXVGLTFIOFJkMjY2T1prMU8wUmNjalViV2Y0UG05RkttMHU4QmJuYlpTTGV4YzJKSENhdFEyandsSi0wazZSQzZoRU83dE1jTkttaDFZLWlqa3dfX1hrTFRRcmNYd9IBtgFBVV95cUxPcTJacV9mYmdySFdKOTRpV2RpMmtWN0hiMW1YWGlLbEpzWE1jdk5fYkIxUUFZeElreHJKS1JlWmttNVZsYl9Dc0ZWSE1QcmZHZ3d4ZmRSNHJhUXVGLTFIOFJkMjY2T1prMU8wUmNjalViV2Y0UG05RkttMHU4QmJuYlpTTGV4YzJKSENhdFEyandsSi0wazZSQzZoRU83dE1jTkttaDFZLWlqa3dfX1hrTFRRcmNYdw?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Thu, 17 Dec 2026 14:57:29 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Concejo aprobó el Presupuesto 2027: más de $116 mil millones para obras - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY09mQlZLZHIwVzZLU05Cc3RrWE8zUVlfSVRnNWgzVl9sRGVEZGdkVUdjc1p6SG5LeG52RnJjZE9TOHB0WEN5MjF0dFZhWG83bFNFMUJHQjNhaVMzYUs3aFQ0cDJiY1haanJOZXNRei1vbzdvU2hDMEFONXVVTURaNFVaemNkMkpSakMzdkFPU3d2bVFTNDV6c0x6ZXZvd9IBngFBVV95cUxPY09mQlZLZHIwVzZLU05Cc3RrWE8zUVlfSVRnNWgzVl9sRGVEZGdkVUdjc1p6SG5LeG52RnJjZE9TOHB0WEN5MjF0dFZhWG83bFNFMUJHQjNhaVMzYUs3aFQ0cDJiY1haanJOZXNRei1vbzdvU2hDMEFONXVVTURaNFVaemNkMkpSakMzdkFPU3d2bVFTNDV6c0x6ZXZvdw?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Thu, 17 Dec 2026 00:50:46 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "La salteña Sol Tiratel brilló y fue podio en el Mundial de Pole Sport - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOG9NM3FPV0FYejVEdFhjRmM3bW1YOW4wb1FqNkRLaXZNbVZhWDJheDcwRjdBSXBQcFNyXzlEU0VDemRjWjlCUUhZemhKeWlRNWNWRTN1dHlnT3FkbzM3UVVLay1GbFBjcHk1TDlBZVhUUmZGNWJ4dTJRWjRwU2dNNmozRHlEcEs3OVotd1kxbnhEalRGcUctczByWWNVaXRaZGp3bFFtWHVLTThoT04wWVluWTcwZzhwVk42VFVOWjI?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 16 Dec 2026 05:22:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Conflicto en SAETA: duro comunicado de los empresarios del transporte - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1l2UWNIcU1Sa2hIUERnUDJ4dFhKNGN1WTBZVXdRM3BTMHk3Xzl0dzEyRnFBYldIUml4MFBsVTJSa1VEdk9GUFFDcEhneER4Rm1aanpaYU5PWEJLYnRIN2VfZy1ZUG9zMHFTeWo0MURncXRLbUZtdmtlbG96ZFY0TWc4R1hLRGNrOEpTYV9UczF3cTE2UjBJOENJOGo0U2Y1RUZJOUZMVktSRFhCSUYwRjdMZFlkeGVhcXkzU1g0UG90elNQdjJoNURsZXbSAdIBQVVfeXFMTUJLdjFmMGpYZlpCSl90MGsxaVJMQ2FWOFRMekJJcmxwVlRrSHVtTHROazhfaU9tdXg4SG5IVlZMUkdleGtBNjdlT3RoOWUtZnRkaURFdXBtQ0R3dUN1WGYxU0VOZXUzaWI2YVdEbUhhamZjdi1wa0lkWWhDRGZfd0p4V1Z0QUpfM3dTdndvclBXLWtNU2JXNWJROFJjajhtaUpTcXdMYlZDQUNxLXh5a3dMSGpLaFFTZlgwNWRZSXZ3eEE3R1FTT3BwOGdxQjBtVzh3?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 15 Dec 2026 13:44:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Crisis en SAETA: la AMT calificó de “extorsiva” la medida y advirtió que podría quitarles la concesión a las empresas - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZlJUb3AtU1BXR1dTa1JDQlVBSWNvRmV2Zmk0Rkp6RUVfeU5KdFVxVVdMNDhVU21MZWo1WFJ3aHRGbUppOVNsOGRRUTVnTTlvMWprYUswOVZFZTNnblNaTDhZR2wzNlJzdGhQSXMwOG9Ba3RFQ1gtdUJzVVpyUHdjYWZubTRrM2FBa3I5QVd0REpPS3hoVlpEaHhiZEg5Umt2Y2F2WUFVU0Z5ZXl5TmRUckZUeW5ZYVZuVUZ1UE8yMHdSZWpkYVpRZTBjbEdRc3ZUeGtwWl9wNHJpR0JQcnpKZTNEcDFSNl9xd19SS0oxQm80RGtSWF9aTg?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 15 Dec 2026 13:42:00 GMT",
-          "sentiment_label": "negativo"
-        },
-        {
-          "title": "Polémica por las Malvinas: Chile pone en discusión su respaldo histórico - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2xFX3drMndMX1FLRS1pYzdrWS04aUFDT3V0U3NGSS16MmQzOC13cU1VRWcwbnZFWVBwMzBIUjhuSC0wNzhCbFM1YjNRSVZsa25jSFgyaW1YZnNpa1pLRndHNG43UmtDam8xQzdvbzVNTEtYa3Q0ajBzc0ZMUy1kanYxaC1FMzFxNEdtazVaVG1LLVRDcnA1VmlGY1dBM09nTTVhWFBZM0lPekx2UldQSmsyRmhpNVctd292UnFIcV95OFnSAcgBQVVfeXFMT1NlRnN6eDUtQ2ZoYmFxQmluZ2VBdm53WlZ1UGdVaVpXQ0Y0UW0zamhPaUxzODUzWVRUbkRBNDNRTkRsWW13a21MNnp0R3p3UUVpaTYzdGhLNllNYXE2VXRJY1lUdkJwQlVBVlF4ODRqYVpKTkwxZUhEU3E5YVdONmJWbWJwalVQRDRtQjBfa04yT3BZR1FuSTUxR1ZxWENpeUJRM2NPd3BpTG1qVnpfMmhia3RjaTd6d3VRZjdzN2JBWmIya3UwWXA?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 16 Dec 2026 05:22:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Más pavimento, iluminación y plazas: el camino hacia una Salta más moderna - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VbHFpWHlJOEVpUnNmUkdXWkR5YUwzNm1KMmFvR3MxT0hJbEVEY3VOREM3bGQySk1UdFROVXROamw2LTBGRFpycy1NU2VBVC1CZU1zdkNRODctanVTMVJXNzFNWHZnNXczZ1JNTVJRMkJWTDRMVU5OY2dnQkNvWFHSAX9BVV95cUxPVWxxaVh5SThFaVJzZlJHV1pEeWFMMzZtSjJhb0dzMU9ISWxFRGN1TkRDN2xkMkpNVHRUTlV0TmpsNi0wRkRacnMtTVNlQVQtQmVNc3ZDUTg3LWp1UzFSVzcxTVh2ZzV3M2dSTU1SUTJCVkw0TFVOTmNnZ0JDb1hR?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Thu, 17 Dec 2026 14:07:02 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Con el rechazo de La Libertad Avanza, el Concejo aprobó el Presupuesto 2027 de la Municipalidad de Salta - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVUNNVGprV3Byb0pNUXZuWldNVXFFXzI4a3RjRWpENzZoMjdJX0ZlYnpBeVpMQndHVHhhMFR4cFFNcjBkdGJyWnEySVMxOGxaVDl0aVpmUldKT2xoN0xTbWZsZ1UySXNCNTlvOG01Tmk3Qi1Ra2Nsb2hsRjQzZTJPLVRhVFZ4NTZpLXZ1VkZCNC1mTFBmb0VfNWZQdHN4eVdoRzE3cmYtbldyV2VsemRJSXMyYm00UXkzZmp3TFZSb2dmUWtCQVdLaHZFSXhSREtjWTFFbl9pWjhVSHRkaTh2Mzd4OWo3MktmeEZlNXJWUklJRzNRTG85M1ZpRjBpaUnSAY4CQVVfeXFMTS1mRmIyOVBKT2syeXUxWFYwWm1rR25tZl9VdmtDT3gyYVFfdW9SSDdqRHlfSkM3VzI1MENVdkw1dXd1QURwZ0RicG9JOWpVSjhqdGtKdU80UV91V3FfaHFEVjFQUmgtRDZfYmppOVN0SHppb2NwUTJhbmNBTGliRzRRTThuSVZfYlhwN0JCWlo4Z0M5NldpWVdrOTFraFVTWEVSV1IyMnU5VVJqQUhER3J4X0dUQzFueUhNSG4yQVZScUsxVjRtTFNPbEY3aHMxZEhFdlVCOU9IZmpXVFpBR3FoU1diZWYzNjktYTdyamxxWGpfTWxfSUVEVVVZSURBeVZlRnQ4ZkdVbndLampn?oc=5",
-          "source": "Informate Salta",
-          "date": "Thu, 17 Dec 2026 10:00:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
