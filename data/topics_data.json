@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-20T13:00:43.794971+00:00",
+  "generated_at": "2026-12-20T17:41:03.130534+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 913,
+      "total_mentions": 914,
       "sentiment_breakdown": {
         "positivo": 75,
         "negativo": 83,
-        "neutral": 755
+        "neutral": 756
       },
       "sentiment_by_day": {
+        "2026-12-17": {
+          "total": 13,
+          "score_sum": 2
+        },
         "2026-12-20": {
           "total": 4,
           "score_sum": 0
@@ -63,10 +67,6 @@
         "2026-09-20": {
           "total": 11,
           "score_sum": 0
-        },
-        "2026-12-17": {
-          "total": 12,
-          "score_sum": 2
         },
         "2026-11-06": {
           "total": 13,
@@ -472,15 +472,15 @@
       "top_topics": [
         {
           "term": "presupuesto",
-          "count": 151
+          "count": 149
         },
         {
           "term": "tribuno",
-          "count": 137
+          "count": 135
         },
         {
           "term": "informate",
-          "count": 70
+          "count": 69
         },
         {
           "term": "pasa",
@@ -610,6 +610,13 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Concejo Deliberante - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzWkNjcUxjdWZzNGctX2lad2ZnSFpoamdqR2JWVU5kZzkyVHY0eHlTWHo0a2ItcUxtT1NzQ004WUcxZVplZ2pzTkphckRyb1lPVjV2THdIUzROWEE5TC1peVhRM2xiSVJFSWx5a1k5aXpvVXBwOE1Z?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Thu, 17 Dec 2026 14:57:29 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Universidades - Qué Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lT0hnLTlzU3hwTVl6elJ0X1JaS2Z4dzZfNHZlM2VMM0hEaW5TSzV5WGRVYkU4N0kyNEU4OGw4eVdSU3V2eVd6SnkydTdzdlh0YW5wb1ptTGxDcUxTMXU2UVFvY1p3S0JOeFBIT2N6aw?oc=5",
@@ -812,13 +819,6 @@
           "source": "El Tribuno",
           "date": "Fri, 18 Dec 2026 01:57:00 GMT",
           "sentiment_label": "positivo"
-        },
-        {
-          "title": "El Senado de la Nación volvería a sesionar antes que termine el año - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa295VG5kY2p5QUdhMHJoTXJyV1R3aUFqR29XUDFFeFl1eHY4Y1IxUUFjMVJ1ZjBnNzFUekZOVDJ2eWpfSHV1dFU5OGI1cy01WXg1Z3phQTFGRndhSm9UR08xaDl0MzZoTVdlZE56SEdOQkh1MHpmbHZTbXB3WWZQUWFXUEVINFBMNU81Nkc0ek5saG15SmVmT2V4RlBrNUFQcnZ5VDFSZ2ZtdnY4NjdmVnQ1UlZGelZ6S04xWF9HSEluRW02eXRvdjBCVHFTSUJ50gHfAUFVX3lxTE05OUNpUGZNakQtLWhXclh6RS0zUWhKOGs2S2pQcWZWTDQ3NTAtT3ZuSm1vZzZUdXJoaFVwUHdVTXg0Z2ZEcUNHdWIwVHNNcDB3RHFuU1BZemxxMjUwSlBLbHhEaE5pY2dJNGgzVGNSN2JXbU9wdVNvQ0FlRTdBU3dpdnA2dFZmOWt2TWkteHAzQW9LSFI0dFRRVk4wVE5WQmJtd1V5UEhtQzJwTFFtOW5jWi1zTUN2VWVHc2Y0Y1c2WDJ3M1JvM19RanBGak1saE1tS0ZmVlFNLTJuMlFSeFE?oc=5",
-          "source": "Informate Salta",
-          "date": "Fri, 18 Dec 2026 21:00:00 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },

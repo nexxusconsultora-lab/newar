@@ -1,5 +1,37 @@
 [
   {
+    "id": "b610e4df72e5aaff",
+    "match_in": "titulo",
+    "politician_id": "sen-mashur-lapad",
+    "politician_name": "Mashur Lapad",
+    "title": "Dolor por la partida de otro hermano del senador Mashur Lapad: “Su partida deja un vacío inmenso” - Informate Salta",
+    "quote": "Su partida deja un vacío inmenso",
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON3hKbGFDLUR0N3doc0pPNV9wMTFTVW9RcFJaaHc2anBvLUFPckdMb3lITFJPNlU0SnhUekZ6UlhiUDRDMl80UHV6aFJUY3JJWFZRZzE3MmZKMUN0clpoMGRiUlo4QmhleWFlQ0NTVXZ6WHVKVHZxWE9OckNWdnl6TWQwUnJGbUtzTW1lOVBuODZVVWhuRFRpYk5xUFBZZkhyOUxjT3ExbE42N3d1SF84RXpBNmM3eHFweXBqR3lfOVhBZ3RBRzJBaU4xR0M0LVNrMUxMZTRScmpaSEdpVVN6RnRsSjBmNmtTR0tCbVZ4M25iNC15bndVZEZnVDRranlXaFQ40gGDAkFVX3lxTE43eEpsYUMtRHQ3d2hzSk81X3AxMVNVb1FwUlpodzZqcG8tQU9yR0xveUhMUk82VTRKeFR6RnpSWGJQNEMyXzRQdXpoUlRjcklYVlFnMTcyZkoxQ3RyWmgwZGJSWjhCaGV5YWVDQ1NVdnpYdUpUdnFYT05yQ1Z2eXpNZDBSckZtS3NNbWU5UG44NlVVaG5EVGliTnFQUFlmSHI5TGNPcTFsTjY3d3VIXzhFekE2Yzd4cXB5cGpHeV85WEFndEFHMkFpTjFHQzQtU2sxTExlNFJyalpIR2lVU3pGdGxKMGY2a1NHS0JtVngzbmI0LXlud1VkRmdUNGtqeVdoVDg?oc=5",
+    "source": "Informate Salta",
+    "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+    "published_iso": "2026-07-14T07:00:00+00:00",
+    "collected_at": "2026-12-20T17:38:56.233042+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
+    "id": "126d808bc055b85b",
+    "match_in": null,
+    "politician_id": "gustavo-saenz",
+    "politician_name": "Gustavo Sáenz",
+    "title": "Ruta de los Diques: Sáenz supervisó las obras en Las Lomitas y anticipó nuevos espacios para el verano",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://elintra.com.ar/2026/12/20/ruta-de-los-diques-saenz-superviso-las-obras-en-las-lomitas-y-anticipo-nuevos-espacios-para-el-verano/",
+    "source": "El Intra",
+    "published": "Sun, 20 Dec 2026 13:43:08 +0000",
+    "published_iso": "2026-12-20T13:43:08+00:00",
+    "collected_at": "2026-12-20T17:38:43.705879+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
     "id": "58023a20aca63834",
     "match_in": "titulo",
     "politician_id": "dnac-pablo-outes",
@@ -62277,35 +62309,5 @@
     "sentiment_score": 0,
     "sentiment_label": "neutral",
     "published_iso": "2021-07-12T07:00:00+00:00"
-  },
-  {
-    "id": "fe923d0ca3db037a",
-    "politician_id": "dip-juan-esteban-romero",
-    "politician_name": "Juan Esteban Romero",
-    "title": "BALUT, Alejandro Antonio - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFdYYUlid2VuY3NOQVllQ3U2Q1ptNVJjT1NNdzNyYmNQdi00dlVLM1Z5Yk9Edi00R0MzTUVxVHFWM1FfUl93b0JaajduX1BkdkdHNmhXc3lYY0c4Ry10VDZkQzhOSmVMalhtWnZIU2hlRThndWZROFJBcEs0bUtOMw?oc=5",
-    "source": "El Tribuno",
-    "published": "Fri, 11 Sep 2026 11:43:42 GMT",
-    "collected_at": "2026-09-20T16:40:46.384636+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2026-09-11T11:43:42+00:00"
-  },
-  {
-    "id": "9a20f05c18195b9a",
-    "politician_id": "dip-juan-esteban-romero",
-    "politician_name": "Juan Esteban Romero",
-    "title": "Juan Esteban Romero exigió el tratamiento del proyecto de ley de Narcotest - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2hDU1NwUzNEMDQ1ZXNvNko5bzV3b21jNzBBNHRacmVoNHRyVzhkYzJfX2FlUEdPb2ZZTHpGZlZNYTNFTEY5dklGek9SUkwyNFVWbDcydW1IX0JwcnJCOFFvX1dRZ1Ntcm9IUVJXMFlrSTQ0OU9wZElDWDVnc3JkYjNJTmFjQjg2dHNwNEg2ZmtwaUFiZHBZVHZDNE40LUFXZmRjUFBVNzJxUFBSQ1VCbjNydnA3VV9TVzU5aXY1eUXSAcYBQVVfeXFMTXFxRzVlTG5LN3ZqUVJtVUJqZ2Zma0dQTGdndmZNX3I0dFVNd0J3ZUswVHc3X0cxSC1BZGNoTlRua3lDWXdhYzBEOUN2Q1lXX0djVHFSb0o5b3VqOElrb1hUVE9fbW1ReXVDOHpWRDVkTGh1R0tLV1VVRXowdEFHcTFHdFF4TDY5UVJzbGdwYUFad1BpM2FwdXZENFA3M3IxN3JXZ3NhcnctakQyOTh2R2lKOEs2TGJiOENrMHJJdlk3WUNRMURR?oc=5",
-    "source": "El Tribuno",
-    "published": "Wed, 23 Apr 2025 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:46.384605+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2025-04-23T07:00:00+00:00"
   }
 ]
