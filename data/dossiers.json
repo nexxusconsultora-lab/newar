@@ -3,13 +3,21 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 675,
+    "total_mentions": 677,
     "sentiment_breakdown": {
       "positivo": 200,
       "negativo": 111,
-      "neutral": 364
+      "neutral": 366
     },
     "sentiment_by_day": {
+      "2019-08-23": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "2026-12-21": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2023-01-18": {
         "total": 1,
         "score_sum": 0
@@ -786,11 +794,11 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 96
+        "count": 97
       },
       {
         "term": "pasa",
-        "count": 42
+        "count": 43
       },
       {
         "term": "gustavo",
@@ -918,6 +926,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Sáenz busca hacerse fuerte en el Norte y lo recorre con sus candidatos - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUFEtTlFES01pcXNfNUNXZy0wTUtFUU5jWE9xOWZCMTdwYVVOVXJrYzk4YVcydjdJUEJZR2JobDlYSXQwc1JkMDFWelQwQnBaZ3lSdlpuRWRQUkpOZndydFlOSHVNenRTUUZYUkdNZDBKTWhWZEZRYzBLWUtSZXZpQXpUczFYWUVMMlNJQUx4RS1yZE9DcE4wUkdjVGhnMWJQZzBHRVRVVkVoSmFaRVhWcUU4LVVfd0VVX2lVVDBYWVNuajFBX0IwbEtNbUtudw?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Fri, 23 Aug 2019 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Anuario: La reforma electoral y las internas de los partidos marcaron el 2026 político de Salta",
+        "link": "https://informatesalta.com.ar/politica/anuario--la-reforma-electoral-y-las-internas-de-los-partidos-marcaron-el-2026-politico-de-salta_a6b209472431223b0c6a4f147",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 11:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "\"Sáenz tiene todas las posibilidades para la reelección\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0pNamVNc2VNRENQczcyVWRHMjBYX1g1cGs2ZmZNajVGZFVPb05EWkJZck5xRHQyVzJDN0xlN2NEQW1QczhINGI4RjFNRkl3dEd2MGpQQUZ6WGItRC1EaXIyY3F4LTFiV1lCbEtpSEg2MXZ4S0gzMVRjN2xyZUtZUG9adVFSQ0kwaWk5NVByY19YV1BWNUlNaDZiRWM?oc=5",
@@ -1112,20 +1134,6 @@
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZFJtNVYwbmJ2dUZOaHVtZDE3VkNOUTVIWkpTVk0xZmRtSzJ2WnRRNUVUT0FWRUJKT0dsRVIyQXBoOUp1MnVwVGRocDBzaUhWNXNkcnJod2NxcnNPUmpJeFRpazVoM3VYMGwzOTVsZDJzcXlzeDZVMHBrbXlOa0hZb0Q1OVUxT1JfSDloa2VzYVBOOTU1LXFLWGNabktpaFM3a2x5bThqRkMtWXZuU3RsN2owRUFzaXhEU0hySnE5bHVNM3VUM3RIU1ZpUklmeXFo?oc=5",
         "source": "Qué Pasa Salta",
         "date": "Tue, 02 Jun 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz y seis gobernadores lanzan un bloque federal para ganar peso en el Congreso - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUV8tRThUVnlvN3FNeklIQkU3ckZZeUhkMHBNSFdWU3NFTWpHZ3QwNUphV0hBVUZaTWJVT21GTzZ6Y0xWcHB2N1FBWkFHOHY1enJrV1lTLVRTamFqamlZUkJWczlLOHdoeFF6Z21HMmJpa3JHazI5YkRpdWtoZ1lEaHRZRmlMSjh3YXl0U1FTM2VUQVB2bElwSFZVQ2FnQTdPaVBDN1VuSGE?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Tue, 24 Feb 2026 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Crecida del Bermejo: Sáenz recorrió Morillo y reforzó la asistencia a las familias - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMGhwblNHdXBKTVFwc3YzQTZxb0xLak41U1NmZFBBZG1UOHNYVGdvb0lCdGpzZl9Ta1gwbnlWd3otWEg4Z0RYUGlSRjdQbUs4NzZNTkI1RGxIWEJhYmh6VzdVLTd3TEkxakFRZHJzdDNQSkhmeUoybHdqcWVvU1VSR0hPay0zME54TGkxalBjX19fMmZ6WUtxMXFNbnNXd2tRWjRlYW5uZ3pqY3RVV3ZsOWxTOU9jd3ZZQzJySlBTbnJnZw?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Mon, 30 Mar 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -1581,13 +1589,17 @@
     "id": "sen-roque-cornejo-avellaneda",
     "name": "Roque Ramón Cornejo Avellaneda",
     "role": "Senador/a provincial por Capital",
-    "total_mentions": 66,
+    "total_mentions": 67,
     "sentiment_breakdown": {
       "positivo": 13,
       "negativo": 14,
-      "neutral": 39
+      "neutral": 40
     },
     "sentiment_by_day": {
+      "2026-12-21": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-18": {
         "total": 2,
         "score_sum": 2
@@ -1933,6 +1945,13 @@
     ],
     "recent_articles": [
       {
+        "title": "Anuario: La reforma electoral y las internas de los partidos marcaron el 2026 político de Salta",
+        "link": "https://informatesalta.com.ar/politica/anuario--la-reforma-electoral-y-las-internas-de-los-partidos-marcaron-el-2026-politico-de-salta_a6b209472431223b0c6a4f147",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 11:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
         "title": "LLA no acompaña en Salta, pero en el Congreso, los legisladores de Sáenz le dan gobernabilidad a Milei",
         "link": "https://informatesalta.com.ar/politica/lla-no-acompana-en-salta--pero-en-el-congreso--los-legisladores-de-saenz-le-dan-gobernabilidad-a-milei_a6b246bda1aa56c5981df75bf",
         "source": "Informate Salta",
@@ -2133,13 +2152,6 @@
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUjgxZEp5QWpwVkN1LU5EWmtUaGx0U2NKSzE5V055OWdkUGVHbTgxUlJ1c0ZJbko0S3I1emFRUEpqSG9RcW8xX241NktHcG91Y1pSVHVNc3NQT0FqWndjeEJUQmhqODBWcmFoNU85dHJoSGFEZkxldmF1a2w3eWJJYU1qT1pxV2lNTmVzaURLNzlnWld2b25aVw?oc=5",
         "source": "Elintra.com.ar",
         "date": "Sat, 29 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Roque Cornejo planteó luchar contra el «microtráfico» en los barrios salteños - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNThrWDVhZEtCZ1FOcVl1LU1ybzFHRFRaTFZwdS1xeXE0d3hqOTRCbHBRaUpFcW5RXy1jdGthTFBSZE1JVHRKMDVzcVIyN2MtMTJhbWYyX1BBVExhQ3ZFSXlnd1BRY0x4YTJzaS1VUXNfWFUwVEZfcE13bU9LRHF1SDc3b0c1cUhoWndGVWg3V0VLMVZ4WV9xYldycjg2TXF5eXpvTnNnSDdiVk9VSXhR?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Fri, 14 Nov 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -7387,50 +7399,14 @@
     "id": "dip-sofia-sierra",
     "name": "Sofía Sierra",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 10,
+    "total_mentions": 1,
     "sentiment_breakdown": {
-      "positivo": 1,
+      "positivo": 0,
       "negativo": 0,
-      "neutral": 9
+      "neutral": 1
     },
     "sentiment_by_day": {
       "2024-09-11": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-11-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-11-29": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-11-17": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-03-07": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "2021-03-09": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-12-23": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2012-08-09": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-10-01": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2022-09-03": {
         "total": 1,
         "score_sum": 0
       }
@@ -7444,69 +7420,6 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb24xaHpMd3JqRk5ZVnRzUkhxdHFqRzg1VEhYb3ZyVTh3Y3pMc0d5cFNRakxOcGFaQXFlUFV4MEdXbHk0UllpYzVTVHp0ejVvVzNYSGhXNkltNXVodVFSYVB0Vmp3ZEZOUkFIQlBlNmUwTGZtTkdRNmJaWXVzT21vTzZDRDFzcnlwQWZCRGJzMGU4MU8wVFlFT1g1R3huRU0yWUFITjFPdDNJdTDSAbABQVVfeXFMT3oyYV9xMFNESzdjeDBXZDdpT0NEZTluZFlqem5ubUNzLXVTYmxwcVBZbEhhN0oyYkJOSUV6cDZIeXhRLV92ZjEyaFREUFRfUDVuUjJrU1RiNnNMSU1vYzFtWkhjQnlMVjNsWmI3NmpyanVocHh0Y2JDN3VOVnFUaVJKb0VfSkpkNmpZdFBrNDlIdC0tMWU4d1M4bmROTjdkQ3h6bE5qeklfT29yeU1PSGI?oc=5",
         "source": "El Tribuno",
         "date": "Wed, 11 Sep 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Cambios en la Legislatura: quiénes dejan su banca y quiénes continúan en Diputados - Aries On Line",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2pscEEyczh3MGtuT3NkOE9JRi1jMDJ4YnJrcFptbElENUFVSmdUZm1KeWNrcEVjRjJsRUZvMEEzYnRiWXg0STFmSUdoRmZkTjhsem5iMW1adDhjQ1Vtd0VJV2JRbG4yUnhYWWYzc2dxTXhKYk9jR013ZlpvdlM4b2JkcUhidHQtVEt0VjVsUWtQU1RaYU92Ym16Y2JXNkZlM01NTFNHSFpkM1dFd1JVRDY5dFh0XzNtQkVwLTlyWWx6Z9IBugFBVV95cUxNU3JwdDZkclgteFF4LXczVUx5WFVJMFZ0aHE1Vkt3YjU3TUJDUHdPeHdDTWplQmlQeFFQNkQxdXRJRDNyemFabWw0UWdCR3M4Vll5ZXJRZTlOYWhZbDRMZjBqNmtGbjRIeXBXbm4tXzFGanQ1cVpqYmNRNUVWZUJKV2RRNFVwMUM2NTFGWnpMNXJsejY2WGpLU2F1eHljMkdjeVlQTHBoSVdERzh3aWlmaExUVGVueUd0UVE?oc=5",
-        "source": "Aries On Line",
-        "date": "Mon, 24 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Se conformaron los bloques dentro de la Cámara de Diputados de Salta - Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejFwUGlFTXdOeWM2XzJLd2dpclVacm9xQXktUUplNFFVOWpma1FPazliTWtGOXNFejJEU3VpdTZ4dUlldW1hR0pGdGNES1Myal9vclQ1TEdaVXRmNWlNUG0tSnN3VjA3dzRWOHpiVENnWFR2VVpuUkNXU2YtVTVkUWFjMHh0eURQSU9DSExjSFVfZzdWZENEQV81aHZYSHpucUp6a2JR?oc=5",
-        "source": "Nuevo Diario de Salta",
-        "date": "Wed, 29 Nov 2023 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Quiénes se van de la Legislatura: el listado completo de diputados que dejan su banca - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMjFfeGlybC1ObXpQRVNNUV9xTlR2ZGVSaWM2dFBwS0lySmp3dEdtWklQZFlOc1JHS0tVVjN5S2RZRXBVYnhLZWpkV0J4SzVrOV9iYkRLSTVhcXBoWmplcDVyUU1SWHY0dGhVU1VDYWNoRjlSVlBQa3hYV2FGdXB3bzlSeFZnNzdFRDZHTklGaG9wbEtMeGJMdlp4YVAtcXh6Mk1uak9ZcUx1LTRzOXNmYk5CMlRhVkFnbm1qWUxGRjJqSzFu?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Mon, 17 Nov 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Diputados aprobó la instalación de una base de Gendarmería en Metán - Expresión del Sur",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3RnVk5xZldxQVlsWUozakI4LWQyZVFSeU9BTnZ1MzVkUXNTYWxSYUhQMkFNVFNrWkg4RlkyM0ZQaFpqakR5Sk54WkJjMEdRUWVaVkJCX2ROc19LUm9idi1naUNqZy0tcXlCX1ZKMWlnYWJ2bVVFVkJQcDM2MmNEQVhzWmIzQkZjNWlyRUE5VGdZX0QzQmVOb0JqLU5mZ0JSbTRjNTRLSVJGS0x4eS1fOGdxWDU?oc=5",
-        "source": "Expresión del Sur",
-        "date": "Thu, 07 Mar 2024 08:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "El BID financia obras turísticas en Salta por casi $600 millones - Página|12",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMThPanN4QXBWOWxXNEt6TXdCZldwSEZxeEVMZ09ncWxtS3cxdGI2aTloRWI2eXp5OTFkWUFsRmRqNy1qNndNR3pnMndoY3k2alpPVXd0bG1tTXh0aXZSR2dGNTlTTlo5Y3BXa0NHR200RkpFQzJpUHFVRlU2M0JOWWc3VXZEMDcyTC1ISWlSN3JhTUNYM0JYUU5PYnQ?oc=5",
-        "source": "Página|12",
-        "date": "Tue, 09 Mar 2021 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Noticia: Descubrieron en Metán un busto del Coronel Ignacio Sierra - Gobierno de la Provincia de Salta, Argentina",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEtzSURqVTUwekpTMUZna1BSNy1CTnE3d011amtoZXNmZnI1TGU1MjU2aTlTQXRBTk05SmZHcjlUbUxpajdLRnM0QUpsb2VQc04wT0U3T1dfQUxqR09MWTc1aEdvTU9pQmF4eHJNOVhkb25YbTFzdGEyUzRPbTNWd1hwaVlOU0hSTTNLTWdlaW1LdnlpN2JGOE5nMllGWGM3U2N6Rzg1dw?oc=5",
-        "source": "Gobierno de la Provincia de Salta, Argentina",
-        "date": "Mon, 23 Dec 2024 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Obituario - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4bTVyMDludmZuUnVWQmFXb19JUG9hRVNDcE1Qc29LajI5UGl0M2FMOVFDcGVEcGJNLVhQTnlmSUd4VkR1U2FUM0pYZTBPbGVEb1dLRnJjV0lVclFUY3dpSDZ5X1c4aDJL0gFuQVVfeXFMT3p6TXFNa2xrZTVUWEFDTjU5X2xWcXdEWndjb1p1T3JVbXFaLUlZSnVfRlpmaXRHT3MtdEVScTdOUkllUDdPNTBUemRqYVplZW5UQjFCQlhLSHdteW43ejVwS0UyUUozeXFuTjc5MFE?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 09 Aug 2012 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Diputados aprobaron el tope a los aumentos en servicios y el cobro de impuestos en las boletas - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOR1RvbWNqMlpUNkhlc0FZRG92bmtWQ1FKbGVLZlZaZkxMUVNSYXNyYnFXSkw4TU5MNWZnRER4Yk1KS3U0alozc2dPYUszbEVLV0I1LVFQeXJxRUZLU1JTSTdEamNNN0NDRTl3T2pxTk1nbUZ2VGhZVVJOdnpOUWtrQ1NFTm9nVzVldy1nQVROZ0lDeW5aU3dTelNDdFUxelFsVU10a2U5STRYN0pseldtR1gzYTAyLXMxSnBSeFJpeWpFV3JHbzdBX19KVnBQRXdSR2NmVFVGOGxlSm5UQTZKOU05MU13dWdidVkzSE9ITHMyc0Ry0gGDAkFVX3lxTFB4bm80WFRjdi1NbmlfV0VIRjVqMGpPZUlJWE9nNjhlejdNdXRiSWdQbkRHUDVvOVVzYXhVdktqbjZKcUxXTFdOMVRTdWJrdGU3bFZ0MFlwbDJfM1hfajZUVkxrck5CdEZtSzlxeWliTVBZenlBY211djNBMDVBUDdzaG8yTHNDVFZ4UlVNaGhhNm5aMjl6eG5iRGhBWTAwVkxCa0c3QVBVLVVLUVREU3BuYlM0ekpreG5WY2NKUkFyYW5JaTJiR3Rqbk9PYWk1Nkc5b0RBcnhDLUFtZ1JjSUFBaVp0UUhJWDhfZ1pGNWo3V2JlTE9nZVdiaHB4Y2tqUFRIVWc?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Tue, 01 Oct 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El PRO Salta ratifica sus intenciones de ir por la gobernación en el 2023 - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV2s5N1A1OWJCWk5hWGQwaFQzRGpQNzNUWFZYLVZ0MHpuUFc4aVd3QTh5UkxZclZtdm5hSkZ5U3FHRFdQWUlkRXVlQk43eDJuN1BIUVlCb2dya3hQV3g5QUhVVXRKYXJmRzdEbTlBcXYyRDVnWEZkaEN6ZjZFcGRwU1FzMVhvTTFTV0lLSzBVZ0NZbjZMcUdTM05PdHQ0NFNlYUZjd0haZHVmZ05MQmJQWUZmNURQemtScEdlVkYxNVhraHBMel9uMWt0d0tFNWNkVzh5btIB4wFBVV95cUxONnJER0dzRDJBUTdrUGMtcXdEdGNQdF9DRmNLZGdubndQTnE0QngzMUh1VHVFM3UwV0daYnpjUGV0di0xUERteDlranZuWXRGRmQyWjJjeW9CeDV4SXBCWDRuM3dYNWZoSWthQ3owV3Exck1FYmw4UGswNUh5X2RIMXpJQkdwQXRJaF8wMWlObDRZZU9uM29yOUlJOW1rSGlzNWFwUnB1cEE5NTZzY2k0bGs4NmR5RWNzak1WbmpsdFo1NVRfWHdUWlA3a2JOUEJlZ2RVbkdFUmlWdWpRaHNRcEFKOA?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Sat, 03 Sep 2022 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -7643,11 +7556,11 @@
     "id": "dip-maria-del-socorro-villamayor",
     "name": "María del Socorro Villamayor",
     "role": "Diputado/a provincial por Capital",
-    "total_mentions": 5,
+    "total_mentions": 4,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 0,
-      "neutral": 5
+      "neutral": 4
     },
     "sentiment_by_day": {
       "2019-11-24": {
@@ -7665,21 +7578,10 @@
       "2019-11-21": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-06-29": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
-    "quotes": [
-      {
-        "quote": "Generación justicialista",
-        "source": "informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTXltYTFaYTdRMTdrZkVSQTZ0RHhuZ2Y5YWpJWTZwVVhBMUVxWjIxWGpxVXluSXhHcHMtbE5VNjNVYXRLbmpzOUFHNHRseHhsQWVWbGctZm1zUnBHQzhTRVlrTERGRXRibHBqSnRPeXNJUHNBTFlYYnFVOS1mYnFwUzNfcFF3Q0tOWk5iN3NweHZiMkNBSU1Id0U0MWRRY2t3TUd4NFBwUmxHbFpmVHRWdmZxVkFhemRuOHozQUhBeXlCb2k4VlBHYWY1N0FTdUw3OTRMONIB4wFBVV95cUxObU1pU3FrZ3pQSjhTSXFwUHY0WFoxdVctLVNpc3N6NUNkMTROdkQ5bVdoLTJhRjFxdnMzTnk3cHFuUFdCaUlYc3ZfVFRESnJrOUF6Rm04OXRDaVhLZzkzVFJVemFQektTM25oSE5hZGR4YlM1cjFmTFg1RE54MkZzSWpneTdfYkw4aEpTeG04X3hBMkhSZ0czU2c4WGV2cm5aTzJFc01BQS1BY0FWRzU2MEZLakxybW5FcEtzUkZOa3pDVGdsQ0MxTmFTelR4NjIzVmRLYkR6T3lXNF9ySmFwVTA0WQ?oc=5",
-        "date": "Mon, 29 Jun 2026 07:00:00 GMT"
-      }
-    ],
+    "quotes": [],
     "legal_mentions": [],
     "recent_articles": [
       {
@@ -7708,13 +7610,6 @@
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORDFEek1XT25WZGdUN1pTWG1wM2VSVWZyT1NKTWwtZjV6LXpMdUlmSnM3WjN1WVBzcjd1eWRPTERhYmktWVdYaTFzMXo5VllrbXN2a1VQZWQ1NmRCTWlMN3kwMmtBN2F4b043MnZDbll3NGVweHN0cmRCLXd2dkJuUlVscmdiSFNMZE0yUUJVcC1MRVYyWndQaE0wRU1peGtpRE1aSmJ4ZTd6OGNqQTMtUkhZNm9TTTVKRF9ncUZWck9lekFoaG9BeUIzaTJYeUM0d2JZOUVn?oc=5",
         "source": "Gobierno de la Provincia de Salta, Argentina",
         "date": "Thu, 21 Nov 2019 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "“Generación justicialista”: San Millán promete “darle vida” al PJ salteño - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTXltYTFaYTdRMTdrZkVSQTZ0RHhuZ2Y5YWpJWTZwVVhBMUVxWjIxWGpxVXluSXhHcHMtbE5VNjNVYXRLbmpzOUFHNHRseHhsQWVWbGctZm1zUnBHQzhTRVlrTERGRXRibHBqSnRPeXNJUHNBTFlYYnFVOS1mYnFwUzNfcFF3Q0tOWk5iN3NweHZiMkNBSU1Id0U0MWRRY2t3TUd4NFBwUmxHbFpmVHRWdmZxVkFhemRuOHozQUhBeXlCb2k4VlBHYWY1N0FTdUw3OTRMONIB4wFBVV95cUxObU1pU3FrZ3pQSjhTSXFwUHY0WFoxdVctLVNpc3N6NUNkMTROdkQ5bVdoLTJhRjFxdnMzTnk3cHFuUFdCaUlYc3ZfVFRESnJrOUF6Rm04OXRDaVhLZzkzVFJVemFQektTM25oSE5hZGR4YlM1cjFmTFg1RE54MkZzSWpneTdfYkw4aEpTeG04X3hBMkhSZ0czU2c4WGV2cm5aTzJFc01BQS1BY0FWRzU2MEZLakxybW5FcEtzUkZOa3pDVGdsQ0MxTmFTelR4NjIzVmRLYkR6T3lXNF9ySmFwVTA0WQ?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Mon, 29 Jun 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -19740,13 +19635,17 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 176,
+    "total_mentions": 177,
     "sentiment_breakdown": {
       "positivo": 23,
       "negativo": 22,
-      "neutral": 131
+      "neutral": 132
     },
     "sentiment_by_day": {
+      "2026-12-21": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-01": {
         "total": 3,
         "score_sum": 1
@@ -20242,6 +20141,10 @@
         "count": 4
       },
       {
+        "term": "reforma",
+        "count": 2
+      },
+      {
         "term": "salteña",
         "count": 2
       },
@@ -20259,10 +20162,6 @@
       },
       {
         "term": "busca",
-        "count": 2
-      },
-      {
-        "term": "aprobar",
         "count": 2
       }
     ],
@@ -20385,6 +20284,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Anuario: La reforma electoral y las internas de los partidos marcaron el 2026 político de Salta",
+        "link": "https://informatesalta.com.ar/politica/anuario--la-reforma-electoral-y-las-internas-de-los-partidos-marcaron-el-2026-politico-de-salta_a6b209472431223b0c6a4f147",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 11:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Nación designa a la salteña Flavia Royón como secretaria de Minería - FM Noticias 88.1 Salta",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVpmS25aSHNMTzI3VHliYmNnMWFGbVRsdXFqems3eHFOY05BVWp6YUtsNk1JTGs0N2pWZGRyVFBMRUVyQTRnTnVrVU5BRDhOX2FDWHhoY1JpbXVHblZseE4yeTg1bG5lSG5SeWZ3dENDRWdMLXJZdzlPLXVyZGg0bVE1akV2eDRfUEsxeVRfVnVOZWZyX2FDSW5NY2FHaUNpWmZoeXdR0gGmAUFVX3lxTE4xWmZLblpIc0xPMjdUeWJiY2cxYUZtVGx1cWp6azd4cU5jTkFVanphS2w2TUlMazQ3alZkZHJUUExFRXJBNGdOdWtVTkFEOE5fYUNYeGhjUmltdUduVmx4TjJ5ODVsbmVIblJ5Znd0Q0NFZ0wtcll3OU8tdXJkaDRtUTVqRXZ4NF9QSzF5VF9WdU5lZnJfYUNJbk1jYUdpQ2laZmh5d1E?oc=5",
@@ -20587,13 +20493,6 @@
         "source": "Voces Críticas",
         "date": "Wed, 02 Dec 2026 00:24:27 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Flavia Royón participó del acuerdo por los ramales C-14 y C-15: \"Es una oportunidad estratégica para Salta\"",
-        "link": "https://www.vocescriticas.com/noticias/2026/11/30/228567-flavia-royon-participo-del-acuerdo-por-los-ramales-c-14-y-c-15-es-una-oportunidad-estrategica-para-salta",
-        "source": "Voces Críticas",
-        "date": "Tue, 01 Dec 2026 00:51:18 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -20601,13 +20500,21 @@
     "id": "snac-emilia-orozco",
     "name": "Emilia Orozco",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 162,
+    "total_mentions": 164,
     "sentiment_breakdown": {
       "positivo": 10,
       "negativo": 33,
-      "neutral": 119
+      "neutral": 121
     },
     "sentiment_by_day": {
+      "2025-10-26": {
+        "total": 3,
+        "score_sum": 0
+      },
+      "2026-12-21": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2023-06-25": {
         "total": 1,
         "score_sum": 0
@@ -20650,10 +20557,6 @@
       },
       "2026-02-07": {
         "total": 1,
-        "score_sum": 0
-      },
-      "2025-10-26": {
-        "total": 2,
         "score_sum": 0
       },
       "2026-07-23": {
@@ -21152,19 +21055,19 @@
     "top_topics": [
       {
         "term": "emilia",
-        "count": 11
+        "count": 12
       },
       {
         "term": "orozco",
-        "count": 11
+        "count": 12
+      },
+      {
+        "term": "pasa",
+        "count": 3
       },
       {
         "term": "elintra",
         "count": 3
-      },
-      {
-        "term": "pasa",
-        "count": 2
       },
       {
         "term": "sáenz",
@@ -21184,6 +21087,12 @@
       }
     ],
     "quotes": [
+      {
+        "quote": "La victoria es de cada uno de los salteños y fiscales que defendieron el voto",
+        "source": "Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX2p2aVIzVDBwYndGRmN6MU5ocTQwUVhyNkRHX0ZWYWtreDgzQ0VraVVROUoxcFcxM3hkUHFFN1U5MW1FTWZCajM4ZFhsOWltd2loVzk5VkFSVEVSQWZ0SjZOaVdCX1YzQkY1UXpVNUtFalE1c0pDeE9RdVBSeEczejhZN2xmQmo3bTlGTGRJN09OcERydlc1aGJ1czN1b0lGaXB0ZkQ5clBSRlZkZUhSZU1ZVGxkSzhsVjc4VDNuLWtDWDVjRVBTbm5uV0tKMVFGMUxPc04yWDUwaWhNTTRmSk5FZEd3WFQ0UVVJ?oc=5",
+        "date": "Sun, 26 Oct 2025 07:00:00 GMT"
+      },
       {
         "quote": "No somos más de lo mismo, somos una alternativa distinta",
         "source": "Qué Pasa Salta",
@@ -21267,12 +21176,6 @@
         "source": "Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWZJcV8zb283TkVmSWZKX21HeENWa3c5eHduZE1yZmQyWkNnbU9Zb0R4NmZUWGRZeE1uQkRCalQyNm5sdmQwakpVNjZsNnloRWVuRnJ5X1dmMnYtaExmTGJuUHhZVm9hRmJKb3JLemJUYS1jMzhHV2RLVjd0ZTcxY3ZWZldlZjZBekhyNkVRdnQ1SVlPTnZoeFZMR0tqR3FXcU1qbkpMVGpLYlNYanIxNk40ZEt3WlBxQjhvYTJxeU84MHlXeER3MHZSUGFtUQ?oc=5",
         "date": "Fri, 23 May 2025 07:00:00 GMT"
-      },
-      {
-        "quote": "Me pondría de pie para hablar de Emilia Orozco",
-        "source": "Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZG8tSEc2OVJLQmtzX1p2NTlSSC1IVjJfR2h3ZE9VWGtYXzJUX3lWVHYwMkZobldhdDBHZ1JLM1lLNUxTUXQwNDRJUmpfMTQ0dlFKZzRuOWZhUks2NEgyX3ZCZUtxd0JMR0V6LUQ4Qmh2R2cta3ZJOTcyVlFvZmg2TE4wa3oxVWotR3VaWlZEU1JWN051SkV2aHQzVdIBmwFBVV95cUxPZG8tSEc2OVJLQmtzX1p2NTlSSC1IVjJfR2h3ZE9VWGtYXzJUX3lWVHYwMkZobldhdDBHZ1JLM1lLNUxTUXQwNDRJUmpfMTQ0dlFKZzRuOWZhUks2NEgyX3ZCZUtxd0JMR0V6LUQ4Qmh2R2cta3ZJOTcyVlFvZmg2TE4wa3oxVWotR3VaWlZEU1JWN051SkV2aHQzVQ?oc=5",
-        "date": "Thu, 31 Jul 2025 07:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -21326,6 +21229,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Emilia Orozco: \"La victoria es de cada uno de los salteños y fiscales que defendieron el voto\" - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX2p2aVIzVDBwYndGRmN6MU5ocTQwUVhyNkRHX0ZWYWtreDgzQ0VraVVROUoxcFcxM3hkUHFFN1U5MW1FTWZCajM4ZFhsOWltd2loVzk5VkFSVEVSQWZ0SjZOaVdCX1YzQkY1UXpVNUtFalE1c0pDeE9RdVBSeEczejhZN2xmQmo3bTlGTGRJN09OcERydlc1aGJ1czN1b0lGaXB0ZkQ5clBSRlZkZUhSZU1ZVGxkSzhsVjc4VDNuLWtDWDVjRVBTbm5uV0tKMVFGMUxPc04yWDUwaWhNTTRmSk5FZEd3WFQ0UVVJ?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Sun, 26 Oct 2025 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Anuario: La reforma electoral y las internas de los partidos marcaron el 2026 político de Salta",
+        "link": "https://informatesalta.com.ar/politica/anuario--la-reforma-electoral-y-las-internas-de-los-partidos-marcaron-el-2026-politico-de-salta_a6b209472431223b0c6a4f147",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 11:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Emilia Orozco será precandidata a diputada nacional de Javier Milei - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0dRRFM4cjdNZGtLZkkyTHFVT2E1aFZJd0lOcVFvejRzZjFEbGJYb0tDWHZGTDJIcHc5My1NdjdKQ3JrM2xubjVHN0lZNGVuVmhfWVdlaWxCa0wxMHlkaGo3dE5zalZlbFpBSWVxVFlybzlZX1l5UF9ZZHNYeE85OTF6Uy1QYm9XX0JpNXRPcE9qY3pYMkpfTFVGaS03cl9oeWFOampYd25ONk1LaWpreklDVkROSnd1TllJZg?oc=5",
@@ -21521,20 +21438,6 @@
         "source": "El Intra",
         "date": "Fri, 27 Nov 2026 13:54:24 +0000",
         "sentiment_label": "negativo"
-      },
-      {
-        "title": "Emilia Orozco defendió la eliminación de las PASO: “Son un capricho de la política”",
-        "link": "https://elintra.com.ar/2026/11/27/emilia-orozco-defendio-la-eliminacion-de-las-paso-son-un-capricho-de-la-politica/",
-        "source": "El Intra",
-        "date": "Fri, 27 Nov 2026 15:15:12 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Reforma electoral ¿cómo votaron los senadores salteños?",
-        "link": "https://informatesalta.com.ar/legislativa/reforma-electoral--como-votaron-los-senadores-saltenos-_a6b08a2175e0aceca405ad10b",
-        "source": "Informate Salta",
-        "date": "Thu, 26 Nov 2026 22:30:00 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -26865,13 +26768,17 @@
     "id": "dip-jose-miguel-gauffin",
     "name": "José Miguel Gauffín",
     "role": "Diputado/a provincial por Capital",
-    "total_mentions": 44,
+    "total_mentions": 45,
     "sentiment_breakdown": {
       "positivo": 3,
       "negativo": 8,
-      "neutral": 33
+      "neutral": 34
     },
     "sentiment_by_day": {
+      "2026-12-21": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-08-26": {
         "total": 1,
         "score_sum": 0
@@ -27039,6 +26946,10 @@
     },
     "top_topics": [
       {
+        "term": "político",
+        "count": 2
+      },
+      {
         "term": "josé",
         "count": 2
       },
@@ -27121,6 +27032,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Anuario: La reforma electoral y las internas de los partidos marcaron el 2026 político de Salta",
+        "link": "https://informatesalta.com.ar/politica/anuario--la-reforma-electoral-y-las-internas-de-los-partidos-marcaron-el-2026-politico-de-salta_a6b209472431223b0c6a4f147",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 11:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "\"Voy a ser candidato opositor en 2027\": José Gauffin habló de su futuro político - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdnd0Ulg3ODBkZUFTMlQ4VVFmUXFrb3B3YUg2dGxjY1hlem50dGdqRjdhYlZrNVFBVkcycGpnTmpHbXE2YzlLemdJdURXQV9MYXZSRUhWaFJVdzM3Z3E0YUV6cUVRNXNGRlJLcG5rQmN3RnBybV9WMFEtU09kSnROU25NMUx0bzBBRGJlZUd5VExiY1JLNGZjVHdvRk1wSDJIRU5QRVZ4YVhwa2FpTzNqX1NEVjlxQ0U?oc=5",
@@ -27323,13 +27241,6 @@
         "source": "Elintra.com.ar",
         "date": "Fri, 11 Oct 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Belgrano Cargas: Advierten que la nueva licitación deja a Salta con pocas inversiones",
-        "link": "https://informatesalta.com.ar/lup-94-7-salta/belgrano-cargas--advierten-que-la-nueva-licitacion-deja-a-salta-con-pocas-inversiones_a6abd2ac9488955bbb77cab13",
-        "source": "Informate Salta",
-        "date": "Wed, 30 Sep 2026 16:00:00 GMT",
-        "sentiment_label": "negativo"
       }
     ]
   },
@@ -29943,13 +29854,17 @@
     "id": "eje-ignacio-jarsun",
     "name": "Ignacio Jarsún",
     "role": "Ministro de Gobierno y Justicia",
-    "total_mentions": 69,
+    "total_mentions": 70,
     "sentiment_breakdown": {
       "positivo": 12,
       "negativo": 13,
-      "neutral": 44
+      "neutral": 45
     },
     "sentiment_by_day": {
+      "2026-12-21": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2022-12-24": {
         "total": 1,
         "score_sum": 0
@@ -30185,11 +30100,11 @@
         "count": 4
       },
       {
-        "term": "gobernador",
+        "term": "político",
         "count": 2
       },
       {
-        "term": "colectivos",
+        "term": "gobernador",
         "count": 2
       }
     ],
@@ -30300,6 +30215,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Anuario: La reforma electoral y las internas de los partidos marcaron el 2026 político de Salta",
+        "link": "https://informatesalta.com.ar/politica/anuario--la-reforma-electoral-y-las-internas-de-los-partidos-marcaron-el-2026-politico-de-salta_a6b209472431223b0c6a4f147",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 11:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Ignacio Jarsún se despidió de la Legislatura agradeciéndole a Sáenz - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0JFNjRobENsaFVKM1lMRlpkcXh2TzVZaDBOeEllM0xsLVdkdjdFNXJfZmMtVkZOSTlXcWVlNEVRU2wxSVl6QVl3dHp5NlRiQi1IUHFiZ2cyTkNMVkhNSGl6U2pob0ZWTzJwd25YSGRZeVB1SGZyQWY1N21MU3lETXA5aEtCVDFvX29qYWJkN0lBd0laQ0Q4SFBuTXBRWHFIaDV3RQ?oc=5",
@@ -30502,13 +30424,6 @@
         "source": "Aries On Line",
         "date": "Tue, 16 Sep 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Ignacio Jarsún reemplazaría a García Salado en Aguas del Norte - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2dHa3E1MGIwNUNFaVY4T1hQbzZjYkp5aFA0YXlHM2NsNEZsU3J2WXVDQ2NxdGF0a0M5VWR4ZzBZa3VzMF9JVEZFZjk1Z1N5V2NhaE96cl9jMUlzMHg0TG9nSmE5Z09KUndrY3dLYTlCUVhOWUR1MTdwZWZoN1NuZDVkamN3dWNobDRrMktB0gGOAUFVX3lxTE1zZ0drcTUwYjA1Q0VpVjhPWFBvNmNiSnloUDRheUczY2w0RmxTcnZZdUNDY3F0YXRrQzlVZHhnMFlrdXMwX0lURkVmOTVnU3lXY2FoT3pyX2MxSXMweDRMb2dKYTlnT0pSd2tjd0thOUJRWE5ZRHUxN3BlZmg3U25kNWRqY3d1Y2hsNGsyS0E?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Fri, 16 Dec 2022 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -30516,13 +30431,17 @@
     "id": "eje-roberto-dib-ashur",
     "name": "Roberto Antonio Dib Ashur",
     "role": "Ministro de Economía y Servicios Públicos",
-    "total_mentions": 118,
+    "total_mentions": 119,
     "sentiment_breakdown": {
       "positivo": 23,
       "negativo": 11,
-      "neutral": 84
+      "neutral": 85
     },
     "sentiment_by_day": {
+      "2026-04-02": {
+        "total": 2,
+        "score_sum": 0
+      },
       "2020-07-23": {
         "total": 1,
         "score_sum": -2
@@ -30719,10 +30638,6 @@
         "total": 1,
         "score_sum": 0
       },
-      "2026-04-02": {
-        "total": 1,
-        "score_sum": 0
-      },
       "2026-09-21": {
         "total": 1,
         "score_sum": 2
@@ -30867,7 +30782,15 @@
     "top_topics": [
       {
         "term": "ashur",
-        "count": 4
+        "count": 5
+      },
+      {
+        "term": "roberto",
+        "count": 2
+      },
+      {
+        "term": "elintra",
+        "count": 2
       },
       {
         "term": "pasa",
@@ -30975,6 +30898,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Roberto Dib Ashur confirmó que dejará Economía después de acordar la fecha con Sáenz - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnJPT1pvRGxWd2xoV0lQTW9qUnlfb2pPSXZ4OXJFMVlYNjRxc0N4Y0lQQUdKQURhWk9NTUtwcFdqWFI1SkUtRWtyMDBvVmNrMVZlUS1SckFKTER0UXpMS0YycGtxWHQ2Tmc4aU0zQzdSOS1TUmdQNzktQkdaejlNcThxazN3cVloUVVNZ3ZFZmNhTS0ycF9SanB3dHctajY0cm1OX2k1UnV6ZmJESnV3ZGlwZDFwamUtTHdJ?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Thu, 02 Apr 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Para Dib Ashur, \"la pandemía generó en Salta una crisis peor que la del 2001\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV3E2YWFUSk9ZUU1LdnJVMDVyLXpOLWNsWjgxQWFIVEloUXFPV2g4S0Y2NVlnaWF4RzZOcnBaRF9uYnZZVmRXbzlvWFg4Q3l4T2ZYZXRtSU1zekNRdGJ6VDhTZXZHZTB5QnBUak1Pa3JKUVFnek40S2FDTzhHeHVfZEswZHdFcGo1MmdjVmVlUUhiMzRPbnhkbDlLWUo2YkJSVTRCa2Vibm9XRGs5LWZ6cS13UE5MZml5UWcxRURmTGdFR09jajVSTUhBS2tMckk?oc=5",
@@ -31177,13 +31107,6 @@
         "source": "El Intra",
         "date": "Mon, 30 Nov 2026 19:59:35 +0000",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Aguinaldo, tormentas y una panadería centenaria: lo que Salta más leyó esta semana",
-        "link": "https://informatesalta.com.ar/medios/aguinaldo--tormentas-y-una-panaderia-centenaria--lo-que-salta-mas-leyo-esta-semana_a6b0caecfa63a795cadb04fc5",
-        "source": "Informate Salta",
-        "date": "Sun, 29 Nov 2026 23:00:00 GMT",
-        "sentiment_label": "negativo"
       }
     ]
   },
@@ -32413,13 +32336,17 @@
     "id": "eje-cristina-fiore",
     "name": "María Cristina Fiore Viñuales",
     "role": "Ministra de Educación y Cultura",
-    "total_mentions": 86,
+    "total_mentions": 87,
     "sentiment_breakdown": {
       "positivo": 12,
       "negativo": 18,
-      "neutral": 56
+      "neutral": 57
     },
     "sentiment_by_day": {
+      "2016-08-16": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2014-06-30": {
         "total": 1,
         "score_sum": 0
@@ -32708,15 +32635,15 @@
     "top_topics": [
       {
         "term": "cristina",
-        "count": 4
+        "count": 5
       },
       {
         "term": "fiore",
-        "count": 4
+        "count": 5
       },
       {
         "term": "pasa",
-        "count": 2
+        "count": 3
       }
     ],
     "quotes": [
@@ -32826,6 +32753,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "El jueves Cristina Fiore asume la presidencia del PRS - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUjdvR21LY2h4QkNjb3JtMzJNeE9wZHF2Q0RPQ2tUbDZDaXBUaTZ3ZkppYmFqcGtzb1RMMmdyMVlVYmY0WGdDNXZlbkVoODM1Vnd6QU04QXhpYVVqcjZOa09CQ1hVWEJJNVgxSVM5dTE5MTlnVHVfX1piVXZHX0t4aVFyenI0ck0tNXRJLVZmX1VBTmhKMlF1VjNHOWxucDFYX2tlQjVETkJlU05JeXlxajg2aw?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Tue, 16 Aug 2016 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Cristina Fiore: \"Yo si trabajo codo a codo con los intendentes\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzN4eTlXaV93alNfMThjVk9jaDJ6dURzZTI3WGxDX09sTHRMbm5FX0dMVGJNQ01jbDQ1R2tyVnhOeF9LVnhmLTBnbFFxLVJoc2tZQkpHVkJ0cklLOVU0dUhmX1FfcEVUbzFhSjg2c1BoXzhEd3I5bE5UcEFDWVFTT0xkMHpFdjBXbmM0ZGY4R0ZudGNSLVNmQ0NyZzM3MllXSl9meHlZX0otUDVHOWNwSGhtUWNiME53dkw4dkFlVQ?oc=5",
@@ -33027,13 +32961,6 @@
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRHZXZV9fSmxSLUhXWjM3aFY5LXc4cER4M3o3RmRweXZtNDZTWUZFQko5TzBvUFBLSmpySzBUU3dsV296akwteG5TWjhjcVpfUXlveXJaSjQwYmVTbzVYUGJQUl9mRWlJY0tKTjhjWi1TbkVEdjFqUVJDQURheFdFdzQ4bVl0WGtvblF4VEt4aTJhYm5xbDl5YVpsb1pEaFBPM1NtUm5zWWtfTUtmR1h4TzBybEVhOVVjME1jY2xB0gHDAUFVX3lxTFB1dTk5VkdFZkRaR3VSYzNQUWZfUzBUUnprM2hqWVRpV3RaMmZnVGhmaWJIdXRVWEI0aURXZV9nTENFdzdaWWZEdGRpUDBuY1BNMmRsanF2ZlZaR3hheTBVLTFrOENmNVF3MVNGcXhlN0FJOC1OOWVZVEZWXzJhRkppSU82UWZoQXdnSGtRZ1ZwTi1ib3lLbHc1SDRZaVkweGhpVERyejNWYnh1bk80SGczOGZQMDBCZV9CWXppUDVOTHVYMA?oc=5",
         "source": "Salta Sur",
         "date": "Tue, 03 Nov 2026 12:28:45 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Escuela fantasma: citarán a la ministra Cristina Fiore en Diputados",
-        "link": "https://elintra.com.ar/2026/11/03/escuela-fantasma-citaran-a-la-ministra-cristina-fiore-en-diputados/",
-        "source": "El Intra",
-        "date": "Tue, 03 Nov 2026 16:17:20 +0000",
         "sentiment_label": "neutral"
       }
     ]

@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-21T05:22:28.499642+00:00",
+  "generated_at": "2026-12-21T13:19:17.965901+00:00",
   "by_politician": {
+    "eje-cristina-fiore": {
+      "total": 87,
+      "positivo": 12,
+      "negativo": 18,
+      "neutral": 57,
+      "score_sum": -28
+    },
+    "eje-roberto-dib-ashur": {
+      "total": 119,
+      "positivo": 23,
+      "negativo": 11,
+      "neutral": 85,
+      "score_sum": 74
+    },
+    "snac-emilia-orozco": {
+      "total": 164,
+      "positivo": 10,
+      "negativo": 33,
+      "neutral": 121,
+      "score_sum": -46
+    },
+    "gustavo-saenz": {
+      "total": 677,
+      "positivo": 200,
+      "negativo": 111,
+      "neutral": 366,
+      "score_sum": 273
+    },
+    "eje-ignacio-jarsun": {
+      "total": 70,
+      "positivo": 12,
+      "negativo": 13,
+      "neutral": 45,
+      "score_sum": 2
+    },
+    "dip-jose-miguel-gauffin": {
+      "total": 45,
+      "positivo": 3,
+      "negativo": 8,
+      "neutral": 34,
+      "score_sum": -10
+    },
+    "snac-flavia-royon": {
+      "total": 177,
+      "positivo": 23,
+      "negativo": 22,
+      "neutral": 132,
+      "score_sum": 13
+    },
+    "sen-roque-cornejo-avellaneda": {
+      "total": 67,
+      "positivo": 13,
+      "negativo": 14,
+      "neutral": 40,
+      "score_sum": 4
+    },
     "dnac-yolanda-vega": {
       "total": 35,
       "positivo": 6,
@@ -36,33 +92,12 @@
       "neutral": 58,
       "score_sum": 20
     },
-    "gustavo-saenz": {
-      "total": 675,
-      "positivo": 200,
-      "negativo": 111,
-      "neutral": 364,
-      "score_sum": 273
-    },
-    "eje-cristina-fiore": {
-      "total": 86,
-      "positivo": 12,
-      "negativo": 18,
-      "neutral": 56,
-      "score_sum": -28
-    },
     "eje-mario-mimessi": {
       "total": 55,
       "positivo": 12,
       "negativo": 4,
       "neutral": 39,
       "score_sum": 21
-    },
-    "eje-roberto-dib-ashur": {
-      "total": 118,
-      "positivo": 23,
-      "negativo": 11,
-      "neutral": 84,
-      "score_sum": 74
     },
     "eje-antonio-marocco": {
       "total": 50,
@@ -85,13 +120,6 @@
       "neutral": 22,
       "score_sum": -2
     },
-    "dip-jose-miguel-gauffin": {
-      "total": 44,
-      "positivo": 3,
-      "negativo": 8,
-      "neutral": 33,
-      "score_sum": -10
-    },
     "dnac-pablo-outes": {
       "total": 37,
       "positivo": 2,
@@ -105,13 +133,6 @@
       "negativo": 9,
       "neutral": 48,
       "score_sum": -8
-    },
-    "snac-emilia-orozco": {
-      "total": 162,
-      "positivo": 10,
-      "negativo": 33,
-      "neutral": 119,
-      "score_sum": -46
     },
     "concejal-pablo-emanuel-lopez": {
       "total": 72,
@@ -197,13 +218,6 @@
       "neutral": 14,
       "score_sum": 55
     },
-    "snac-flavia-royon": {
-      "total": 176,
-      "positivo": 23,
-      "negativo": 22,
-      "neutral": 131,
-      "score_sum": 13
-    },
     "concejal-rodrigo-alfredo-perez-quinteros": {
       "total": 27,
       "positivo": 1,
@@ -231,13 +245,6 @@
       "negativo": 3,
       "neutral": 14,
       "score_sum": -5
-    },
-    "eje-ignacio-jarsun": {
-      "total": 69,
-      "positivo": 12,
-      "negativo": 13,
-      "neutral": 44,
-      "score_sum": 2
     },
     "sen-hector-dauria": {
       "total": 2,
@@ -287,13 +294,6 @@
       "negativo": 17,
       "neutral": 37,
       "score_sum": -28
-    },
-    "sen-roque-cornejo-avellaneda": {
-      "total": 66,
-      "positivo": 13,
-      "negativo": 14,
-      "neutral": 39,
-      "score_sum": 4
     },
     "concejal-angel-ortiz": {
       "total": 58,
@@ -835,11 +835,11 @@
       "score_sum": 0
     },
     "dip-sofia-sierra": {
-      "total": 10,
-      "positivo": 1,
+      "total": 1,
+      "positivo": 0,
       "negativo": 0,
-      "neutral": 9,
-      "score_sum": 2
+      "neutral": 1,
+      "score_sum": 0
     },
     "dip-lino-fernando-yonar": {
       "total": 15,
@@ -926,14 +926,92 @@
       "score_sum": 4
     },
     "dip-maria-del-socorro-villamayor": {
-      "total": 5,
+      "total": 4,
       "positivo": 0,
       "negativo": 0,
-      "neutral": 5,
+      "neutral": 4,
       "score_sum": 0
     }
   },
   "by_day": {
+    "2016-08-16": {
+      "eje-cristina-fiore": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-04-02": {
+      "eje-roberto-dib-ashur": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2025-10-26": {
+      "snac-emilia-orozco": {
+        "total": 3,
+        "score_sum": 0
+      },
+      "snac-flavia-royon": {
+        "total": 3,
+        "score_sum": -2
+      },
+      "dnac-bernardo-biella": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-maria-gabriela-flores": {
+        "total": 4,
+        "score_sum": 0
+      },
+      "eje-oriana-nevora": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dnac-carlos-raul-zapata": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-gonzalo-guzman-coraita": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2019-08-23": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-21": {
+      "eje-ignacio-jarsun": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-jose-miguel-gauffin": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2023-09-11": {
       "dnac-yolanda-vega": {
         "total": 1,
@@ -2944,36 +3022,6 @@
         "score_sum": 0
       }
     },
-    "2025-10-26": {
-      "snac-emilia-orozco": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 3,
-        "score_sum": -2
-      },
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-maria-gabriela-flores": {
-        "total": 4,
-        "score_sum": 0
-      },
-      "eje-oriana-nevora": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-carlos-raul-zapata": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-gonzalo-guzman-coraita": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2026-07-23": {
       "snac-emilia-orozco": {
         "total": 1,
@@ -4100,10 +4148,6 @@
         "score_sum": 0
       },
       "dip-maria-del-socorro-villamayor": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-sofia-sierra": {
         "total": 1,
         "score_sum": 0
       }
@@ -6298,10 +6342,6 @@
       "concejal-agustina-alvarez-eichele": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-maria-del-socorro-villamayor": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-03-01": {
@@ -7794,10 +7834,6 @@
     },
     "2024-12-23": {
       "eje-manuela-arancibia": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-sofia-sierra": {
         "total": 1,
         "score_sum": 0
       }
@@ -10740,16 +10776,6 @@
         "score_sum": 0
       }
     },
-    "2026-04-02": {
-      "eje-roberto-dib-ashur": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
     "2026-02-11": {
       "snac-flavia-royon": {
         "total": 2,
@@ -13506,10 +13532,6 @@
       "concejal-ines-bennassar": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-sofia-sierra": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2020-09-14": {
@@ -14620,10 +14642,6 @@
       "concejal-malvina-gareca": {
         "total": 1,
         "score_sum": -2
-      },
-      "dip-sofia-sierra": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-05-25": {
@@ -15602,36 +15620,6 @@
     },
     "2024-10-18": {
       "dip-luis-fernando-albeza": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2023-11-29": {
-      "dip-sofia-sierra": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-03-07": {
-      "dip-sofia-sierra": {
-        "total": 1,
-        "score_sum": 2
-      }
-    },
-    "2021-03-09": {
-      "dip-sofia-sierra": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2012-08-09": {
-      "dip-sofia-sierra": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2022-09-03": {
-      "dip-sofia-sierra": {
         "total": 1,
         "score_sum": 0
       }
@@ -19488,11 +19476,11 @@
   "trending_terms": [
     {
       "term": "pasa",
-      "count": 78
+      "count": 80
     },
     {
       "term": "sáenz",
-      "count": 43
+      "count": 45
     },
     {
       "term": "gustavo",
@@ -19508,43 +19496,43 @@
     },
     {
       "term": "elintra",
+      "count": 7
+    },
+    {
+      "term": "político",
+      "count": 7
+    },
+    {
+      "term": "anuario",
       "count": 6
     },
     {
-      "term": "contra",
-      "count": 4
+      "term": "reforma",
+      "count": 6
     },
     {
-      "term": "juntos",
-      "count": 4
+      "term": "electoral",
+      "count": 6
     },
     {
-      "term": "nacional",
-      "count": 4
+      "term": "internas",
+      "count": 6
     },
     {
-      "term": "tiene",
-      "count": 4
+      "term": "partidos",
+      "count": 6
     },
     {
-      "term": "políticas",
-      "count": 4
-    },
-    {
-      "term": "mónica",
-      "count": 4
-    },
-    {
-      "term": "juárez",
-      "count": 4
+      "term": "marcaron",
+      "count": 6
     },
     {
       "term": "emilia",
-      "count": 4
+      "count": 5
     },
     {
       "term": "orozco",
-      "count": 4
+      "count": 5
     }
   ],
   "comentions": [
@@ -19559,14 +19547,14 @@
       "count": 13
     },
     {
-      "a": "Laura Jorge Saravia",
-      "b": "Malvina Gareca",
+      "a": "Ignacio Jarsún",
+      "b": "Gustavo Sáenz",
       "count": 12
     },
     {
-      "a": "Ignacio Jarsún",
-      "b": "Gustavo Sáenz",
-      "count": 11
+      "a": "Laura Jorge Saravia",
+      "b": "Malvina Gareca",
+      "count": 12
     },
     {
       "a": "Ángel Ortiz",
@@ -19584,6 +19572,11 @@
       "count": 11
     },
     {
+      "a": "Gustavo Sáenz",
+      "b": "Flavia Gabriela Royón",
+      "count": 10
+    },
+    {
       "a": "Agustina Álvarez Eichele",
       "b": "Laura Jorge Saravia",
       "count": 10
@@ -19596,11 +19589,6 @@
     {
       "a": "Roberto Antonio Dib Ashur",
       "b": "Gustavo Sáenz",
-      "count": 9
-    },
-    {
-      "a": "Gustavo Sáenz",
-      "b": "Flavia Gabriela Royón",
       "count": 9
     },
     {
@@ -19624,6 +19612,11 @@
       "count": 9
     },
     {
+      "a": "Gustavo Sáenz",
+      "b": "Emilia Orozco",
+      "count": 8
+    },
+    {
       "a": "Flavia Gabriela Royón",
       "b": "Gonzalo Guzmán Coraita",
       "count": 8
@@ -19641,11 +19634,6 @@
     {
       "a": "Agustina Álvarez Eichele",
       "b": "Ángel Ortiz",
-      "count": 7
-    },
-    {
-      "a": "Ángel Ortiz",
-      "b": "Gustavo Farquharson",
       "count": 7
     }
   ]
