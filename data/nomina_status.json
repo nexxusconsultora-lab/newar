@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T15:21:37+00:00",
+  "generated_at": "2026-12-21T19:15:54+00:00",
   "sources": {
     "diputados-salta": {
       "name": "Cámara de Diputados de Salta — nómina oficial",
       "url": "https://www.diputadosalta.gob.ar/web/diputados",
-      "checked_at": "2026-12-20T15:21:37+00:00",
-      "fecha_observacion": "2026-12-20T15:21:37+00:00",
+      "checked_at": "2026-12-21T19:15:54+00:00",
+      "fecha_observacion": "2026-12-21T19:15:54+00:00",
       "fuente_id": "SAL-LEG-DIP",
       "recurso_id": "REC-SAL-DIP-NOMINA",
       "confiabilidad_documental": "A",
@@ -16,8 +16,8 @@
     "senado-salta": {
       "name": "Cámara de Senadores de Salta — nómina oficial",
       "url": "https://senadosalta.gob.ar/senadores/nomina-de-senadores-departamento/",
-      "checked_at": "2026-12-20T15:21:40+00:00",
-      "fecha_observacion": "2026-12-20T15:21:40+00:00",
+      "checked_at": "2026-12-21T19:15:57+00:00",
+      "fecha_observacion": "2026-12-21T19:15:57+00:00",
       "fuente_id": "SAL-LEG-SEN",
       "recurso_id": "REC-SAL-SEN-NOMINA-DEP",
       "confiabilidad_documental": "A",
@@ -28,8 +28,8 @@
     "concejo-salta": {
       "name": "Concejo Deliberante de la Ciudad de Salta — concejales",
       "url": "https://cdsalta.gob.ar/index.php/concejales/",
-      "checked_at": "2026-12-20T15:21:43+00:00",
-      "fecha_observacion": "2026-12-20T15:21:43+00:00",
+      "checked_at": "2026-12-21T19:16:00+00:00",
+      "fecha_observacion": "2026-12-21T19:16:00+00:00",
       "fuente_id": "MUN-CAP-HCD",
       "recurso_id": "REC-MUN-CAP-CONCEJALES",
       "confiabilidad_documental": "A",
@@ -40,8 +40,8 @@
     "diputados-nacion": {
       "name": "Cámara de Diputados de la Nación — diputados por Salta",
       "url": "https://www.hcdn.gob.ar/diputados/diputados-por-bloque.html",
-      "checked_at": "2026-12-20T15:21:45+00:00",
-      "fecha_observacion": "2026-12-20T15:21:45+00:00",
+      "checked_at": "2026-12-21T19:16:01+00:00",
+      "fecha_observacion": "2026-12-21T19:16:01+00:00",
       "fuente_id": "NAC-LEG-HCDN",
       "recurso_id": "REC-NAC-HCDN-BLOQUES",
       "confiabilidad_documental": "A",
@@ -52,8 +52,8 @@
     "senado-nacion": {
       "name": "Senado de la Nación — senadores por Salta (datos abiertos)",
       "url": "https://www.senado.gob.ar/micrositios/DatosAbiertos/ExportarListadoSenadores/json",
-      "checked_at": "2026-12-20T15:21:48+00:00",
-      "fecha_observacion": "2026-12-20T15:21:48+00:00",
+      "checked_at": "2026-12-21T19:16:04+00:00",
+      "fecha_observacion": "2026-12-21T19:16:04+00:00",
       "fuente_id": "NAC-LEG-SEN",
       "recurso_id": "REC-NAC-SEN-JSON-SENADORES",
       "confiabilidad_documental": "A",
