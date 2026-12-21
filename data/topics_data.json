@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-21T00:00:34.171237+00:00",
+  "generated_at": "2026-12-21T05:22:29.290319+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 914,
+      "total_mentions": 916,
       "sentiment_breakdown": {
         "positivo": 75,
         "negativo": 83,
-        "neutral": 756
+        "neutral": 758
       },
       "sentiment_by_day": {
+        "2014-12-05": {
+          "total": 1,
+          "score_sum": 0
+        },
+        "2026-11-24": {
+          "total": 11,
+          "score_sum": -4
+        },
         "2026-12-17": {
           "total": 13,
           "score_sum": 2
@@ -159,10 +167,6 @@
         "2026-11-21": {
           "total": 4,
           "score_sum": 0
-        },
-        "2026-11-24": {
-          "total": 10,
-          "score_sum": -4
         },
         "2022-02-12": {
           "total": 1,
@@ -472,7 +476,7 @@
       "top_topics": [
         {
           "term": "presupuesto",
-          "count": 148
+          "count": 150
         },
         {
           "term": "tribuno",
@@ -484,15 +488,15 @@
         },
         {
           "term": "pasa",
-          "count": 55
+          "count": 57
         },
         {
           "term": "intransigente",
-          "count": 50
+          "count": 48
         },
         {
           "term": "diputados",
-          "count": 34
+          "count": 35
         },
         {
           "term": "senado",
@@ -518,6 +522,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "destina fondos a cuestiones innecesarias",
+          "source": "Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaUFKQ2kxNlJmbEVHYkJLaUpBU0VMVkxhYjVBYzVGUThQcjhlTk9RWnU5dDFUR0czNlRuVU45Q0FwTFJuREplSzdmYWtZcU53MTgzTEdqcC1TSlJDVzFwTEs4cVd6ZHA2T29QNm9QbTVtcjB3QUNaWUNhOC0tM194VjRyMkJOOVNrdzVKbXBZc0xBRU5aOHFUV0x4S1BGeXVMd1hWUU1US3NyNkhVSjZybUxjdURaWTZUdmpiYXRJR1R5bkRBMDZObFVxWXdpSFEzV1JYWGk0S2NYTG1aRF9jNlkxVEZtQQ?oc=5",
+          "date": "Fri, 05 Dec 2014 08:00:00 GMT"
+        },
         {
           "quote": "Debemos discernir entre lo urgente, la coyuntura y lo importante",
           "source": "Qué Pasa Salta",
@@ -601,15 +611,23 @@
           "source": "Informate Salta",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWUhIYW9tMFI0VlBTVm8wYVY5M3didnRPcVRJU2szVHVoX2xsVU9RMm1DZjZBNVZaS3JxRjNFa3dZWDNRbnJkT2lrYjJaS1VDR2NYYUdZMG5pMHRFLUN1WHAtMmxmRTVJbHpucXA1MWY1VTNqNXdDSUJHNHZENlYySFI3YVBwWUxiSlA5cU80OG15VnR5NkZyZUlVTzRjMkV5LXhRa1hBU3I0SFFKZVlLU3Y5NFMwQlNEUndwTmc3VVBsSGRZQVdOVWNONU1SeDY0dDdWSTRtcVNRQkFBMVBfM3ZvUVlQa29XcjRueDBwejNlVE13aEJjNGdjSFBCQTVj0gGPAkFVX3lxTE90c0VDNXpaNThoSXNNWTdBZkdPZmtOZ2pCWmtBUUtjYlUyWG8yMFhVYlRvMVV6MkZyRFo4bFktekxoanBOTXNXZHlzeXBhbWRveFltZ3hHcXdiOFR0U1g0Ri14UUpvM3B1MzFtdDVfRmE5REdMQVA3TVhiVGpLTlh2NW5NNjJ0Z0VmTTcyWGVDVU1Wd3JKenN6cDJQelZiWVEyUFNlY1dvNm9POVpaSl9DSllJaS0taVdXanIyYjlEbzRjRmpoSEhyT2t3X2tLMmZSaGRRZC02c1ludEk3WUo1N1NWQlBqVEQ2RFdYYW52N2swRFVpdWZEaGxmemF0THZIdkFzN1ozU1Q5ZFdpTVU?oc=5",
           "date": "Tue, 08 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "quote": "De cada $10, tres son destinados a obra pública",
-          "source": "Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS1RtWFZNNWl3QzNQVU82Z2IyTjN2dndoc1lDXy1WeTU0SlY3aTI5X3EwTjlXcU1MWlFwdzA0TzZrczdLQnJETlk2NGhsbWFsOWRycHoxTWNEQldid3RxMThXUkwzOXJLWGtRSUtmZnNVZkZ3TzNyTWMzQzQ0Qlc3U1pTS3RhMk94eW1PV3dGQ2Vab0xkTFpWTUZmRFpHaWQwQjVWMnptNVdOWUtGdEhaenFUOWRnMnJJNXdJX0tYSjVYT3UtdDFVY29hWjI3T3pVVDU2dnVoSUlnVjBPcGNVSmVvekjSAfMBQVVfeXFMTWZOZGZCR3MzWnQzel8yOUFIdUxJMUtFaTVYaXc0dGJjQjhkRU5oNlQ5eVc3VlZxZWtpR0ZmOUpLZzV6bFRtS05TT2dGdGZ5d01Cd2QxRVFIQUEwNmV3Vk5iZmtZUG1TSEJJOXJ1WTJwb21HU0Mtcm5XVjByc1JkNFQyVXpFaC0xdHpqMXREVnZRdVg5OFAzalRQT2p6djVkek90b3NDTjduWU94X2tzVjJPRktOaE5qQ2trV3JORlBKbnhXcmRjTmI5ZnBkcGtTeW9KV1dOQldPMTZ4VXVWV0JtT21QVy13clpvVWRTdzVYQjJV?oc=5",
-          "date": "Wed, 09 Dec 2026 16:00:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "Para la senadora Cerrano el presupuesto provincial “destina fondos a cuestiones innecesarias” - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaUFKQ2kxNlJmbEVHYkJLaUpBU0VMVkxhYjVBYzVGUThQcjhlTk9RWnU5dDFUR0czNlRuVU45Q0FwTFJuREplSzdmYWtZcU53MTgzTEdqcC1TSlJDVzFwTEs4cVd6ZHA2T29QNm9QbTVtcjB3QUNaWUNhOC0tM194VjRyMkJOOVNrdzVKbXBZc0xBRU5aOHFUV0x4S1BGeXVMd1hWUU1US3NyNkhVSjZybUxjdURaWTZUdmpiYXRJR1R5bkRBMDZObFVxWXdpSFEzV1JYWGk0S2NYTG1aRF9jNlkxVEZtQQ?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Fri, 05 Dec 2014 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Convocaron a Diputados nacionales a debatir el Presupuesto 2027 y la reforma del BCRA - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcDZOU3hVTzM4cGVFbFRMUTcxLWlHbGo2b29MY2lnc1RXOW9qVlZoNW1BZmMxWEttbTRvU0ktdnJOODNYU2RJZVE5ZG56UUtkSmJDdk5ONnBoWng4TnM5cFlXcmpLT3ZoZGJXclVPNnIyS2Z5YjQ1Rl8wM2hMNmJfU0ZfS2NXY2tuQlFxM09uQ083clRLTVNyNEJZaFdjaVUxTW9vLWY5TWlvZXZJeTZnbDZ4aV9LWjNpVFFMemtqX19LZw?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Concejo Deliberante - Qué Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzWkNjcUxjdWZzNGctX2lad2ZnSFpoamdqR2JWVU5kZzkyVHY0eHlTWHo0a2ItcUxtT1NzQ004WUcxZVplZ2pzTkphckRyb1lPVjV2THdIUzROWEE5TC1peVhRM2xiSVJFSWx5a1k5aXpvVXBwOE1Z?oc=5",
@@ -805,20 +823,6 @@
           "source": "El Tribuno",
           "date": "Sun, 20 Dec 2026 04:18:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "Minería, energía y fondos universitarios: todos los detalles del Presupuesto 2027 y el Súper RIGI - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUUdqbXdROWwydXRfYVMxdUk2cmNPWjZHM0o1YVhhVE1GUEktZmtadms0OEdrZkVTTEIyQ0ZBUHF0cXJNa08xeGo0cWZlTU5UN0RnRUNfcDZ4eHJ1bUo5YnJXaGxtOWRZZ0VxX0xBMjM1Vlh0dXR4a3ViVHdKc1ZQSUJwdE1lZ29GempVZm9WSmNNMVBYU05qYTZDcUpjM0g4QVc4S2hpSGdkMWNydnVUVjk5SUdOYjRSem1zRGZWRmpWWDNtUFRjSDJhSWJsMXBlOEs00gHTAUFVX3lxTFBRR2ptd1E5bDJ1dF9hUzF1STZyY09aNkczSjVhWGFUTUZQSS1ma1p2azQ4R2tmRVNMQjJDRkFQcXRxck1rTzF4ajRxZmVNTlQ3RGdFQ19wNnh4cnVtSjlicldobG05ZFlnRXFfTEEyMzVWWHR1dHhrdWJUd0pzVlBJQnB0TWVnb0Z6alVmb1ZKY00xUFhTTmphNkNxSmMzSDhBVzhLaGlIZ2QxY3J2dVRWOTlJR05iNFJ6bXNEZlZGalZYM21QVGNIMmFJYmwxcGU4SzQ?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Sat, 19 Dec 2026 20:20:46 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Senado aprobó el Presupuesto 2027 con más fondos para universidades - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY1hKSkhndkwyd1pCM04zQXh4bTEtZFNxa3dYdHM3NU04bmY3Y1hNWlBYQmFEYk5OSmdnZFZWS0VXa2c2c1dZNkZpSmxoS1FUenJsQXJLc09YMEhRbDJfUUFEY0QwWURPSG1qdEVHM3FWRjJYa0tTNUFNSmR4RjA1ZEFqd2tCaUtkclNLTTJOWUNyOElfZi04RW5VdjgwVkc0d1F5SUlRZnNFT1Z5TU9COXZsd3BsYnluSl9pcjlsNll1cHcyc0VSRFRDalEtNE8wNTB5YVdwWWdLZ9IB5wFBVV95cUxPeDNFTHhYcUdRNjQ1c3U5RElYM0pZdnZ1VVgxeDhFRUUzRl9UeUhtc191aGdRZ0lyREVPd0UwSzNtdnN1a005SjBfMEs2Y0VyRmc1amxDcWdRbkJxSlNTYlVaUnBGZ3pmUHVHTjVZR0tOS1g2NHBnMlYtOVVZeVgybm5YeEtkWDZKbUZWR1B5RWM0cTlYN1VCdmt3dlBqa0xqV0x0QzZEVmZ2Uk1Fd29yb29ON0NQR0dOamliaXNNX1d5MS1QNDJwQXgxU2xMYThNNEkxY1pXYjJWeXE1dHpEcWw3dGtxV3M?oc=5",
-          "source": "El Tribuno",
-          "date": "Fri, 18 Dec 2026 01:57:00 GMT",
-          "sentiment_label": "positivo"
         }
       ]
     },
