@@ -7732,11 +7732,11 @@
     "id": "dip-gonzalo-caro-davalos",
     "name": "Gonzalo Caro Dávalos",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 41,
+    "total_mentions": 40,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 6,
-      "neutral": 34
+      "neutral": 33
     },
     "sentiment_by_day": {
       "2025-02-18": {
@@ -7870,10 +7870,6 @@
       "2020-08-03": {
         "total": 1,
         "score_sum": -2
-      },
-      "2024-06-20": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -18920,15 +18916,15 @@
     "id": "concejal-rodrigo-alfredo-perez-quinteros",
     "name": "Rodrigo Alfredo Pérez Quinteros",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 30,
+    "total_mentions": 31,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 7,
-      "neutral": 22
+      "neutral": 23
     },
     "sentiment_by_day": {
       "2026-12-21": {
-        "total": 2,
+        "total": 3,
         "score_sum": 0
       },
       "2026-06-11": {
@@ -19031,26 +19027,34 @@
     "top_topics": [
       {
         "term": "rodrigo",
-        "count": 6
+        "count": 7
       },
       {
         "term": "quinteros",
-        "count": 6
+        "count": 7
+      },
+      {
+        "term": "libertad",
+        "count": 3
+      },
+      {
+        "term": "avanza",
+        "count": 3
       },
       {
         "term": "elintra",
         "count": 3
       },
       {
-        "term": "libertad",
+        "term": "aplicaron",
         "count": 2
       },
       {
-        "term": "avanza",
+        "term": "derecho",
         "count": 2
       },
       {
-        "term": "contra",
+        "term": "admisión",
         "count": 2
       }
     ],
@@ -19113,6 +19117,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Le aplicaron el derecho de admisión al concejal Rodrigo Quinteros en el acto de La Libertad Avanza - Radio Profesional 89.9",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0hCckw4WklBcnU2UnlVUy05VFpneDFYeW5jX01EbGhWNmdaYXlLT0lld2NHLWFSSDBKWXZFcXhZUTVVZEtDdTR2bjB5VU5VQ0p5VlhDcWJ0eC16b214ZlBlamRYYlBPTUZubWNlcW5lT2M4NXdHcFloNU5mejFrbk5DbTNyelhmclRGTDczbVVadTR5LURoYm9CNjdhSk5KOS1yc3I4a0p5bk1YelRCb0djeERzYWs2UnRUUg?oc=5",
+        "source": "Radio Profesional 89.9",
+        "date": "Mon, 21 Dec 2026 23:07:37 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Rodrigo Quinteros - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZTGRmcWNobUdRc1UzYXBHTzVnTGxTMVFXa1VNLXJ6QkNETFM5WmxkWURUZElpUnVyMXdKanoxM0xvalpIZGM1eGNVV25scU0tSW41TjFWLWVPVEdId3JpRlgxaXc5RlNqMUhHSEVpa3BUVVN6?oc=5",
@@ -19314,13 +19325,6 @@
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3B6M0syeFdUanlGcHdobE5jY3prTkpUSnlBem1pbG94aXdjaERqUHlQd2I0Q0h5QV80VDloZDNlOWxaQXR0ZndiOV84bVdMT3lSMFFmbnVTY242VF9uaHVMY2Mza2RHazhEZWpfU21mcGduakJQRXZxdGdJWldMRTFkLVdSU3pQTC1Vbzc1WTVFNGdIWWtIMjYzREc3em8?oc=5",
         "source": "Defrentesalta",
         "date": "Mon, 12 May 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "La Libertad Avanza obtiene seis bancas en el Concejo capitalino - eltribuno.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hqNEFVbDJXb1pXbnNVVlg3UDY2WHJGZzQ5UnJtbUxPMTJNVmxLYTBibEFUZ093VTNxUEU3NE9jREw2bkh6aGVyQ2dLRHlWZ0FGWUlURHlsSFVoZlU0SFhHUHIxMVc5R0dnZkFXVDVBRDdLcXFURGNMZW53QUgta1A4djlOVm0yNGFuNWhzbmd3NklzYjItSVpMUkVhS3NVcXlBT3dEM2NGcHRPVFFIdE1WONIBuAFBVV95cUxNTFowN0ozeDJPa1BGcDFiS291dWFJUHpQSnFVMUhKZ3cwNDQySm9IcG9IYkZJWlJzd3VWVnp5OTUwR0Jyd1B1R3NyU0RSTjFuVUNLNUhUcHE5aGh2eWluSUk5V0N4bThfUnplRWZPT2JIVlFpY2JWM19DQjRmcms0cmp3Y1RXT0xxSmJRdkZHLXhVZTVvZU5PQ09NZ3NabDQ4RFBCM0YwYUpJRWRSWkhXcEE0VWgyTUpW?oc=5",
-        "source": "eltribuno.com",
-        "date": "Sun, 11 May 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]

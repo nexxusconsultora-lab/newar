@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T02:57:07.903447+00:00",
+  "generated_at": "2026-12-22T09:57:55.548413+00:00",
   "by_politician": {
     "concejal-rodrigo-alfredo-perez-quinteros": {
-      "total": 30,
+      "total": 31,
       "positivo": 1,
       "negativo": 7,
-      "neutral": 22,
+      "neutral": 23,
       "score_sum": -9
     },
     "gustavo-saenz": {
@@ -807,10 +807,10 @@
       "score_sum": 0
     },
     "dip-gonzalo-caro-davalos": {
-      "total": 41,
+      "total": 40,
       "positivo": 1,
       "negativo": 6,
-      "neutral": 34,
+      "neutral": 33,
       "score_sum": -10
     },
     "sen-carlos-lopez": {
@@ -929,7 +929,7 @@
   "by_day": {
     "2026-12-21": {
       "concejal-rodrigo-alfredo-perez-quinteros": {
-        "total": 2,
+        "total": 3,
         "score_sum": 0
       },
       "gustavo-saenz": {
@@ -10507,10 +10507,6 @@
       "concejal-dario-madile": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-09-25": {
@@ -19429,15 +19425,15 @@
   "trending_terms": [
     {
       "term": "pasa",
-      "count": 83
+      "count": 49
     },
     {
       "term": "sáenz",
-      "count": 55
+      "count": 32
     },
     {
       "term": "gustavo",
-      "count": 14
+      "count": 9
     },
     {
       "term": "pablo",
@@ -19476,16 +19472,16 @@
       "count": 6
     },
     {
-      "term": "elintra",
+      "term": "libertad",
       "count": 5
     },
     {
-      "term": "tiene",
+      "term": "avanza",
       "count": 5
     },
     {
-      "term": "milei",
-      "count": 5
+      "term": "rodrigo",
+      "count": 4
     }
   ],
   "comentions": [
