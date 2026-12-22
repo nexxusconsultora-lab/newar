@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-22T17:31:20.348367+00:00",
+  "generated_at": "2026-12-22T22:28:32.735796+00:00",
   "by_politician": {
+    "eje-antonio-marocco": {
+      "total": 51,
+      "positivo": 6,
+      "negativo": 3,
+      "neutral": 42,
+      "score_sum": 33
+    },
+    "concejal-pablo-emanuel-lopez": {
+      "total": 73,
+      "positivo": 4,
+      "negativo": 30,
+      "neutral": 39,
+      "score_sum": -56
+    },
+    "gustavo-saenz": {
+      "total": 698,
+      "positivo": 210,
+      "negativo": 112,
+      "neutral": 376,
+      "score_sum": 289
+    },
     "eje-cristina-fiore": {
       "total": 88,
       "positivo": 12,
@@ -35,13 +56,6 @@
       "negativo": 3,
       "neutral": 27,
       "score_sum": -12
-    },
-    "gustavo-saenz": {
-      "total": 693,
-      "positivo": 209,
-      "negativo": 112,
-      "neutral": 372,
-      "score_sum": 287
     },
     "snac-gonzalo-guzman-coraita": {
       "total": 56,
@@ -155,13 +169,6 @@
       "neutral": 39,
       "score_sum": 21
     },
-    "eje-antonio-marocco": {
-      "total": 50,
-      "positivo": 6,
-      "negativo": 3,
-      "neutral": 41,
-      "score_sum": 33
-    },
     "dip-sergio-mauricio-lopez": {
       "total": 18,
       "positivo": 2,
@@ -189,13 +196,6 @@
       "negativo": 9,
       "neutral": 48,
       "score_sum": -8
-    },
-    "concejal-pablo-emanuel-lopez": {
-      "total": 72,
-      "positivo": 4,
-      "negativo": 29,
-      "neutral": 39,
-      "score_sum": -54
     },
     "sen-gonzalo-caro-davalos": {
       "total": 12,
@@ -807,11 +807,11 @@
       "score_sum": 0
     },
     "dip-gonzalo-caro-davalos": {
-      "total": 27,
+      "total": 20,
       "positivo": 1,
-      "negativo": 3,
-      "neutral": 23,
-      "score_sum": -4
+      "negativo": 1,
+      "neutral": 18,
+      "score_sum": 0
     },
     "sen-carlos-lopez": {
       "total": 4,
@@ -927,6 +927,54 @@
     }
   },
   "by_day": {
+    "2022-11-12": {
+      "eje-antonio-marocco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-07-22": {
+      "concejal-pablo-emanuel-lopez": {
+        "total": 3,
+        "score_sum": -6
+      }
+    },
+    "2020-10-04": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-22": {
+      "gustavo-saenz": {
+        "total": 9,
+        "score_sum": 8
+      },
+      "eje-gustavo-carrizo": {
+        "total": 1,
+        "score_sum": 29
+      },
+      "eje-ana-paula-benavides": {
+        "total": 1,
+        "score_sum": 1
+      },
+      "snac-gonzalo-guzman-coraita": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-02-28": {
       "eje-cristina-fiore": {
         "total": 2,
@@ -953,36 +1001,6 @@
     },
     "2019-11-26": {
       "sen-walter-cruz": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-22": {
-      "eje-gustavo-carrizo": {
-        "total": 1,
-        "score_sum": 29
-      },
-      "eje-ana-paula-benavides": {
-        "total": 1,
-        "score_sum": 1
-      },
-      "gustavo-saenz": {
-        "total": 5,
-        "score_sum": 6
-      },
-      "snac-gonzalo-guzman-coraita": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-roque-cornejo-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-rodrigo-alfredo-perez-quinteros": {
         "total": 1,
         "score_sum": 0
       }
@@ -1217,10 +1235,6 @@
         "score_sum": 0
       },
       "dip-matias-monteagudo": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
       }
@@ -6217,10 +6231,6 @@
       "concejal-laura-garcia": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2024-04-10": {
@@ -8655,7 +8665,7 @@
         "score_sum": 0
       },
       "dip-gonzalo-caro-davalos": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       }
     },
@@ -12289,12 +12299,6 @@
         "score_sum": 0
       }
     },
-    "2025-07-22": {
-      "concejal-pablo-emanuel-lopez": {
-        "total": 2,
-        "score_sum": -4
-      }
-    },
     "2026-09-01": {
       "dip-sergio-mauricio-lopez": {
         "total": 1,
@@ -12397,8 +12401,8 @@
         "score_sum": 0
       },
       "dip-gonzalo-caro-davalos": {
-        "total": 5,
-        "score_sum": -4
+        "total": 3,
+        "score_sum": -2
       },
       "dip-luis-fernando-albeza": {
         "total": 1,
@@ -15538,18 +15542,6 @@
       }
     },
     "2013-11-13": {
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-04-14": {
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
-    "2022-09-06": {
       "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
@@ -19407,11 +19399,23 @@
   "trending_terms": [
     {
       "term": "pasa",
-      "count": 45
+      "count": 47
     },
     {
       "term": "sáenz",
-      "count": 29
+      "count": 33
+    },
+    {
+      "term": "pablo",
+      "count": 9
+    },
+    {
+      "term": "lópez",
+      "count": 9
+    },
+    {
+      "term": "gustavo",
+      "count": 9
     },
     {
       "term": "internas",
@@ -19419,14 +19423,6 @@
     },
     {
       "term": "electoral",
-      "count": 8
-    },
-    {
-      "term": "lópez",
-      "count": 8
-    },
-    {
-      "term": "pablo",
       "count": 8
     },
     {
@@ -19442,7 +19438,7 @@
       "count": 7
     },
     {
-      "term": "gustavo",
+      "term": "reelección",
       "count": 6
     },
     {
@@ -19454,15 +19450,11 @@
       "count": 6
     },
     {
-      "term": "derecho",
+      "term": "elintra",
       "count": 5
     },
     {
-      "term": "admisión",
-      "count": 5
-    },
-    {
-      "term": "rodrigo",
+      "term": "contra",
       "count": 5
     }
   ],

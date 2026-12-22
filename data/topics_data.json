@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-22T17:31:21.353214+00:00",
+  "generated_at": "2026-12-22T22:28:33.579355+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 923,
+      "total_mentions": 925,
       "sentiment_breakdown": {
-        "positivo": 75,
+        "positivo": 77,
         "negativo": 83,
         "neutral": 765
       },
       "sentiment_by_day": {
+        "2026-12-22": {
+          "total": 3,
+          "score_sum": 4
+        },
         "2026-12-13": {
           "total": 4,
-          "score_sum": 0
-        },
-        "2026-12-22": {
-          "total": 1,
           "score_sum": 0
         },
         "2024-11-13": {
@@ -488,15 +488,15 @@
       "top_topics": [
         {
           "term": "presupuesto",
-          "count": 153
+          "count": 154
         },
         {
           "term": "tribuno",
-          "count": 134
+          "count": 135
         },
         {
           "term": "informate",
-          "count": 67
+          "count": 66
         },
         {
           "term": "pasa",
@@ -504,11 +504,11 @@
         },
         {
           "term": "intransigente",
-          "count": 47
+          "count": 48
         },
         {
           "term": "diputados",
-          "count": 36
+          "count": 38
         },
         {
           "term": "senado",
@@ -516,7 +516,7 @@
         },
         {
           "term": "aprobó",
-          "count": 19
+          "count": 21
         }
       ],
       "politicians_involved": [
@@ -626,6 +626,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Presupuesto 2027: Diputados aprobó la pauta de gastos con 144 votos a favor y 85 abstenciones - El Intransigente",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSmlyV3RLZ0R4T0pJNzB6b2tDRG5leDFPcWlXUjVCNERmVE5yNlJpdFBVTkI5alZjQVVVbk5jR19TN21xSHlvUTZGVTU2TnZNNVNQd3F1R0FFTmNyV09fWnA1RzRRX0lIazBKMGFyV0E2MEhBWHpac1dXMkJ4aTJuc0hoNDlPeDR1cFVpN1UtSmphQ2Vnc3FUeVprY2I5WktHSzJMMzZsc1YyUTN5VWdNS3hpaEYwdWlEclE?oc=5",
+          "source": "El Intransigente",
+          "date": "Tue, 22 Dec 2026 18:54:16 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Diputados aprobó el Presupuesto 2027 con cambios en los fondos universitarios y el súper RIGI - El Tribuno",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblYwMGxqc3IzRXpkVTJHMXFkY2xKblhsM214VUF5ak82TGxkWXN6M1lBQnRQWFYyZVdzUWltT3FoYVY2UFRkRVgzRHdVTjkzSGMwc2I0SWRiaDhKNFFPUTRPcFdseEt1T1RGLWNBRHM2Rl8yM1p4bDRkeGwyWHI4Qm9QVXJfVFBpaV9EVVNFcmJTb0hUMjdETWxjd0pxU0JqcVctUkZZUlY4UlZXSDEyd2dLc0N6OExUcTZJRlI0QWxKUEpidEx1b2VrUFFzQ1E0YlF3Sk9zcjhGRFRFQVdpRFNTZ9IB6AFBVV95cUxOWjVFX2wzUFA1cXVaTll5WWp0NHlxMUdVbUoxX050NEE3Qk5wbjNOTzVsMjhZUlgwYThuUU1kNk15WEk0UmludlFRYUtSOTg0cnJOQVBBVEpOYlNOSjQ4NzdLRDZBV1dIY0ZiNzA2czd0RENsMFAwdkc4U1BqdDBWV0JGUS1zQXVFWXVqeUdnS1UydVVPYWFLZWJaR3VJSHJaR0cxajZTSlZKQlVCbnZUajhDOW1PZmU2X0ZPYmU1bFdiSUJIMVZSZGpvT214ZDlqaFloenlEd2xXNWZWZ0pVaEtXMmlXR0c2?oc=5",
+          "source": "El Tribuno",
+          "date": "Tue, 22 Dec 2026 18:15:00 GMT",
+          "sentiment_label": "positivo"
+        },
         {
           "title": "Una semana clave para Salta: el martes se debatirá cómo se invertirán $5,2 billones - Qué Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYld4TmhMajBnSDg5eXRBdm9Xc1VjaXB3UExUVDJxck9YT1JjaDJjNGNpNjFHbngzWnF6SWIxTUJxejE1S1JxeVRVeEtmY2xRZTZ1X2NyX01DZElzX2xaSkpRd3FkMmZNSmE3dWdUeVVDRjNPS1FoamV5RUM0UU9NcFVHaS1maWNlT2g0VmNEZk0tb0dKZnhLQWhQcHZEajl0dXd4eGgwdDEzUS0zLVp1a1NvWjl1QQ?oc=5",
@@ -821,20 +835,6 @@
           "source": "Que Pasa Salta",
           "date": "Fri, 18 Dec 2026 02:33:23 GMT",
           "sentiment_label": "positivo"
-        },
-        {
-          "title": "Presupuesto 2027: Sáenz recorrerá Salta para definir qué obras necesita cada municipio - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVVCTnpvUmc4Zm1Xb3Faa0UwbU1hWVhnM0xxNWtYYmtBZGN5WUZHeVJvQU1pYm5SZ2dLMnhKUkRNczZtdUdVMHJnT194ai1nckRpM0Q2cFJta1o4YzVVTk9MSWUwQXBaWGFVVWV6a3VFdTBCWGhRTmFZSDNmX3UtNm5YNGlJVDJHbnpmS0JIZjZQTXBRNDVkOTR5VGJnUkRUVHlhaEUzazMwcVk5bXhxRmJuM3JBYmVhSHNz?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Sun, 20 Sep 2026 07:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Concejales de Yrigoyen no quieren aprobar contratos y el Presupuesto 2027 - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSGMwWWFhdm13b2tycGJMYWplUFo2UXhPV0FtLXB1MV9hVEdUOXBLdU1yT3dMMXROTDk0czdoU0ZES3hVaXdjVkE4MWpFNkhsVmlwdGpxcmtkSXB2eWJ4MjlRbms2UXZYX3VBTGNPSnJEbWFwQ2NVbUduZUN1TVFaQmpzYWt2c2ZzVU1DYktrNDI2SjlZeUtMaDR1ZU9kWE1oMUtYbUhfcGd0N29jdmJHakgzdGQtQlYzSHRxc1lzdWFfLWU4cHRkM0NGYzlBUDVNU2RB?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Thu, 17 Dec 2026 14:57:29 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },

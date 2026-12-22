@@ -3,16 +3,20 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 693,
+    "total_mentions": 698,
     "sentiment_breakdown": {
-      "positivo": 209,
+      "positivo": 210,
       "negativo": 112,
-      "neutral": 372
+      "neutral": 376
     },
     "sentiment_by_day": {
+      "2020-10-04": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-12-22": {
-        "total": 5,
-        "score_sum": 6
+        "total": 9,
+        "score_sum": 8
       },
       "2026-12-21": {
         "total": 11,
@@ -802,23 +806,23 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 98
+        "count": 103
       },
       {
         "term": "pasa",
-        "count": 45
+        "count": 46
       },
       {
         "term": "gustavo",
-        "count": 31
+        "count": 34
+      },
+      {
+        "term": "reelección",
+        "count": 11
       },
       {
         "term": "gabinete",
         "count": 10
-      },
-      {
-        "term": "reelección",
-        "count": 9
       },
       {
         "term": "informate",
@@ -834,6 +838,12 @@
       }
     ],
     "quotes": [
+      {
+        "quote": "Hemos logrado habilitar una cantidad importante de camas",
+        "source": "Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQalBySjFEanBDZXpzNFdVRW9qeUh3bzdlRXR4am83T2dSUEI3S0c1ZmlXUjl2SHFXbk45d3JTSGt6OG9yMi1mVG9PQ1FIUGlwRE5RdTd6Q1BzU3FOUG9tRnRtTmduNUZoNnhBdWF0d1pXUzZkYVdjajc2UUozS1F4eFhqbkpYLU5TaWU3T2ozRHdfcTh0cXBlOFJIa3BVTlg2Y256Qm5CQmhCM3hZcGNNN0VrU2ZkaW4xNEMxdW9aSUthWGJINEVLdHlpVGVaYWhxbFNLV0F0TkZNWi1nYmIwejJjOA?oc=5",
+        "date": "Sun, 04 Oct 2020 07:00:00 GMT"
+      },
       {
         "quote": "Queremos su continuidad",
         "source": "Informate Salta",
@@ -917,12 +927,6 @@
         "source": "Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOU5rZTdxVFkwaTlTTWJEVm9IdzU0c2lkOV9XaUNidXhQd0UxamhUM3hVUUYwQlg5aUxRTTkyWlA3cDRxaWhnWWl4NmhHTG9OeXpDR2YyZkp6TjdDa0VtWXlPSGxJUWdIVlh2eFRjQldRVFRadGY3SGNsZDdtQWVueXhLWjlUcGpVckE4SnlMUERHc0daOXU0U3U2SjlqQkt1SU9qbEVrQk9Hd0JQcnkw?oc=5",
         "date": "Thu, 20 Aug 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "Vamos a trabajar juntos por Salta",
-        "source": "Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakdwT3Z3LUxtZjJQeU9YNkFvTFA2UWZwV1BCY2R3bzVVdnlKX3JmRWxQNFNETkNqMk9JVkZ4MGx4ZTc3amJFNmFHaDJLUXlzdGNZRlhYUGZKUFJnUk5zdlVOVHhqbXlEZ05YREVJZFNxbDd1WmRyVGhMOGphME8wbXBoa0dzcVpRNVV6aVVHcnZYVjhEdE9zWHJTdG1TdkZ6NXJtYVI0MnJXZw?oc=5",
-        "date": "Wed, 04 Dec 2024 08:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -934,6 +938,41 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Sáenz en el hospital Oñativia: \"Hemos logrado habilitar una cantidad importante de camas\" - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQalBySjFEanBDZXpzNFdVRW9qeUh3bzdlRXR4am83T2dSUEI3S0c1ZmlXUjl2SHFXbk45d3JTSGt6OG9yMi1mVG9PQ1FIUGlwRE5RdTd6Q1BzU3FOUG9tRnRtTmduNUZoNnhBdWF0d1pXUzZkYVdjajc2UUozS1F4eFhqbkpYLU5TaWU3T2ozRHdfcTh0cXBlOFJIa3BVTlg2Y256Qm5CQmhCM3hZcGNNN0VrU2ZkaW4xNEMxdW9aSUthWGJINEVLdHlpVGVaYWhxbFNLV0F0TkZNWi1nYmIwejJjOA?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Sun, 04 Oct 2020 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "El fallo de la Corte contra Insfrán aclara la situación de Gustavo Sáenz y fortalece sus posibilidades de reelección en 2027",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/22/231739-el-fallo-de-la-corte-contra-insfran-aclara-la-situacion-de-gustavo-saenz-y-fortalece-sus-posibilidades-de-reeleccion-en-2027",
+        "source": "Voces Críticas",
+        "date": "Tue, 22 Dec 2026 20:28:23 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Gustavo Sáenz anunció qué trabajadores gozarán del asueto de Navidad y Año Nuevo",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/22/231742-gustavo-saenz-anuncio-que-trabajadores-gozaran-del-asueto-de-navidad-y-ano-nuevo",
+        "source": "Voces Críticas",
+        "date": "Tue, 22 Dec 2026 20:56:48 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "El fallo de la Corte Suprema contra Gildo Insfrán favorece una eventual re-reelección de Sáenz",
+        "link": "https://informatesalta.com.ar/politica/el-fallo-de-la-corte-suprema-contra-gildo-insfran-favorece-una-eventual-re-reeleccion-de-saenz_a6b2ae7efe3dc44542eff6d92",
+        "source": "Informate Salta",
+        "date": "Tue, 22 Dec 2026 21:30:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Gustavo Sáenz inauguró el edificio propio del Hogar de Madres Adolescentes en barrio Las Margaritas",
+        "link": "https://elintra.com.ar/2026/12/22/gustavo-saenz-inauguro-el-edificio-propio-del-hogar-de-madres-adolescentes-en-barrio-las-margaritas/",
+        "source": "El Intra",
+        "date": "Tue, 22 Dec 2026 19:06:51 +0000",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "\"Queremos su continuidad\": La vocera de Sáenz respaldó al gobernador y remarcó logros del año",
         "link": "https://informatesalta.com.ar/lup-94-7-salta/-queremos-su-continuidad---la-vocera-de-saenz-respaldo-al-gobernador-y-remarco-logros-del-ano_a6b2a8d7fd6d74242f23e574c",
@@ -1107,41 +1146,6 @@
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0twVXpNS05BaEtiQ2dhX1VFOGg2UmhZR2VxQVRZSVN3clVDaWQzU3BwbUlYUjh0VkhpajFRZjBpNDVxeTlvSmp3R2wteTNzYmVfZGdnM1RKSDVqLWJ6ZzlNUVowQjY4d21keFBxUDJDSWRSZkJ6cDhxM2NiVDN2cmx3RDdwcFZtaWZ5X0tVdFJqejd6eG5idTBLZw?oc=5",
         "source": "Qué Pasa Salta",
         "date": "Thu, 17 Jun 2021 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz en los barrios: \"Trabajando juntos para darles más y mejores servicios\" - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc0JCR2tnNDl5WFlhY2lzQ1l0eE5VRzVobk85c3NzWVNWSFo3MUlRWG9iMmJ6MGwxVkJFdjRKelhCcUlaalRDSkxKVHAtT1lveEZfa3JTUjJCVnRLZ2hKUkw4QmFNRmxDZVJ0SE42NDZ4N0VUNzVzU3ZhejVGc3ZjYjdKMnVoUnJva1M1NG5BX1J6dXRqYm5nYkJ5aWFLM1BDemxVWElSVV9kbldjY05KSFN3RDY5RzljRmJMbHhIUC1sZ0JzVkM0UFNR?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Sun, 16 Mar 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz reiteró el pedido para que se debata la regulación del impuesto al tabaco - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcEU3a3YyVEVBRURTSlVvVXJKZGVXeENqRVdtTENka2o3bEJhcVZsUWZTTWM0eEU5Ql90d2I5SHk2OWhMMlBzdEpDRFMxODZXaW44dEQ3dk5fT296RzNYQzVQR2hTV1VkQ0t0NzktamMzdWMtNTZ5d1JhekZsZnZIU0pYelpZNWdubm4yTTNZNGVKTXJmZTlWWWwwcDdoa3B5V0UzMU1Rbkhyc3doWjlIUDZBSXlCaVBmT1cya25WVW54NnhvQXV3aWtYWmU1NHJuZEl2Vl8yRE1JaDZDSkEwZGl4M1k?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Thu, 11 Apr 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz participó en la 20° Asamblea del Norte Grande - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcHkzalc4YW1GTll4bTBWcjNQS1hZb0JtX042Y3hZQ0h3UUxPTkZxLTNKdzNXa2NRRVhpZUZSNE44ZnlqSnJHQTNOdThjT201RlJNLVExRDd2aktOMVU4OGc0SXBpU0JmY3ppLXdOS0E5ZGFmMnFtaV83OGIxeDlZS1NSWmZISENTS0RXWk5tUE1oOHJ0N3VKN05lY084VzEtNS1kSWc5a2YyS253N3Q1S0hWN2M?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Wed, 14 Aug 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz sobre la polémica por el poncho: \"Que todos tengan las mismas posibilidades\" - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOHJldWhnSVhYYjh2NHFhTTNfanpaSjJuRElKVlZLYTUtdVRSZVI2ZGt4MWYwWnRWb1h5VjBYNmRTZlhjcXNuczZtVGtkVnVQb240YUJlbEMzYUJqZ3FSalVxU1pQQlRPcGUxX0JfZjdkRDUtQnNrWnp2d0F0SU1xZlJZTXpqYjlHSWE1bWF4VkloTEhuRGZFWXpCSlYxU1FLUFlZeEhYSmNWbkoyLTU0dG5JQ2JvMTlkYkNMZ29CTDgzeHlXTlVWQldSOEhnQTk3QkNMLWhfaFk?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Wed, 04 Sep 2019 07:00:00 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Sáenz: \"O soy gobernador o me voy a mi casa\" - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXd1VGNuVElfU0dBLVZjOXF4U1ZzYW9ORFc2OG1udEVKdkt4WXJ3R0pSa2Q5bzVMc2o3TXNZc0ZqRGgwb0YtQkVwNTZaYWozNnlfTmV6V1J6MGRWVHJYQVNBR3FwR1liMFljeU5HLXg4MENlZk0xcFBIMGh5ZFNTOEd3TFJVT2xRQlA5ZHRvcVRMWEF1d1hXV3Ffa19jUE9ETTY1MU1SRDk?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Thu, 31 Oct 2019 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -7764,11 +7768,11 @@
     "id": "dip-gonzalo-caro-davalos",
     "name": "Gonzalo Caro Dávalos",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 27,
+    "total_mentions": 20,
     "sentiment_breakdown": {
       "positivo": 1,
-      "negativo": 3,
-      "neutral": 23
+      "negativo": 1,
+      "neutral": 18
     },
     "sentiment_by_day": {
       "2025-02-18": {
@@ -7776,8 +7780,8 @@
         "score_sum": 0
       },
       "2026-04-07": {
-        "total": 5,
-        "score_sum": -4
+        "total": 3,
+        "score_sum": -2
       },
       "2024-05-09": {
         "total": 1,
@@ -7828,7 +7832,7 @@
         "score_sum": 0
       },
       "2026-07-03": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2011-11-11": {
@@ -7842,22 +7846,6 @@
       "2013-11-13": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-04-14": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "2023-05-14": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-07-06": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2022-09-06": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -7867,12 +7855,6 @@
         "source": "Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDJkYXZSZnUtandfOF9ZMC13MFNMeUpCRnU0am10dFNLODVKdmdVeXNwc1R4X2tEN3k0bDVvSkt6N2Q3TG41V0ZmNnRyRGVDYl9rYXFSbkVfdTN0cHExb3lZNkdVdUdrd3RTTFBvZDNkdnNZYUJVOXE1LXpMeV8xSmRib0ZBbV93YlVUZ0k4c0ltQjByc3hNR3c2Wldaam5zUU5waVFEaWY1SVFVTTNsc3VHMXNWeTFhU3lITTQ5YngyVEllZlHSAcYBQVVfeXFMTngyZGF2UmZ1LWp3XzhfWTAtdzBTTHlKQkZ1NGptdHRTSzg1SnZnVXlzcHNUeF9rRDd5NGw1b0pLejdkN0xuNVdGZjZ0ckRlQ2Jfa2FxUm5FX3UzdHBxMW95WTZHVXVHa3d0U0xQb2QzZHZzWWFCVTlxNS16THlfMUpkYm9GQW1fd2JVVGdJOHNJbUIwcnN4TUd3NlpXWmpuc1FOcGlRRGlmNUlRVU0zbHN1RzFzVnkxYVN5SE00OWJ4MlRJZWZR?oc=5",
         "date": "Mon, 08 Sep 2025 07:00:00 GMT"
-      },
-      {
-        "quote": "call centers",
-        "source": "informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWVUYktVNmhkb0pia1gzYU5qb3dkV1lzdmpsUmUxaXV3UXRMZS1FUUNROFFRNHV3NVF2ay1pVEtBMV9LQTdDMzl5Q2E1VXphdkNja0tTVFR3Zk85TVFXUXh0OTBlWk5vWThvdlNnVmViNFkyTGFtaVhhMEYzZnltTEFmdXdRQ18yTDhVd2JNMDNkaklvM2FnUjRMM09ybWR1MzF2WXZSQjFvdU8zWkZsb1hNeWh0cjdUa3Z4MjRyNFlYQTRiZWQ5MGJRNGsxTWhxclZENS1UVdIB5gFBVV95cUxOdFJPZ2dpeUpPcEY5N0Rha2hlUnhQdDROUGptQ0hSRFF1dGlqaG9uYUJDNHR3eDQ4ZkxnaXR3aDhSVmpiS2tsZkRBSTV0dVhoajluZlU2LVJ4TF9PSzNieDZFWF8waXJhZVdLSm9teWVvamlTcVg4NF9laXhZelpWYkN6WTBEaXhkVmtBb0gyTjdDMFFueXEtSVVvenU0Wlo5dnFvdmtWTGlubjdKYUxfQ1Q2VUJ0c19KdkpuM1RfSVFRZ1lRUWkzOVRnamtUeTNRSTg4V3RkdkFMc1VtaGN0TjZfYmpMZw?oc=5",
-        "date": "Mon, 06 Jul 2026 07:00:00 GMT"
       }
     ],
     "legal_mentions": [],
@@ -8015,55 +7997,6 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUZCTDVmVFhLMFZrdURKZ1VHX1NqUDNaemo1WDQ0ejBQVEJLNkFzdVpaSWRDcUNRcTBuZTV4VmVMYzFjM0RBQ1p3bm8tQ3Q1MDlRZGhtRm8wTTBLTmt3UXVqNDRpb2hKb0lkYzk3MEpFQ0tMdXpKdkZXcERRV2p3cFd2TGVhLW1JbzZhQy0zV1NfQTU3MHJyV3FmRUhyQ0cweE90R1l3ckdveGc?oc=5",
         "source": "El Tribuno",
         "date": "Tue, 07 Apr 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Los padres de Tomás fueron recibidos por legisladores y exigieron renuncias en La Merced - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmVoSXZCTlE1SWJqOURHSjZOWmdXY3EyTlhtZ1JrTkpGTHZPZFhsMlpoRWZvR0ltblBVSVI4VzFocGdPQjlVZ0VUUkJOblMyNjM3Yk5jaEM2dC1tQldTOFNkYlNJVm5HNDJIeXNyblVWN05YMzQ1d1RNZ1ZHbjFFQlhaRW4yaXMtOW14WUtmUVB0cWFhTDZWbjkyaG10SkZMZ3BBMG5GS1VDSEk3ZUlla2ljSTJtWTNxNWdFeW5fVW9LdGNsSGNIcTZCR2pwbEYzbDhCeEw3NTVLUm8?oc=5",
-        "source": "El Tribuno",
-        "date": "Tue, 14 Apr 2026 07:00:00 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Cerrillos: Borelli venció a Yolanda Vega y es el nuevo intendente - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnBpdmxiRWVEYzJaam1hVzlGenNMall2cWxLbm9GZFkwNTdsX0ZJbXpaQWhEdmJCY09NWEVZeURkbzNXOVNFZDlLLUhORnZvbkc5QTkwemhxYUE3VnNPby1TUTE2eHBWLWc3ODd1ZG4tX2hRcUlhYlBKRXo0M3lEWkx0RGJiRTNpbWVXcU9laEtXeElPQ2xrSlJMVDliV3o3QnhJRGtSTGN5eWRMWDl6MkE2anRyajJuMm5leUJFZmtnMlpEOGpvdjQ2enrSAdsBQVVfeXFMT2hmbzdnWlo3NXZTZWpneExfamZZNFVrLXFhNG1mbUNmMHc0TkpwUHdhTlRYT0NqNlFIdHhwTlB5WVJvczFDWkM2T1JWdTlQQURxZU1YVWV6a1diOFB5OWZITHVjR3hUMF9qYkJQYkozXzhWMnJ4blNMOHQxLUFuZE8wQno1WVZlS0FiM1ZoM0JuMDRnc1RWblY4U20tb21yVjh1dDVhTnVsMG5kdW5nX3hEaW51Vm9sbzRFSGFfX0dISElOWjVGVnpybVJKZEJhWjhDSGdiY3pGVHJ3?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Sun, 14 May 2023 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Diputados rechazó tratar sobre tablas la intervención de La Merced - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdTBRZm5oMlRpN2dqVWtKVG9VNFlHaTNlTkkzdkFkemV1OFc3aHJCX2dLSGNHX3Nta3ZFczNxYmVpV2R2SWVFLVNhSHBvUEJiSy1NTFhtNGN1UE1KaHpMdFBRcGpYdnIzS3k1RElyXzBCWjQtb3I2UWc0N0pEdHpGV2E1endHaGoxTGU5MUczbVI4OUI2QUxFTEJ2eDB6dzFDT0VBX0kyWmZQZG5MSlpHNEw0d1XSAboBQVVfeXFMTlhUY0ZkOWxrWlNYSTdkZjh0eElvY2dOWndLTGstam9VVk5hTWdvUS1JdnlKNGhvanBDckVmUmNkaGxubkxJcmFrZkM1MTNZUmNMTXhvVkNqeGRwU2EyN0hscGFXMkxZN2xtMThxY2MwVEZZQWdqVFE3eGRrZWluRG83dTI2VHY0b1VJUVhaNXJlZlp4MFlFVnZYeUhOVXZ3NjhfU3dUUkE3M2VYNVV6SE80YzRyYWZJTk5n?oc=5",
-        "source": "El Tribuno",
-        "date": "Tue, 07 Apr 2026 07:00:00 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Advierten que las cárceles funcionan como “call centers” para estafar - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWVUYktVNmhkb0pia1gzYU5qb3dkV1lzdmpsUmUxaXV3UXRMZS1FUUNROFFRNHV3NVF2ay1pVEtBMV9LQTdDMzl5Q2E1VXphdkNja0tTVFR3Zk85TVFXUXh0OTBlWk5vWThvdlNnVmViNFkyTGFtaVhhMEYzZnltTEFmdXdRQ18yTDhVd2JNMDNkaklvM2FnUjRMM09ybWR1MzF2WXZSQjFvdU8zWkZsb1hNeWh0cjdUa3Z4MjRyNFlYQTRiZWQ5MGJRNGsxTWhxclZENS1UVdIB5gFBVV95cUxOdFJPZ2dpeUpPcEY5N0Rha2hlUnhQdDROUGptQ0hSRFF1dGlqaG9uYUJDNHR3eDQ4ZkxnaXR3aDhSVmpiS2tsZkRBSTV0dVhoajluZlU2LVJ4TF9PSzNieDZFWF8waXJhZVdLSm9teWVvamlTcVg4NF9laXhZelpWYkN6WTBEaXhkVmtBb0gyTjdDMFFueXEtSVVvenU0Wlo5dnFvdmtWTGlubjdKYUxfQ1Q2VUJ0c19KdkpuM1RfSVFRZ1lRUWkzOVRnamtUeTNRSTg4V3RkdkFMc1VtaGN0TjZfYmpMZw?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Mon, 06 Jul 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "La Cámara de Diputados buscará la implementación del Régimen Penal Juvenil - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWpsX19qczA3bUlwZHFVM080bkF4Y1c1N2E1OUxpNjZTdWp5Zk9PQUowaHZacmVleTA1VnM0Q2RNQktTWTNaWnNiZU5mVzhmRHRfcW5ZWXBVcnNYaGdpWVJza2pMWHNUblJ5NEs1QlRzSTZMWXNQUGNSUVNCM09Pck1GYmh5NFhnSF96dkNGNnpOZFRHbEdSajJTaEg5YmdQUzluMVNsOWFwa2prZl9wenpRUTViQnZkbzdnd1FiMXFoMXozVi1SV3pPTU9acndLaGRSSmRKQ25wd9IB6AFBVV95cUxOSmE2NXdhTExtdTJFaDZOOEtHWDFuSExBdVpiMms4MC1VRFVEYTc2NHYxc0hCNlNSOFdwbnh6aGJyMXpBVXNWczU2THlxdzhwT0xHbXlERFpidlk4d3BKaWtpVG5haTJUZVQ5ZlI4VzNDX1BNWktMUElGd3pJcVBPVm1qS21RYzVpaVhiRkxReWJRV0pZV3RnTWFnR0EzUHpwZ2FabDl4OEdZRndjaG1taVAybWo3eXdsMm1YYWtzZXJmal9YZlZScWJnNVllRS1SQUo1R1Q3SkJscU5pcy1wT09UYnhPQVgt?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Tue, 06 Sep 2022 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Legisladores de Cerrillos pedirán la intervención de La Merced - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2JKN2tlR2NvNHltWGJDRW9yNk5wZThQN2RVME5FV1VvU2oyN1gxaHV2M3FDTzc1NDBwZEF6Y1ZaZG5jNEVUa3dneHlENDZRUFBTeG5JT1ZNQjJkYmZreFZ5Z0pBWGFXSXFqc050RDVvNExIamVKaHNQZlNHcW9ONGw4dWZhUVRFeHUxTjNYZ2k5MXBlRDJIbWJJdEhfdUlDUkxjNlRjellNZWJ4VU5WbUVZWFpxSlVEV01wdVE3TGQ5MTFPRGlz0gHWAUFVX3lxTE13T2VtLTZGU0pZNHoyak1tXzZXeks3VmEzYzRoNFFIbktENDBabzNFN0pLRVhhcGpQSWYtZHQxZVNmS01BeGg3RXlMUlR3REhqTkp1c3p6SkNQLXBIUDZxMHVIUENkLTVLcXBhcFctb2J3dDNySmVfTFN6aGtKMzRHR0xmOXFhb1VfOV9DU0tXUWNLOW42REdTV0lHeG0tRXB4NlRNMXJYa2lwcTlicGVZbnc1bmhtWjlyQnF2c2E3SUJtZWY0SkViNW5PcTl1MndKNUFGdHc?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Tue, 07 Apr 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Buscan prohibir celulares en las cárceles de Salta - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXFDeF9neThPUWxrTC1rQlNjeTc0LTc1S0dEeWdmX2h1dVV6NENNNGc5eWp1VXdJaTlPRVJoSmRxNU94ellRelZoWTNrSVVSQVlWNVdpRmdVd0Rwd0REbjRsME1WUlVzWExUenIxT0NqN0tiZ3g4RFBwNHZ3cnV0a25RaWR3Zjc4ZDl6LXR5RUstT0x3NkZMU2xrdnFpd9IBowFBVV95cUxNZjRBM2RGLVdBX1F6WWpPLWtMcmVIUkdhYVVWcHJkaGlKMkpSQS1NVS1MclFGV3cyRVdDeHdNT0d5NXY0T3p1N1B4YTRZZzRhTjE5d3I2LWVOd3lRcDZleEQ3cmlTVWlmOG1OQWF1TWxTTXFwdklDS1otYXJDVEJrWDVXRlR6LVlYUE84OEZCNjkwRWVXeE42SENtNGNGUFlpRWNJ?oc=5",
-        "source": "El Tribuno",
-        "date": "Fri, 03 Jul 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -16489,13 +16422,17 @@
     "id": "concejal-pablo-emanuel-lopez",
     "name": "Pablo Emanuel López",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 72,
+    "total_mentions": 73,
     "sentiment_breakdown": {
       "positivo": 4,
-      "negativo": 29,
+      "negativo": 30,
       "neutral": 39
     },
     "sentiment_by_day": {
+      "2025-07-22": {
+        "total": 3,
+        "score_sum": -6
+      },
       "2013-11-02": {
         "total": 1,
         "score_sum": 0
@@ -16656,10 +16593,6 @@
         "total": 2,
         "score_sum": 0
       },
-      "2025-07-22": {
-        "total": 2,
-        "score_sum": -4
-      },
       "2026-08-28": {
         "total": 1,
         "score_sum": -6
@@ -16712,15 +16645,15 @@
     "top_topics": [
       {
         "term": "pablo",
-        "count": 7
+        "count": 8
       },
       {
         "term": "lópez",
-        "count": 7
+        "count": 8
       },
       {
         "term": "pasa",
-        "count": 7
+        "count": 8
       }
     ],
     "quotes": [
@@ -16908,6 +16841,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Mañana el Concejo analizará la renuncia de Pablo López: a qué hora es la sesión - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRGZZTXFMVnJRbzY1R3M0emhfbWR2a1JYTTlkd0ZIZWstd2xWc0JkdXdpX2N6SUs5QlhzX2cwa0p3aFFDUUs1a0tmT1RYVlRfdzVLc2tKS0x3ai1kVnRacVljRDN1SzBQeXlqUl9HcVJNRDZ4bmdxSEx3ajQ5T0VKVk10eFc1ZEVyM3Y2Y2ZhVUt4dXlzREw5T243VlJJSkZ2Vkh2T0NpTWdMR0JZbWpSWnZUZXEzS00yOExZTEo4MXE2eEd3czl1c2J2amM1a2lUNWtOMVVseTM?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Tue, 22 Jul 2025 07:00:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Legislativas nacionales: Evita Isa segunda, le ganó a Pablo López por 1933 votos - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRjNfVXhpTHp0aDBqaF9vX0hjUE0wODd6Mk1fNC1uNG0ya3oyYUhFYWVLV0lJRzlsR2dLR09fV2o5dlpwbzFlMERNYmJLa3pDWGQwdGxQWEZYdUoxSXNTUHdyNmZhLVFtRTlCQVhmdDV1MWo3eVBMR1lEc2FPQXBxT3RnM0VkRF9rTUNfRUpabllxaU9LWFdhNm8wMEFNblZ6RWJDbkQxSEJCZXRPeS1rYUdvRFRndXljbXYzdHFIRlFDR0VWYnNLNjVZdHNCSWRrcGxBQW9ydw?oc=5",
@@ -17109,13 +17049,6 @@
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX01yRktjMU5zQW1JdUdITjZnQzBWd2Q1OFB6bXJaYnlZYnRYbldBQWh4cU9od3RCODRqQl9Sb3Z3YjI2YTZDT2ZBd3ZFdDNwM2Z0VTI0RkJIeFR3bFA3ZTF1NkdKSURDMUlONW9YLXdObjVkcHVQeHo3WnMwaFpmZnJzdFotTUg4RTJjcWI4VHY4c2hqeERVZlVQMy1abnpKZzlBWEE0SQ?oc=5",
         "source": "Elintra.com.ar",
         "date": "Sat, 10 Sep 2022 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Pablo López, ministro de Economía PBA: “El presupuesto bonaerense está condicionado, pero no es de ajuste” - Infobae",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTk9pY2JRcm1SeVB1VzZWTlg4SHdsQUZ3NzM1cFhmVjlwS3dta29mdUMwM2ZlbUZyZFNWMTJYUG9pQ212dERYVHo4RWRmSlNNdlZPU3pGN3I5RmlvMFltb2d5SzlLZUp0SnVkck1ZS210QWVaX2VYQTBLcDVwbjFZUXpxTHVvaVlxdkFtZWoyUjVuZnJEa2R0OGdVbDhTUnJMVmVWNnozSUcwN1Nub2ZTMXlQZElTNGZZTFFHTGlyVjJQRDIxMmt4OEljRTFwQzVxcExUVDR0alpXV3djNnkw0gH6AUFVX3lxTFBya1lpdUo2Q1VaSDVDbGRLbl81VzQzWTFOdUNEZjlyMndZQ09YMW02Z04yelA4SnBBN0tpVEIxT0tGc0ZhR3dSc2N1Wk9xVlY5ak1CSzlId0FLekhtWlhybDd4Ylp3N0FzQ0M4dW9SNjZaTF9OOW5YTENDT1pycmFXUXB5ajlEblg0a29JQjB1a1EyZHFJbjJCVXBLeV93NkYxZmRXVDA1M2dlcTAyYndJTnlFelV0Rk0wZng3VjJ1T2p1NlJtZEE1TEVha0FiWlVYSm43bUhpQldEX1hqb0pyd2FGQ3hzWFQyVHNhWWNZVzhpRjNGTTQzdEE?oc=5",
-        "source": "Infobae",
-        "date": "Mon, 11 Nov 2024 08:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -28788,13 +28721,17 @@
     "id": "eje-antonio-marocco",
     "name": "Antonio Oscar Marocco",
     "role": "Vicegobernador de Salta",
-    "total_mentions": 50,
+    "total_mentions": 51,
     "sentiment_breakdown": {
       "positivo": 6,
       "negativo": 3,
-      "neutral": 41
+      "neutral": 42
     },
     "sentiment_by_day": {
+      "2022-11-12": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2024-02-08": {
         "total": 1,
         "score_sum": 0
@@ -28964,7 +28901,16 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "antonio",
+        "count": 2
+      },
+      {
+        "term": "marocco",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "El ajuste le está doliendo a los que menos tienen",
@@ -29042,6 +28988,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Antonio Marocco le dijo adiós al Parlamento del Norte Grande - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEZCY2xudi1uRVR3aWZDc0F6d2hINmw1VlFDUk5BeVctWjF0WmlfUi1XMWJNTi00LUVCblp2aTBSS1k5Mkw1RVFHdDgtT0gxN1diV09HczQzdU9xMHJaWFVLWThKQ2ZmWWk0S3ZWSkZxYjRxR0NmUW1VTzVqRUFYYXNxRjdydTF0YjVSZi1xRXhiTkxIZmZRclRPZw?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Sat, 12 Nov 2022 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Antonio Marocco: \"El ajuste le está doliendo a los que menos tienen\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb3ZsWjJhTXhmZ0gzT3N1RlZJMlEwSWNxQTBvTFB1WmpFVnZXY2NoZzlPNHZXVkUtNVFLc3ZKdTVjYUk5eGNXdGZVZkFyYUlrWERDVDdCNVBoaGhhRXcyWVk5dmxIbFdBNFJjMHZGalo2S0pxT2ZPdGotSkRyTkRGaEZicVB6eVhXSkpYTmFEdkF4UzJ2NGlwdXRRNUNBUQ?oc=5",
@@ -29243,13 +29196,6 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX2lsZUpzN0U2QW1SazN6UjhmZ0tfN1U1dzRqYXdyS1FDWFo4UHEwMy1ud3c0WmhBRkF6N3NXUkJOaWVnNFJFaGZScVgzakJQcmo2cnhtYS1BS2I2eW5MRjV2d0FGZDBnOEZMMjFYa01rM1dLelJjZUNkS3FGYlhnZDEtZ1NhWWp6R29Id1BmWlNXQXJZendGZ3o5d1RVMU1KcGFtSkZldks4dGFBTS0wZUR4LXFJekNH?oc=5",
         "source": "Elintra.com.ar",
         "date": "Sun, 14 May 2023 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Antonio Marocco visitó a Alberto Fernández: de qué hablaron - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZU5FbDBhS2dGQkRHbFlWNERSOWhvTEthRC1BZXU3RW1uTU96Z2xLWktaUTZaU0pIa1VMTU56aW1ETEYwSzBjZk5yZjJrWER1RTBweVJmclRiNjhHRmlYUU45Z1lrT2pTY1dVT1NhRVRSU0VhT3ljb1FlZkxkZnlPenhPelh4dUR1NnQwNDZ2aG9FTHJGTWFhNw?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Tue, 23 May 2023 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
