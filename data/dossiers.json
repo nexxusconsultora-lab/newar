@@ -3,20 +3,24 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 683,
+    "total_mentions": 689,
     "sentiment_breakdown": {
-      "positivo": 204,
-      "negativo": 111,
-      "neutral": 368
+      "positivo": 206,
+      "negativo": 112,
+      "neutral": 371
     },
     "sentiment_by_day": {
-      "2023-11-13": {
+      "2026-12-21": {
+        "total": 11,
+        "score_sum": 8
+      },
+      "2026-12-22": {
         "total": 1,
         "score_sum": 0
       },
-      "2026-12-21": {
-        "total": 6,
-        "score_sum": 8
+      "2023-11-13": {
+        "total": 1,
+        "score_sum": 0
       },
       "2019-08-23": {
         "total": 1,
@@ -798,15 +802,15 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 92
+        "count": 98
       },
       {
         "term": "pasa",
-        "count": 44
+        "count": 45
       },
       {
         "term": "gustavo",
-        "count": 30
+        "count": 31
       },
       {
         "term": "gabinete",
@@ -814,22 +818,40 @@
       },
       {
         "term": "reelección",
+        "count": 9
+      },
+      {
+        "term": "informate",
+        "count": 9
+      },
+      {
+        "term": "gobernador",
         "count": 8
       },
       {
         "term": "cambios",
         "count": 8
-      },
-      {
-        "term": "gobernador",
-        "count": 7
-      },
-      {
-        "term": "informate",
-        "count": 7
       }
     ],
     "quotes": [
+      {
+        "quote": "¡Que siga!",
+        "source": "Informate Salta",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdS1oeGhfdkl3aVYtRENiMUxlcEVmTzMxOGM0ZzhUU081RVBUWTdzQnFmNkRMdlRoTHRSV0dvVzJaVDJ2dGtQQ3ZGQUNqdmxjTWF3emxSaENsZFJaSkJSUDJ3cldvMjZfMzZJYWs2RGgxZlNNYmx0TVJnUkhmNkc3T0s5T25vSVRQQ0V1V1c3SGcwZkFHTC1kOTJkVEJNbFlNR3h0eXRUZ2duXzNKLWhRaWdfaWtkZTI1SXhrWnZucnFNTW9FOGdIODJkS3JEQkJON1dIbU5YVGlhM0FV0gHrAUFVX3lxTFBuTzItcl9CdFN5SkRnQ2VXdTctaGVoLWo5MmJLWTA5NUFoeWZHdkpZTHlEMFJHWkV3Mlc1WDg1NEpLVTJGNzFMbGZfYzRhcFgwaFB5OHZvUUpwR2hFdHd6Ml95THVaZmdUTTI0Yl9JN3I2YnR1UVBuQXVlQk40OTdmUE5FcDZkMGtiZjdZdzVIQWpHODg0dEY5VGhwbUtiZG9IbW1LeE5QbFdfS3NYU25adnlGd2tHMl9hVXFfa2V0WXZ4ekg1aGM2SnhENDRza20tVmFLVzlpVk9oR3lhd2VoSUtWRG9GYlEwdTA?oc=5",
+        "date": "Mon, 21 Dec 2026 13:15:00 GMT"
+      },
+      {
+        "quote": "Lo vamos a seguir haciendo porque es política de Estado",
+        "source": "Voces Críticas",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/21/231616-gustavo-saenz-reivindico-la-politica-habitacional-de-la-provincia-lo-vamos-a-seguir-haciendo-porque-es-politica-de-estado",
+        "date": "Tue, 22 Dec 2026 01:49:03 GMT"
+      },
+      {
+        "quote": "seguir acompañando a quienes menos tienen",
+        "source": "Informate Salta",
+        "link": "https://informatesalta.com.ar/gobierno/saenz-entrego-150-departamentos-y-pidio--seguir-acompanando-a-quienes-menos-tienen-_a6b29ac1ad0b709e3dfa9a869",
+        "date": "Mon, 21 Dec 2026 23:00:00 GMT"
+      },
       {
         "quote": "Salta tiene la oportunidad histórica de tener un Presidente que mira al interior",
         "source": "Qué Pasa Salta",
@@ -901,24 +923,6 @@
         "source": "Que Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjNKTHdfbGliMDhlQWdITVFLMFlucHJqdnRIWV9TM2JBZDJtUDRhYy1TNnM5T0tCUWhfczN1ZXd6RzY1bW9zek5aLS1STXNza19ZWXRqWVpIc3FDdzM5NFlwUzN4Q3BMbzFndGVXRUF3b1JZQ0IxemNwWjdnTUNPUHRKWjVEWTh0Z095N1hoWXBDTllDSUhJbTItY2YzVjZBMUV6V3Z6N0ZCd1k?oc=5",
         "date": "Sat, 06 Jun 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "No podemos mirar para otro lado",
-        "source": "Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZFJtNVYwbmJ2dUZOaHVtZDE3VkNOUTVIWkpTVk0xZmRtSzJ2WnRRNUVUT0FWRUJKT0dsRVIyQXBoOUp1MnVwVGRocDBzaUhWNXNkcnJod2NxcnNPUmpJeFRpazVoM3VYMGwzOTVsZDJzcXlzeDZVMHBrbXlOa0hZb0Q1OVUxT1JfSDloa2VzYVBOOTU1LXFLWGNabktpaFM3a2x5bThqRkMtWXZuU3RsN2owRUFzaXhEU0hySnE5bHVNM3VUM3RIU1ZpUklmeXFo?oc=5",
-        "date": "Tue, 02 Jun 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "A los que se van, gracias por su compromiso",
-        "source": "Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdlRTREUzR1hncl9zMjJEWms3ZXRrd2xiRVRkRXMydnk3NXNLWFRTQlpSZGN3aXloTTQ4UFJ3Ykt1dWVEX3Fwb0FheFVaZWd2X19KbC1qU2dYeE85eEIyODctZ1p4OUdnQVVpTk5GcXZNaWxBQWtpUGp4VnBSX2FBSVRkMjJJTzh6aHVZLUxCWk1FLWVQMmt3dzVaRWFyZDdPcW96aGJqS1FZNjJDcWh3cVFkVVo5VnRvY0N4N056dW5BcHdRaXBJRWs5V2pfaGFxaVRjc1BHdm1nQm9BSXU1bmJ3?oc=5",
-        "date": "Fri, 01 Oct 2021 07:00:00 GMT"
-      },
-      {
-        "quote": "Que nos den lo mismo que al AMBA",
-        "source": "El Intra",
-        "link": "https://elintra.com.ar/2026/12/18/saenz-hablo-sobre-la-crisis-de-saeta-y-reclamo-subsidios-para-el-transporte-que-nos-den-lo-mismo-que-al-amba/",
-        "date": "Fri, 18 Dec 2026 13:52:17 +0000"
       }
     ],
     "legal_mentions": [
@@ -930,6 +934,48 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "“¡Que siga!”: La Juventud Peronista de Salta respalda la re-reelección de Sáenz - Informate Salta",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdS1oeGhfdkl3aVYtRENiMUxlcEVmTzMxOGM0ZzhUU081RVBUWTdzQnFmNkRMdlRoTHRSV0dvVzJaVDJ2dGtQQ3ZGQUNqdmxjTWF3emxSaENsZFJaSkJSUDJ3cldvMjZfMzZJYWs2RGgxZlNNYmx0TVJnUkhmNkc3T0s5T25vSVRQQ0V1V1c3SGcwZkFHTC1kOTJkVEJNbFlNR3h0eXRUZ2duXzNKLWhRaWdfaWtkZTI1SXhrWnZucnFNTW9FOGdIODJkS3JEQkJON1dIbU5YVGlhM0FV0gHrAUFVX3lxTFBuTzItcl9CdFN5SkRnQ2VXdTctaGVoLWo5MmJLWTA5NUFoeWZHdkpZTHlEMFJHWkV3Mlc1WDg1NEpLVTJGNzFMbGZfYzRhcFgwaFB5OHZvUUpwR2hFdHd6Ml95THVaZmdUTTI0Yl9JN3I2YnR1UVBuQXVlQk40OTdmUE5FcDZkMGtiZjdZdzVIQWpHODg0dEY5VGhwbUtiZG9IbW1LeE5QbFdfS3NYU25adnlGd2tHMl9hVXFfa2V0WXZ4ekg1aGM2SnhENDRza20tVmFLVzlpVk9oR3lhd2VoSUtWRG9GYlEwdTA?oc=5",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 13:15:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Relección de Sáenz - Informate Salta",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzVms0MmMzZDdtMmQzYWVuTWV1RlJESnJJdHhrdDc1WHJSazFUQ2gwN2FZUncwOEdrN3NRU1JNZGN6al9YQXJld0dvdTdTcXYxWUU5bFRvMkRqSDExbmxOZWZJNnNCZkRiZENYSE5iRExFSm50ODg0SGU4Zjk0cXM?oc=5",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 18:39:18 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Sáenz entregó 150 departamentos del IPV en Pereyra Rozas y cuestionó el freno de obras nacionales - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUdCUW16b2NNcU4tQnFGdWhFOV9SRXFlX1RMZ1dKSnE3YUQwRFB3ZUtNM0diQ1FKRzdoZF9vQU13YmFRQTJPTG5hWnF2QUdTcmtDZVBZLWNPMWxqeFFvQTBkdlloR2ZxUHpZRVNmQi15clNqSHd5ZVFzZi1NdXpCeDBwT1pyRTZLVmkxcmpIcE13aWl1dW9JZUFtTmpOYl9nbnFNRDRxRk94TzVYQnhaNHMxbms4RF8wTnlycmVXbHJvVzRFZ2c?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Mon, 21 Dec 2026 23:03:46 GMT",
+        "sentiment_label": "negativo"
+      },
+      {
+        "title": "Los hermanos Ruiz, estudiantes reconocidos en competencias de matemáticas, fueron recibidos por el gobernador Sáenz",
+        "link": "https://fmalba.com.ar/los-hermanos-ruiz-estudiantes-reconocidos-en-competencias-de-matematicas-fueron-recibidos-por-el-gobernador-saenz/",
+        "source": "FM Alba",
+        "date": "Mon, 21 Dec 2026 21:42:36 +0000",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Gustavo Sáenz reivindicó la política habitacional de la Provincia: \"Lo vamos a seguir haciendo porque es política de Estado\"",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/21/231616-gustavo-saenz-reivindico-la-politica-habitacional-de-la-provincia-lo-vamos-a-seguir-haciendo-porque-es-politica-de-estado",
+        "source": "Voces Críticas",
+        "date": "Tue, 22 Dec 2026 01:49:03 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Sáenz entregó 150 departamentos y pidió “seguir acompañando a quienes menos tienen”",
+        "link": "https://informatesalta.com.ar/gobierno/saenz-entrego-150-departamentos-y-pidio--seguir-acompanando-a-quienes-menos-tienen-_a6b29ac1ad0b709e3dfa9a869",
+        "source": "Informate Salta",
+        "date": "Mon, 21 Dec 2026 23:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Sáenz: \"Salta tiene la oportunidad histórica de tener un Presidente que mira al interior\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDhkZk1CZlFSd0oxd29ReTdKbkVXckljaWJOWkhoMXh5NERnTlByRzV3b3RhSEdCdERrcUlDRzdRNm9LT0NoR0d6Tnlwb3J2Y0xFS3REbjV5aFNPR3VoNGZRWnRUVnlSRG1iZnRPdVQ2WUloUmpVQ1pndWtGLW9VZGdtTGNxTEx3UkE?oc=5",
@@ -1096,48 +1142,6 @@
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzByM1Y2SS1XODFiMVdUd1ZzSm5RVVZuenVBczVSM0haSUg2aVl6UktielpERE1jM0hZZ3hyakVBN2JqUmZyaS12Zi1zN2tZNVVySWJ2UHg5c1BkWm16azZPU0xhbG1lU0l5WE1nSWNsTGpUQmVMQ2FnbUZyTGhtdjlhNGg0Z2VIZ0xSV3pKY19mdW9pYVdkbHo5NllILV8xT2xTUVBLZUQybEhKdklLWmtiSktyckV3UlRvUG54bDllVmhUZzhUQ09VTnpyU2RmdDFhVmdSbm8?oc=5",
         "source": "Qué Pasa Salta",
         "date": "Sun, 23 Feb 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz exigió soluciones urgentes para rutas y abastecimiento de gas en el Norte Grande - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0tkazdWMi16Rk1FUlVqV19aOWpRS0w0VXBRTFV6MXhmdlptS2RvalR2aXNVNVdFTGt3aElWOUNoWGt4c1BXaEJpWmVQSXd2UXRxd2VhaFZuWUY3dmdnZFliUE1RS1BOQXF3cEdoLTFyT1hMN0tndHhKLUVDTEJ3aUVGcEhHbWZGcWZhdVE1eTVUdkxZUmhNSkJBUHZZUGs2QV9LQUpPc2ZqTFE?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Wed, 03 Jun 2026 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xNTEwX0FvV3lfdW5EUHRkVk55TURQcG1yak5SUDFWNTZiWGtidUFCTHRMWUFrcDYxZ3dYY1p2bWNNd0ZyT3h4Rk1JZmtLLUV4OWtla01zYUk0d1c2OE8xdDVfdzlfUzdMRUVOYQ?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Thu, 17 Dec 2026 16:17:13 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz en Rosario de la Frontera: las megaobras de ampliación hospitalaria - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzJZdnBUUVdiLWFvM0F2QjJaMUNnazFuV0t4dzEtdXZ5amJpTGNhUlY4ejhBRTNqLWwzbGlxSzZCTVl3XzhTWnFGRVZua3pYQ09yVXh3UmVzbFI1SzNyalZDVWlmeTlicGpKM2tzTlgzblM1VVZRMjBZSWtObFVlZ3haSkpmSG1XT093Z2J2cmtZTUFhR2dFWUtXS2s2ZHdnV3YxVUYxdEZ6ek9Sa1JuMVMyYl_SAbQBQVVfeXFMTW8yWXZwVFFXYi1hbzNBdkIyWjFDZ2sxbldLeHcxLXV2eWpiaUxjYVJWOHo4QUUzai1sM2xpcUs2Qk1Zd184U1pxRkVWbmt6WENPclV4d1Jlc2xSNUszcmpWQ1VpZnk5YnBqSjNrc05YM25TNVVWUTIwWUlrTmxVZWd4WkpKZkhtV09Pd2didnJrWU1BYUdnRVlLV0trNmR3Z1d2MVVGMXRGenpPUmtSbjFTMmJf?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Sun, 04 May 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz le pidió a los senadores que no impidan la designación de jueces para Salta - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZm42Q3E2T1YtVkxUb0VPOGVuVnRBcTI0aFloSXpqV2xKb1pkaDE5NmJJekR3UmVQVlNtc1JGNGVSZFdhTEo4UzFnSThHZGJOUlhkWmh6d1BZSG54R1NFVzlZcHpVcnZOeGs5bTl4U2Z4VVB6cHdUUWJaT0VxeC0yMHRRTENiN2lNVmo5bW55cHJXYWZjaTlMQldhby1ac25KTVl6NjZlZkFfcXIzcVNPbHhGaEY1eU9VeDFxWFg3ZlNaR0xjQXZQa0pyaWI?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Wed, 05 Feb 2025 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Este miércoles asumen los nuevos ministros y secretarios de Sáenz - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2hGSkd0djkyRTd1eE5kZERGa1RoUGRDUjhVTUphN1RzY0hWMEM5X0dOMGZpRE5tVEpQYTZIX3NmQ3U0ZHZMYktDT2x0V1ZPWExNZ0dERnc3SFh6b2IwYzJmWVpqVmVRUy02VWFaQjFTZEJlN1dlOW1tR3VwNENVRmZ5RUh6MnZiN3NUdEVMWEpLcmpqS2RMclAtdzY?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Wed, 04 Dec 2024 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz anunció que financiarán el arreglo de la Ruta Nacional 9/34 con fondos provinciales - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQkxSUkhuOWdCNFh3SWoySUhiZ2EzT2xGbnJWS2xfWk94TEgxSjJ4QUh3ZzBkU0dKNGlyWWVCNF9RbzlsU0VCSDg1OFhnTnhNOTlKUVYySGJfTUk2aUxYRlhtckJnMTRmQ1Vmd3FMY0JIR0dtZlVaVDBPS04zT3JSbUdRMlRDUlZXS2t2dEFiV2txYU9DOEFXTlcyVFlrd1NuVWFhSXQxaEJTNXZ5MjR6QWNXVzB5MFBhQ1p1TElFVmlfRU5TOUtXcndJSHFadmNzdWYwcVktNlBIREl1bGlZT3BoalduVXc?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Tue, 26 May 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -7728,11 +7732,11 @@
     "id": "dip-gonzalo-caro-davalos",
     "name": "Gonzalo Caro Dávalos",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 49,
+    "total_mentions": 41,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 6,
-      "neutral": 42
+      "neutral": 34
     },
     "sentiment_by_day": {
       "2025-02-18": {
@@ -7792,7 +7796,7 @@
         "score_sum": 0
       },
       "2026-07-03": {
-        "total": 3,
+        "total": 2,
         "score_sum": 0
       },
       "2011-11-11": {
@@ -7870,34 +7874,6 @@
       "2024-06-20": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-04-09": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2026-05-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-11-21": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-04-27": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-07-10": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-02-26": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-04-15": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -7919,18 +7895,6 @@
         "source": "El Tribuno",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1RNZDJwYlFab0NrMHl1enMzYXdhSkhXeVNYSlFfT0dPWlNHdkU3U1RIRjVrSXhEOVFjdGZvckg3Q1V5VEp2cFUxS0tvR1pGdTlMaHZ1cVJJN1F6TEtWNUhHdDlQRVBXd1BySUJuY3pieEtZMzIta2p2cVdKMlFLQVd1emxRaWYybE9iYXFSRUJBNGQwQXFvbGE0Q3VrdGRJS09SN05OV1ptMG5EVGE1ZXV3UVFzakw1N3R1X1RJdE5ndmpr?oc=5",
         "date": "Wed, 08 Apr 2026 07:00:00 GMT"
-      },
-      {
-        "quote": "Tenemos una agenda en común con Salta Capital",
-        "source": "El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXc1d2VYbnZPOW5XQllXd3c2ZlZyNjlhcWYwTHpOZUphRXFONWkyRVdnRXo0bkhObFBYcm9ERWhzZGJHQm4wSU9LYXBqT3dwWTF1VzBRamo0UUppQkZDVDJHS1lzNTB5ejZ0R2hhYzJhYXRnM0E3X243WWdxSmUyb3MtZHdBQlNtYVNkZl8tN3JLQzhZYVMtd3d0dll0dmZzVnlrUHhIbUhweFpLOTRSMFExX0Zqd9IBuwFBVV95cUxNQXIyZl9CSG9udFlFRjRhdE0tTHdLVlJFX0Z6VjRpeUQwT1dGamVnQVN6NXl5MkJYRzIzQVJvRlhOLVpWUnAteGxnSjB5TGZNTTl4RDJtTXc0RlI5NXlkUGJpaFVWc3lpTFkxN3hQSG9QUEw4b0V3S1l3TGNVaU9fVkUxbVN2OXgtYUJvWWRaaGlZRzNFdTF2RERCWDN6enh5cVA1MWc4SUJYNWllbG5QTmdrcWdmWWowaHBn?oc=5",
-        "date": "Sat, 15 Apr 2023 07:00:00 GMT"
-      },
-      {
-        "quote": "Que no tengan posibilidad de delinquir desde la cárcel",
-        "source": "informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcy1ZYU90UUItSGtwLXMzRVVOZ0tPci1WeHljZGZCQVFpSzJEQ3NTWVZyQjk4cFlWMGp4dEMySURoNUlzRmtiMEZVcUxGRGhqZ1FEc1JUbzJoa1Y2ek0wMlp2VUhjM3ptMkYzSk5iVjNDcmRtSUJ5NG1NMExTTWg4NzU2Y01xZ0JNcVZCSkVlbnJqVmdzS3FkTEZNZUpnVm9hSUJuOU1nU2o1Q2RPekE3ZkhJNGk0ZkNlLWRNZG00WnZNaVM5RkVkNjVVWU4yQ25lS0UxSVhzckVpU0RWZ2xnVDlfc9IB8gFBVV95cUxNcnBETkVqejlqcnlfUDJ4N0hxN0hLV1JTMnRxSU5lY3UzbFg0eWUwMkp0by1aX1hWaVFZU1BTWW5uTTg5eEJuek9DSW9qcEVXR0NyVG0xSDJtQmhFSlZSN0ZubFc4VEdQUkZsQ01YNnFEeWFSUmpmWkh2anFDc0tuZFdweTBvNXEteVdKSXNULWhxQzNvYjJFXzk1Wk8yRnZQM3V2NFVtZHNzTExCcHRtNnJBXzdweU5jaW1UckVuYXk0RmY5VlFxX0NwYnpMQUswU1NJckM3bDR4TXUtSzh2Y1hTa1BlSU1GSGYyTXlCeVJDdw?oc=5",
-        "date": "Fri, 03 Jul 2026 07:00:00 GMT"
       }
     ],
     "legal_mentions": [],
@@ -18956,13 +18920,17 @@
     "id": "concejal-rodrigo-alfredo-perez-quinteros",
     "name": "Rodrigo Alfredo Pérez Quinteros",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 28,
+    "total_mentions": 30,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 7,
-      "neutral": 20
+      "neutral": 22
     },
     "sentiment_by_day": {
+      "2026-12-21": {
+        "total": 2,
+        "score_sum": 0
+      },
       "2026-06-11": {
         "total": 1,
         "score_sum": 0
@@ -19063,15 +19031,23 @@
     "top_topics": [
       {
         "term": "rodrigo",
-        "count": 4
+        "count": 6
       },
       {
         "term": "quinteros",
-        "count": 4
+        "count": 6
       },
       {
         "term": "elintra",
         "count": 3
+      },
+      {
+        "term": "libertad",
+        "count": 2
+      },
+      {
+        "term": "avanza",
+        "count": 2
       },
       {
         "term": "contra",
@@ -19137,6 +19113,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Rodrigo Quinteros - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZTGRmcWNobUdRc1UzYXBHTzVnTGxTMVFXa1VNLXJ6QkNETFM5WmxkWURUZElpUnVyMXdKanoxM0xvalpIZGM1eGNVV25scU0tSW41TjFWLWVPVEdId3JpRlgxaXc5RlNqMUhHSEVpa3BUVVN6?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Mon, 21 Dec 2026 23:06:12 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Le aplicaron el derecho de admisión a Rodrigo Quinteros en el acto de La Libertad Avanza",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/21/231607-le-aplicaron-el-derecho-de-admision-a-rodrigo-quinteros-en-el-acto-de-la-libertad-avanza",
+        "source": "Voces Críticas",
+        "date": "Mon, 21 Dec 2026 23:33:24 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Rodrigo Quinteros: “Hay un cerco mediático sobre la mayoría del oficialismo” - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbG55SWYxLXd5ZTFRcGQ4b0lMUU1ybkloaGc0Wmd3SlBoQjZtaGRqWF8yN2ZVZTNlSDJuS1h0U25DUUtMaXpVeGVvWFBsM05BUE1zZzRfUHpNRmtVckxGT1BFN3NLNnJka2RGUDA3eHJ5VXBuZnQyTmkxaVBrdEtpZnBzUmlTeVA5Rm1obDZZVVZxcFZiOGZqbHJ4UnBHSnNWdlM2a1VPZnNvMjAx?oc=5",

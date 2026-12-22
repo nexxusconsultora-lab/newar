@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-21T21:47:20.927779+00:00",
+  "generated_at": "2026-12-22T02:57:08.699254+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 918,
+      "total_mentions": 920,
       "sentiment_breakdown": {
         "positivo": 75,
         "negativo": 83,
-        "neutral": 760
+        "neutral": 762
       },
       "sentiment_by_day": {
+        "2026-11-12": {
+          "total": 15,
+          "score_sum": 2
+        },
+        "2026-09-18": {
+          "total": 16,
+          "score_sum": -2
+        },
         "2012-11-16": {
           "total": 1,
           "score_sum": 0
@@ -192,10 +200,6 @@
           "total": 1,
           "score_sum": -2
         },
-        "2026-09-18": {
-          "total": 15,
-          "score_sum": -2
-        },
         "2026-11-18": {
           "total": 15,
           "score_sum": -4
@@ -219,10 +223,6 @@
         "2026-11-14": {
           "total": 4,
           "score_sum": 0
-        },
-        "2026-11-12": {
-          "total": 14,
-          "score_sum": 2
         },
         "2026-11-11": {
           "total": 9,
@@ -492,7 +492,7 @@
         },
         {
           "term": "pasa",
-          "count": 59
+          "count": 61
         },
         {
           "term": "intransigente",
@@ -618,6 +618,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Advierten que Milei podría aplicar nuevos recortes en 2027: las áreas en alerta - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1SUnVwT2RQZFE5azhWa3QwVnptS3V2c1h4OWFSVkVXWHdKZnk5OHVjNjJHNUx5NllNVzBtSW5SS1ZYSVhabzE0WVg0aWtZVk81SkJhelRBajVUN2tMVGt0eC1PX1ROOENGcUprYWw1dTJmaGxBd0V0Zm1JQWFTVi13NHFBSnEzcmRJSjlhQVE5RkJKZ3dUWkdTZ2o2RUN1TEZ2OWxraU9GY3JlOUE?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El 40% de los salteños pide mantener la actualización automática de la AUH - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRk1FbWp3OGIzVU42RmExanM0Y1A0TDY5b3Q5MWx0d09MeC1GUFQ0b0lJVFMwdjdpYWsxVlVVLWZ6VUQ5SVhSU2xYQk1JdVloUjJ0eEV5TlBmUHQ2Y2gtd1NMZklLLTQyZkR1RnFqSGZjT0VkWUZqWEdTUFNrSFI4NW5rSEswTnUxSTZLSlB2Unp5aTdKalc2Wmx4QmIwNU83dGc?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Fri, 18 Sep 2026 07:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "El Presupuesto provincial 2013 registrará un aumento de $ 3 mil millones - Qué Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR242TVZJaWRxa0h3YzR5bEowbzRIUFdjVWhZbnFRM2RaajNtQ0ZRUExCX29iYm1QZ2hIaUtrNXNlZ210WDgxNWNaMmN5bFRPQ0dxaXZXWUNpMUFERTBKdi02OWd5STc5WGpvR1BVdnBPWVlYb0taYjhEUWs0eWdLcEx2WHhCQlNuX1NrR0lBY2FDRkk3Q2xJX25GUkM5NUNfQ2FrY01wdUw4dUJkS3puWEd4Y0dkV1NmaUdzM0pacVY4WmIyMlZ0cUxRc2lUNUxWZEowOA?oc=5",
@@ -812,20 +826,6 @@
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2ZtcTAwc2RZR3dRbVJzLWUxX0Z6Z2RkUFR3YkhBZEZaTUtpeVVtYjQyUUZpQWNSRGgxeHp1Z25IQ3dHSm5KMUk5Y0tCZEx1dWFJaDRCWkp0S2l0bkcyTURJamktWF9GSzRWeVlsZklTTVhTN3hhQzJHR20tYlQxMWJ3Wnc5UklCcTN0Vzg2ZE8xcXNtd0JhdDg5QURxZw?oc=5",
           "source": "Que Pasa Salta",
           "date": "Sat, 31 Oct 2026 07:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Salta aseguró hasta USD 90 millones en el Presupuesto 2027 para el tramo C15 del Belgrano Cargas - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTmVtdlI4MXZnMUV6RjdocDExZllOT3ZOeENLSnNaNHNpSUJDUExQQk80akNReG5KeEZkZG9la3JnXzZKb0VuQTA2bUJrdVZxQ1RRSG9xZjdqV085UzVrU0w4aEREMUVSXzIyNzRsVVZXazlnNlVNS0NXQ3dEMDNqWFhoY3pzalFlRjlxdDJlRmpjTnJIakNtSzhhVTdqSi1mV2Zxd1BDMlQ5cUVoRlpPbVloSmlPd29BaklKRnVDZHRhQk5KQkMyNVliOTFrbXc4a0s4M0d4RzcwWm0yTWlUcXI2MG8xZUxUVS10RGV0dHVVZw?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Minería, energía y fondos universitarios: todos los detalles del Presupuesto 2027 y el Súper RIGI - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVllYN2I2bW1OVGZiUnFqVHdrbnBRZVVGT1BjNGFLeUw2blA4OUlHQ1JYckNBeEJQU2QtUkNYUzRtbnFoRjV1NUFCRFRMQ09yazRUS2JNTnB2azNxYmFUVnFWU1BiV0wzWktpbm4yN21TSmpxZEdmQk5lY2ktcHctSU9uRzl3UUpaQ085ckh2YnVIOVQ3dGhDWTFVSDB6cnkxcnNpcUNCS3E2cnBUUnpBbHk3TGVxMmhabG9JYk4wTkZQaThuSmxJVHZHRTE5OG5SaGhNTjBBMktCeDNKbWRvajlGdmJTUFpZUXMwYWdCa1I?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Sat, 19 Dec 2026 20:20:46 GMT",
           "sentiment_label": "neutral"
         }
       ]

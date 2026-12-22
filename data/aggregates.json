@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-21T21:47:20.088821+00:00",
+  "generated_at": "2026-12-22T02:57:07.903447+00:00",
   "by_politician": {
+    "concejal-rodrigo-alfredo-perez-quinteros": {
+      "total": 30,
+      "positivo": 1,
+      "negativo": 7,
+      "neutral": 22,
+      "score_sum": -9
+    },
+    "gustavo-saenz": {
+      "total": 689,
+      "positivo": 206,
+      "negativo": 112,
+      "neutral": 371,
+      "score_sum": 281
+    },
     "dip-juan-jose-esteban": {
       "total": 16,
       "positivo": 0,
@@ -15,26 +29,12 @@
       "neutral": 39,
       "score_sum": -1
     },
-    "concejal-rodrigo-alfredo-perez-quinteros": {
-      "total": 28,
-      "positivo": 1,
-      "negativo": 7,
-      "neutral": 20,
-      "score_sum": -9
-    },
     "sen-roque-cornejo-avellaneda": {
       "total": 68,
       "positivo": 13,
       "negativo": 14,
       "neutral": 41,
       "score_sum": 4
-    },
-    "gustavo-saenz": {
-      "total": 683,
-      "positivo": 204,
-      "negativo": 111,
-      "neutral": 368,
-      "score_sum": 281
     },
     "eje-ignacio-jarsun": {
       "total": 71,
@@ -807,10 +807,10 @@
       "score_sum": 0
     },
     "dip-gonzalo-caro-davalos": {
-      "total": 49,
+      "total": 41,
       "positivo": 1,
       "negativo": 6,
-      "neutral": 42,
+      "neutral": 34,
       "score_sum": -10
     },
     "sen-carlos-lopez": {
@@ -927,24 +927,18 @@
     }
   },
   "by_day": {
-    "2022-12-12": {
-      "dip-juan-jose-esteban": {
-        "total": 1,
+    "2026-12-21": {
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 2,
         "score_sum": 0
       },
-      "sen-roque-cornejo-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-12-21": {
+      "gustavo-saenz": {
+        "total": 11,
+        "score_sum": 8
+      },
       "snac-gonzalo-guzman-coraita": {
         "total": 1,
         "score_sum": -2
-      },
-      "gustavo-saenz": {
-        "total": 6,
-        "score_sum": 8
       },
       "eje-ignacio-jarsun": {
         "total": 2,
@@ -967,6 +961,22 @@
         "score_sum": 0
       },
       "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-22": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2022-12-12": {
+      "dip-juan-jose-esteban": {
         "total": 1,
         "score_sum": 0
       },
@@ -7391,10 +7401,6 @@
       "concejal-gustavo-farquharson": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2019-10-03": {
@@ -8603,7 +8609,7 @@
         "score_sum": 0
       },
       "dip-gonzalo-caro-davalos": {
-        "total": 3,
+        "total": 2,
         "score_sum": 0
       }
     },
@@ -8801,10 +8807,6 @@
         "score_sum": 0
       },
       "concejal-angel-ortiz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
       }
@@ -11735,10 +11737,6 @@
     },
     "2023-04-15": {
       "eje-ana-paula-benavides": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
       }
@@ -14985,10 +14983,6 @@
       "dip-esteban-amat-lacroix": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-06-01": {
@@ -15103,10 +15097,6 @@
     },
     "2024-11-21": {
       "sen-leonor-minetti": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
       }
@@ -15582,18 +15572,6 @@
       }
     },
     "2024-03-14": {
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-05-24": {
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-07-10": {
       "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
@@ -19451,15 +19429,15 @@
   "trending_terms": [
     {
       "term": "pasa",
-      "count": 81
+      "count": 83
     },
     {
       "term": "sáenz",
-      "count": 49
+      "count": 55
     },
     {
       "term": "gustavo",
-      "count": 13
+      "count": 14
     },
     {
       "term": "pablo",
@@ -19472,10 +19450,6 @@
     {
       "term": "lópez",
       "count": 8
-    },
-    {
-      "term": "elintra",
-      "count": 7
     },
     {
       "term": "político",
@@ -19500,6 +19474,10 @@
     {
       "term": "marcaron",
       "count": 6
+    },
+    {
+      "term": "elintra",
+      "count": 5
     },
     {
       "term": "tiene",
