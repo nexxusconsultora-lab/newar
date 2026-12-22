@@ -1,6 +1,99 @@
 {
-  "generated_at": "2026-12-21T22:38:55+00:00",
+  "generated_at": "2026-12-22T03:55:30+00:00",
   "items": [
+    {
+      "id": "bo-salta-6d6740c3bcf9",
+      "titulo": "Boletín N° 22331 — Boletín Oficial de Salta",
+      "url": "https://boletinoficialsalta.gob.ar/boletindigital/2026/22331.pdf",
+      "fuente": "Boletín Oficial de la Provincia de Salta",
+      "organismo": "Boletín Oficial de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Boletín Oficial",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-22",
+      "fecha_origen": "pagina",
+      "personas": [
+        "gustavo-saenz",
+        "dip-gaston-guillermo-galindez",
+        "concejal-pablo-emanuel-lopez"
+      ],
+      "contexto": "pág. 1: Dr. Gustavo Sáenz Gobernador Dra. María Matilde López Morillo Secretaria Gene",
+      "contextos": {
+        "gustavo-saenz": "pág. 1: Dr. Gustavo Sáenz Gobernador Dra. María Matilde López Morillo Secretaria Gene",
+        "dip-gaston-guillermo-galindez": "pág. 25: rionuevo, Humberto Pedro Burgos (H), Frida Fonseca Lardiés, Gastón Galíndez Magri, CONSEJO DE LA MAGISTRATURA - Hernán G. Lezaola, SECR",
+        "concejal-pablo-emanuel-lopez": "pág. 38: a Edit Nallim, JUEZAS - José Gabriel Chibán, Fabián Vittar, Pablo López Viñals, Martín Diez Villa, Martín Ignacio Plaza, JUECES - J"
+      },
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:27+00:00",
+      "fecha_observacion": "2026-12-22T03:54:27+00:00",
+      "fuente_id": "SAL-BO-PROV",
+      "recurso_id": "REC-SAL-BO-SUPLEMENTO",
+      "confiabilidad_documental": "A",
+      "pdf_leido": true,
+      "pdf_paginas": 94
+    },
+    {
+      "id": "bo-salta-ed51821b021f",
+      "titulo": "Anexo N° 22331 — Boletín Oficial de Salta",
+      "url": "https://boletinoficialsalta.gob.ar/anexodigital/2026/22331.pdf",
+      "fuente": "Boletín Oficial de la Provincia de Salta",
+      "organismo": "Boletín Oficial de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Boletín Oficial",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-22",
+      "fecha_origen": "pagina",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:31+00:00",
+      "fecha_observacion": "2026-12-22T03:54:31+00:00",
+      "fuente_id": "SAL-BO-PROV",
+      "recurso_id": "REC-SAL-BO-SUPLEMENTO",
+      "confiabilidad_documental": "A",
+      "pdf_leido": true,
+      "pdf_paginas": 36
+    },
+    {
+      "id": "municipalidadsalta-boletin-9907f0d23808",
+      "titulo": "BOLETIN OFICIAL MUNICIPAL N° 2.857 – EDICION ESPECIAL – CON FIRMA DIGITAL",
+      "url": "https://municipalidadsalta.gob.ar/boletin/boletin-oficial-municipal-n-2-857-edicion-especial-con-firma-digital/",
+      "fuente": "Municipalidad de la Ciudad de Salta — Boletín Oficial Municipal",
+      "organismo": "Municipalidad de la Ciudad de Salta",
+      "jurisdiccion": "Salta Capital",
+      "tipo_acto": "Boletín Oficial Municipal",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:40+00:00",
+      "fecha_observacion": "2026-12-22T03:54:40+00:00",
+      "fuente_id": "MUN-CAP-EJ",
+      "recurso_id": "REC-MUN-CAP-BOLETIN",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "gobsalta-prensa-4ff77142ba1a",
+      "titulo": "Pereyra Rozas: más de 700 familias recibieron su casa propia y celebrarán la Navidad en su nuevo hogar",
+      "url": "https://www.salta.gob.ar/prensa/noticias/pereyra-rozas-mas-de-700-familias-recibieron-su-casa-propia-y-celebraran-la-navidad-en-su-nuevo-hogar-111702",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz"
+      ],
+      "contexto": "brarán la Navidad en su nuevo hogar El gobernador Gustavo Sáenz encabezó esta tarde una nueva entrega de vivienda",
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:56+00:00",
+      "fecha_observacion": "2026-12-22T03:54:56+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
     {
       "id": "bora-primera-c75d5962d82a",
       "titulo": "PREVENCIÓN DE LUDOPATÍA Y REGULACIÓN DE JUEGOS DE AZAR Y APUESTAS EN LÍNEA Ley 27834 Disposiciones.",
@@ -932,7 +1025,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-02a378aeab3c",
@@ -952,7 +1045,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-cc4600f90626",
@@ -972,7 +1065,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-3d68216c2d4d",
@@ -992,7 +1085,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-db3074fc5fee",
@@ -1014,7 +1107,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-b30f0c464b0f",
@@ -1034,7 +1127,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-d82d2408bdf7",
@@ -1056,7 +1149,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-7b352edcdb3b",
@@ -1076,7 +1169,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-69e0751aee74",
@@ -1096,7 +1189,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-adf16568d19c",
@@ -1119,7 +1212,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-c9e6cc0009f0",
@@ -1139,7 +1232,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-554f10ed3331",
@@ -1159,7 +1252,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-e5e49251fdf4",
@@ -1181,7 +1274,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "bora-primera-7c747182653f",
@@ -2040,7 +2133,8 @@
       "fecha_observacion": "2026-12-21T22:37:58+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-CONTRAT",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-2222d31e6036",
@@ -2059,7 +2153,8 @@
       "fecha_observacion": "2026-12-21T22:38:03+00:00",
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
-      "confiabilidad_documental": "A"
+      "confiabilidad_documental": "A",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-ae8fc034114a",
@@ -2080,7 +2175,8 @@
       "fecha_observacion": "2026-12-21T22:38:21+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-333b7e9db5ed",
@@ -2102,7 +2198,8 @@
       "fecha_observacion": "2026-12-21T22:38:23+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-50b9b2bc6c71",
@@ -2123,7 +2220,8 @@
       "fecha_observacion": "2026-12-21T22:38:24+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-1c85521b2a6f",
@@ -2144,7 +2242,8 @@
       "fecha_observacion": "2026-12-21T22:38:26+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-cb2f98dd88a3",
@@ -2163,7 +2262,8 @@
       "fecha_observacion": "2026-12-21T22:38:28+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-fe0e9b0f0b0a",
@@ -2184,7 +2284,8 @@
       "fecha_observacion": "2026-12-21T22:38:29+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-b424d0c031d8",
@@ -2203,7 +2304,8 @@
       "fecha_observacion": "2026-12-21T22:38:31+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-ee42fbd85857",
@@ -2222,7 +2324,8 @@
       "fecha_observacion": "2026-12-21T22:38:32+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-e299784a87f5",
@@ -2241,7 +2344,8 @@
       "fecha_observacion": "2026-12-21T22:38:33+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-76a80b32f0b6",
@@ -2260,7 +2364,8 @@
       "fecha_observacion": "2026-12-21T22:38:34+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-2974dc7cb110",
@@ -2279,7 +2384,8 @@
       "fecha_observacion": "2026-12-21T22:38:36+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-1e524448b95a",
@@ -2298,7 +2404,8 @@
       "fecha_observacion": "2026-12-21T22:38:37+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-0e8c31c8dd03",
@@ -2317,7 +2424,8 @@
       "fecha_observacion": "2026-12-21T22:38:38+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-830c96146440",
@@ -2336,7 +2444,168 @@
       "fecha_observacion": "2026-12-21T22:38:40+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "bora-primera-ff94b7e67c57",
+      "titulo": "Ver anexos",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352149/20261221",
+      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
+      "organismo": "Boletín Oficial de la República Argentina",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:02+00:00",
+      "fecha_observacion": "2026-12-22T03:54:02+00:00",
+      "fuente_id": "NAC-BO-BORA",
+      "recurso_id": "REC-NAC-BO-PRIMERA",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "bora-primera-ad95054f87a5",
+      "titulo": "Ver anexos",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352150/20261221",
+      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
+      "organismo": "Boletín Oficial de la República Argentina",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:03+00:00",
+      "fecha_observacion": "2026-12-22T03:54:03+00:00",
+      "fuente_id": "NAC-BO-BORA",
+      "recurso_id": "REC-NAC-BO-PRIMERA",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "bora-primera-383266275826",
+      "titulo": "Ver anexos",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352151/20261221",
+      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
+      "organismo": "Boletín Oficial de la República Argentina",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:05+00:00",
+      "fecha_observacion": "2026-12-22T03:54:05+00:00",
+      "fuente_id": "NAC-BO-BORA",
+      "recurso_id": "REC-NAC-BO-PRIMERA",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "bora-primera-bd5c613d371a",
+      "titulo": "Ver anexos",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352152/20261221",
+      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
+      "organismo": "Boletín Oficial de la República Argentina",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:06+00:00",
+      "fecha_observacion": "2026-12-22T03:54:06+00:00",
+      "fuente_id": "NAC-BO-BORA",
+      "recurso_id": "REC-NAC-BO-PRIMERA",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "bora-primera-60ac840e8f15",
+      "titulo": "Ver anexos",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352153/20261221",
+      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
+      "organismo": "Boletín Oficial de la República Argentina",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:07+00:00",
+      "fecha_observacion": "2026-12-22T03:54:07+00:00",
+      "fuente_id": "NAC-BO-BORA",
+      "recurso_id": "REC-NAC-BO-PRIMERA",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "bora-primera-22e3654b74bd",
+      "titulo": "Ver anexos",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352154/20261221",
+      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
+      "organismo": "Boletín Oficial de la República Argentina",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:09+00:00",
+      "fecha_observacion": "2026-12-22T03:54:09+00:00",
+      "fuente_id": "NAC-BO-BORA",
+      "recurso_id": "REC-NAC-BO-PRIMERA",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "bora-primera-2373827f3a8e",
+      "titulo": "Ver anexos",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352155/20261221",
+      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
+      "organismo": "Boletín Oficial de la República Argentina",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:10+00:00",
+      "fecha_observacion": "2026-12-22T03:54:10+00:00",
+      "fuente_id": "NAC-BO-BORA",
+      "recurso_id": "REC-NAC-BO-PRIMERA",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "bora-primera-7ea3d19e9e09",
+      "titulo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA Aviso Oficial",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352156/20261221",
+      "fuente": "Boletín Oficial de la Nación — 1ª sección (Legislación y Avisos Oficiales)",
+      "organismo": "Boletín Oficial de la República Argentina",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-21",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-22T03:54:10+00:00",
+      "fecha_observacion": "2026-12-22T03:54:10+00:00",
+      "fuente_id": "NAC-BO-BORA",
+      "recurso_id": "REC-NAC-BO-PRIMERA",
+      "confiabilidad_documental": "A"
     },
     {
       "id": "gobsalta-prensa-c6748a951882",
@@ -52249,198 +52518,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-10-30T18:37:00+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-c7735fa3b6dc",
-      "titulo": "Abuso de su sobrina pasara seis anos en prision",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/abuso-de-su-sobrina-pasara-seis-anos-en-prision",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:01+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-d54ddc2a9794",
-      "titulo": "Oran prision preventiva por robo doblemente calificado",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/oran-prision-preventiva-por-robo-doblemente-calificado",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:03+00:00"
-    },
-    {
-      "id": "economiasalta-noticias-379b7285c221",
-      "titulo": "Salta avanza en la construcción del Presupuesto 2027 con eje en obras, servicios y desarrollo productivo",
-      "url": "https://economiasalta.gob.ar/salta-avanza-en-la-construccion-del-presupuesto-2027-con-eje-en-obras-servicios-y-desarrollo-productivo/",
-      "fuente": "Ministerio de Economía y Servicios Públicos de Salta — Noticias y comunicados",
-      "organismo": "Ministerio de Economía y Servicios Públicos de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Comunicado oficial",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:10+00:00"
-    },
-    {
-      "id": "cdsalta-2cb9169fe7e0",
-      "titulo": "Madile recorrio el cpc de general paz en cordoba para interiorizarse en el modelo de descentralizacion municipal",
-      "url": "https://cdsalta.gob.ar/index.php/2026/10/30/madile-recorrio-el-cpc-de-general-paz-en-cordoba-para-interiorizarse-en-el-modelo-de-descentralizacion-municipal/",
-      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
-      "organismo": "Concejo Deliberante de la Ciudad de Salta",
-      "jurisdiccion": "Salta Capital",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:19+00:00"
-    },
-    {
-      "id": "cdsalta-01719974bc18",
-      "titulo": "Se realizo en el concejo deliberante una jornada de formacion en inteligencia artificial",
-      "url": "https://cdsalta.gob.ar/index.php/2026/10/30/se-realizo-en-el-concejo-deliberante-una-jornada-de-formacion-en-inteligencia-artificial/",
-      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
-      "organismo": "Concejo Deliberante de la Ciudad de Salta",
-      "jurisdiccion": "Salta Capital",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:19+00:00"
-    },
-    {
-      "id": "cdsalta-5c043f7f52f3",
-      "titulo": "Dictaminaron a favor de iniciativas vinculadas al cuidado de espacios publicos y la seguridad",
-      "url": "https://cdsalta.gob.ar/index.php/2026/10/30/dictaminaron-a-favor-de-iniciativas-vinculadas-al-cuidado-de-espacios-publicos-y-la-seguridad/",
-      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
-      "organismo": "Concejo Deliberante de la Ciudad de Salta",
-      "jurisdiccion": "Salta Capital",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:19+00:00"
-    },
-    {
-      "id": "cdsalta-149fa1e4f4a8",
-      "titulo": "La comision de transito recibira a vecinos de barrio parque general belgrano etapa i",
-      "url": "https://cdsalta.gob.ar/index.php/2026/10/30/la-comision-de-transito-recibira-a-vecinos-de-barrio-parque-general-belgrano-etapa-i/",
-      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
-      "organismo": "Concejo Deliberante de la Ciudad de Salta",
-      "jurisdiccion": "Salta Capital",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:19+00:00"
-    },
-    {
-      "id": "cdsalta-4263e02ae3e5",
-      "titulo": "El concejo deliberante realizara actividades en el marco de una semana de concientizacion y visibilizacion por el 25n 2",
-      "url": "https://cdsalta.gob.ar/index.php/2026/10/30/el-concejo-deliberante-realizara-actividades-en-el-marco-de-una-semana-de-concientizacion-y-visibilizacion-por-el-25n-2/",
-      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
-      "organismo": "Concejo Deliberante de la Ciudad de Salta",
-      "jurisdiccion": "Salta Capital",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:19+00:00"
-    },
-    {
-      "id": "cdsalta-a7293fa565b8",
-      "titulo": "Alumnos del colegio n o 5147 dr salvador mazza visitaron el concejo deliberante",
-      "url": "https://cdsalta.gob.ar/index.php/2026/10/30/alumnos-del-colegio-n-o-5147-dr-salvador-mazza-visitaron-el-concejo-deliberante/",
-      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
-      "organismo": "Concejo Deliberante de la Ciudad de Salta",
-      "jurisdiccion": "Salta Capital",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-10-30",
-      "fecha_origen": "url",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:19+00:00"
-    },
-    {
-      "id": "gobsalta-prensa-2f7a8bba66bf",
-      "titulo": "La Mesa Nacional Algodonera se reunió en la provincia de Chaco",
-      "url": "https://www.salta.gob.ar/prensa/noticias/la-mesa-nacional-algodonera-se-reunio-en-la-provincia-de-chaco-110877",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:25+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-4c3a8bba277b",
-      "titulo": "El Gobierno brinda pautas para prevenir la infección por hantavirus",
-      "url": "https://www.salta.gob.ar/prensa/noticias/el-gobierno-brinda-pautas-para-prevenir-la-infeccion-por-hantavirus-110876",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:30+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-c178f81d4beb",
-      "titulo": "Con acciones de prevención en toda la provincia finaliza la campaña Octubre Rosa",
-      "url": "https://www.salta.gob.ar/prensa/noticias/con-acciones-de-prevencion-en-toda-la-provincia-finaliza-la-campania-octubre-rosa-110875",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-10-30T18:37:34+00:00",
-      "fecha_intentos": 3
     }
   ]
 }
