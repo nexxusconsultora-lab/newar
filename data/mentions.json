@@ -1,5 +1,21 @@
 [
   {
+    "id": "b852dde0ab1643ed",
+    "match_in": null,
+    "politician_id": "gustavo-saenz",
+    "politician_name": "Gustavo Sáenz",
+    "title": "Presentaron un recurso para que la Corte Suprema defina si Sáenz puede buscar un tercer mandato",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://www.eltribuno.com/salta/2026-12-23-1-54-0-presentaron-un-recurso-para-que-la-corte-suprema-defina-si-saenz-puede-buscar-un-tercer-mandato",
+    "source": "El Tribuno - Salta",
+    "published": "Wed, 23 Dec 2026 04:54:00 GMT",
+    "published_iso": "2026-12-23T04:54:00+00:00",
+    "collected_at": "2026-12-23T09:12:07.880419+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
     "id": "6ca2267dd9c2ef3c",
     "match_in": "titulo",
     "politician_id": "eje-roberto-dib-ashur",
@@ -62391,20 +62407,5 @@
     "sentiment_score": 0,
     "sentiment_label": "neutral",
     "published_iso": "2026-04-07T07:00:00+00:00"
-  },
-  {
-    "id": "fc6568f2675d9134",
-    "politician_id": "dip-gonzalo-caro-davalos",
-    "politician_name": "Gonzalo Caro Dávalos",
-    "title": "Obituario - El Tribuno",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxRnc5RmpHRTREeTJsdVhSMDhINHMtei0xYXhUbkN4UlVjSVZPaWpNQmZXNE4yUnBRMm9DVklqeVBxNzdhREhydnZRcnBpcWtjM0NfY1FKRGY1enB2SmxIdzJkVTg2SXdvUGNV0gFwQVVfeXFMTTh1NEdFRE45SGEzU3Q5aHd1TFZJRmZNUGd0LTFzS2JpZXhMc3ZyVFVLVkpCUlRPaUtJYXBDeGtPN0lHVDdnd1NyeUJ4QlVQTEo2QTdWa1U5N09FMFpOSGI1Nm5ZenRnUG9wTUVuM1Zscw?oc=5",
-    "source": "El Tribuno",
-    "published": "Fri, 11 Nov 2011 08:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:52.318254+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2011-11-11T08:00:00+00:00"
   }
 ]

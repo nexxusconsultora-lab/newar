@@ -1,6 +1,18 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-23",
+   "recolectadas": 115,
+   "politicas": 24,
+   "seguridad": 13,
+   "descartadas": 79,
+   "historias": 22,
+   "historias_seguridad": 13,
+   "medios": 17,
+   "temas_todos": 17,
+   "cobertura_baja": false
+  },
+  {
    "fecha": "2026-12-22",
    "recolectadas": 994,
    "politicas": 219,

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-23T02:45:14.161725+00:00",
+  "generated_at": "2026-12-23T09:14:28.451009+00:00",
   "by_politician": {
+    "gustavo-saenz": {
+      "total": 701,
+      "positivo": 210,
+      "negativo": 112,
+      "neutral": 379,
+      "score_sum": 289
+    },
     "eje-roberto-dib-ashur": {
       "total": 120,
       "positivo": 24,
       "negativo": 11,
       "neutral": 85,
       "score_sum": 76
-    },
-    "gustavo-saenz": {
-      "total": 700,
-      "positivo": 210,
-      "negativo": 112,
-      "neutral": 378,
-      "score_sum": 289
     },
     "eje-antonio-marocco": {
       "total": 51,
@@ -807,10 +807,10 @@
       "score_sum": 0
     },
     "dip-gonzalo-caro-davalos": {
-      "total": 17,
+      "total": 16,
       "positivo": 1,
       "negativo": 1,
-      "neutral": 15,
+      "neutral": 14,
       "score_sum": 0
     },
     "sen-carlos-lopez": {
@@ -927,6 +927,12 @@
     }
   },
   "by_day": {
+    "2026-12-23": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2024-08-02": {
       "eje-roberto-dib-ashur": {
         "total": 1,
@@ -15532,12 +15538,6 @@
         "total": 1,
         "score_sum": 0
       }
-    },
-    "2011-11-11": {
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      }
     }
   },
   "politicians": [
@@ -19391,11 +19391,11 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 27
+      "count": 23
     },
     {
       "term": "pasa",
-      "count": 19
+      "count": 10
     },
     {
       "term": "internas",
@@ -19418,10 +19418,6 @@
       "count": 7
     },
     {
-      "term": "reelección",
-      "count": 6
-    },
-    {
       "term": "reforma",
       "count": 6
     },
@@ -19434,19 +19430,23 @@
       "count": 6
     },
     {
-      "term": "elintra",
-      "count": 5
-    },
-    {
-      "term": "contra",
-      "count": 5
-    },
-    {
       "term": "derecho",
       "count": 5
     },
     {
       "term": "admisión",
+      "count": 5
+    },
+    {
+      "term": "rodrigo",
+      "count": 5
+    },
+    {
+      "term": "quinteros",
+      "count": 5
+    },
+    {
+      "term": "libertad",
       "count": 5
     }
   ],
