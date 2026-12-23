@@ -3,20 +3,20 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 698,
+    "total_mentions": 700,
     "sentiment_breakdown": {
       "positivo": 210,
       "negativo": 112,
-      "neutral": 376
+      "neutral": 378
     },
     "sentiment_by_day": {
+      "2026-12-22": {
+        "total": 11,
+        "score_sum": 8
+      },
       "2020-10-04": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-12-22": {
-        "total": 9,
-        "score_sum": 8
       },
       "2026-12-21": {
         "total": 11,
@@ -806,15 +806,15 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 103
+        "count": 105
       },
       {
         "term": "pasa",
-        "count": 46
+        "count": 47
       },
       {
         "term": "gustavo",
-        "count": 34
+        "count": 36
       },
       {
         "term": "reelección",
@@ -938,6 +938,20 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "El fallo sobre Insfrán aclara la situación de Gustavo Sáenz y posibilita la reeleccion en 2027 - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdUVKc2kzSGZEc2k0UzJSZm5hNTlOUjhrSGJBNVczT0ZYbmViT0Z2bHJDcWFwVG9DdGhacEJmV1pPWW5zMHJSU3ViOE1kQThUQkY4WlBjZFItVXhJWXc1LWdTck5rWF9mRkh5bzBSNjRyRFNZVmdnRGFnMnBYWDc3bWRvcmpwUFVBaGJmQ1JBNEFPUWNGTFlkb0V0ZDRoX3J0VXJUclhZV0N0bEwyQmZRV3lwZ1dsTm9ETGdUYTBjRFoxMkpsbFhYaTRfRER6bFp4YVNjdjhLRkVwcGtES01ReHp2VXBWdldDUHRHQ0pzSQ?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Tue, 22 Dec 2026 22:29:05 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Gustavo Sáenz inauguró una nueva Residencia para Madres Adolescentes: cómo es el espacio y a quiénes beneficia",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/22/231754-gustavo-saenz-inauguro-una-nueva-residencia-para-madres-adolescentes-como-es-el-espacio-y-a-quienes-beneficia",
+        "source": "Voces Críticas",
+        "date": "Tue, 22 Dec 2026 23:33:19 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Sáenz en el hospital Oñativia: \"Hemos logrado habilitar una cantidad importante de camas\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQalBySjFEanBDZXpzNFdVRW9qeUh3bzdlRXR4am83T2dSUEI3S0c1ZmlXUjl2SHFXbk45d3JTSGt6OG9yMi1mVG9PQ1FIUGlwRE5RdTd6Q1BzU3FOUG9tRnRtTmduNUZoNnhBdWF0d1pXUzZkYVdjajc2UUozS1F4eFhqbkpYLU5TaWU3T2ozRHdfcTh0cXBlOFJIa3BVTlg2Y256Qm5CQmhCM3hZcGNNN0VrU2ZkaW4xNEMxdW9aSUthWGJINEVLdHlpVGVaYWhxbFNLV0F0TkZNWi1nYmIwejJjOA?oc=5",
@@ -1132,20 +1146,6 @@
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT241cjJnOUFkTWhDelJJc2FRT2g0eWQ3QkkwcWRlMTkxV0NSazBZazNSTmdMUVJscnhkNkotVU9qemxyUzdpbDZud1dHRldNMzZzRUk5OXF2clpoejNpWHY1cTJCcERyZEhfaER3OUpDR3pLaXVEVXJtQ2d1bXR4TXhXQkI2SEFCS2ZYY2lVZ1I3QXdFWlo4VkJ4akJ2cFBIUzQ4cW5HcEJhcllTZ3U2OUlyTWREZlNTNGVzS09UYnZJWUVjWk43c084SkdPRDk2eVA3Ug?oc=5",
         "source": "Qué Pasa Salta",
         "date": "Wed, 27 Feb 2019 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El emotivo encuentro entre el rescatista herido y Gustavo Sáenz - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZmU3Z0RXRm5HMVp0SUNITDQxWG9tanVWS3NLWXk3N2tIamoxckFTVnZPUkpIdktaZ0NGR01BTjE2a1hlRWp2SVlWb0l0ZWRDbndnMUdTRTNhdkNJUk9lWnhZamJHNFY3Q2c1UVFoQ1lIdjZvRlJVZFpWTXdvTVBJakxwR1RhQUVvTWc?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Wed, 21 Apr 2021 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz pidió que se investigue quién dejó pasar a los militantes al acto - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0twVXpNS05BaEtiQ2dhX1VFOGg2UmhZR2VxQVRZSVN3clVDaWQzU3BwbUlYUjh0VkhpajFRZjBpNDVxeTlvSmp3R2wteTNzYmVfZGdnM1RKSDVqLWJ6ZzlNUVowQjY4d21keFBxUDJDSWRSZkJ6cDhxM2NiVDN2cmx3RDdwcFZtaWZ5X0tVdFJqejd6eG5idTBLZw?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Thu, 17 Jun 2021 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -7768,11 +7768,11 @@
     "id": "dip-gonzalo-caro-davalos",
     "name": "Gonzalo Caro Dávalos",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 20,
+    "total_mentions": 17,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 1,
-      "neutral": 18
+      "neutral": 15
     },
     "sentiment_by_day": {
       "2025-02-18": {
@@ -7780,7 +7780,7 @@
         "score_sum": 0
       },
       "2026-04-07": {
-        "total": 3,
+        "total": 2,
         "score_sum": -2
       },
       "2024-05-09": {
@@ -7836,14 +7836,6 @@
         "score_sum": 0
       },
       "2011-11-11": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2013-05-08": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2013-11-13": {
         "total": 1,
         "score_sum": 0
       }
@@ -7976,27 +7968,6 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxRnc5RmpHRTREeTJsdVhSMDhINHMtei0xYXhUbkN4UlVjSVZPaWpNQmZXNE4yUnBRMm9DVklqeVBxNzdhREhydnZRcnBpcWtjM0NfY1FKRGY1enB2SmxIdzJkVTg2SXdvUGNV0gFwQVVfeXFMTTh1NEdFRE45SGEzU3Q5aHd1TFZJRmZNUGd0LTFzS2JpZXhMc3ZyVFVLVkpCUlRPaUtJYXBDeGtPN0lHVDdnd1NyeUJ4QlVQTEo2QTdWa1U5N09FMFpOSGI1Nm5ZenRnUG9wTUVuM1Zscw?oc=5",
         "source": "El Tribuno",
         "date": "Fri, 11 Nov 2011 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Obituarios - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DeUZwYU1RUjd2T0VOS2U4Ml84OXlJQ0tsYTRDeTc3ZnZmTTdCamoyUFlmS3NpakplR0l3aTlCdEFxWWtQVGNnZm5FMHYyc3NkS1c1VGdScGhjVXNGeUE0SERGMF8wVjVM0gFuQVVfeXFMTTBOQ2lCTGNqVjlCWVZWWkdpUUJfQ0tkY0g4am5CQzR2VlhfSWluaTZJX0NINWxXR202YXhueEpNNlJGanJuV2Y4RVpJYXNvemNMcXA5Z2JjV3NCZmowMVVlZkF6a1RQUk1HczNFQkE?oc=5",
-        "source": "El Tribuno",
-        "date": "Wed, 08 May 2013 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Obituario - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yS3VUMGNCY2daaHhFaDBCREVra2w4UzQ3TUxyejhIcVItM0dual9BWVdNci1tRUlLNVd3U0NRZzFmTUhPdkR2elJ2WS04eEt4dkxEQklwb3AyWmV1UTZoaWRfOGFWQW93ZUE?oc=5",
-        "source": "El Tribuno",
-        "date": "Wed, 13 Nov 2013 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Una tragedia que conmociona y suma tensión en la región - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUZCTDVmVFhLMFZrdURKZ1VHX1NqUDNaemo1WDQ0ejBQVEJLNkFzdVpaSWRDcUNRcTBuZTV4VmVMYzFjM0RBQ1p3bm8tQ3Q1MDlRZGhtRm8wTTBLTmt3UXVqNDRpb2hKb0lkYzk3MEpFQ0tMdXpKdkZXcERRV2p3cFd2TGVhLW1JbzZhQy0zV1NfQTU3MHJyV3FmRUhyQ0cweE90R1l3ckdveGc?oc=5",
-        "source": "El Tribuno",
-        "date": "Tue, 07 Apr 2026 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -30202,13 +30173,17 @@
     "id": "eje-roberto-dib-ashur",
     "name": "Roberto Antonio Dib Ashur",
     "role": "Ministro de Economía y Servicios Públicos",
-    "total_mentions": 119,
+    "total_mentions": 120,
     "sentiment_breakdown": {
-      "positivo": 23,
+      "positivo": 24,
       "negativo": 11,
       "neutral": 85
     },
     "sentiment_by_day": {
+      "2024-08-02": {
+        "total": 1,
+        "score_sum": 2
+      },
       "2026-04-02": {
         "total": 2,
         "score_sum": 0
@@ -30553,7 +30528,7 @@
     "top_topics": [
       {
         "term": "ashur",
-        "count": 4
+        "count": 5
       },
       {
         "term": "elintra",
@@ -30665,6 +30640,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Inversión y desarrollo en Salta: el Ministro Dib Ashur detalló los planes para la provincia - Voces Criticas - Salta",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmpzb3NGdE92LWdGNXNoY0E0d3d2eWNIWHl2eUdaMmVRRDFaSFpUbUhSRnMtcHA5TkFxWWJ2VEtPZ0ctbzNlSW1BYTRMemxYRC14MzZFLS0yVzNOcGJLSEFHR3BubGhzckQ0Tzd3ZDczWmZfYUNwdnFmMmpHV21JR1VFeVkxWjFVVTRLMWlGbnl0eENlSlB4MGR2NVYwZVdEQ3BPTkxDNktfNTY2SzhZRl9JZnp3THo1WVlseVV6ZEltWFA4cXlpVmp1THptNmM0U080M3pTNFIxU0Nhdk15RNIB5gFBVV95cUxQbktmX09QdWVRUlVWelVXaDdiRnBQUmN5dm0xUExudlF2LUFxZVYyWGVXZVNjRXM2TVRSUnpWdmE1eV9ldUZxQXpwbUNnSWRGcGJzT2Q3WHctNF9kTEFycGZBZ01kcDI3Vzk2RXBldl81b1l4LXVCRHZxUWdaMnNoZUc0LXRZSUh1bmJyRFRuNTFYcm9yYWttaW9Nc29FT2ctZjdSZUR4dmRwM2xMT2NyOUN4NVdDc0pjNGNBdmdIWFRhdjJHbWV5YXdLLWpieldKMXM5VmppZkIyNGFWMkJham0wUzRvdw?oc=5",
+        "source": "Voces Criticas - Salta",
+        "date": "Fri, 02 Aug 2024 07:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Roberto Dib Ashur confirmó que dejará Economía después de acordar la fecha con Sáenz - Elintra.com.ar",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnJPT1pvRGxWd2xoV0lQTW9qUnlfb2pPSXZ4OXJFMVlYNjRxc0N4Y0lQQUdKQURhWk9NTUtwcFdqWFI1SkUtRWtyMDBvVmNrMVZlUS1SckFKTER0UXpMS0YycGtxWHQ2Tmc4aU0zQzdSOS1TUmdQNzktQkdaejlNcThxazN3cVloUVVNZ3ZFZmNhTS0ycF9SanB3dHctajY0cm1OX2k1UnV6ZmJESnV3ZGlwZDFwamUtTHdJ?oc=5",
@@ -30867,13 +30849,6 @@
         "source": "El Intra",
         "date": "Tue, 01 Dec 2026 17:52:40 +0000",
         "sentiment_label": "negativo"
-      },
-      {
-        "title": "Salta oficializa la deuda por u$s100 millones con el Banco Mundial sin controles claros de gestión",
-        "link": "https://elintra.com.ar/2026/11/30/salta-oficializa-deuda-us100-millones-banco-mundial-sin-controles-claros-gestion/",
-        "source": "El Intra",
-        "date": "Mon, 30 Nov 2026 19:59:35 +0000",
-        "sentiment_label": "positivo"
       }
     ]
   },

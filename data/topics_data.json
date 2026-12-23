@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T22:28:33.579355+00:00",
+  "generated_at": "2026-12-23T02:45:15.202151+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 925,
+      "total_mentions": 928,
       "sentiment_breakdown": {
-        "positivo": 77,
+        "positivo": 79,
         "negativo": 83,
-        "neutral": 765
+        "neutral": 766
       },
       "sentiment_by_day": {
         "2026-12-22": {
-          "total": 3,
-          "score_sum": 4
+          "total": 6,
+          "score_sum": 8
         },
         "2026-12-13": {
           "total": 4,
@@ -488,7 +488,7 @@
       "top_topics": [
         {
           "term": "presupuesto",
-          "count": 154
+          "count": 156
         },
         {
           "term": "tribuno",
@@ -496,11 +496,11 @@
         },
         {
           "term": "informate",
-          "count": 66
+          "count": 67
         },
         {
           "term": "pasa",
-          "count": 64
+          "count": 66
         },
         {
           "term": "intransigente",
@@ -508,7 +508,7 @@
         },
         {
           "term": "diputados",
-          "count": 38
+          "count": 40
         },
         {
           "term": "senado",
@@ -516,7 +516,7 @@
         },
         {
           "term": "aprobó",
-          "count": 21
+          "count": 22
         }
       ],
       "politicians_involved": [
@@ -626,6 +626,27 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "¡Chispas en el Congreso! Milei arengó a los suyos, hizo gestos a la oposición y el peronismo se fue - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ1drMGhQQXR0bVNiNzV5WExtcXE4RnFGRmtScU5oa242eW1odGtCU2dwdzVrTHBSeE9mLWo2cHR6ZnNKM3VSZmNTUkk0T0VmZm5tT1ltSHd3NGFGRzkwN0JWNWExYk93ZkFXYmsyWmxyOGVWTFM5V1NGVFAyOGZKdF96SFFfTk1ZdGFYMEFGRTQxbXFMYXI2UmM4Wk1LWmRGSFNLQ0JTY2I2dG5TYVg2OENvRWR2clBzUDhJYl9reFJYTFFkU21peEh1TjBVWjRHSWxsZm5MU3kySFZLdkc0RE1BaXZpOUhDN0xGU2ZHaDFydw?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Tue, 22 Dec 2026 23:27:32 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Diputados aprobó el Presupuesto 2027 y el régimen de incentivos para nuevas industrias - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaXpPajJMWUt4UlN0U0hKT3phQ0ZEMzRzX2U0NEM3YTFHRDVJRXptUC1vcWVnd0pyQ2ZxODZfV1MzeDJxWjZPOGFrd3BDT0xoMk00VEVfOFBTODlFVG5WMXNza21JN1FlYnZCeDlsWnpRN0lJTzBqajJQTTZRa3JrMll2R1pZb2FQcThfMUtMWlF0VVo0UGcwcERHcFZZX2p4OEF4WWtwYXhDNUpxcVdydVJQVFBWa3pQcWdmSTdn?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Tue, 22 Dec 2026 22:30:54 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "Diputados convirtió en ley el Presupuesto 2027, incluye beneficios a las universidades - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORlUwajF1bjI3WlJKckI3dmE1YVBYV2l3N3d2WGtaMHBIR1FlOTdTTFprWlFzb0JIWWcxWnlzZ2duajM0T1BTamFDVm9ZS05WOFY0Zi05X1J6M0pPWjlRN3p4MWE1bktoVFl1QXIxUk5FTDBfRUNmeHVjVGJTNlNIU2g4SzFOSU13dVZUb1NhSjVrRG5zbDA4bm1YYkFpbkdWZ3lvYWVTY0pJQWRkbGwwRm5rWkVKNVlJTjB3SDRLSmJtSzVPODhLblF3bUdPb2wyM19pSVdmMEVrcS1BanpLUmNDT2JNZGZwUFHSAfgBQVVfeXFMTk5UZGM5TGxGYTZORzNqM3VzM2hoTHlkZk1uRjFPT1FPeVFZdVA1WkpDQjNEclNELUtMTTVBYmk4VDRMZlpQV1ktUzFlR0tiY1RaT2RHNS1fSWttOEh2eDJwZHp4Y2hXUmNPa2RrUnZ0OVBzQ2xJcnpwLVJVaGdzNjV5bTJEWTVRWDkxWnpKb2FhRm02bGRRTmxaS3ZvandGSzVUR0FhdlBSRHpNcW90SjVDTEVXT0llN05fMFJFLWNCZVBJM3lycDl4b3U0TF9SVW42V1dqU2tNUWw2RTM5bmpHNTFUNHZzeE5YcHBoVkZPTERuMnBFaGE?oc=5",
+          "source": "Informate Salta",
+          "date": "Tue, 22 Dec 2026 20:00:00 GMT",
+          "sentiment_label": "positivo"
+        },
         {
           "title": "Presupuesto 2027: Diputados aprobó la pauta de gastos con 144 votos a favor y 85 abstenciones - El Intransigente",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSmlyV3RLZ0R4T0pJNzB6b2tDRG5leDFPcWlXUjVCNERmVE5yNlJpdFBVTkI5alZjQVVVbk5jR19TN21xSHlvUTZGVTU2TnZNNVNQd3F1R0FFTmNyV09fWnA1RzRRX0lIazBKMGFyV0E2MEhBWHpac1dXMkJ4aTJuc0hoNDlPeDR1cFVpN1UtSmphQ2Vnc3FUeVprY2I5WktHSzJMMzZsc1YyUTN5VWdNS3hpaEYwdWlEclE?oc=5",
@@ -814,27 +835,6 @@
           "source": "Que Pasa Salta",
           "date": "Sat, 19 Sep 2026 07:00:00 GMT",
           "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027: cuánto recibirán las universidades y qué pasará con las pensiones por discapacidad - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NGN0lCemVRNVRMSnpabTU3dzVRV0xQbmdEV25xR19YY2RidEVKdEhOXzF6ZEdQcUg2TEhHakNIdTc3VnFiZjJuNnZuQUN3WXBPNy1lbGtTZmpBTUNfSlAteUVyZnIzNWJTVC1GWHFacnZhYzQ1S3plNEdCV2h4eGQ2dHNNWDZQY0RuLTJJRGpsSHc0N1ZDUE1ONDBVcGRVRTRqR2M1d05BOWdUMGJTUFpJNkk?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Wed, 16 Sep 2026 07:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Senado aprobó el Presupuesto 2027: qué pasará con la Ley de Financiamiento Universitario - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2ZRSUJDMDRsT3BhY3NRb3RRRUF5bUdTc1FQTFNmZ3loVllWSTY4UVdpVUNyV2Z2QXRoSGd2V19va2NaX1BUWWY0ZW50dnFPc0VfODczSHcyOTVBSVppbjB2UXc4alc5VjBxZ2dvQmlNVnJDNmNqVWd4enZUU0FHQ3NhY2pUZVZXbV9xM0xKaUNyWXhkeVEtN1pjWk9YVmpvcURZ?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Fri, 18 Dec 2026 12:28:28 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Se aprobó el Presupuesto 2027 con más fondos para universidades - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0VMLWtFS0xXMXF4QmkwcG04ZWtheEhXRTJpVWlDSmdhMnR5TFJMRVkxaEQtNXVpX1I0WE53M1pKZEdyYzF4WFlObEt4U2VNNG40eUJHY0t1a3VRYm9UT0V3dk9LZzBRRmJxQnZETlh6elgxbnJYRWRvb3RhYl9JMXBVczB4R2JDUXZod3dpbUVUbEJFaHdWQ3ZSLWZsX04yZTl2cUQ1aEVnNzVrM1RPRjJ0R1lFemVWczltZE9YZ0xRM2h0UEMwclNyeUlpWjRUcWEtY0NxV1hWVEw0QngwajZ0Q3o?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Fri, 18 Dec 2026 02:33:23 GMT",
-          "sentiment_label": "positivo"
         }
       ]
     },

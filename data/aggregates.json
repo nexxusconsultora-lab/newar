@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-22T22:28:32.735796+00:00",
+  "generated_at": "2026-12-23T02:45:14.161725+00:00",
   "by_politician": {
+    "eje-roberto-dib-ashur": {
+      "total": 120,
+      "positivo": 24,
+      "negativo": 11,
+      "neutral": 85,
+      "score_sum": 76
+    },
+    "gustavo-saenz": {
+      "total": 700,
+      "positivo": 210,
+      "negativo": 112,
+      "neutral": 378,
+      "score_sum": 289
+    },
     "eje-antonio-marocco": {
       "total": 51,
       "positivo": 6,
@@ -14,13 +28,6 @@
       "negativo": 30,
       "neutral": 39,
       "score_sum": -56
-    },
-    "gustavo-saenz": {
-      "total": 698,
-      "positivo": 210,
-      "negativo": 112,
-      "neutral": 376,
-      "score_sum": 289
     },
     "eje-cristina-fiore": {
       "total": 88,
@@ -112,13 +119,6 @@
       "negativo": 0,
       "neutral": 3,
       "score_sum": 0
-    },
-    "eje-roberto-dib-ashur": {
-      "total": 119,
-      "positivo": 23,
-      "negativo": 11,
-      "neutral": 85,
-      "score_sum": 74
     },
     "dip-jose-miguel-gauffin": {
       "total": 45,
@@ -807,10 +807,10 @@
       "score_sum": 0
     },
     "dip-gonzalo-caro-davalos": {
-      "total": 20,
+      "total": 17,
       "positivo": 1,
       "negativo": 1,
-      "neutral": 18,
+      "neutral": 15,
       "score_sum": 0
     },
     "sen-carlos-lopez": {
@@ -927,27 +927,19 @@
     }
   },
   "by_day": {
-    "2022-11-12": {
-      "eje-antonio-marocco": {
+    "2024-08-02": {
+      "eje-roberto-dib-ashur": {
         "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-07-22": {
-      "concejal-pablo-emanuel-lopez": {
-        "total": 3,
-        "score_sum": -6
-      }
-    },
-    "2020-10-04": {
-      "gustavo-saenz": {
+        "score_sum": 2
+      },
+      "concejal-malvina-gareca": {
         "total": 1,
-        "score_sum": 0
+        "score_sum": -2
       }
     },
     "2026-12-22": {
       "gustavo-saenz": {
-        "total": 9,
+        "total": 11,
         "score_sum": 8
       },
       "eje-gustavo-carrizo": {
@@ -971,6 +963,24 @@
         "score_sum": 0
       },
       "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2022-11-12": {
+      "eje-antonio-marocco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2025-07-22": {
+      "concejal-pablo-emanuel-lopez": {
+        "total": 3,
+        "score_sum": -6
+      }
+    },
+    "2020-10-04": {
+      "gustavo-saenz": {
         "total": 1,
         "score_sum": 0
       }
@@ -5975,12 +5985,6 @@
     },
     "2020-10-02": {
       "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
-    "2024-08-02": {
-      "concejal-malvina-gareca": {
         "total": 1,
         "score_sum": -2
       }
@@ -12401,7 +12405,7 @@
         "score_sum": 0
       },
       "dip-gonzalo-caro-davalos": {
-        "total": 3,
+        "total": 2,
         "score_sum": -2
       },
       "dip-luis-fernando-albeza": {
@@ -15530,18 +15534,6 @@
       }
     },
     "2011-11-11": {
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2013-05-08": {
-      "dip-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2013-11-13": {
       "dip-gonzalo-caro-davalos": {
         "total": 1,
         "score_sum": 0
@@ -19398,28 +19390,20 @@
   ],
   "trending_terms": [
     {
-      "term": "pasa",
-      "count": 47
-    },
-    {
       "term": "sáenz",
-      "count": 33
+      "count": 27
     },
     {
-      "term": "pablo",
-      "count": 9
-    },
-    {
-      "term": "lópez",
-      "count": 9
-    },
-    {
-      "term": "gustavo",
-      "count": 9
+      "term": "pasa",
+      "count": 19
     },
     {
       "term": "internas",
       "count": 9
+    },
+    {
+      "term": "gustavo",
+      "count": 8
     },
     {
       "term": "electoral",
@@ -19431,10 +19415,6 @@
     },
     {
       "term": "marcaron",
-      "count": 7
-    },
-    {
-      "term": "político",
       "count": 7
     },
     {
@@ -19450,11 +19430,23 @@
       "count": 6
     },
     {
+      "term": "político",
+      "count": 6
+    },
+    {
       "term": "elintra",
       "count": 5
     },
     {
       "term": "contra",
+      "count": 5
+    },
+    {
+      "term": "derecho",
+      "count": 5
+    },
+    {
+      "term": "admisión",
       "count": 5
     }
   ],
