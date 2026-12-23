@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-23T09:14:29.384786+00:00",
+  "generated_at": "2026-12-23T16:44:57.511344+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 928,
+      "total_mentions": 930,
       "sentiment_breakdown": {
         "positivo": 79,
-        "negativo": 83,
+        "negativo": 85,
         "neutral": 766
       },
       "sentiment_by_day": {
+        "2026-12-23": {
+          "total": 2,
+          "score_sum": -4
+        },
         "2026-12-22": {
           "total": 6,
           "score_sum": 8
@@ -488,7 +492,7 @@
       "top_topics": [
         {
           "term": "presupuesto",
-          "count": 156
+          "count": 158
         },
         {
           "term": "tribuno",
@@ -496,11 +500,11 @@
         },
         {
           "term": "informate",
-          "count": 67
+          "count": 68
         },
         {
           "term": "pasa",
-          "count": 66
+          "count": 67
         },
         {
           "term": "intransigente",
@@ -626,6 +630,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "Presupuesto 2027: ADIUNSa cuestionó los fondos para las universidades y puso en duda su cumplimiento - Informate Salta",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTjFfNXBCVGtiNlVGMzNQRDVXUENYckdEamJXQ1NfVTJpUi1DVjJKRHRkV2xJTWFieW8xMUNnb1U5LVFUemJoNjZ1WElESEwxX05TdGY5M2xVVGJFSWFLaFJYcVo1U2dlVTd0TmdqOXM4cU1LU3VVUkhaMmVTYzd4TEVkSVJjY0dvVzJwRHV5Z2pUT04xLVVZVzNKX21JMHU5aG1hVjFsOXFpR1JQTmtnS3lsN2VhdVVKR1dSLURMMVU1aktQamxXZHdBOE8xbGUxbzZoNW5QRUg4WFUxOHBod1hNc3VnVXl3Q1ZKajZDUUZ2ZTdqOVFwYlpR0gGIAkFVX3lxTE5na2xLOUFzYVlWd2tTMnlzVVdlNnBJdWwzUlZfTDl0X25hVGFmeWxvaVNjOUhIM2EzNlF5a1RFVGVPMElTQ2dyazBFV1l2TnBJQng2SjY4NXJSd2laQjl6OWFoNVgzWkpNT0w4cWp4bEtQNFoxcEtYR3U5TU5DOFpNckdFMkRYNlZhYncxanV1c1kwTkJnOExFWklzamphOWdjZ1hjSmR6bkRvZFFiUk1yNXkydk9CSmxGbmRUcy1XbERCR1BKaENuNTlieWhsTTBQV1hIMDZpLUdBckx1azc0VDR1NXRYTWJmeFdiNWpHdUF5WEtSYkVwRWdZTnNGYWlrR2FYSVF6Sw?oc=5",
+          "source": "Informate Salta",
+          "date": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "sentiment_label": "negativo"
+        },
+        {
+          "title": "Presupuesto 2027: ADIUNSa cuestionó los fondos destinados a las universidades nacionales - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZjd4bnZGZXdSNG83UV9USjF5Q2EzcFR1aEpJSlpVdnVicWdiXzdoSmpSS1lSNXp3VUV4QjkzOE9ScjEwOTNZZExKa0VKMjlyWDVSVTNHc3FNVnpPYjdQX0Q2aUlJb2JCRk5GRGw1dG9yVUw0N0hDdEw1UUJMWi1XeVYyNUNRVTZMb1dHb2lHLWFiTnlKd04wMUNHR3RpNTVHY1FpZjBKZk9MOXE4Q3NqNXlEcWZWc05QdjFSZE5GaVN6UW40QjNiTU9DM2VwMjU0aVY4Z0xqTXZrRXpmdE1QblpEemFSdw?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Wed, 23 Dec 2026 11:16:06 GMT",
+          "sentiment_label": "negativo"
+        },
         {
           "title": "¡Chispas en el Congreso! Milei arengó a los suyos, hizo gestos a la oposición y el peronismo se fue - Qué Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ1drMGhQQXR0bVNiNzV5WExtcXE4RnFGRmtScU5oa242eW1odGtCU2dwdzVrTHBSeE9mLWo2cHR6ZnNKM3VSZmNTUkk0T0VmZm5tT1ltSHd3NGFGRzkwN0JWNWExYk93ZkFXYmsyWmxyOGVWTFM5V1NGVFAyOGZKdF96SFFfTk1ZdGFYMEFGRTQxbXFMYXI2UmM4Wk1LWmRGSFNLQ0JTY2I2dG5TYVg2OENvRWR2clBzUDhJYl9reFJYTFFkU21peEh1TjBVWjRHSWxsZm5MU3kySFZLdkc0RE1BaXZpOUhDN0xGU2ZHaDFydw?oc=5",
@@ -820,20 +838,6 @@
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOUlVQWlptWHZETFZBei1zZlV6eTBCMzhrLTVRcGdSeGF6TWtkc1U5RktpeC1BdktfNVNvaTd3ZHZnN1dRVGc1UVE1SldxbjVfR3NWWjB1SXp0UnJIQjFoeUZSZ09leldUTElvX0dFZVRGNFk?oc=5",
           "source": "Qué Pasa Salta",
           "date": "Sun, 20 Dec 2026 08:25:59 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Dib Ashur salió al cruce con Nación: \"Se queda con el 70% de nuestros recursos\" - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOalN1Y3J1WlN3XzNGUEdCa3ZHbWZya3RDaldKcWozN1hPSFFYb184S3NSdW9zbE9ycnlCQkdhXzZVcXg5ajRjRmJwN0lVWnNaLUkzZlNWd0xjRnQyMVZGcS1ON0ZoV3J3c2F4V0NBYUFqVkN4UUhWUzZMZzJVY2t5LS1MTHV5amNFOXNRZ3FEWG1sV2x1bTVMMUF2WVB4clppbTRCOFgwSmtqVGNzcmFmV0dRVzdPSHFmcVNFbUhaWmY2ZGpfQ1p0UU9PbkVDS2xrcFhiUg?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Nación repartirá $503 mil millones entre provincias, pero Salta no recibiría esos fondos: por qué - Que Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUhDakV1VlJJTm40ZmNKcTJONVhwcno4N08yM2l5ZWEyY1VzeHZrUkZYU2RKLUh4R3NTcUpPVXdRaHlQcDRXcXlYYXUtaXlVbGlWbVRnSHlBcGpQYV9SZFJrSGJCZHJVNEJZWFBWT1lNZkFRSmd5OUgzSGhlM0hDNmFHdG1zbjljUEFMMVAwZVFCWm5QYUotdndxeE8yeUdzSWI2RUh5M1hUY3JDeHZReXJxX294X2JRNXNta3dn?oc=5",
-          "source": "Que Pasa Salta",
-          "date": "Sat, 19 Sep 2026 07:00:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
