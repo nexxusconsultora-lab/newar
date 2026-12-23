@@ -3,20 +3,20 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 708,
+    "total_mentions": 711,
     "sentiment_breakdown": {
       "positivo": 213,
       "negativo": 112,
-      "neutral": 383
+      "neutral": 386
     },
     "sentiment_by_day": {
+      "2026-12-23": {
+        "total": 10,
+        "score_sum": 7
+      },
       "2021-03-06": {
         "total": 1,
         "score_sum": 0
-      },
-      "2026-12-23": {
-        "total": 7,
-        "score_sum": 7
       },
       "2026-12-22": {
         "total": 11,
@@ -814,7 +814,7 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 100
+        "count": 103
       },
       {
         "term": "pasa",
@@ -822,15 +822,19 @@
       },
       {
         "term": "gustavo",
-        "count": 37
+        "count": 39
       },
       {
         "term": "reelección",
-        "count": 10
+        "count": 11
       },
       {
         "term": "gabinete",
         "count": 10
+      },
+      {
+        "term": "corte",
+        "count": 7
       },
       {
         "term": "nuevo",
@@ -839,13 +843,15 @@
       {
         "term": "informate",
         "count": 7
-      },
-      {
-        "term": "cambios",
-        "count": 7
       }
     ],
     "quotes": [
+      {
+        "quote": "Lo que a algunos les divierte, a muchos les hace daño",
+        "source": "Informate Salta",
+        "link": "https://informatesalta.com.ar/gobierno/saenz-pidio-una-navidad-sin-pirotecnia---lo-que-a-algunos-les-divierte--a-muchos-les-hace-dano-_a6b2bf9e1e3dc44542e15d333",
+        "date": "Wed, 23 Dec 2026 16:30:00 GMT"
+      },
       {
         "quote": "Mi compromiso fue terminar con los mandatos eternos",
         "source": "Qué Pasa Salta",
@@ -929,12 +935,6 @@
         "source": "Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXd1VGNuVElfU0dBLVZjOXF4U1ZzYW9ORFc2OG1udEVKdkt4WXJ3R0pSa2Q5bzVMc2o3TXNZc0ZqRGgwb0YtQkVwNTZaYWozNnlfTmV6V1J6MGRWVHJYQVNBR3FwR1liMFljeU5HLXg4MENlZk0xcFBIMGh5ZFNTOEd3TFJVT2xRQlA5ZHRvcVRMWEF1d1hXV3Ffa19jUE9ETTY1MU1SRDk?oc=5",
         "date": "Thu, 31 Oct 2019 07:00:00 GMT"
-      },
-      {
-        "quote": "Honor y gloria",
-        "source": "Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWFlMM0l2ODZhUVJHdFNDZjNzX2ZQRXlreWNuSmpqSkhYNTNBemFxX0NaZllRemVSazhLQnhJcFVrSjV6Zm0tWVhMV0JJanRBd2hFYUxIYWJ2bnZURU9xZ1ZIVTl2UUVMQzRkWVd6a3ZTNXlCYkZkSF9YU19sZFVCeHlmeVR4NnVlNVlmSnZPSjU1a1lEWk96TkdwVzBlenBnS29sLU9Pd2ZkRzhRUHNlODBtRUZ1NzZBa29JNUNMX0NYMkd3WjRJbEJR?oc=5",
-        "date": "Wed, 17 Jun 2026 07:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -946,6 +946,27 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Gustavo Sáenz apareció junto a su perro y lanzó un contundente mensaje antes de Navidad",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/23/231865-gustavo-saenz-aparecio-junto-a-su-perro-y-lanzo-un-contundente-mensaje-antes-de-navidad",
+        "source": "Voces Críticas",
+        "date": "Wed, 23 Dec 2026 17:01:12 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Sáenz pidió una Navidad sin pirotecnia: “Lo que a algunos les divierte, a muchos les hace daño”",
+        "link": "https://informatesalta.com.ar/gobierno/saenz-pidio-una-navidad-sin-pirotecnia---lo-que-a-algunos-les-divierte--a-muchos-les-hace-dano-_a6b2bf9e1e3dc44542e15d333",
+        "source": "Informate Salta",
+        "date": "Wed, 23 Dec 2026 16:30:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "La reelección de Gustavo Sáenz llegó a la Corte Suprema: presentaron un recurso para definir si puede competir en 2027",
+        "link": "https://elintra.com.ar/2026/12/23/la-reeleccion-de-gustavo-saenz-llego-a-la-corte-suprema-presentaron-un-recurso-para-definir-si-puede-competir-en-2027/",
+        "source": "El Intra",
+        "date": "Wed, 23 Dec 2026 19:55:39 +0000",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Sáenz: \"Mi compromiso fue terminar con los mandatos eternos\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUC1QbFppNTlUelpzZVh0aDkxc2pSVGVlSzJWXzJhTzlGdXQ5VGljMlRLdE1PaEZla2hnektsT1Jia2RSZ0NrOHRpWnZNalZYaW1rbHdQVGVPcFFSODVhQ1Exbl9zWlpKRk1wZjhKRHFOVHo0eVNjNzFaNDRwMmQ4TjMzb1Blb293TXlfbVdzSnlmaWF2UFczQUhkYlc?oc=5",
@@ -1133,27 +1154,6 @@
         "link": "https://fmalba.com.ar/81091-2/",
         "source": "FM Alba",
         "date": "Mon, 21 Dec 2026 21:42:36 +0000",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Gustavo Sáenz recibió a tres hermanos de Tartagal que sorprendieron con sus logros en matemática",
-        "link": "https://www.vocescriticas.com/noticias/2026/12/21/231559-gustavo-saenz-recibio-a-tres-hermanos-de-tartagal-que-sorprendieron-con-sus-logros-en-matematica",
-        "source": "Voces Críticas",
-        "date": "Mon, 21 Dec 2026 17:15:08 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Juventud Peronista de Salta impulsa la re-reelección de Sáenz sin resolver dudas constitucionales",
-        "link": "https://elintra.com.ar/2026/12/21/juventud-peronista-salta-impulsa-re-reeleccion-saenz-sin-resolver-dudas-constitucionales/",
-        "source": "El Intra",
-        "date": "Mon, 21 Dec 2026 18:54:29 +0000",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "La Libertad Avanza en Salta aguarda la orden de Karina Milei para definir estrategia electoral",
-        "link": "https://elintra.com.ar/2026/12/21/libertad-avanza-salta-aguarda-orden-karina-milei-definir-estrategia-electoral/",
-        "source": "El Intra",
-        "date": "Mon, 21 Dec 2026 18:56:08 +0000",
         "sentiment_label": "positivo"
       }
     ]
@@ -7852,11 +7852,11 @@
     "id": "dip-german-dario-ralle",
     "name": "Germán Darío Rallé",
     "role": "Diputado/a provincial por Gral. Güemes",
-    "total_mentions": 28,
+    "total_mentions": 24,
     "sentiment_breakdown": {
       "positivo": 3,
       "negativo": 2,
-      "neutral": 23
+      "neutral": 19
     },
     "sentiment_by_day": {
       "2024-02-22": {
@@ -7950,22 +7950,6 @@
       "2022-12-05": {
         "total": 1,
         "score_sum": 2
-      },
-      "2024-08-28": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-02-16": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-11-27": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2024-02-17": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "top_topics": [],
@@ -8170,34 +8154,6 @@
         "source": "Salta 4400",
         "date": "Mon, 05 Dec 2022 08:00:00 GMT",
         "sentiment_label": "positivo"
-      },
-      {
-        "title": "Güemes: Investigan presunta prostitución de niñas para trabajadores de una minera - El Tribuno de Jujuy",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX1NRaHdXQkxNR014eVZLWm5UUmttUjR2MlcxQklrSjVQVjJKN2sxYXZqM3ZhMWV1RVNhY2gybzBIbDR3REhDSzJHNU5oNDFPRWV6OFRwYzlmc0NrWlVBWFdpbFEtRUI4OHhfT3JUdkR1aWZ0TmMtMzF5WTZzUzdOQTQ2RzJXLTBGTGRhZkpGYmJ2NENubldQR3pRUE0wSzBZWE5EMHQ3SFZwRFhMNGw4VGZyTzlzMmZITE9iQjZFME1HdGl3T3o4RGNfek9KYVZNaVRZMQ?oc=5",
-        "source": "El Tribuno de Jujuy",
-        "date": "Wed, 28 Aug 2024 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Asumió el nuevo director de la Cárcel Federal de General Güemes - Nuevo Diario de Salta",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk0wRnROOWJEeGJLQm5mUDd5eXBibjB0Y2NKaFpQa09tRUozQURBckZCT0JzY2IyNUMwbW5DeUJMZFp1ckdnLWhhdGRsbWx0VGtNdkpmRUxHbS1WVFFhTm1uYnV0cGc2bVVKM085VVpxcWNsb3JpczBKeDMyZ25UbFdTaVFiQm5Kd2s2QnlyR2JJYXQ5U1dnWlVzUTIwNUk?oc=5",
-        "source": "Nuevo Diario de Salta",
-        "date": "Fri, 16 Feb 2024 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Noticia: Gustavo Sáenz acompañó el acto de jura de los diputados provinciales - Gobierno de la Provincia de Salta, Argentina",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWdKaUdMWVd3RjNnOEo5a2xGaEkyODRWWmNOQWhCQ0dTNUlIRnVFamVkQllYcld6RTJieGNWVTRPaTJUNXpVNElwQTZ6QVprdE5xOGlhRk04Uk50ckphNDFHWUIwMml5bW1RWVd1RHlxQVhxNWVEckQ4Mkh2dmNsYnItWURDU0hNeTRjUHNheEVKWVhUMUhpUDhIMUNDS3ZaNWpCeHo4cmo3alFSc0djRF93TTRKZVk?oc=5",
-        "source": "Gobierno de la Provincia de Salta, Argentina",
-        "date": "Mon, 27 Nov 2023 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Cárcel Federal de Güemes: Asumió la nueva cúpula directiva - informatesalta.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQzNadS02Q3JqUWhZSWZZTVpRODZncHMtNnIxbUFZRWJLc19NQV8xQWdYblBNaHpISlA4RVo1UGVlMkYtTjlFU2ZITExGOFRsOERNaWpRVHl3eXdvcEF2YnlKY3hLcjJwQmJZa3YyS3BzRm1nc0hyTUl0LS0tQ0NxRURfdnpOVnVnblN0cDlEcUNMWldFMzFGYWZNUm1rcVI5a2ZZa3ZVOHlFRUV0RHVmQndtcVdDWTlYZUx3Q0NxUnJWcnfSAdIBQVVfeXFMUGhCel9ST0E0TFk5Rjdxb3l6bjJlZE1vWTFRRUxYMVFNeTVmSDl6QlRFa0ljMEJCV1B6bWpxaE04Szkxem9BWnJEMXFtNVV0Z2NMd2ljVU14X3g2cWZJZ0tqWkpfbU1LQ0J6ekd2N2N3QXJYRXQ3eUJ6aXp2S3Q0dncwbnAwY1cwcjhUQmZKZk11SEVKY0ZCbXo5aXpXaXA0VkZIUEJvMW8tZzJia3cyS2FxRklSM2xxVkQza3U1WDlIYXl5UjNVNWl4TXV3eENCMUZB?oc=5",
-        "source": "informatesalta.com.ar",
-        "date": "Sat, 17 Feb 2024 08:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -23945,13 +23901,17 @@
     "id": "dnac-yolanda-vega",
     "name": "Yolanda Vega",
     "role": "Diputado/a nacional por Salta",
-    "total_mentions": 35,
+    "total_mentions": 36,
     "sentiment_breakdown": {
       "positivo": 6,
       "negativo": 6,
-      "neutral": 23
+      "neutral": 24
     },
     "sentiment_by_day": {
+      "2023-09-07": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2023-09-11": {
         "total": 1,
         "score_sum": -2
@@ -24088,14 +24048,18 @@
     "top_topics": [
       {
         "term": "yolanda",
-        "count": 3
+        "count": 4
       },
       {
         "term": "vega",
-        "count": 3
+        "count": 4
       },
       {
         "term": "pasa",
+        "count": 3
+      },
+      {
+        "term": "china",
         "count": 2
       },
       {
@@ -24174,6 +24138,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Que gobierne \"Magoya\": Yolanda Vega se fue a China sin aviso y dejó a Cerrilos acéfalo - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFZSQVA1NVQ4OXV3NXlVMWI2ZlVBMzBjWU9kMno3Wm1pcnlrQlZTa2pHQnpjc3RSRXRsMVNoOTB1ODF0MGJkLWkzLVVfOWVfaTY2VXp5d3RQM3dkTmJ6eE1TblZTQ3FKNmFZc0Q1cEhRX1JVTFN4b3c1OUZaeUJubXFEZkhFUjJpX3hzbXpYbGxyTU91R1BqZG1B?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Thu, 07 Sep 2023 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Volvió de China y no cumplió: nueva denuncia contra la intendenta Yolanda Vega - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHMwc29la2JrTGtnQm00Sk9qMXRSSDUzZHJvTnRqUWxWLVRQM1o3cEJpNDFxMDhDRmhzNTRUeDlwajBwc0s3eDZkQW9LYUhNWkNPWjRkcGtGTjJBTkVCUjhBem5PeDloY04tN19VVGt6c1pEb0gzSk9ZWWRwcTE2bDVDZFVoQXZjODhuNl9NNDBSbGRXa093azc2bXJyS2gtSDFxamNTSEZfZXExYjEwUWZ0RDkyZVJ6d1RKdQ?oc=5",
@@ -24376,13 +24347,6 @@
         "source": "Informate Salta",
         "date": "Sun, 14 May 2023 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "El patrimonio de los diputados salteños: Quiénes declararon más bienes y quién quedó con saldo negativo",
-        "link": "https://informatesalta.com.ar/nacional/el-patrimonio-de-los-diputados-saltenos--quienes-declararon-mas-bienes-y-quien-quedo-con-saldo-negativo_a6abba01348f74caaffefa9f2",
-        "source": "Informate Salta",
-        "date": "Tue, 29 Sep 2026 11:47:00 GMT",
-        "sentiment_label": "negativo"
       }
     ]
   },
