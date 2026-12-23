@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:18:52+00:00",
+  "generated_at": "2026-12-23T00:28:33+00:00",
   "items": [
     {
       "id": "economiasalta-noticias-9a0f27f38c07",
@@ -31132,6 +31132,97 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-02T20:49:55+00:00"
+    },
+    {
+      "id": "cdsalta-c38e776aa855",
+      "titulo": "Concejales y autoridades del cd recibieron certificados por la capacitacion en perspectiva de genero",
+      "url": "https://cdsalta.gob.ar/index.php/2026/11/04/concejales-y-autoridades-del-cd-recibieron-certificados-por-la-capacitacion-en-perspectiva-de-genero/",
+      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
+      "organismo": "Concejo Deliberante de la Ciudad de Salta",
+      "jurisdiccion": "Salta Capital",
+      "tipo_acto": "Noticia",
+      "resumen": null,
+      "fecha_publicacion": "2026-11-04",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-05T02:29:07+00:00"
+    },
+    {
+      "id": "cdsalta-c4e01ac831cf",
+      "titulo": "Declaran de interes municipal la 1 jornada provincial de capacitacion y sensibilizacion sobre autismo en la iglesia",
+      "url": "https://cdsalta.gob.ar/index.php/2026/11/04/declaran-de-interes-municipal-la-1-jornada-provincial-de-capacitacion-y-sensibilizacion-sobre-autismo-en-la-iglesia/",
+      "fuente": "Concejo Deliberante de la Ciudad de Salta — Actividad legislativa",
+      "organismo": "Concejo Deliberante de la Ciudad de Salta",
+      "jurisdiccion": "Salta Capital",
+      "tipo_acto": "Noticia",
+      "resumen": null,
+      "fecha_publicacion": "2026-11-04",
+      "fecha_origen": "url",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-05T02:29:07+00:00"
+    },
+    {
+      "id": "bo-salta-fd038aa84973",
+      "titulo": "Boletín N° 22301 — Boletín Oficial de Salta",
+      "url": "https://boletinoficialsalta.gob.ar/boletindigital/2026/22301.pdf",
+      "fuente": "Boletín Oficial de la Provincia de Salta",
+      "organismo": "Boletín Oficial de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Boletín Oficial",
+      "resumen": null,
+      "fecha_publicacion": "2026-11-03",
+      "fecha_origen": "pagina",
+      "personas": [
+        "gustavo-saenz",
+        "sen-mashur-lapad"
+      ],
+      "contexto": "pág. 1: Dr. Gustavo Sáenz Gobernador Dra. María Matilde López Morillo Secretaria Gene",
+      "contextos": {
+        "gustavo-saenz": "pág. 1: Dr. Gustavo Sáenz Gobernador Dra. María Matilde López Morillo Secretaria Gene",
+        "sen-mashur-lapad": "pág. 9: y archivar. SALA DE LA PRESIDENCIA , 29 de Octubre de 2026. Mashur Lapad , VICE-PRESIDENTE PRIMERO EN EJERCICIO DE LA PRESIDENCIA CÁ"
+      },
+      "menciona_salta": false,
+      "first_seen": "2026-11-03T10:52:47+00:00",
+      "pdf_leido": true,
+      "pdf_paginas": 74
+    },
+    {
+      "id": "bo-salta-f8182a45ea28",
+      "titulo": "Anexo N° 22301 — Boletín Oficial de Salta",
+      "url": "https://boletinoficialsalta.gob.ar/anexodigital/2026/22301.pdf",
+      "fuente": "Boletín Oficial de la Provincia de Salta",
+      "organismo": "Boletín Oficial de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Boletín Oficial",
+      "resumen": null,
+      "fecha_publicacion": "2026-11-03",
+      "fecha_origen": "pagina",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-03T10:52:49+00:00",
+      "pdf_leido": true,
+      "pdf_paginas": 6
+    },
+    {
+      "id": "gobsalta-prensa-4d2c45d480fa",
+      "titulo": "San Ramón de la Nueva Orán: Hoy se realizará el encuentro regional por el Plan Estratégico Salta 2050",
+      "url": "https://www.salta.gob.ar/prensa/noticias/san-ramon-de-la-nueva-oran-hoy-se-realizara-el-encuentro-regional-por-el-plan-estrategico-salta-2050-110895",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-03T10:53:08+00:00",
+      "fecha_intentos": 3
     }
   ]
 }
