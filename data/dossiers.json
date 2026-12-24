@@ -3,16 +3,20 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 711,
+    "total_mentions": 714,
     "sentiment_breakdown": {
-      "positivo": 213,
-      "negativo": 112,
-      "neutral": 386
+      "positivo": 214,
+      "negativo": 113,
+      "neutral": 387
     },
     "sentiment_by_day": {
+      "2026-12-24": {
+        "total": 2,
+        "score_sum": -2
+      },
       "2026-12-23": {
-        "total": 10,
-        "score_sum": 7
+        "total": 11,
+        "score_sum": 8
       },
       "2021-03-06": {
         "total": 1,
@@ -814,15 +818,15 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 103
+        "count": 101
       },
       {
         "term": "pasa",
-        "count": 48
+        "count": 49
       },
       {
         "term": "gustavo",
-        "count": 39
+        "count": 37
       },
       {
         "term": "reelección",
@@ -833,19 +837,25 @@
         "count": 10
       },
       {
-        "term": "corte",
-        "count": 7
-      },
-      {
         "term": "nuevo",
+        "count": 8
+      },
+      {
+        "term": "pidió",
         "count": 7
       },
       {
-        "term": "informate",
+        "term": "corte",
         "count": 7
       }
     ],
     "quotes": [
+      {
+        "quote": "Exigimos soluciones",
+        "source": "El Tribuno - Salta",
+        "link": "https://www.eltribuno.com/salta/2026-12-23-21-57-0-saenz-apunto-contra-transener-tras-el-nuevo-apagon-en-el-norte-exigimos-soluciones",
+        "date": "Thu, 24 Dec 2026 00:57:00 GMT"
+      },
       {
         "quote": "Lo que a algunos les divierte, a muchos les hace daño",
         "source": "Informate Salta",
@@ -929,12 +939,6 @@
         "source": "Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOHJldWhnSVhYYjh2NHFhTTNfanpaSjJuRElKVlZLYTUtdVRSZVI2ZGt4MWYwWnRWb1h5VjBYNmRTZlhjcXNuczZtVGtkVnVQb240YUJlbEMzYUJqZ3FSalVxU1pQQlRPcGUxX0JfZjdkRDUtQnNrWnp2d0F0SU1xZlJZTXpqYjlHSWE1bWF4VkloTEhuRGZFWXpCSlYxU1FLUFlZeEhYSmNWbkoyLTU0dG5JQ2JvMTlkYkNMZ29CTDgzeHlXTlVWQldSOEhnQTk3QkNMLWhfaFk?oc=5",
         "date": "Wed, 04 Sep 2019 07:00:00 GMT"
-      },
-      {
-        "quote": "O soy gobernador o me voy a mi casa",
-        "source": "Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXd1VGNuVElfU0dBLVZjOXF4U1ZzYW9ORFc2OG1udEVKdkt4WXJ3R0pSa2Q5bzVMc2o3TXNZc0ZqRGgwb0YtQkVwNTZaYWozNnlfTmV6V1J6MGRWVHJYQVNBR3FwR1liMFljeU5HLXg4MENlZk0xcFBIMGh5ZFNTOEd3TFJVT2xRQlA5ZHRvcVRMWEF1d1hXV3Ffa19jUE9ETTY1MU1SRDk?oc=5",
-        "date": "Thu, 31 Oct 2019 07:00:00 GMT"
       }
     ],
     "legal_mentions": [
@@ -946,6 +950,27 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "''Háganse cargo'': tras el apagón masivo, Sáenz disparó fuerte y pidió soluciones a la empresa Transener - Qué Pasa Salta",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObkNUaW5aUWRZMVZKZWpTVXhZS1VLLXU5b1Q5VDdIOGFTdHNaVTNjZGJueG5Yb0IyTlNVYkFPY2dkYklwQ29aRktUWThlanFRSy1UYjlmQjBXeDR6MER5QVNLdVJqc2ZzUTZQV2Rlck9lWF9BX2l1UFp1dnZXZm5fMkd1UmFlRDJ1V2VOckN0SmJvX0N1MDBZT1lsWU5ScFlYUjMyUWZkSzl0X09DMTV6NDNSdEpmaTFybGpoLW1CdGh1T3RkeW54Mw?oc=5",
+        "source": "Qué Pasa Salta",
+        "date": "Thu, 24 Dec 2026 00:50:54 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Navidad sin estruendos: por qué las familias de personas con autismo piden más conciencia",
+        "link": "https://informatesalta.com.ar/sociedad/navidad-sin-estruendos--por-que-las-familias-de-personas-con-autismo-piden-mas-conciencia_a6b2c32cee3dc44542e1d3dc2",
+        "source": "Informate Salta",
+        "date": "Wed, 23 Dec 2026 23:00:00 GMT",
+        "sentiment_label": "positivo"
+      },
+      {
+        "title": "Sáenz apuntó contra Transener tras el nuevo apagón en el norte: “Exigimos soluciones”",
+        "link": "https://www.eltribuno.com/salta/2026-12-23-21-57-0-saenz-apunto-contra-transener-tras-el-nuevo-apagon-en-el-norte-exigimos-soluciones",
+        "source": "El Tribuno - Salta",
+        "date": "Thu, 24 Dec 2026 00:57:00 GMT",
+        "sentiment_label": "negativo"
+      },
       {
         "title": "Gustavo Sáenz apareció junto a su perro y lanzó un contundente mensaje antes de Navidad",
         "link": "https://www.vocescriticas.com/noticias/2026/12/23/231865-gustavo-saenz-aparecio-junto-a-su-perro-y-lanzo-un-contundente-mensaje-antes-de-navidad",
@@ -1134,27 +1159,6 @@
         "source": "Voces Críticas",
         "date": "Tue, 22 Dec 2026 01:49:03 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz entregó 150 departamentos y pidió “seguir acompañando a quienes menos tienen”",
-        "link": "https://informatesalta.com.ar/gobierno/saenz-entrego-150-departamentos-y-pidio--seguir-acompanando-a-quienes-menos-tienen-_a6b29ac1ad0b709e3dfa9a869",
-        "source": "Informate Salta",
-        "date": "Mon, 21 Dec 2026 23:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Sáenz: \"Salta tiene la oportunidad histórica de tener un Presidente que mira al interior\" - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDhkZk1CZlFSd0oxd29ReTdKbkVXckljaWJOWkhoMXh5NERnTlByRzV3b3RhSEdCdERrcUlDRzdRNm9LT0NoR0d6Tnlwb3J2Y0xFS3REbjV5aFNPR3VoNGZRWnRUVnlSRG1iZnRPdVQ2WUloUmpVQ1pndWtGLW9VZGdtTGNxTEx3UkE?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Mon, 13 Nov 2023 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "",
-        "link": "https://fmalba.com.ar/81091-2/",
-        "source": "FM Alba",
-        "date": "Mon, 21 Dec 2026 21:42:36 +0000",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -7852,11 +7856,11 @@
     "id": "dip-german-dario-ralle",
     "name": "Germán Darío Rallé",
     "role": "Diputado/a provincial por Gral. Güemes",
-    "total_mentions": 24,
+    "total_mentions": 20,
     "sentiment_breakdown": {
-      "positivo": 3,
+      "positivo": 2,
       "negativo": 2,
-      "neutral": 19
+      "neutral": 16
     },
     "sentiment_by_day": {
       "2024-02-22": {
@@ -7934,22 +7938,6 @@
       "2024-08-20": {
         "total": 1,
         "score_sum": 0
-      },
-      "2019-11-21": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2023-07-28": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2019-11-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2022-12-05": {
-        "total": 1,
-        "score_sum": 2
       }
     },
     "top_topics": [],
@@ -8126,34 +8114,6 @@
         "source": "Página|12",
         "date": "Tue, 20 Aug 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Urtubey participó en la entrega de diplomas a los ciudadanos electos en los últimos comicios - Gobierno de la Provincia de Salta, Argentina",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORDFEek1XT25WZGdUN1pTWG1wM2VSVWZyT1NKTWwtZjV6LXpMdUlmSnM3WjN1WVBzcjd1eWRPTERhYmktWVdYaTFzMXo5VllrbXN2a1VQZWQ1NmRCTWlMN3kwMmtBN2F4b043MnZDbll3NGVweHN0cmRCLXd2dkJuUlVscmdiSFNMZE0yUUJVcC1MRVYyWndQaE0wRU1peGtpRE1aSmJ4ZTd6OGNqQTMtUkhZNm9TTTVKRF9ncUZWck9lekFoaG9BeUIzaTJYeUM0d2JZOUVn?oc=5",
-        "source": "Gobierno de la Provincia de Salta, Argentina",
-        "date": "Thu, 21 Nov 2019 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz recibió del Tribunal Electoral el diploma como Gobernador de Salta electo en los comicios de mayo - Gobierno de la Provincia de Salta, Argentina",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSzJ3OV9Pb0g1d3pZY2ZJM05tajhqRDVwTTlWNFlUanduLWNDRXd3UHRqdDZHdjZWMWFDTWlSdDBMQmZMQTFnaVVFdVJhLWpIeDVWTmxTaU9scm5MQ0J6aXZLZkh0dTFEck9NLTNOdUVvT0ttSlhnT05DQ3lMMmhiOVBPSzJNYmpJVFhITnNXWWp5aWU3cDBIMUhRWW54aE5FYXVSMzRfdFc1UThvT0VrakFtZ2JzVmozTjNhM2NCTjhySm1lcGtwZlhhVDZCa0ozODdTLTdTdzlnRVBUWDh6cUdFNWJxWDBRbWM2anN0Zw?oc=5",
-        "source": "Gobierno de la Provincia de Salta, Argentina",
-        "date": "Fri, 28 Jul 2023 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Noticia: Prestaron juramento los 30 diputados electos por la Provincia - Gobierno de la Provincia de Salta, Argentina",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkl5Z3NCaEhicDFNRGhqYzdQR1g5Wkt2VnUtZ3NGYjRQYWFMMksydTNOQ3BubDZnaGNkZXBzMjBLS0JMSFlHMk9VWjRlR2F5cEIwOVdxd0hzdEJQcHIwRFJObTJjU21mVnc2UnZENHMxX2JzQ29rT0JTT2pRR3hOTVB4Y0p3TEtXa0lKLWxLWkpGRGprdWlzTXNPSDlUbGIwS1piVWtNcHhrdjBR?oc=5",
-        "source": "Gobierno de la Provincia de Salta, Argentina",
-        "date": "Sun, 24 Nov 2019 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "La reflexión de un histórico legislador salteño: Germán Rallé reconoció que ganar elecciones no es la clave del éxito - Salta 4400",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORXF6aFNma2xDdWZHX010QXQtbFFxeVVCWVY1bEt1bldrZzN6UmdZcEo2ZnJSS04yRkFkS3h5cnF0TmRFUTg5ajIyRlRVTjNtODZrbkNfMldBbXl1VVRwclVScU1CNlVhcl93bURYNDE4dUhLRDZNc01aYUVRU2RnRHZ2clNFVFpsQ2l2R1ZQci1QTmZaRmMyZE9CMEk5cGNxdFVyMmpYbThHX09ISHZVNl9SOEQwenJlOUJrc2Z0S1FIYlo0cFdJYTBQQ3dBdXEtSmxJaUlBOThMLUdwN3FDeExxWHE5aHltUVAzcFAyTELSAfYBQVVfeXFMUHpUR1NSczlLYmhRZ2QwY04xLWZJUW5kSHVvUXpFd0NJMmtmMV9CUVdaeld1YnF2dXlqemVXdkN2cTZ3SHdWYTJJRV9rQ2Q2RVRYSGQtNm5MOU1jdG0yM1dYdWRLOWNSSFQ3RjQwd1hzUXI4RkYwZjd2Z0F1VjJFUWljS2dUT0tCaVlJQlFJSzFIbHRIb2RaYjdFSTEtVmhjTmVxa19malhNNEdRb0hLbUdTdmFYcnZYR1pmVXpJZV9FSHZoQVhCc0NaX0R3eXVhVWp4cXNjTU44THpYQ0ZFTktrMk05VWpONkxQamlDYldTeDFPWGlR?oc=5",
-        "source": "Salta 4400",
-        "date": "Mon, 05 Dec 2022 08:00:00 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -16137,13 +16097,17 @@
     "id": "concejal-pablo-emanuel-lopez",
     "name": "Pablo Emanuel López",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 74,
+    "total_mentions": 75,
     "sentiment_breakdown": {
       "positivo": 5,
       "negativo": 30,
-      "neutral": 39
+      "neutral": 40
     },
     "sentiment_by_day": {
+      "2026-07-17": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2025-04-22": {
         "total": 1,
         "score_sum": 2
@@ -16364,11 +16328,11 @@
     "top_topics": [
       {
         "term": "pablo",
-        "count": 9
+        "count": 10
       },
       {
         "term": "lópez",
-        "count": 9
+        "count": 10
       },
       {
         "term": "pasa",
@@ -16568,6 +16532,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Pablo López, diputado nacional por el PO - FM Noticias 88.1 Salta",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRbGhWaTJFc2t1SEpSQUtnMmxQRmxiNEdQd3E4TkdCbGt4cVlhWUtaZFVKMjlxb3ItZGcybXNJWGttdlRId2llek1WMUV3ekNKZURfQnoyUUtFeDZ2alJncnRIdENpVlpqWnJTdVNIaS1mUTRPQ3hkbUx1Zk5DX0nSAX9BVV95cUxQUWxoVmkyRXNrdUhKUkFLZzJsUEZsYjRHUHdxOE5HQmxreHFZYVlLWmRVSjI5cW9yLWRnMm1zSVhrbXZUSHdpZXpNVjFFd3pDSmVEX0J6MlFLRXg2dmpSZ3J0SHRDaVZaalpyU3VTSGktZlE0T0N4ZG1MdWZOQ19J?oc=5",
+        "source": "FM Noticias 88.1 Salta",
+        "date": "Fri, 17 Jul 2026 22:14:20 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Pablo López mencionó las propuestas de la Libertad Avanza: \"Tenemos el apoyo de Milei\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWHFseThFTjRIY2tLWXA0QTIybjdJZWs1U3Q3U2w2M1VNbEN0TXIwUEtOSkpWSm8yWlBEMV9GZ1NZeTBLZkN0ZFVSSWxfaVREV0xraUFNUWs1OWFHMkduby15QmpCYWRLQkVtTW5oRHdUOHduSS1JbVhIQnlBU0N3bXB1eHVYc2p1ckpWcXFWOTRPdEYwZkpkWXBHbGU1RHdad1RURS1qSGI5d2t4SFMwczVTU0FkVTUzTGFpQw?oc=5",
@@ -16769,13 +16740,6 @@
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUpmaGxhZGFGZ01hNXVYdzRHaUdoLWdLb2d2RklwYS1fdzlkWG1GdTRYYVloT0d4enZwSlNSMmVMTzNCQmRhd1NtUmRpUEk2TjVock4weER5Z3ExR3BvcTNOU3NRZDd2Rmx4SElheXlzODZFMEtGQmhnZHFaLUVUZ0ExMWVkNmVyU0wtSXRaTzZuc1dEVEcwUnJmN1d0M2dHUzAxamN6cTg1V2E4R19EM3NKZHVEYnBubEFWWkpR?oc=5",
         "source": "Elintra.com.ar",
         "date": "Thu, 14 Dec 2023 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Pablo López dijo que las universidades “no deben ser una unidad básica” - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQU9JVU1majVCWENVT3VtNjJVdlZPX1M2UzlFUXUxMERxX21NejFoa0tQQVFBS21lanB6RWxNTHAwN1YwUlBSNmdyQUhEMm8yOEg2cXlKMmxUNkVuYy1tUjdXMkJGamtTdi1CbGs3RjQxdWM1enZhYzA5M0NfV2NGYVBUWkxwRDlYRXg0NTAza1dRSHJrT3lQdDZBOFBkUDFJc1dNUmV1QQ?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Wed, 02 Oct 2024 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -21847,7 +21811,7 @@
     "top_topics": [
       {
         "term": "diputados",
-        "count": 3
+        "count": 2
       }
     ],
     "quotes": [
@@ -22568,14 +22532,6 @@
       },
       {
         "term": "congreso",
-        "count": 2
-      },
-      {
-        "term": "paso",
-        "count": 2
-      },
-      {
-        "term": "diputados",
         "count": 2
       }
     ],
@@ -29574,11 +29530,11 @@
     "top_topics": [
       {
         "term": "ignacio",
-        "count": 8
+        "count": 7
       },
       {
         "term": "jarsún",
-        "count": 8
+        "count": 7
       },
       {
         "term": "voces",
@@ -29590,14 +29546,14 @@
       },
       {
         "term": "sáenz",
-        "count": 3
-      },
-      {
-        "term": "elecciones",
-        "count": 3
+        "count": 2
       },
       {
         "term": "gobernador",
+        "count": 2
+      },
+      {
+        "term": "elecciones",
         "count": 2
       },
       {
