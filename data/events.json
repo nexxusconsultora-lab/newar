@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T15:56:24.818926+00:00",
+  "generated_at": "2026-12-24T16:00:10.111715+00:00",
   "events": [
     {
-      "id": "2d34ba85af03cdb3",
-      "title": "Alerta por tormentas y calor extremo en Salta, según el SMN",
-      "items_count": 150,
+      "id": "fcd8a39ecfd2eea7",
+      "title": "Mediodía de terror en el peaje: La Gendarmería se tiroteó con narcos que llevaban el equivalente a 40 millones de dólares en cocaína",
+      "items_count": 163,
       "politicians": [
         "Ana Paula Benavides",
         "Claudio José Cansino",
@@ -24,6 +24,7 @@
         "Presupuesto 2027"
       ],
       "sources": [
+        "Cadena 3 Argentina",
         "El Intra",
         "El Intransigente",
         "El Tribuno",
@@ -51,8 +52,14 @@
         "iProfesional"
       ],
       "first_seen": "2026-12-21T21:45:11.829527+00:00",
-      "last_seen": "2026-12-24T15:56:24.227385+00:00",
+      "last_seen": "2026-12-24T16:00:09.336914+00:00",
       "items": [
+        {
+          "title": "Mediodía de terror en el peaje: La Gendarmería se tiroteó con narcos que llevaban el equivalente a 40 millones de dólares en cocaína",
+          "link": "https://www.gentedesalta.com/policiales/mediodia-terror-peaje-gendarmeria-tiroteo-narcos-llevaban-equivalente-40-millones-dolares-cocaina-n15331",
+          "source": "Gente de Salta",
+          "date": "Wed, 23 Dec 2026 18:40:00 -0300"
+        },
         {
           "title": "Alerta por tormentas y calor extremo en Salta, según el SMN",
           "link": "https://www.gentedesalta.com/sociedad/alerta-tormentas-calor-extremo-salta-smn-n15342",
@@ -96,6 +103,18 @@
           "date": "Wed, 23 Dec 2026 19:59:00 -0300"
         },
         {
+          "title": "Mauro Icardi podría debutar en el fútbol argentino",
+          "link": "https://www.gentedesalta.com/deportes/mauro-icardi-podria-debutar-futbol-argentino-n15287",
+          "source": "Gente de Salta",
+          "date": "Tue, 22 Dec 2026 13:41:00 -0300"
+        },
+        {
+          "title": "Rematan por $312 millones una estación de servicio abandonada sobre el Corredor Bioceánico",
+          "link": "https://salta4400.com/salta/2026/11/27/rematan-por-312-millones-una-estacion-de-servicio-abandonada-sobre-el-corredor-bioceanico/",
+          "source": "Salta 4400",
+          "date": "Fri, 27 Nov 2026 17:52:43 +0000"
+        },
+        {
           "title": "Colectivos en Salta: demoras de hasta 40 minutos por un conflicto entre SAETA y las empresas",
           "link": "https://salta4400.com/sociedad/2026/12/15/colectivos-en-salta-demoras-de-hasta-40-minutos-por-un-conflicto-entre-saeta-y-las-empresas/",
           "source": "Salta 4400",
@@ -124,149 +143,6 @@
           "link": "https://fmalba.com.ar/altas-temperaturas-y-cortes-de-energia-salta-consumio-540-mw-este-22-de-diciembre/",
           "source": "FM Alba",
           "date": "Tue, 22 Dec 2026 22:55:09 +0000"
-        },
-        {
-          "title": "Segundo apagón en el NOA: Jujuy y Salta denuncian ante Nación las fallas del sistema de transporte eléctrico y exigen medidas urgentes",
-          "link": "https://fmalba.com.ar/segundo-apagon-en-el-noa-jujuy-y-salta-denuncian-ante-nacion-las-fallas-del-sistema-de-transporte-electrico-y-exigen-medidas-urgentes/",
-          "source": "FM Alba",
-          "date": "Thu, 24 Dec 2026 01:25:50 +0000"
-        },
-        {
-          "title": "Diputados nacionales sancionaron el Presupuesto 2027 y el RIGI para grandes inversiones en nuevas industrias",
-          "link": "https://www.lahoradesalta.com.ar/diputados-nacionales-sancionaron-el-presupuesto-2027-y-el-rigi-para-grandes-inversiones-en-nuevas-industrias/",
-          "source": "La Hora de Salta",
-          "date": "Tue, 22 Dec 2026 21:20:25 +0000"
-        },
-        {
-          "title": "Carlos Sadir confirmó que buscará la reelección como gobernador de Jujuy",
-          "link": "https://www.lahoradesalta.com.ar/carlos-sadir-confirmo-que-buscara-la-reeleccion-como-gobernador-de-jujuy/",
-          "source": "La Hora de Salta",
-          "date": "Wed, 23 Dec 2026 01:13:14 +0000"
-        }
-      ]
-    },
-    {
-      "id": "1f76f6adf5ce7041",
-      "title": "Mauro Icardi podría debutar en el fútbol argentino",
-      "items_count": 10,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "Cadena 3 Argentina",
-        "Gente de Salta",
-        "Infocampo",
-        "Qué Pasa Salta",
-        "Salta 4400"
-      ],
-      "first_seen": "2026-12-24T15:56:20.417312+00:00",
-      "last_seen": "2026-12-24T15:56:24.227038+00:00",
-      "items": [
-        {
-          "title": "Mauro Icardi podría debutar en el fútbol argentino",
-          "link": "https://www.gentedesalta.com/deportes/mauro-icardi-podria-debutar-futbol-argentino-n15287",
-          "source": "Gente de Salta",
-          "date": "Tue, 22 Dec 2026 13:41:00 -0300"
-        },
-        {
-          "title": "Rematan por $312 millones una estación de servicio abandonada sobre el Corredor Bioceánico",
-          "link": "https://salta4400.com/salta/2026/11/27/rematan-por-312-millones-una-estacion-de-servicio-abandonada-sobre-el-corredor-bioceanico/",
-          "source": "Salta 4400",
-          "date": "Fri, 27 Nov 2026 17:52:43 +0000"
-        },
-        {
-          "title": "Corredor Bioceánico: qué se definió y por qué puede cambiar el futuro de Salta - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVHdXekFOc2VfamNWeDNSQ3Q0RmtNNmZoRFhvUnBvSEVUd2Z6UEQ2MWIya3ZyZEhhcXMxY3ZiWUpENVJydndXTVJwRFZCTmJOYV9YdWdkWG43N0xvd005WDNaYXBIdFVaN2UwQTZjaEo0QTFUbjl4RHFab3JSU3AySnJmRlV0X2tjMmxtY0xnUXR6SWF6RlAxX0NKRC00ZFZWTUNKRHJMZ0pYYUctLW90Znc2YUZucFBVUG9udnBBbzB0elkyZno2dEs3MlcxTnpTT0I3MDRn?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Sun, 26 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "“Abanderada” de la genética Angus: una vaca argentina es reina mundial - Infocampo",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzRXZjBEUURwVUh2X2VEM1E1dWlibTA3dGtxVVBNM0p1SnpEbFcza0Y2Vy1CYndaaXpIekFzRWdqOHQyYjdfS0VYZWFmVHhyR29fNEJtaFZMR2x4emRRMDB6VFVBSXg5WmRrLVdXRmRFRTRBd3M1d3lSa09uQ3F2NHBNS1Y3TGFkem9BYVdTak5ha0lKYUpBRkIzUmNoQQ?oc=5",
-          "source": "Infocampo",
-          "date": "Fri, 18 Dec 2026 22:35:26 GMT"
-        },
-        {
-          "title": "Conmoción en el deporte: murió Georgina Melatini, medallista en el Mundial de surf adaptado - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSzB6NkthbEpJbkRlczVjNHFGcTBSa1JXbmg1TEl6MW5lc2s2T09VLTE0YV93bG1VR1JzNlVpck5RR0pUN2RTSWpVY3lPemlOeXRwM2lVbHpqd3d5TGtMUTFxWGtsaFg2SUtqLXN0S2N3d1pyOUhFNjVDZ1YyX1dibUNZS0FfR19BRlNGVXlhenNhamk3WGNXVFFjUy1fb1J1MkI0aklseTcxZjRrUjBQczdqa28zZkV2VUNuMEFrT0VxLWp4dkJoNERQRmtkMUxXaUtj?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Wed, 23 Dec 2026 17:45:52 GMT"
-        },
-        {
-          "title": "Detuvieron a un hombre por una presunta agresión en una estación de servicio de Santo Tomé - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMzMyX2FyWk0wS1Nrd1pVeEZZelMzS1YyX3ZWTHpLRlRKTC1MVmZJM180c2szbXhKVmJoenU0TXZXdVFJdEJjLU11N0x4ZmlBVnp4NlhIQU0xMjNOcjF6Rk9VbnNLQ3JYM1dEYlg5QnZCUWF0ekJ5TlZhUjFBTlI5VW9uYS13enpRZk4taUZIRnFVTmVZSXFDLVhRTkJqQUZhVThGN3VhX2NEd05BV2FrLWE5OHhJWXhDbzNZRHQ5VUJPdzVaUXlETTNQRTlucXVncGNqUdIB2gFBVV95cUxPLTVrYUtlZ0JBNmdoeDVLZXlkUWl0TGJ1ODFyTmV3clA5NDE1dVBqb0VIUlRfYS1pamdTcWxDcm14aXN6bHVFWW1HNVBBeWstcXA1dGVuNnB5OFF4LXp5Yk5pbHNuYU9jaEhhQVZKYXFtdFB0R3J4ZC1QRUk0Uk5aSEdxUFF6cklzYTZrbVlQZUp6dFFmTDhmS0M2VFVrT2dsaEFMeDlEZDJRbm5PUjdLYVZzSUpPRVZJZEVvYWhlaWZsZVpQMG5rM1pkY0JvNVg5OEFJdG5YenpkUQ?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Wed, 23 Dec 2026 18:43:37 GMT"
-        },
-        {
-          "title": "El Club de Regatas Rosario advirtió por el reto marrón: “Estamos atentos para tratar de cortarlo” - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdGpiek44dUVKNUkyRUZyMG1fY1RVQ1pfX3JodXhfNW12R3BBREt4WHRZNXNTXzJSWnhHLVNOdkJyOWFBQ3NrT3R4T3BBbzJsRk9Dbk81WGVPYkNHbF9ZTXdVUWRkY2hvQ2NMOWNTSFVLNF9JeXJjdFMwc0NXN2JpTzBpT1B3RllLdlBXUjU1MmZSQ3UtVHNUOENQaWhXY1QydnN5U2dqRFItNUQxRW5QN1BadGxSaHJPV3ZLc1pldTJISXNMYVQtZXM3dUoxNVQtZmZqNDYtclBoTDRTT1JRbEZB0gHnAUFVX3lxTE8wbnk5REczOFZCX1MwNDVhZmJUZTByWVV1Tmk2V0N3THlObzFjS2pDcHBnSkVsSWI0UnFJSU40UDlPTms2bVJLY2RqYUNud2J2V1U1YlJTY1ZwQWVCd3g0YmJXVm9mWlVaTm1RdWJJSUotZEtSV3pPbnFGZ0xteFMzazBxZ2FrUWpXYmp0cC03YTJ3alVQMDJvSWdCaE12VUYtZnpybUI4RjREcVFZRmVCR3dRdzkyYk9qRWtjanZpY1IwUmRGSjdkU3A4ZDdGajUzMndaejEyWFZ6MW1GZ2Z3OUJDRUpIVQ?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Wed, 23 Dec 2026 13:09:23 GMT"
-        },
-        {
-          "title": "Policías asistieron a un niño de siete años que se atragantó en Córdoba - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMWMwVldidElpcDE1aTRHOGZvdDNVV1RuOU9hdnVOWTkzRFcxQlFjVEp4dUtnV2tHY0lmMU5FNGQ0dGJDczJ0MHltNFNjdFl6ZVNYTTd6NzhqcGV4ODBoUWVOQnhGUl9GbElmVlB3UkJ0ZW9jN0FpVGgyVko4OHpuUnBqajBfQUNCUVVHUHE4Ul8tenQ3NEdOS2FOQU9yeVhEdzJBZElYX3BhLU5NOXpJb2g5cFVtcUdFTUVz0gHAAUFVX3lxTE0tX09neHJWbElLSk5IemprQnI2eF9zRDJFTUNZVTI5SXlHLXU3enZDVm1OR2ladzRnRXYzaFNwN0ZIZTBtSHZkUFdXem1JcnAyWEp5TVZJVGtJRWRHNGkyODVJMEg0cGNsMHE3dTVaMl9Bal9CeGpvMTc0RmJBel92U3FoNDJDLVB4V1NRamNIUFdBa2p5Wmp3Q21rVFlHUkdIR2F6MllvbW1vNHU0c24yYmhvdEZLdFBMQkY5dnVpMw?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Wed, 23 Dec 2026 18:44:41 GMT"
-        },
-        {
-          "title": "Fallo en Córdoba: anularon el cambio registral de género del condenado por abusos en Bouwer - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRnNsSlUtMFd2UVJaZzBwbHl3c1BPQUpHVFNaamE4ekw2VC1sWGdQbjJRYWRZcDVrUG5vNkswejJ1YURSMzNhU2VrbVJrUWEyUVl0bHFVNkxkZzM2UEdfeTVEYVQ4RE5vMzNqTlI3LThaQlIwRzl2UmlvOXZyRkplcG5XM2lmdDRRUmVxVGFJc1ZjSDN3QTBVazYtWHhSY05zUzNwSnIzejNCejVkNzdNbzZzRzZhZzRYd1I0d0k2aE5yV3pxY1o2ZXRXalJ2anJNdkJQNWk3ODJNUW9h0gHiAUFVX3lxTFBHRWNlU0wxXzVyMVBmd005ODFKY3BLbnZ3RFdHSUlseUlMSnlvdEtwdzM3ZXdmVGJlM1p3TUwtd1U1Q2lXUkRveTRZVzg0WDhyaFp4ck5sZGt1NktBZ0FqRDVCdjZaMmROTWxIaGs0M05EUlBRbHlNVWRINGx4NWFfcEZfZXJFTDZoUTE5U0JvTXY1NjZJY1I4XzFwbVZ5SldDaTNMNll0YTRuZTNXNTdDa1hpVXpISFp4d2kyU0RJeHRVU3daUUFHZzUtbmQycTRlbGhnWlhIeC1SZnp3ZXVEWHc?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Thu, 24 Dec 2026 11:32:36 GMT"
-        },
-        {
-          "title": "Rosario Central cumple 137 años: de los talleres ferroviarios al fútbol argentino - Cadena 3 Argentina",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2FBYjhtcUNJa25GNm0zMHVpZnJpRUhfSjlCUk5fZW14MkEweXNkSTRPNFI5ekxBMm5XY3BDclB4Q2pwSjhZbFdORFdoT29MZU1ReXJ5ZXpWREtxTDhvX0ktTkcxb3RFcXBFSElUUDlJelFKTWwybzRiZWdlM2xFaWFXSGZTMHItMWJPa3J3SHZ1YWFBc0tRTXZoNGZuXzRESDZNakIzWi1wd0lTTzNVY25TdGxOc1ZHS3dZVERNQVYwb1VB0gHKAUFVX3lxTE1GT3hrSU5hVTNkZlczZTFIYUFfRWtaYnBMbndPSnhHQzVqUXRuaGJDeXM1a0VPMzFwRmw5TU5idDM1c29aZnhEQlNXWmxtdWVsNno0NnY5M2E3RElBbnhnOGJjRHJCZjZCaUZpbWVwdmw1LU9YVjYtYzV5UTd0cFZYWHh0cTUybG1BQ3N1TzdUNy1SNkJXWjh5cXhPSmZQbUVkbFNidkx1Q3BvSmNUcktIX1cwdHNQOVZVYVJSQ3hEQWdqaTNjU3lqT3c?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "Thu, 24 Dec 2026 13:17:22 GMT"
-        }
-      ]
-    },
-    {
-      "id": "dcb8a7c67f933705",
-      "title": "Golpe para el Gobierno. Por falta de quorum, se cayó la sesión del Senado para tratar el acuerdo con EE.UU. - La Voz del Interior",
-      "items_count": 5,
-      "politicians": [],
-      "topics": [
-        "Presupuesto 2027"
-      ],
-      "sources": [
-        "La Voz del Interior",
-        "Qué Pasa Salta"
-      ],
-      "first_seen": "2026-12-22T17:31:21.112953+00:00",
-      "last_seen": "2026-12-24T15:56:21.522757+00:00",
-      "items": [
-        {
-          "title": "Golpe para el Gobierno. Por falta de quorum, se cayó la sesión del Senado para tratar el acuerdo con EE.UU. - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2IxMUIxeEFmNHdaZ2RzN0JEaFJpM1ZKSGFZck1CUDFXeTRwb0JXeGdmMG9XTV9HWHh5eVFfSHZIMFRSampvd0ZlSTNzT0ViNHdadHNDNGtDU2FqYzlkTEZhU3pkaUFtQ2JHR1laX212SkowcjRCdXhJZjNjSnkyckhfdm9CaF9tSVZLcDF4TnJFT2tkZFlabWhBR09xckRNUlZFMmR3?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Tue, 22 Dec 2026 17:13:35 GMT"
-        },
-        {
-          "title": "Congreso. Se cayó la sesión en el Senado por falta de quórum y no se debatirá el acuerdo comercial con EE.UU. - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemFpSGJHYk1UOEU0eFRGdnowQ245ZGRWRFpBLXBHTFhsbl9zMkhwaGhZRWdsak9lb0xpNS1rX1NMNy03ZGZPYWF0dDUzXzJ6Y2JxX1FzMF9oaVpMWFdTM05KM01FMW5rQzhqdUFwSU1qS2kzUDlCT0FrcDZqbWdzd1dPUUxITEJlTVlqSDJKTF8xdmtUYU9yM2FWYjZ4UFB2bjh0UDQ3b0ltMUtJSDNYbUl1S3p4UQ?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Tue, 22 Dec 2026 15:20:31 GMT"
-        },
-        {
-          "title": "Sesión caliente. En medio de presiones, el Gobierno busca aprobar en el Senado el acuerdo con EE.UU. - La Voz del Interior",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdTRaVGk4dHU5SXIwWXJYUU1PRzdnSGR2YUJvbVB6RWVnSmY2NF9YM1ppSVhRUlZFQS1IOFdGS0QtdjM4MEtaQjBtWmNkcm9HcnpVZ0RIUFp1dEI5enRPZnlLYVNXeFZMWkFuYzZpNVpFbkFTam9kb3NzMnBLQlpuTWUyTHNjTEVYQmxxNFJVTndDNzh1QnE1WWI1enF0Ul9uZ251NDBQV3Z1WjluRmZB?oc=5",
-          "source": "La Voz del Interior",
-          "date": "Mon, 21 Dec 2026 18:36:43 GMT"
-        },
-        {
-          "title": "Semana clave en el Congreso: Diputados debatirá la suspensión de las PASO para 2027 - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2xEd2FmOVF4cWE5TklJOHhBWUR6aHRvWkFUNmNoRmJvcExGbXR6QWI2cTRQcFFSSDB1b2M3WXd1SUxvcFJ2N2lTbUlBUVd2MXh4elVrQmNVQ0c3MWpxT1lSNUM5TFR3OVNTVGRzQy1neERLamhrSGFDa3V0R1NEWDZTSUY4TzdQekQ5WUlDMG1fZ2FhbHl4cThkSkpORV9aUnRra1hjV2wyNkJQ?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Mon, 14 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Una semana clave para Salta: el martes se debatirá cómo se invertirán $5,2 billones - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYld4TmhMajBnSDg5eXRBdm9Xc1VjaXB3UExUVDJxck9YT1JjaDJjNGNpNjFHbngzWnF6SWIxTUJxejE1S1JxeVRVeEtmY2xRZTZ1X2NyX01DZElzX2xaSkpRd3FkMmZNSmE3dWdUeVVDRjNPS1FoamV5RUM0UU9NcFVHaS1maWNlT2g0VmNEZk0tb0dKZnhLQWhQcHZEajl0dXd4eGgwdDEzUS0zLVp1a1NvWjl1QQ?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Sun, 13 Dec 2026 12:59:17 GMT"
         }
       ]
     },
@@ -279,8 +155,8 @@
       "sources": [
         "El Intransigente"
       ],
-      "first_seen": "2026-12-24T15:56:24.224525+00:00",
-      "last_seen": "2026-12-24T15:56:24.224831+00:00",
+      "first_seen": "2026-12-24T16:00:09.333394+00:00",
+      "last_seen": "2026-12-24T16:00:09.333766+00:00",
       "items": [
         {
           "title": "Gallardo lo echó de River y Guillermo lo lleva de refuerzo a Racing: «Hay acuerdo»",
@@ -315,25 +191,59 @@
       ]
     },
     {
-      "id": "d5107392e9b72ba6",
-      "title": "Salta, Jujuy y Catamarca impulsan el crecimiento del litio en Argentina - Qué Pasa Salta",
-      "items_count": 5,
+      "id": "dcb8a7c67f933705",
+      "title": "Golpe para el Gobierno. Por falta de quorum, se cayó la sesión del Senado para tratar el acuerdo con EE.UU. - La Voz del Interior",
+      "items_count": 4,
+      "politicians": [],
+      "topics": [
+        "Presupuesto 2027"
+      ],
+      "sources": [
+        "La Voz del Interior",
+        "Qué Pasa Salta"
+      ],
+      "first_seen": "2026-12-22T17:31:21.112953+00:00",
+      "last_seen": "2026-12-24T16:00:06.558423+00:00",
+      "items": [
+        {
+          "title": "Golpe para el Gobierno. Por falta de quorum, se cayó la sesión del Senado para tratar el acuerdo con EE.UU. - La Voz del Interior",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2IxMUIxeEFmNHdaZ2RzN0JEaFJpM1ZKSGFZck1CUDFXeTRwb0JXeGdmMG9XTV9HWHh5eVFfSHZIMFRSampvd0ZlSTNzT0ViNHdadHNDNGtDU2FqYzlkTEZhU3pkaUFtQ2JHR1laX212SkowcjRCdXhJZjNjSnkyckhfdm9CaF9tSVZLcDF4TnJFT2tkZFlabWhBR09xckRNUlZFMmR3?oc=5",
+          "source": "La Voz del Interior",
+          "date": "Tue, 22 Dec 2026 17:13:35 GMT"
+        },
+        {
+          "title": "Congreso. Se cayó la sesión en el Senado por falta de quórum y no se debatirá el acuerdo comercial con EE.UU. - La Voz del Interior",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemFpSGJHYk1UOEU0eFRGdnowQ245ZGRWRFpBLXBHTFhsbl9zMkhwaGhZRWdsak9lb0xpNS1rX1NMNy03ZGZPYWF0dDUzXzJ6Y2JxX1FzMF9oaVpMWFdTM05KM01FMW5rQzhqdUFwSU1qS2kzUDlCT0FrcDZqbWdzd1dPUUxITEJlTVlqSDJKTF8xdmtUYU9yM2FWYjZ4UFB2bjh0UDQ3b0ltMUtJSDNYbUl1S3p4UQ?oc=5",
+          "source": "La Voz del Interior",
+          "date": "Tue, 22 Dec 2026 15:20:31 GMT"
+        },
+        {
+          "title": "Semana clave en el Congreso: Diputados debatirá la suspensión de las PASO para 2027 - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2xEd2FmOVF4cWE5TklJOHhBWUR6aHRvWkFUNmNoRmJvcExGbXR6QWI2cTRQcFFSSDB1b2M3WXd1SUxvcFJ2N2lTbUlBUVd2MXh4elVrQmNVQ0c3MWpxT1lSNUM5TFR3OVNTVGRzQy1neERLamhrSGFDa3V0R1NEWDZTSUY4TzdQekQ5WUlDMG1fZ2FhbHl4cThkSkpORV9aUnRra1hjV2wyNkJQ?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Una semana clave para Salta: el martes se debatirá cómo se invertirán $5,2 billones - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYld4TmhMajBnSDg5eXRBdm9Xc1VjaXB3UExUVDJxck9YT1JjaDJjNGNpNjFHbngzWnF6SWIxTUJxejE1S1JxeVRVeEtmY2xRZTZ1X2NyX01DZElzX2xaSkpRd3FkMmZNSmE3dWdUeVVDRjNPS1FoamV5RUM0UU9NcFVHaS1maWNlT2g0VmNEZk0tb0dKZnhLQWhQcHZEajl0dXd4eGgwdDEzUS0zLVp1a1NvWjl1QQ?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Sun, 13 Dec 2026 12:59:17 GMT"
+        }
+      ]
+    },
+    {
+      "id": "cb15328c8682348c",
+      "title": "Riesgo país de Argentina se hunde y cierra la semana en su nivel más bajo desde octubre - Bloomberg Línea",
+      "items_count": 4,
       "politicians": [],
       "topics": [],
       "sources": [
         "Bloomberg Línea",
-        "La Gaceta",
-        "Qué Pasa Salta"
+        "La Gaceta"
       ],
-      "first_seen": "2026-12-24T15:56:21.521862+00:00",
-      "last_seen": "2026-12-24T15:56:23.163304+00:00",
+      "first_seen": "2026-12-24T16:00:06.557192+00:00",
+      "last_seen": "2026-12-24T16:00:07.063304+00:00",
       "items": [
-        {
-          "title": "Salta, Jujuy y Catamarca impulsan el crecimiento del litio en Argentina - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWZsQ012ZnNzLUs2eUJZVGI2VnQzbFJpTFhKdTFIdEM2Z2M0VHlCQWFPMlFKRWhJanBWT1BCeThZTUFhX1p1MGdmMlp6dmhteTM2RmR1d0gwUkVramkyaWVDVVZFaExkQjk5T0FKMmpFVTZCUWtwVWxLVkxidFNENjBmNVVxU3g2alFWbl9WNDB6dkVCZ0lmdzFrOVlLejg?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Wed, 08 Jul 2026 07:00:00 GMT"
-        },
         {
           "title": "Riesgo país de Argentina se hunde y cierra la semana en su nivel más bajo desde octubre - Bloomberg Línea",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTEtoZWxSd3VHM2hmWjZtZDBEVklMZWNKZVRSZkdnSFBwemk0dEYtZXNDdTFpNlUzN2ExeWY1QlZjTEdOREZ4TlBBYWRtMlhyVTBlUzRsODMtMFRlTzc3MkFHdVdsZmhUNUs3cUJOLXVMaG8tWXh4OWJsTVhfUTREanAyNlhqaGxISzhEQzYzSFhQNnd0ZkxicU5yT3daNFBBUXRJdGNOVHVSNzFEdjlpNXhfY2k3OXRMYUlqandHNGNZelBCY21ORVBJUEpEZVBxZ3JBdDBJX2Z1RVHSAe8BQVVfeXFMTXRybU5raVpFeVpFRGpNODhfMWRnYzV1NjVWVVVsYVBhX3pQYTNRRXZyel83bUE0ZmFvQjBacWZkUXZMRkl1c3h6SXJheHpjWDExNWcxcm9sZFZnTUozYzdDZEtvd1pnaU5wcUd5TFpiams1b3N2cUNUMXBpT0p2d3RzaVpDX0dTelQ4cXh2SEZieHNCWjZsNm1NRzFRbHdObVgtNEtSazJXOTJjeTNLWm9obHJ3YmR3TUp0TG1oTUotOWRGSlJNcHJMV2RmbURTY1IxbmNzUjlhNDEwanctSTl2M1BhaTlWWFRNbUIyb28?oc=5",
@@ -361,67 +271,66 @@
       ]
     },
     {
-      "id": "a5d263c17687d193",
-      "title": "Duro comunicado contra Santiago Caputo de LLA de Santa Cruz por la muerte de Maximiliano Kruger, el funcionario del PAMI",
+      "id": "feff0c007b9c6a26",
+      "title": "La gestión de Emiliano Durand demoró meses un bacheo urgente de $434 millones",
       "items_count": 3,
       "politicians": [
-        "Eliana del Valle Chuchuy",
-        "Roque Ramón Cornejo Avellaneda"
+        "Guillermo Alejandro Kripper"
       ],
       "topics": [],
       "sources": [
-        "El Tribuno - Política",
-        "Elintra.com.ar"
+        "El Intra",
+        "Qué Pasa Salta"
       ],
-      "first_seen": "2026-12-21T21:45:20.501294+00:00",
-      "last_seen": "2026-12-24T15:56:24.220159+00:00",
+      "first_seen": "2026-12-24T15:58:56.955229+00:00",
+      "last_seen": "2026-12-24T16:00:09.330378+00:00",
       "items": [
         {
-          "title": "Duro comunicado contra Santiago Caputo de LLA de Santa Cruz por la muerte de Maximiliano Kruger, el funcionario del PAMI",
-          "link": "https://www.eltribuno.com/nacionales/2026-12-12-10-38-0-duro-comunicado-contra-santiago-caputo-de-lla-de-santa-cruz-por-la-muerte-de-maximiliano-kruger-el-funcionario-del-pami",
-          "source": "El Tribuno - Política",
-          "date": "Sat, 12 Dec 2026 13:38:00 GMT"
+          "title": "La gestión de Emiliano Durand demoró meses un bacheo urgente de $434 millones",
+          "link": "https://elintra.com.ar/2026/12/24/la-gestion-de-emiliano-durand-demoro-meses-un-bacheo-urgente-de-434-millones/",
+          "source": "El Intra",
+          "date": "Thu, 24 Dec 2026 12:26:00 +0000"
         },
         {
-          "title": "Eliana Chuchuy despotricó contra Fayón y aseguró que «hay responsabilidad del ejecutivo» - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3daSFJkZ2hfaVpkazFrejdmZUluRnRFNXlaV01fRk1TS01tdjNaaFc5V0wyTzBaeWhiQUgtcDdLWXJZaTFWWC1qYXc4cl8zRzVkNGNud01ybFU3akxMVWdVTWRWQ2E2S2lEa3VlTkY5LXlYbkdqOWNfRXljNHIyXzlaQ3VHNHBBYmItaVI0WDExajhITEV3aFRmZXNHcTlQYlNHU3U1bTRhSUlLN0NtdVdIYWtKM3B2YXFlbVZn?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Sat, 15 Jun 2024 07:00:00 GMT"
+          "title": "Emiliano Durand sumó $1069 millones para publicidad con un decreto que recortó servicios públicos",
+          "link": "https://elintra.com.ar/2026/12/24/emiliano-durand-sumo-1069-millones-para-publicidad-con-un-decreto-que-recorto-servicios-publicos/",
+          "source": "El Intra",
+          "date": "Thu, 24 Dec 2026 14:25:42 +0000"
         },
         {
-          "title": "El explosivo descargo de Roque Cornejo contra la \"crónica de una muerte anunciada\" en la Auditoría de Salta - Elintra.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUWxrN0NTZ1JHQnlrOGRZSm0yeDRzMUxLMThqSFZNMnRlTGM0ZERHMDlHX0ZPa3I4NGFlaU80QjRyUXVkOGpuYy0ydXNsSnRDdFhvX0xCeE9RbmJYRDA1dmJnS0puM2swS1g2WDdLd2xVbFdIb3FrQzJaTzhLVmdwMENvaEIyMG1uYzJYaExFbUVvTGQ4VFpnZndlMFVzWUJKX0h2NERCeVc4cFhRbk9zOFhfV08wV2FjYWRLVkl5VGJjU05OOFJNbHp3YjlGZ0ZyRkVwdUdBVQ?oc=5",
-          "source": "Elintra.com.ar",
-          "date": "Fri, 07 Aug 2026 07:00:00 GMT"
+          "title": "Guillermo Kripper: \"Lo que viene para la Ciudad es Emiliano Durand\" - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcER2UlY2ZjZBcFkzaXp2Q2t1RzdYdGhxSWIzVmRFRmFMMVQ4TWlLZklQaXlLMi1uMmtQdXFON1JFR2I3RFFrX2hEcDV1dEJQVDZQSHZEbE9YV2ZwSEdOTlZ1VV9zX25kdVFOVm9PTzM1YU9OQUVHZ0VVR0ZWWG9kZWdiaXVLblFkTGJrMGRxdFVjMHk4OHc?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Mon, 01 May 2023 07:00:00 GMT"
         }
       ]
     },
     {
-      "id": "62872641bff10c8c",
-      "title": "Gonzalo Guzmán Coraita respaldó la reforma y habló de un “cambio de paradigma” laboral - El Tribuno",
+      "id": "1b5327c99a976424",
+      "title": "Dib Ashur advirtió que pasaría con Salta si Nación no firma el acuerdo con el FMI - Qué Pasa Salta",
       "items_count": 2,
       "politicians": [
-        "Gonzalo Guzmán Coraita"
+        "Roberto Antonio Dib Ashur"
       ],
       "topics": [],
       "sources": [
-        "El Tribuno",
-        "Informate Salta"
+        "Que Pasa Salta",
+        "Qué Pasa Salta"
       ],
-      "first_seen": "2026-12-21T21:46:04.507780+00:00",
-      "last_seen": "2026-12-24T15:54:43.268925+00:00",
+      "first_seen": "2026-12-23T16:44:18.453950+00:00",
+      "last_seen": "2026-12-24T15:59:12.633217+00:00",
       "items": [
         {
-          "title": "Gonzalo Guzmán Coraita respaldó la reforma y habló de un “cambio de paradigma” laboral - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR0VnSjlqOWlmN2dDcU1rSEVsRXVNNUtyZUtSbnB1NWZVY0dzazcxNmVDcUFNZXVMUU9LTkxWVmQ3RjdISHl2OUFmeERFallQSTliSFRXRzVoSFQ2WFE2bTQ4SE9JMXEybWp4aTNaMlVwcmNIb1F1dDdCSURMZmhXRks2dVpYTE54d3pLeVA0QmpOeUVJZHZqZUstM0hhWTIzVEJSbWFWVTF2amREVHNBQjAzT0xjZ1piOWZTbzhRU3Z0ZUFHUXdVY1FiSTFWZldnVDlDb2ZR0gHbAUFVX3lxTE1zQ2l1cTVuWGhOU2piVXNvUjdGREJ5VFViMTVCaGh6SGtUZV80b0ZWVEhMYVhpS2dKaC03Q193NG04QWZYdjYwU1RLeFZlQjVrXzhuaEo1TjFsSUN1dFl0a0xsQ3hILXJzUmppN1NoMHJKN3lKU0RsWGtQNFBOdXFQUkRwNWxLNzFrdURqZWdBZVBfdFplQV9wNmR4SlgwYnd4TENQQnNQX0NwSVNZLXQzT1g2MjJqWjZERHl0TF9CVFlIMTFaZUUtckE2SUFDMG9KY3RHazRrcHlPUQ?oc=5",
-          "source": "El Tribuno",
-          "date": "Wed, 11 Feb 2026 08:00:00 GMT"
+          "title": "Dib Ashur advirtió que pasaría con Salta si Nación no firma el acuerdo con el FMI - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzNfLUNEbk1yRkJyeHpRUTFxdnNYOEx3R3NWVkZtRDNodDk4X0FnSUd2UzBhcGdVWEdqRnhmbG5jQ3k4b1FmWk5uYnlfNlhCTE1nVTdjbm02eU1VSHNVSVNoMGhuYzFPUjlXd3NjU1JMNFBCeng0MW9ucF9Oc1BuYW45QzZXeGpxUmZQQ1ZtU1V1eWI5SGow?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Sun, 13 Mar 2022 08:00:00 GMT"
         },
         {
-          "title": "Viajes, vuelos y reuniones familiares en riesgo: La dura crítica de Guzmán Coraita al paro - Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdEozMzFQNl9mMUVKQm9nR3lfN0dCeUd4N182TUI2M0RjeDRQM0RTdVRvMnAwQ19hNEowQ3QtcGVqdnRtOTBhRm5LR3lNR0ZCQVdXYnFFZFBIQ2xjQmdWeFpCQUE4OFgtNHRUaUk3TlAzUGJ1ZndfM2lFYkF2Y2VJU3FNQWI1M2VrTGlGeGJMeUhlM28xel9ZMXdPM194Vlk3R3FRSWZ4YlZtTGFfNUd4YkxLY05sYmFtcS1RM3YwUVRMLTFQd2dESlduNkZMVkJqV1pkeTlTelJnVjB4WWE4NU5kUTUtTHBnZm94WmJ1ME9pWWfSAYICQVVfeXFMTlJ2WVhlNHhTZk5kRFlIZDdjVW5wVGlTOWpmRkE4Rm5uQS05YnAwZFZPdFkxbmh1eEpJZVdpamExdzhGQ0t6VUlTTmZJbDEzZkRWMERzcWZhU2RWWkNxRUduZjN6Ym81bEg1ZGFYS3lsdjh3TU9UVlBlMm5jOHlDNzRMSnc5dlBVUlVnTEdJSVd6WjlvS3lxWVhMOTdpaHFhY1RJa3FqVThaY2VlVk5CaFdibXlqRWhIemNXaUotZVdWS1p6bnJPMUlyUTdzTWpuak1YMWpxY1dDZWs3LWJVc2gyTUJrYVAwenI4MDhxZGR4eXNoSDlnaTRtd2xpTVNwb2RB?oc=5",
-          "source": "Informate Salta",
-          "date": "Mon, 21 Dec 2026 14:15:00 GMT"
+          "title": "Dib Ashur remarcó que Nación le debe a Salta 47 millones de pesos - Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcHRSd3J1NW5aemQwUDRaYkxaT0s5WTg2UUU5OXZScElLT1hOb2o5cXB6WkZvaUpxSlphNEpfYUYyaW5SNVNkRUpUeEt5dXE5RDl5aXp5UmFZSGJVQmZ3elFZNEZNS0pJRjdKdktYSmVTemI1ZXZvTDcxUlNlZEZGTV9NVdIBgwFBVV95cUxQcHRSd3J1NW5aemQwUDRaYkxaT0s5WTg2UUU5OXZScElLT1hOb2o5cXB6WkZvaUpxSlphNEpfYUYyaW5SNVNkRUpUeEt5dXE5RDl5aXp5UmFZSGJVQmZ3elFZNEZNS0pJRjdKdktYSmVTemI1ZXZvTDcxUlNlZEZGTV9NVQ?oc=5",
+          "source": "Que Pasa Salta",
+          "date": "Fri, 31 Oct 2025 07:00:00 GMT"
         }
       ]
     },
@@ -437,7 +346,7 @@
         "Informate Salta"
       ],
       "first_seen": "2026-12-24T01:56:32.743343+00:00",
-      "last_seen": "2026-12-24T15:56:24.222334+00:00",
+      "last_seen": "2026-12-24T16:00:09.330871+00:00",
       "items": [
         {
           "title": "Navidad solidaria en Salta: Preparan una cena para 300 personas en el Parque San Martín",
@@ -466,7 +375,7 @@
         "El Tribuno - Municipios"
       ],
       "first_seen": "2026-12-22T17:30:44.152001+00:00",
-      "last_seen": "2026-12-24T15:56:24.221453+00:00",
+      "last_seen": "2026-12-24T16:00:09.329838+00:00",
       "items": [
         {
           "title": "Chalabe: \"La idea es que el puente Santa Lucía esté operativo para el inicio de clases”",
@@ -495,7 +404,7 @@
         "El Tribuno - Política"
       ],
       "first_seen": "2026-12-22T17:29:19.244406+00:00",
-      "last_seen": "2026-12-24T15:56:24.220615+00:00",
+      "last_seen": "2026-12-24T16:00:09.328834+00:00",
       "items": [
         {
           "title": "Avanza el proyecto para prohibir la venta de bebidas energizantes a menores en Salta",
@@ -523,7 +432,7 @@
         "Informate Salta"
       ],
       "first_seen": "2026-12-22T17:28:53.825032+00:00",
-      "last_seen": "2026-12-24T15:56:23.162931+00:00",
+      "last_seen": "2026-12-24T16:00:08.048985+00:00",
       "items": [
         {
           "title": "Anuario Minero: Inversiones, exportaciones y proyectos en un recorrido por los acontecimientos que marcaron a Salta en 2026 - Informate Salta",
@@ -540,6 +449,35 @@
       ]
     },
     {
+      "id": "a5d263c17687d193",
+      "title": "Duro comunicado contra Santiago Caputo de LLA de Santa Cruz por la muerte de Maximiliano Kruger, el funcionario del PAMI",
+      "items_count": 2,
+      "politicians": [
+        "Roque Ramón Cornejo Avellaneda"
+      ],
+      "topics": [],
+      "sources": [
+        "El Tribuno - Política",
+        "Elintra.com.ar"
+      ],
+      "first_seen": "2026-12-21T21:45:20.501294+00:00",
+      "last_seen": "2026-12-24T16:00:09.328283+00:00",
+      "items": [
+        {
+          "title": "Duro comunicado contra Santiago Caputo de LLA de Santa Cruz por la muerte de Maximiliano Kruger, el funcionario del PAMI",
+          "link": "https://www.eltribuno.com/nacionales/2026-12-12-10-38-0-duro-comunicado-contra-santiago-caputo-de-lla-de-santa-cruz-por-la-muerte-de-maximiliano-kruger-el-funcionario-del-pami",
+          "source": "El Tribuno - Política",
+          "date": "Sat, 12 Dec 2026 13:38:00 GMT"
+        },
+        {
+          "title": "El explosivo descargo de Roque Cornejo contra la \"crónica de una muerte anunciada\" en la Auditoría de Salta - Elintra.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUWxrN0NTZ1JHQnlrOGRZSm0yeDRzMUxLMThqSFZNMnRlTGM0ZERHMDlHX0ZPa3I4NGFlaU80QjRyUXVkOGpuYy0ydXNsSnRDdFhvX0xCeE9RbmJYRDA1dmJnS0puM2swS1g2WDdLd2xVbFdIb3FrQzJaTzhLVmdwMENvaEIyMG1uYzJYaExFbUVvTGQ4VFpnZndlMFVzWUJKX0h2NERCeVc4cFhRbk9zOFhfV08wV2FjYWRLVkl5VGJjU05OOFJNbHp3YjlGZ0ZyRkVwdUdBVQ?oc=5",
+          "source": "Elintra.com.ar",
+          "date": "Fri, 07 Aug 2026 07:00:00 GMT"
+        }
+      ]
+    },
+    {
       "id": "9f8604dbcf4b1899",
       "title": "VIDEO. La autopista del Valle de Lerma alcanzó un 33% de avance y estará terminada en 2028",
       "items_count": 2,
@@ -552,7 +490,7 @@
         "Voces Críticas"
       ],
       "first_seen": "2026-12-21T21:45:14.240176+00:00",
-      "last_seen": "2026-12-24T15:56:24.221311+00:00",
+      "last_seen": "2026-12-24T16:00:09.329667+00:00",
       "items": [
         {
           "title": "VIDEO. La autopista del Valle de Lerma alcanzó un 33% de avance y estará terminada en 2028",
@@ -577,8 +515,8 @@
       "sources": [
         "Gente de Salta"
       ],
-      "first_seen": "2026-12-24T15:56:24.227467+00:00",
-      "last_seen": "2026-12-24T15:56:24.227630+00:00",
+      "first_seen": "2026-12-24T16:00:09.336958+00:00",
+      "last_seen": "2026-12-24T16:00:09.337153+00:00",
       "items": [
         {
           "title": "Grecia Ledesma Alzogaray, la futbolista salteña que cumplió su sueño",
@@ -604,8 +542,8 @@
         "El Intransigente",
         "Gente de Salta"
       ],
-      "first_seen": "2026-12-24T15:56:24.224900+00:00",
-      "last_seen": "2026-12-24T15:56:24.227497+00:00",
+      "first_seen": "2026-12-24T16:00:09.333849+00:00",
+      "last_seen": "2026-12-24T16:00:09.336993+00:00",
       "items": [
         {
           "title": "Miguel Martínez, el salteño que recorrió la Argentina en su bici y ahora busca llegar a Alaska",
@@ -631,8 +569,8 @@
         "Gente de Salta",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-24T15:56:24.225112+00:00",
-      "last_seen": "2026-12-24T15:56:24.227108+00:00",
+      "first_seen": "2026-12-24T16:00:09.334100+00:00",
+      "last_seen": "2026-12-24T16:00:09.336526+00:00",
       "items": [
         {
           "title": "Femicidio de Nancy Godoy: El celular de un acusado reveló búsquedas sexuales de maestras y liberaron al primer detenido del crimen",
@@ -658,8 +596,8 @@
         "Gente de Salta",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-24T15:56:24.225471+00:00",
-      "last_seen": "2026-12-24T15:56:24.227006+00:00",
+      "first_seen": "2026-12-24T16:00:09.334553+00:00",
+      "last_seen": "2026-12-24T16:00:09.336411+00:00",
       "items": [
         {
           "title": "El casamiento de Tini Stoessel y Rodrigo De Paul, en fotos",
@@ -685,8 +623,8 @@
         "El Tribuno - Salta",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-24T15:56:24.221026+00:00",
-      "last_seen": "2026-12-24T15:56:24.225732+00:00",
+      "first_seen": "2026-12-24T16:00:09.329323+00:00",
+      "last_seen": "2026-12-24T16:00:09.334871+00:00",
       "items": [
         {
           "title": "Allanamientos en Salta por robos a transportistas: secuestraron cocaína, marihuana y numerosa mercadería",
@@ -712,8 +650,8 @@
         "El Intransigente",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-24T15:56:24.224788+00:00",
-      "last_seen": "2026-12-24T15:56:24.225491+00:00",
+      "first_seen": "2026-12-24T16:00:09.333713+00:00",
+      "last_seen": "2026-12-24T16:00:09.334578+00:00",
       "items": [
         {
           "title": "China Suárez mostró su pancita y compartió un mensaje que despertó fuertes reacciones",
@@ -739,8 +677,8 @@
         "Informate Salta",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-24T15:56:24.222422+00:00",
-      "last_seen": "2026-12-24T15:56:24.225410+00:00",
+      "first_seen": "2026-12-24T16:00:09.330971+00:00",
+      "last_seen": "2026-12-24T16:00:09.334478+00:00",
       "items": [
         {
           "title": "¿Querés atraer fortuna? los cuatro lugares de la casa donde el Feng Shui recomienda poner lentejas",
@@ -766,8 +704,8 @@
         "Informate Salta",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-24T15:56:24.222745+00:00",
-      "last_seen": "2026-12-24T15:56:24.225267+00:00",
+      "first_seen": "2026-12-24T16:00:09.331330+00:00",
+      "last_seen": "2026-12-24T16:00:09.334286+00:00",
       "items": [
         {
           "title": "Dramático rescate en el río Wierna: cayó desde 10 metros y terminó hospitalizado",
@@ -793,8 +731,8 @@
         "Informate Salta",
         "Voces Críticas"
       ],
-      "first_seen": "2026-12-24T15:56:24.223784+00:00",
-      "last_seen": "2026-12-24T15:56:24.225154+00:00",
+      "first_seen": "2026-12-24T16:00:09.332541+00:00",
+      "last_seen": "2026-12-24T16:00:09.334151+00:00",
       "items": [
         {
           "title": "Susto en Salta: quiso sacar la camioneta del garaje para ir a trabajar y se le prendió fuego",
@@ -811,32 +749,6 @@
       ]
     },
     {
-      "id": "feff0c007b9c6a26",
-      "title": "La gestión de Emiliano Durand demoró meses un bacheo urgente de $434 millones",
-      "items_count": 2,
-      "politicians": [],
-      "topics": [],
-      "sources": [
-        "El Intra"
-      ],
-      "first_seen": "2026-12-24T15:56:24.221750+00:00",
-      "last_seen": "2026-12-24T15:56:24.221906+00:00",
-      "items": [
-        {
-          "title": "La gestión de Emiliano Durand demoró meses un bacheo urgente de $434 millones",
-          "link": "https://elintra.com.ar/2026/12/24/la-gestion-de-emiliano-durand-demoro-meses-un-bacheo-urgente-de-434-millones/",
-          "source": "El Intra",
-          "date": "Thu, 24 Dec 2026 12:26:00 +0000"
-        },
-        {
-          "title": "Emiliano Durand sumó $1069 millones para publicidad con un decreto que recortó servicios públicos",
-          "link": "https://elintra.com.ar/2026/12/24/emiliano-durand-sumo-1069-millones-para-publicidad-con-un-decreto-que-recorto-servicios-publicos/",
-          "source": "El Intra",
-          "date": "Thu, 24 Dec 2026 14:25:42 +0000"
-        }
-      ]
-    },
-    {
       "id": "3e5bd654d5b7e116",
       "title": "TRAXX: el desafío de operar en alta montaña",
       "items_count": 2,
@@ -846,8 +758,8 @@
         "El Tribuno",
         "El Tribuno - Salta"
       ],
-      "first_seen": "2026-12-24T15:56:23.163508+00:00",
-      "last_seen": "2026-12-24T15:56:24.220705+00:00",
+      "first_seen": "2026-12-24T16:00:08.049709+00:00",
+      "last_seen": "2026-12-24T16:00:09.328943+00:00",
       "items": [
         {
           "title": "TRAXX: el desafío de operar en alta montaña",
@@ -872,8 +784,8 @@
       "sources": [
         "Qué Pasa Salta"
       ],
-      "first_seen": "2026-12-24T15:56:23.162717+00:00",
-      "last_seen": "2026-12-24T15:56:23.162805+00:00",
+      "first_seen": "2026-12-24T16:00:08.048680+00:00",
+      "last_seen": "2026-12-24T16:00:08.048798+00:00",
       "items": [
         {
           "title": "Exportaciones de Salta crecieron 85,3% en 2026 impulsadas por manufacturas y minería - Qué Pasa Salta",

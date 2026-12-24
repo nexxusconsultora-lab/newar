@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-24T15:55:58.962990+00:00",
+  "generated_at": "2026-12-24T15:59:45.532417+00:00",
   "by_politician": {
     "eje-roberto-dib-ashur": {
       "total": 122,
-      "positivo": 24,
+      "positivo": 25,
       "negativo": 11,
-      "neutral": 87,
-      "score_sum": 76
+      "neutral": 86,
+      "score_sum": 78
     },
-    "snac-gonzalo-guzman-coraita": {
-      "total": 57,
-      "positivo": 8,
-      "negativo": 8,
-      "neutral": 41,
-      "score_sum": -1
+    "dip-guillermo-alejandro-kripper": {
+      "total": 24,
+      "positivo": 0,
+      "negativo": 1,
+      "neutral": 23,
+      "score_sum": -2
     },
     "concejal-laura-jorge-saravia": {
       "total": 58,
@@ -22,39 +22,18 @@
       "neutral": 38,
       "score_sum": -28
     },
-    "concejal-malvina-gareca": {
-      "total": 59,
-      "positivo": 5,
-      "negativo": 13,
-      "neutral": 41,
-      "score_sum": -21
-    },
-    "concejal-eliana-del-valle-chuchuy": {
-      "total": 13,
-      "positivo": 4,
-      "negativo": 1,
-      "neutral": 8,
-      "score_sum": 7
-    },
     "dip-matias-monteagudo": {
-      "total": 25,
+      "total": 27,
       "positivo": 1,
       "negativo": 4,
-      "neutral": 20,
+      "neutral": 22,
       "score_sum": -6
     },
-    "sen-gonzalo-caro-davalos": {
-      "total": 13,
-      "positivo": 3,
-      "negativo": 2,
-      "neutral": 8,
-      "score_sum": 8
-    },
     "gustavo-saenz": {
-      "total": 722,
+      "total": 721,
       "positivo": 214,
       "negativo": 116,
-      "neutral": 392,
+      "neutral": 391,
       "score_sum": 290
     },
     "eje-ignacio-jarsun": {
@@ -244,13 +223,6 @@
       "positivo": 2,
       "negativo": 3,
       "neutral": 13,
-      "score_sum": -2
-    },
-    "dip-guillermo-alejandro-kripper": {
-      "total": 23,
-      "positivo": 0,
-      "negativo": 1,
-      "neutral": 22,
       "score_sum": -2
     },
     "dnac-carlos-raul-zapata": {
@@ -910,29 +882,24 @@
       "negativo": 0,
       "neutral": 3,
       "score_sum": 0
+    },
+    "dip-ana-laura-cordoba": {
+      "total": 2,
+      "positivo": 0,
+      "negativo": 0,
+      "neutral": 2,
+      "score_sum": 0
     }
   },
   "by_day": {
-    "2023-01-25": {
+    "2022-03-13": {
       "eje-roberto-dib-ashur": {
         "total": 1,
-        "score_sum": 0
-      },
-      "dip-francisco-fabio-rodriguez": {
-        "total": 1,
-        "score_sum": 0
+        "score_sum": 2
       }
     },
-    "2026-02-11": {
-      "snac-gonzalo-guzman-coraita": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "snac-flavia-royon": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "snac-emilia-orozco": {
+    "2023-05-01": {
+      "dip-guillermo-alejandro-kripper": {
         "total": 1,
         "score_sum": 0
       }
@@ -943,42 +910,8 @@
         "score_sum": 0
       }
     },
-    "2025-06-13": {
-      "concejal-malvina-gareca": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "sen-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": -2
-      }
-    },
-    "2024-06-15": {
-      "concejal-eliana-del-valle-chuchuy": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-manuel-pailler": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2019-12-19": {
       "dip-matias-monteagudo": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-02-07": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dnac-yolanda-vega": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-alejandro-fabian-valenzuela-perez": {
         "total": 1,
         "score_sum": 0
       }
@@ -15444,6 +15377,12 @@
         "total": 1,
         "score_sum": -2
       }
+    },
+    "2023-05-06": {
+      "dip-ana-laura-cordoba": {
+        "total": 1,
+        "score_sum": 0
+      }
     }
   },
   "politicians": [
@@ -19297,27 +19236,23 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 28
+      "count": 27
     },
     {
       "term": "gustavo",
-      "count": 15
-    },
-    {
-      "term": "pasa",
       "count": 14
     },
     {
+      "term": "pasa",
+      "count": 13
+    },
+    {
       "term": "contra",
-      "count": 11
+      "count": 10
     },
     {
       "term": "transener",
       "count": 6
-    },
-    {
-      "term": "elintra",
-      "count": 5
     },
     {
       "term": "gobernador",
@@ -19336,10 +19271,6 @@
       "count": 5
     },
     {
-      "term": "tribuno",
-      "count": 4
-    },
-    {
       "term": "háganse",
       "count": 4
     },
@@ -19353,6 +19284,14 @@
     },
     {
       "term": "fallo",
+      "count": 4
+    },
+    {
+      "term": "insfrán",
+      "count": 4
+    },
+    {
+      "term": "adolescentes",
       "count": 4
     }
   ],
