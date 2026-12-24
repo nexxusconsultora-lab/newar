@@ -1,5 +1,37 @@
 [
   {
+    "id": "1c6b1eff6894b3a8",
+    "match_in": "titulo",
+    "politician_id": "gustavo-saenz",
+    "politician_name": "Gustavo Sáenz",
+    "title": "Sáenz ya es gobernador de Salta - Qué Pasa Salta",
+    "quote": null,
+    "legal_signal": false,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONXVyQTJFMTN0RFVpcVRERHVZV2RSa2hKODdvUzh2UnM5NTdsRk92Wjgwb2xwQWZfaGN0QVl2aUdjVmlRTUNvYzJNMWo3MlF5SHpvWVZrUGktNnl1YWxYOGl2R2ZFSVQ3TEcwNWVGOHdlMXc2Tlp5bkZrR3RTNV9WSEJHbEg0d1hJSmhfcXNDX0F3djhSVkRLV0VGUQ?oc=5",
+    "source": "Qué Pasa Salta",
+    "published": "Sun, 10 Nov 2019 08:00:00 GMT",
+    "published_iso": "2019-11-10T08:00:00+00:00",
+    "collected_at": "2026-12-24T08:37:49.618131+00:00",
+    "sentiment_score": 0,
+    "sentiment_label": "neutral"
+  },
+  {
+    "id": "c7b6e78ccf62b19f",
+    "match_in": null,
+    "politician_id": "gustavo-saenz",
+    "politician_name": "Gustavo Sáenz",
+    "title": "Gustavo Sáenz estalló contra las transportistas de energía: “Háganse cargo”",
+    "quote": "Háganse cargo",
+    "legal_signal": false,
+    "link": "https://elintra.com.ar/2026/12/23/gustavo-saenz-estallo-contra-transportistas-energia-haganse-cargo/",
+    "source": "El Intra",
+    "published": "Thu, 24 Dec 2026 02:35:11 +0000",
+    "published_iso": "2026-12-24T02:35:11+00:00",
+    "collected_at": "2026-12-24T08:37:45.603462+00:00",
+    "sentiment_score": -1,
+    "sentiment_label": "negativo"
+  },
+  {
     "id": "b7e2492e3e82af39",
     "match_in": "titulo",
     "politician_id": "concejal-pablo-emanuel-lopez",
@@ -62402,35 +62434,5 @@
     "sentiment_score": -2,
     "sentiment_label": "negativo",
     "published_iso": "2026-07-01T07:00:00+00:00"
-  },
-  {
-    "id": "8a7d7fe7a4f8ea16",
-    "politician_id": "dip-daniel-alejandro-segura-gimenez",
-    "politician_name": "Daniel Alejandro Segura Giménez",
-    "title": "Noticia: Gustavo Sáenz acompañó el acto de jura de los diputados provinciales - Gobierno de la Provincia de Salta, Argentina",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWdKaUdMWVd3RjNnOEo5a2xGaEkyODRWWmNOQWhCQ0dTNUlIRnVFamVkQllYcld6RTJieGNWVTRPaTJUNXpVNElwQTZ6QVprdE5xOGlhRk04Uk50ckphNDFHWUIwMml5bW1RWVd1RHlxQVhxNWVEckQ4Mkh2dmNsYnItWURDU0hNeTRjUHNheEVKWVhUMUhpUDhIMUNDS3ZaNWpCeHo4cmo3alFSc0djRF93TTRKZVk?oc=5",
-    "source": "Gobierno de la Provincia de Salta, Argentina",
-    "published": "Mon, 27 Nov 2023 08:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:55.191804+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2023-11-27T08:00:00+00:00"
-  },
-  {
-    "id": "b45276158fa64eaa",
-    "politician_id": "dip-daniel-alejandro-segura-gimenez",
-    "politician_name": "Daniel Alejandro Segura Giménez",
-    "title": "Güemes deberá elegir entre 10 candidatos a intendente - informatesalta.com.ar",
-    "quote": null,
-    "legal_signal": false,
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWFfdmpvUkdQR3V6TU5MM3pUQ3hGOGRNeVo3aWtOOUJPRWZ3Z3RhSmdUTjdxUVU4aF9VbG9WeXVvVDFOVjZmVGdWQW9XbThIMlRjNS1RRVczZ2c3Q1RMc1NDeDdQbzZUaGJ4N21ZLTFOZVRjRm1SRXFydGlKdGF6dm90VVhTRjhBamZGY2FqdVlBcm9Yb0pQVGE5TDhxZWJNMlNHcnYzVzlEbkVGQU9GT0oxUHY1YURUVnBTONIBywFBVV95cUxOVEI4dkJfX0RxSS1abjMwOXlXWmh3cC1FLVJxcHladmJ6TW1FUGJWWk1kc1ZfTlkzN0ppMkgxX3l3Y0dyekVRZFNTNC0wVXpUV1lXVmozVHFERjNOZjhPc01xWEd1MkQyZkJVYndSdlBBdW9rQkpQSjh2S2poZ19EeHV6c0pxZnZyQ1B5TUY4Z21kVmdJZHZkaHdNY1VWeDVRZ2xRVlozdHdPUkRzR2ozbFRFQndjaVpTQ1Z2OHNXLTdwYzBzRjV0cnlpMA?oc=5",
-    "source": "informatesalta.com.ar",
-    "published": "Mon, 08 May 2023 07:00:00 GMT",
-    "collected_at": "2026-09-20T16:40:54.550939+00:00",
-    "sentiment_score": 0,
-    "sentiment_label": "neutral",
-    "published_iso": "2023-05-08T07:00:00+00:00"
   }
 ]

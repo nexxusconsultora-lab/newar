@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-24T01:58:38.667187+00:00",
+  "generated_at": "2026-12-24T08:39:51.018989+00:00",
   "by_politician": {
+    "gustavo-saenz": {
+      "total": 716,
+      "positivo": 214,
+      "negativo": 114,
+      "neutral": 388,
+      "score_sum": 294
+    },
     "concejal-pablo-emanuel-lopez": {
       "total": 75,
       "positivo": 5,
       "negativo": 30,
       "neutral": 40,
       "score_sum": -54
-    },
-    "gustavo-saenz": {
-      "total": 714,
-      "positivo": 214,
-      "negativo": 113,
-      "neutral": 387,
-      "score_sum": 295
     },
     "dnac-yolanda-vega": {
       "total": 36,
@@ -611,10 +611,10 @@
       "score_sum": 1
     },
     "dip-daniel-alejandro-segura-gimenez": {
-      "total": 14,
+      "total": 12,
       "positivo": 0,
       "negativo": 6,
-      "neutral": 8,
+      "neutral": 6,
       "score_sum": -12
     },
     "dip-rogelio-guaipo-segundo": {
@@ -920,6 +920,26 @@
     }
   },
   "by_day": {
+    "2019-11-10": {
+      "gustavo-saenz": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "dip-adrian-alfredo-valenzuela-giantomasi": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-monica-gabriela-juarez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-24": {
+      "gustavo-saenz": {
+        "total": 3,
+        "score_sum": -3
+      }
+    },
     "2026-07-17": {
       "concejal-pablo-emanuel-lopez": {
         "total": 1,
@@ -935,12 +955,6 @@
       },
       "concejal-laura-jorge-saravia": {
         "total": 1,
-        "score_sum": -2
-      }
-    },
-    "2026-12-24": {
-      "gustavo-saenz": {
-        "total": 2,
         "score_sum": -2
       }
     },
@@ -8294,10 +8308,6 @@
       "dip-fabio-enrique-lopez": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-daniel-alejandro-segura-gimenez": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-10-16": {
@@ -8432,20 +8442,6 @@
       "concejal-jose-luis-arias": {
         "total": 1,
         "score_sum": -2
-      }
-    },
-    "2019-11-10": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-adrian-alfredo-valenzuela-giantomasi": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-monica-gabriela-juarez": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-12-04": {
@@ -15479,12 +15475,6 @@
         "total": 1,
         "score_sum": 0
       }
-    },
-    "2023-05-08": {
-      "dip-daniel-alejandro-segura-gimenez": {
-        "total": 1,
-        "score_sum": 0
-      }
     }
   },
   "politicians": [
@@ -19338,7 +19328,7 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 27
+      "count": 23
     },
     {
       "term": "gustavo",
@@ -19346,14 +19336,14 @@
     },
     {
       "term": "pasa",
-      "count": 12
-    },
-    {
-      "term": "pablo",
-      "count": 5
+      "count": 11
     },
     {
       "term": "contra",
+      "count": 6
+    },
+    {
+      "term": "pablo",
       "count": 5
     },
     {
@@ -19365,23 +19355,11 @@
       "count": 5
     },
     {
-      "term": "derecho",
-      "count": 5
-    },
-    {
-      "term": "admisión",
-      "count": 5
-    },
-    {
-      "term": "pidió",
+      "term": "gobernador",
       "count": 4
     },
     {
       "term": "navidad",
-      "count": 4
-    },
-    {
-      "term": "reelección",
       "count": 4
     },
     {
@@ -19393,7 +19371,19 @@
       "count": 4
     },
     {
-      "term": "gobernador",
+      "term": "adolescentes",
+      "count": 4
+    },
+    {
+      "term": "madres",
+      "count": 4
+    },
+    {
+      "term": "balance",
+      "count": 4
+    },
+    {
+      "term": "legislativo",
       "count": 4
     }
   ],
