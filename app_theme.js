@@ -2,6 +2,7 @@
 (function(){
   try{
     document.documentElement.setAttribute('data-theme',localStorage.getItem('newar_tema_v1')==='light'?'light':'dark');
+    if(localStorage.getItem('newar_menu_cerrado')==='1')document.documentElement.classList.add('sbc');
   }catch(e){
     document.documentElement.setAttribute('data-theme','dark');
   }

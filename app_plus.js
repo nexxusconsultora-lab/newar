@@ -23,9 +23,10 @@ const nbNueva=(t,x)=>{const n={id:uid(),t:t||'',x:x||'',g:[],pin:0,c:Date.now(),
 let NBF={q:'',tag:'',ancho:0,abierto:false};
 
 const css=document.createElement('style');css.textContent=`
-#nbfab{position:fixed;right:1rem;bottom:calc(4.4rem + env(safe-area-inset-bottom,0px));z-index:30;width:3.3rem;height:3.3rem;border-radius:50%;border:2px solid var(--ink);background:var(--clay);color:var(--onclay);font-size:1.45rem;line-height:1;cursor:grab;box-shadow:0 3px 12px rgba(0,0,0,.35);touch-action:none;user-select:none;padding:0}
-#nbfab:hover{filter:brightness(1.08)}#nbfab.dr{cursor:grabbing;transform:scale(1.08)}#nbfab b{position:absolute;top:-.3rem;right:-.3rem;min-width:1.15rem;height:1.15rem;border-radius:.6rem;background:var(--ink);color:var(--paper);font:700 .68rem/1.15rem system-ui,sans-serif;padding:0 .2rem;box-sizing:border-box}
-#nbp{position:fixed;z-index:31;right:.8rem;bottom:calc(8.2rem + env(safe-area-inset-bottom,0px));width:min(25rem,calc(100vw - 1.6rem));max-height:min(40rem,calc(100vh - 6rem));display:flex;flex-direction:column;background:var(--raised);color:var(--ink);border:2px solid var(--ink);border-radius:.6rem;box-shadow:0 8px 28px rgba(0,0,0,.4);font-size:.88rem}
+#nbfab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:30;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);background:var(--raised);color:var(--claytx,var(--clay));display:inline-flex;align-items:center;justify-content:center;cursor:grab;box-shadow:0 6px 18px -6px rgba(16,30,50,.38);touch-action:none;user-select:none;padding:0;transition:transform .15s,border-color .15s,background .15s,box-shadow .15s}
+#nbfab svg{width:1.18rem;height:1.18rem;display:block;pointer-events:none}
+#nbfab:hover{border-color:var(--clay);background:var(--clay);color:var(--onclay);box-shadow:0 8px 22px -6px var(--glow)}#nbfab.dr{cursor:grabbing;transform:scale(1.06)}#nbfab b{position:absolute;top:-.22rem;right:-.22rem;min-width:1.1rem;height:1.1rem;border-radius:.6rem;background:var(--clay);color:var(--onclay);font:700 .64rem/1.1rem Inter,system-ui,sans-serif;padding:0 .2rem;box-sizing:border-box}
+#nbp{position:fixed;z-index:31;right:.8rem;bottom:calc(4.4rem + env(safe-area-inset-bottom,0px));width:min(25rem,calc(100vw - 1.6rem));max-height:min(40rem,calc(100vh - 6rem));display:flex;flex-direction:column;background:var(--raised);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--clay);border-radius:14px;box-shadow:0 16px 40px -12px rgba(0,0,0,.42);font-size:.88rem}
 #nbp.w{width:min(46rem,calc(100vw - 1.6rem))}#nbp[hidden]{display:none}
 #nbp header{display:flex;align-items:center;gap:.3rem;padding:.45rem .6rem;border-bottom:1px solid var(--line)}#nbp header b{flex:1}
 #nbp button,#nbp input,#nbp textarea,#nbp select{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:.3rem;padding:.25rem .5rem}
@@ -53,9 +54,9 @@ const css=document.createElement('style');css.textContent=`
 @media(max-width:640px){#nbp{right:.4rem;left:.4rem;width:auto!important;bottom:calc(7.8rem + env(safe-area-inset-bottom,0px))}}
 `;document.head.appendChild(css);
 
-document.body.insertAdjacentHTML('beforeend',`<button id="nbfab" type="button" aria-label="Abrir el anotador" title="Anotador (Alt+N). Arrastralo para moverlo.">📝</button><button id="nbsel" type="button">📝 Anotar</button>
+document.body.insertAdjacentHTML('beforeend',`<button id="nbfab" type="button" aria-label="Abrir el anotador" title="Anotador (Alt+N). Arrastralo para moverlo."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button><button id="nbsel" type="button">Anotar selección</button>
 <section id="nbp" role="dialog" aria-label="Anotador" hidden>
-<header><b>📝 Anotador</b><button type="button" data-nb="new" title="Nota nueva" aria-label="Nota nueva">＋ Nueva</button><button type="button" data-nb="wide" title="Ancho / angosto" aria-label="Cambiar ancho">⤢</button><button type="button" data-nb="close" title="Cerrar (Esc)" aria-label="Cerrar">✕</button></header>
+<header><b>Anotador</b><button type="button" data-nb="new" title="Nota nueva" aria-label="Nota nueva">＋ Nueva</button><button type="button" data-nb="wide" title="Ancho / angosto" aria-label="Cambiar ancho">⤢</button><button type="button" data-nb="close" title="Cerrar (Esc)" aria-label="Cerrar">✕</button></header>
 <div class="nbs"><input type="search" id="nbq" placeholder="Buscar en mis notas" aria-label="Buscar en mis notas" autocomplete="off"><div id="nbtags"></div></div>
 <div id="nbl"></div><div id="nbe"></div>
 <footer><button type="button" data-nb="txt">⭳ Todo en .txt</button><button type="button" data-nb="json">⭳ Copia de seguridad</button><button type="button" data-nb="imp">⭱ Importar</button><input type="file" id="nbimp" accept=".json,application/json" hidden><span id="nbcnt"></span></footer></section>`);

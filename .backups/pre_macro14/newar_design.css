@@ -1,0 +1,711 @@
+/* ===== NEWAR · Macro 13 — Sistema Visual Editorial Blueprint Unificado (newar_design.css) =====
+   Fuente única de verdad visual sobre index.html y todos los módulos inyectados.
+   Paleta oficial Blueprint: Paper (#F3EEE2) / Raised (#FBF8F1) / Ink (#211D1A) / Soft (#5C554C) /
+   Line (#D9D1BF) / Clay (#B1502E) / Indigo (#2B3A55) / Positivo (#4C7A5D) / Negativo (#8B3A3A),
+   con modo oscuro cálido equilibrado y tipografía Newsreader + Inter con numerales tabulares. */
+
+:root[data-theme=light] {
+  color-scheme: light;
+  --paper: #F3EEE2;
+  --raised: #FBF8F1;
+  --bar: #FBF8F1;
+  --ink: #211D1A;
+  --soft: #5C554C;
+  --line: #D9D1BF;
+  --field: #9B907E;
+  --clay: #B1502E;
+  --onclay: #FFFFFF;
+  --indigo: #2B3A55;
+  --onind: #FFFFFF;
+  --pos: #4C7A5D;
+  --postx: #2F5D40;
+  --neg: #8B3A3A;
+  --negtx: #8B3A3A;
+  --neu: #6F665A;
+  --warn: #F6E7D8;
+  --gold: #8A5A2B;
+  --hov: #EBE4D4;
+  --sel: rgba(177, 80, 46, .12);
+  --glow: rgba(43, 58, 85, .14);
+}
+
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --paper: #211D1A;
+  --raised: #2B2621;
+  --bar: #1A1714;
+  --ink: #F3EEE2;
+  --soft: #B9B0A0;
+  --line: #45403A;
+  --field: #7A7166;
+  --clay: #D97A52;
+  --onclay: #211D1A;
+  --indigo: #9DB1D8;
+  --onind: #211D1A;
+  --pos: #4C7A5D;
+  --postx: #8AC49E;
+  --neg: #8B3A3A;
+  --negtx: #E59A9A;
+  --neu: #92897B;
+  --warn: #3A2C22;
+  --gold: #D9A773;
+  --hov: #352F29;
+  --sel: rgba(217, 122, 82, .16);
+  --glow: rgba(157, 177, 216, .16);
+}
+
+html, body {
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+body:not(.hud) {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  font: 15px/1.55 Inter, system-ui, -apple-system, sans-serif !important;
+}
+
+/* Eliminar brillos, granulados, neón y velos decorativos */
+html::after, body::after,
+.card::before, .trust li::before, .person::before, .pnl::before, .box::before {
+  display: none !important;
+  content: none !important;
+}
+
+.wrap, .person, .card, .pnl, .pf-card, .pf-head, .mside, .banner, .trust li,
+.e10-card, .e10-dos-card, .ws-head, .ws-workbench, .ws-flow-out, .nw-hoy-card {
+  box-shadow: none !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Tipografía editorial jerarquizada */
+body:not(.hud) h1,
+body:not(.hud) h2,
+body:not(.hud) h3,
+body:not(.hud) .serif,
+body:not(.hud) .bn-t,
+body:not(.hud) .nw-hoy-title,
+body:not(.hud) .art .t,
+body:not(.hud) .hs .t,
+body:not(.hud) .person h2,
+body:not(.hud) .card .n,
+body:not(.hud) .box b,
+body:not(.hud) .pf-kpi b,
+body:not(.hud) .ws-kpi b,
+body:not(.hud) .e10-est-kpi b,
+body:not(.hud) .nw-demo-hero h2 {
+  font-family: Newsreader, Georgia, serif !important;
+  text-shadow: none !important;
+  text-wrap: balance;
+}
+
+body:not(.hud) h2.sec {
+  font-size: 1.24rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -.01em !important;
+  color: var(--ink) !important;
+  border-bottom: 1px solid var(--line) !important;
+  padding-bottom: .45rem !important;
+  margin: 1.75rem 0 .85rem !important;
+}
+
+body:not(.hud) h2.sec::before {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 1px !important;
+  background: var(--clay) !important;
+}
+
+.card .n {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: var(--ink) !important;
+  font-weight: 700 !important;
+  font-size: 1.75rem !important;
+}
+
+@media (min-width: 960px) {
+  :root[data-theme=light] .grid.mosaic .card:nth-child(1),
+  :root[data-theme=dark] .grid.mosaic .card:nth-child(1) {
+    background: var(--raised) !important;
+    background-image: none !important;
+    color: var(--ink) !important;
+    border: 1px solid var(--line) !important;
+    border-top: 3px solid var(--clay) !important;
+    min-height: 170px !important;
+    justify-content: center !important;
+  }
+  :root[data-theme=light] .grid.mosaic .card:nth-child(1) :is(.n, .l),
+  :root[data-theme=dark] .grid.mosaic .card:nth-child(1) :is(.n, .l) {
+    color: var(--ink) !important;
+    -webkit-text-fill-color: currentColor !important;
+  }
+  :root[data-theme=light] .grid.mosaic .card:nth-child(1) .l,
+  :root[data-theme=dark] .grid.mosaic .card:nth-child(1) .l {
+    color: var(--soft) !important;
+  }
+  .grid.mosaic .card:nth-child(1)::after {
+    display: none !important;
+  }
+  .grid.mosaic .card:nth-child(1) .n {
+    font-size: 3rem !important;
+  }
+}
+
+/* Numerales tabulares uniformes */
+.card .n, .box b, .pf-num, .pf-kpi b, .ws-kpi b, .e10-est-kpi b,
+.kv, .pub, .rv, .hb .meta, table td, table th, nav .upd b, .nw-hoy-ts {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Navegación superior y barra lateral editorial */
+nav.top {
+  background: var(--bar) !important;
+  border-bottom: 1px solid var(--line) !important;
+  box-shadow: none !important;
+}
+nav.top::after {
+  display: none !important;
+}
+
+:root[data-theme=light] nav h1::before {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23211D1A' stroke='%23211D1A' stroke-width='2.8' stroke-linecap='round'%3E%3Cpath d='M50 50L50 12M50 50L50 88M50 50L12 50M50 50L88 50M50 50L23 23M50 50L77 23M50 50L23 77M50 50L77 77'/%3E%3Cg stroke='none'%3E%3Ccircle cx='50' cy='12' r='6'/%3E%3Ccircle cx='50' cy='88' r='6'/%3E%3Ccircle cx='12' cy='50' r='6'/%3E%3Ccircle cx='88' cy='50' r='6'/%3E%3Ccircle cx='23' cy='23' r='6'/%3E%3Ccircle cx='77' cy='23' r='6'/%3E%3Ccircle cx='23' cy='77' r='6'/%3E%3Ccircle cx='77' cy='77' r='6'/%3E%3Ccircle cx='50' cy='50' r='8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") center/68% no-repeat, var(--raised) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+:root[data-theme=dark] nav h1::before {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23F3EEE2' stroke='%23F3EEE2' stroke-width='2.8' stroke-linecap='round'%3E%3Cpath d='M50 50L50 12M50 50L50 88M50 50L12 50M50 50L88 50M50 50L23 23M50 50L77 23M50 50L23 77M50 50L77 77'/%3E%3Cg stroke='none'%3E%3Ccircle cx='50' cy='12' r='6'/%3E%3Ccircle cx='50' cy='88' r='6'/%3E%3Ccircle cx='12' cy='50' r='6'/%3E%3Ccircle cx='88' cy='50' r='6'/%3E%3Ccircle cx='23' cy='23' r='6'/%3E%3Ccircle cx='77' cy='23' r='6'/%3E%3Ccircle cx='23' cy='77' r='6'/%3E%3Ccircle cx='77' cy='77' r='6'/%3E%3Ccircle cx='50' cy='50' r='8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") center/68% no-repeat, var(--raised) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+nav .tabs {
+  background: var(--bar) !important;
+}
+nav .tabs a {
+  border-radius: 6px !important;
+  padding: .46rem .8rem !important;
+  font-size: .84rem !important;
+  color: var(--soft) !important;
+  white-space: nowrap;
+}
+nav .tabs a::before {
+  display: none !important;
+  content: none !important;
+}
+nav .tabs a:hover {
+  color: var(--ink) !important;
+  background: var(--hov) !important;
+}
+nav .tabs a.on {
+  color: var(--ink) !important;
+  background: var(--sel) !important;
+  box-shadow: inset 2px 0 0 var(--clay) !important;
+  font-weight: 600 !important;
+}
+@media (min-width: 900px) {
+  nav .tabs .tg {
+    color: var(--soft) !important;
+    font-size: .68rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: .09em !important;
+  }
+}
+
+/* Portada Hero editorial (reemplaza fondo oscuro #071B33 y neón naranja) */
+.banner {
+  background: var(--raised) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+  border-top: 3px solid var(--clay) !important;
+  border-radius: 10px !important;
+  padding: 1.75rem clamp(1.1rem, 3vw, 2.2rem) !important;
+}
+.banner::after {
+  display: none !important;
+}
+.bn-k {
+  border: 0 !important;
+  padding: 0 !important;
+  color: var(--clay) !important;
+  font-size: .74rem !important;
+  letter-spacing: .1em !important;
+}
+.bn-t {
+  color: var(--ink) !important;
+  font-size: clamp(2.2rem, 5vw, 3.4rem) !important;
+  letter-spacing: .04em !important;
+  font-weight: 700 !important;
+  margin: .35rem 0 .25rem !important;
+}
+.bn-s {
+  color: var(--soft) !important;
+  font-size: 1rem !important;
+  margin: 0 0 1rem !important;
+}
+.bn-lk {
+  border-top: 1px solid var(--line) !important;
+  padding-top: .9rem !important;
+  margin-top: 1rem !important;
+}
+.bn-tile {
+  background: var(--ink) !important;
+  background-image: var(--mark) !important;
+  background-position: center !important;
+  background-size: 62% !important;
+  background-repeat: no-repeat !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--line) !important;
+  width: 44px !important;
+  height: 44px !important;
+}
+:root[data-theme=light] .bn-tile {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23FBF8F1' stroke='%23FBF8F1' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M50 50L50 10M50 50L50 90M50 50L10 50M50 50L90 50M50 50L21.7 21.7M50 50L78.3 21.7M50 50L21.7 78.3M50 50L78.3 78.3'/%3E%3Cg stroke='none'%3E%3Ccircle cx='50' cy='10' r='6.3'/%3E%3Ccircle cx='50' cy='90' r='6.3'/%3E%3Ccircle cx='10' cy='50' r='6.3'/%3E%3Ccircle cx='90' cy='50' r='6.3'/%3E%3Ccircle cx='21.7' cy='21.7' r='6.3'/%3E%3Ccircle cx='78.3' cy='21.7' r='6.3'/%3E%3Ccircle cx='21.7' cy='78.3' r='6.3'/%3E%3Ccircle cx='78.3' cy='78.3' r='6.3'/%3E%3Ccircle cx='50' cy='50' r='8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") center/62% no-repeat, var(--indigo) !important;
+}
+:root[data-theme=dark] .bn-tile {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23211D1A' stroke='%23211D1A' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M50 50L50 10M50 50L50 90M50 50L10 50M50 50L90 50M50 50L21.7 21.7M50 50L78.3 21.7M50 50L21.7 78.3M50 50L78.3 78.3'/%3E%3Cg stroke='none'%3E%3Ccircle cx='50' cy='10' r='6.3'/%3E%3Ccircle cx='50' cy='90' r='6.3'/%3E%3Ccircle cx='10' cy='50' r='6.3'/%3E%3Ccircle cx='90' cy='50' r='6.3'/%3E%3Ccircle cx='21.7' cy='21.7' r='6.3'/%3E%3Ccircle cx='78.3' cy='21.7' r='6.3'/%3E%3Ccircle cx='21.7' cy='78.3' r='6.3'/%3E%3Ccircle cx='78.3' cy='78.3' r='6.3'/%3E%3Ccircle cx='50' cy='50' r='8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") center/62% no-repeat, var(--ink) !important;
+}
+.bn-lt b {
+  color: var(--ink) !important;
+}
+.bn-lt em, .bn-cap {
+  color: var(--soft) !important;
+}
+
+/* Nodo interactivo Hub adaptado a Blueprint */
+.hub .hr { stroke: var(--line) !important; }
+.hub .hl { stroke: var(--line) !important; stroke-width: 1.4 !important; }
+.hub .hp { fill: var(--clay) !important; filter: none !important; }
+.hub .hc { fill: var(--paper) !important; stroke: var(--line) !important; }
+.hub .hn:hover .hc, .hub .hn:focus-visible .hc {
+  fill: var(--clay) !important;
+  stroke: var(--clay) !important;
+  filter: none !important;
+}
+.hub .ht { fill: var(--ink) !important; }
+.hub .hn:hover .ht, .hub .hn:focus-visible .ht { fill: var(--clay) !important; }
+.hub .hcc { fill: var(--indigo) !important; stroke: var(--clay) !important; stroke-opacity: .3 !important; }
+.hub .hcen line { stroke: var(--onind) !important; }
+.hub .hcen circle:not(.hcc) { fill: var(--onind) !important; }
+.hub .hb rect { fill: var(--clay) !important; }
+.hub .hb text { fill: var(--onclay) !important; }
+
+/* Radii, botones y controles consistentes (máx. 10px, cero píldoras decorativas) */
+.card, .mside, .pnl, .pf-card, .pf-head, .el-box, .el-card, .nw-hoy-card,
+.e10-card, .e10-dos-card, .ws-head, .ws-workbench, .ws-flow-out, .trust li,
+.person, .veredicto, .cs, .rx, .seg-w, .rsb, .vd-card, .kt, .e10-est-hub {
+  border-radius: 8px !important;
+  border-color: var(--line);
+}
+
+.box, .pf-kpi, .ws-kpi, .e10-est-kpi, .el-cand, .e10-tl-it, .e10-stmt {
+  border-radius: 6px !important;
+}
+
+.tag, .flag, .med, .dlt, .el-st {
+  border-radius: 4px !important;
+}
+
+.pill, .chips button, .esn button, .sh .x, .el-sub a, .el-fil,
+.e10-btn, .ws-role-btn, .pf-btn, .pf-tab, .ctl input, .ctl select, .ctl button {
+  border-radius: 6px !important;
+}
+
+.pill {
+  text-decoration: none;
+}
+
+.ctl :is(select, button, input:not([type=checkbox]):not([type=radio])),
+.e10-btn, .ws-role-btn, .pf-btn, .pf-tab, .nw-ficha-btn {
+  min-height: 2.35rem;
+}
+
+.e10-btn.on, .ws-role-btn.on, .pf-tab.on, .pf-btn.primary,
+.ctl button.on, .seg button.on, .el-sub a.on, .el-fil.on {
+  background: var(--indigo) !important;
+  color: var(--onind) !important;
+  border-color: var(--indigo) !important;
+  box-shadow: none !important;
+}
+
+/* Contención de bordes izquierdos (máx. 2px para sobriedad editorial) */
+.warn, .cargo, .quote, .med, .art.mc, .news .box, .mrow, .row2.sel, .el-cand {
+  border-left-width: 2px !important;
+}
+
+/* Barra discreta de entorno NEWAR PUBLIC */
+.pf-env-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .35rem .8rem;
+  padding: .42rem .8rem;
+  margin: 0 0 .9rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+  font-size: .78rem;
+  color: var(--soft);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* Portada Ciudadana: Salta y Argentina hoy */
+.nw-hoy-hdr {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .5rem 1rem;
+  margin: 1.4rem 0 .6rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: .35rem;
+}
+.nw-hoy-hdr h2 {
+  margin: 0 !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+.nw-hoy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.5rem), 1fr));
+  gap: .85rem;
+  margin: .75rem 0 1.25rem;
+}
+.nw-hoy-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .55rem;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--raised);
+  min-width: 0;
+}
+.nw-hoy-card:hover {
+  border-color: var(--ink);
+}
+.nw-hoy-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  font-size: .75rem;
+}
+.nw-hoy-title {
+  margin: 0;
+  font: 600 1.04rem/1.35 Newsreader, Georgia, serif;
+  overflow-wrap: anywhere;
+}
+.nw-hoy-title a { text-decoration: none; }
+.nw-hoy-title a:hover { text-decoration: underline; }
+.nw-hoy-ts {
+  font-size: .76rem;
+  color: var(--soft);
+}
+.nw-hoy-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .4rem;
+  padding-top: .45rem;
+  border-top: 1px solid var(--line);
+}
+.nw-ficha-btn {
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 600;
+  padding: .3rem .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+}
+.nw-ficha-btn:hover {
+  border-color: var(--clay);
+  color: var(--clay);
+}
+
+/* Destacado Electoral Salta 2027 */
+.nw-elec-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem 1.2rem;
+  padding: .85rem 1rem;
+  margin: .9rem 0 1.1rem;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--clay) !important;
+  border-radius: 8px;
+}
+
+/* Navegación ciudadana de 9 áreas */
+.nw-citizen-hub {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), 1fr));
+  gap: .7rem;
+  margin: .75rem 0 1.35rem;
+}
+.nw-area-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .35rem;
+  padding: .8rem .95rem;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .15s, background .15s;
+}
+.nw-area-card:hover {
+  border-color: var(--clay);
+  background: var(--hov);
+}
+.nw-area-kicker {
+  font-size: .71rem;
+  font-weight: 600;
+  color: var(--clay);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.nw-area-title {
+  font: 700 1.02rem/1.28 Newsreader, Georgia, serif;
+  color: var(--ink);
+}
+.nw-area-desc {
+  font-size: .79rem;
+  color: var(--soft);
+  line-height: 1.4;
+}
+
+/* Banner de acciones portada (ciudadano / profesional / demo) */
+.nw-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: .75rem 0 0;
+}
+.nw-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .5rem .95rem;
+  border-radius: 6px;
+  background: var(--clay);
+  color: var(--onclay) !important;
+  border: 1px solid var(--clay);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .86rem;
+}
+.nw-cta-primary:hover {
+  opacity: .92;
+}
+.nw-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .5rem .9rem;
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink) !important;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .84rem;
+}
+.nw-cta-secondary:hover {
+  border-color: var(--indigo);
+}
+
+/* Demo Guiada Profesional (#/demo) */
+.nw-demo-hero {
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--indigo);
+  border-radius: 8px;
+  padding: 1.15rem 1.25rem;
+  margin: .5rem 0 1rem;
+}
+.nw-demo-badge {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  padding: .12rem .48rem;
+  border: 1px solid var(--clay);
+  color: var(--clay);
+  background: var(--paper);
+  border-radius: 4px;
+}
+.nw-demo-tracks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .75rem;
+  margin: .85rem 0;
+}
+.nw-demo-track {
+  text-align: left;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+}
+.nw-demo-track:hover {
+  border-color: var(--indigo);
+}
+.nw-demo-track.on {
+  border-color: var(--indigo);
+  border-width: 2px;
+  background: var(--sel);
+}
+.nw-demo-step-list {
+  display: grid;
+  gap: .65rem;
+  margin: .85rem 0;
+}
+.nw-demo-step {
+  padding: .9rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+}
+.nw-demo-step.on {
+  border-color: var(--clay);
+  border-width: 2px;
+}
+
+.nw-more-tools {
+  margin: 1rem 0 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .65rem .9rem;
+  background: var(--raised);
+}
+.nw-more-tools > summary {
+  cursor: pointer;
+  color: var(--ink);
+  font-size: .9rem;
+}
+
+#nw-provenance {
+  margin: 1.2rem 0 .5rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .6rem .9rem;
+  background: var(--paper);
+  font-size: .82rem;
+}
+
+/* Ficha Ciudadana Modal */
+#nw-ficha-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  background: rgba(20, 17, 14, .64);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+#nw-ficha-modal[hidden] { display: none; }
+.nw-modal-card {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  width: min(44rem, 100%);
+  max-height: 86vh;
+  overflow-y: auto;
+  padding: 1.1rem 1.25rem;
+}
+.nw-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .5rem;
+}
+.nw-modal-title {
+  margin: .2rem 0 .75rem;
+  font-family: Newsreader, Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+.nw-modal-body {
+  display: grid;
+  gap: .7rem;
+}
+.nw-ficha-sec {
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--raised);
+  font-size: .86rem;
+}
+.nw-modal-close {
+  font: inherit;
+  font-size: .84rem;
+  font-weight: 600;
+  padding: .35rem .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--raised);
+  color: var(--ink);
+  cursor: pointer;
+}
+.nw-modal-close:hover { border-color: var(--clay); }
+
+/* Estabilidad responsiva 768px y 375px sin desborde horizontal */
+@media (max-width: 768px) {
+  .hero .ctl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+  }
+  .pf-env-bar {
+    font-size: .74rem;
+    padding: .38rem .65rem;
+  }
+  .nw-hoy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero .ctl input[type=search], .hero .ctl button {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+  .nw-elec-banner {
+    padding: .75rem .85rem;
+  }
+  .wrap {
+    padding-left: .75rem;
+    padding-right: .75rem;
+  }
+}

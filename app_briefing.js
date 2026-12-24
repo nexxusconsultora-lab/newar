@@ -194,18 +194,18 @@ function calcula(){
 }
 
 /* ---------- Estilos ---------- */
-const CSS=`.brf{--bl:var(--line,#D9D1BF)}.brf *{box-sizing:border-box}
-.brf .tb{display:flex;flex-wrap:wrap;gap:.5rem .7rem;align-items:center;margin:.6rem 0 1rem}.brf .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--bl)}.brf .seg button{border:0;border-right:1px solid var(--bl);background:var(--raised);color:var(--ink);padding:.4rem .7rem;font:inherit;cursor:pointer;min-height:2.2rem}.brf .seg button:last-child{border-right:0}.brf .seg button[aria-pressed=true]{background:var(--clay);color:var(--onclay,#fff);font-weight:600}
-.brf .kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.6rem;margin:.4rem 0 1.2rem}.brf .kp div{border:1px solid var(--bl);background:var(--raised);padding:.55rem .75rem}.brf .kp b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums;line-height:1.1}.brf .kp span{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+const CSS=`.brf{--bl:var(--line,#D4DCE6)}.brf *{box-sizing:border-box}
+.brf .tb{display:flex;flex-wrap:wrap;gap:.5rem .7rem;align-items:center;margin:.6rem 0 1rem}.brf .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--bl);border-radius:10px;overflow:hidden}.brf .seg button{border:0;border-right:1px solid var(--bl);background:var(--raised);color:var(--ink);padding:.4rem .7rem;font:inherit;cursor:pointer;min-height:2.2rem}.brf .seg button:last-child{border-right:0}.brf .seg button[aria-pressed=true]{background:var(--clay);color:var(--onclay,#17191D);font-weight:700}
+.brf .kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.6rem;margin:.4rem 0 1.2rem}.brf .kp div{border:1px solid var(--bl);background:var(--raised);padding:.55rem .75rem;border-radius:12px}.brf .kp b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums;line-height:1.1}.brf .kp span{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
 .brf h3.sh2{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);border-bottom:1px solid var(--bl);padding-bottom:.35rem;margin:1.6rem 0 .8rem}
 .brf .lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:.8rem}
 .brf .domg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:.75rem;margin:.5rem 0 1rem}
-.brf .domc{border:1px solid var(--bl);background:var(--raised);padding:.7rem .85rem}.brf .domc h4{margin:0 0 .35rem;font-size:.9rem;display:flex;justify-content:space-between;align-items:center}.brf .domc ul{margin:0;padding-left:1rem;font-size:.84rem}.brf .domc li{margin:.25rem 0}
-.brf .st{border:1px solid var(--bl);background:var(--raised);padding:.8rem .95rem;position:relative;display:flex;flex-direction:column;gap:.45rem}.brf .st.p1{border-left:4px solid var(--clay)}
+.brf .domc{border:1px solid var(--bl);background:var(--raised);padding:.7rem .85rem;border-radius:16px}.brf .domc h4{margin:0 0 .35rem;font-size:.9rem;display:flex;justify-content:space-between;align-items:center}.brf .domc ul{margin:0;padding-left:1rem;font-size:.84rem}.brf .domc li{margin:.25rem 0}
+.brf .st{border:1px solid var(--bl);background:var(--raised);padding:.8rem .95rem;position:relative;display:flex;flex-direction:column;gap:.45rem;border-radius:16px}.brf .st.p1{border-left:4px solid var(--clay)}
 .brf .st .rk{position:absolute;top:.5rem;right:.7rem;font-size:1.6rem;font-weight:700;color:var(--bl);font-variant-numeric:tabular-nums;line-height:1}
 .brf .st h4{margin:0;padding-right:2rem;font-size:1.02rem;line-height:1.3;font-weight:600}.brf .st h4 a{color:inherit;text-decoration:none}.brf .st h4 a:hover{text-decoration:underline}
-.brf .meta{font-size:.78rem;color:var(--soft);display:flex;flex-wrap:wrap;gap:.2rem .7rem}.brf .tg{display:inline-block;font-size:.7rem;font-weight:600;padding:.05rem .45rem;border:1px solid currentColor;border-radius:4px;margin-right:.25rem;white-space:nowrap}
-.brf .tg.sal{color:var(--pos,#4C7A5D)}.brf .tg.nac{color:var(--indigo,#2B3A55)}.brf .tg.cru{color:var(--clay,#B1502E)}.brf .tg.tm{color:var(--soft)}
+.brf .meta{font-size:.78rem;color:var(--soft);display:flex;flex-wrap:wrap;gap:.2rem .7rem}.brf .tg{display:inline-block;font-size:.7rem;font-weight:600;padding:.05rem .5rem;border:1px solid currentColor;border-radius:99px;margin-right:.25rem;white-space:nowrap}
+.brf .tg.sal{color:var(--pos,#1E6B47)}.brf .tg.nac{color:var(--indtx,var(--indigo,#142B49))}.brf .tg.cru{color:var(--claytx,var(--clay,#F36B21))}.brf .tg.tm{color:var(--soft)}
 .brf details{font-size:.83rem}.brf details summary{cursor:pointer;color:var(--soft)}.brf details ul{margin:.3rem 0 0 1rem;padding:0}.brf details li{margin:.15rem 0}
 .brf .why{font-size:.74rem;color:var(--soft)}
 .brf .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1.2rem}
@@ -366,7 +366,7 @@ async function pinta(){
  const t=top(d),c=cubiertas(d),ab=Object.entries(lsGet()).map(([k,v])=>Object.assign({k},v)).sort((a,b)=>b.n-a.n||b.t-a.t).slice(0,6);
  const medios=new Set(d.items.map(x=>x.mn)),pS=d.items.filter(x=>x.cat!=='Nacional').length;
  const refTxt=ST.refMode==='realtime'?'respecto al reloj actual':'respecto al último corte recolectado ('+fh(d.ref.maxPublishedMs||d.tmax)+')';
- const delayMsg=(d.ref&&d.ref.hoursBehindRealtime>6)?` El último corte de datos está ${d.ref.hoursBehindRealtime} h detrás de la hora actual.`:'';
+ const delayMsg=(d.ref&&d.ref.hoursBehindRealtime>6)?` Corte: ${d.ref.hoursBehindRealtime} h respecto al reloj actual.`:'';
 
  if(!d.items.length){
   el.innerHTML=`<p class="lede">Ventana analizada ${esc2(refTxt)}: <b>${esc2(fh(d.ini))}</b> a <b>${esc2(fh(d.tmax))}</b>.${esc2(delayMsg)}</p>${barra()}<div class="vac" role="status"><b>Sin novedades verificadas en ese período</b> (${esc2(fh(d.ini))} – ${esc2(fh(d.tmax))}).${d.ex.oldCapturedLate?` Se excluyeron ${d.ex.oldCapturedLate} publicaciones antiguas capturadas tarde.`:''} Probá cambiar a «Ref: Último corte» o ampliar la ventana a 12 h / 24 h / 7 días.</div>${dominiosHTML(d)}${metodo(d)}`;
@@ -377,7 +377,7 @@ async function pinta(){
  el.innerHTML=
  `<p class="lede">Briefing de las últimas <b>${esc2(ST.win==='custom'?(d.horas+' h personalizadas'):ST.win)}</b> ${esc2(refTxt)} (<b>${esc2(fh(d.ini))}</b> a <b>${esc2(fh(d.tmax))}</b>, <code>America/Argentina/Salta</code>).${esc2(delayMsg)}</p>
  ${barra()}
- <div class="tb"><label class="i" style="display:inline-flex;gap:.35rem;align-items:center;font-size:.85rem"><input type="checkbox" data-brf-dep ${ST.deportes?'checked':''}> Incluir deportes</label><button type="button" class="cp" data-brf-copy>Copiar resumen</button><button type="button" class="cp" data-brf-print>Imprimir informe</button><input type="search" id="brfq" class="bq" placeholder="Buscar en titulares… (\"frase\", -excluir, a|b)" aria-label="Buscar palabra en titulares" value="${esc2(ST.q)}"></div>
+ <div class="tb"><label class="i" style="display:inline-flex;gap:.35rem;align-items:center;font-size:.85rem"><input type="checkbox" data-brf-dep ${ST.deportes?'checked':''}> Incluir deportes</label><button type="button" class="cp" data-brf-copy>Copiar resumen</button><button type="button" class="cp" data-brf-print>Imprimir informe</button><input type="search" id="brfq" class="bq" placeholder="Buscar en titulares… (&quot;frase&quot;, -excluir, a|b)" aria-label="Buscar palabra en titulares" value="${esc2(ST.q)}"></div>
  <div class="tb chips" role="group" aria-label="Filtrar por tema o persona"><span class="nota" style="margin:0">Temas:</span><button type="button" data-brf="tema:" aria-pressed="${!ST.tema}">Todos</button>${temas.map(x=>`<button type="button" data-brf="tema:${esc2(x[0])}" aria-pressed="${ST.tema===x[0]}">${esc2(x[0])}</button>`).join('')}${ST.dom?`<button type="button" data-brf="dom:" aria-pressed="true">Dominio: ${esc2(ST.dom)} ✕</button>`:''}${ST.per?`<button type="button" data-brf="per:" aria-pressed="true">Persona: ${esc2(ST.per)} ✕</button>`:''}</div>
  <div class="kp"><div data-kp="expl" role="button" tabindex="0"><b>${nf(d.items.length)}</b><span>publicaciones${d.prev.ok?dlt(d.items.length,d.prev.n):''}</span></div><div data-kp="expl" role="button" tabindex="0"><b>${nf(d.cl.length)}</b><span>hechos únicos</span></div><div data-kp="med" role="button" tabindex="0"><b>${nf(medios.size)}</b><span>fuentes</span></div><div data-kp="sal" role="button" tabindex="0"><b>${d.items.length?Math.round(pS/d.items.length*100):0}%</b><span>ámbito Salta</span></div><div><b>${nf(d.ex.oldCapturedLate)}</b><span>viejas excluidas</span></div></div>
  ${resumenEj(d,temas,pers,medios.size,pS,c)}

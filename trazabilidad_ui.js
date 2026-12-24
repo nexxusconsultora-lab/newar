@@ -37,38 +37,38 @@
   /* ---------- Estilos Etapa 9 (alineados al sistema de tokens de NEWAR) ---------- */
   const css = document.createElement('style');
   css.textContent = `
-.traz-banner{background:var(--raised);border:1px solid var(--line);border-left:4px solid var(--indigo);padding:.85rem 1rem;margin:0 0 1rem;font-size:.86rem}
+.traz-banner{background:var(--raised);border:1px solid var(--line);border-left:4px solid var(--indigo);padding:.85rem 1rem;margin:0 0 1rem;font-size:.86rem;border-radius:16px}
 .traz-banner b{color:var(--ink)}
 .traz-flow{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin:.45rem 0 0;font-size:.76rem;color:var(--soft)}
-.traz-flow span{background:var(--paper);border:1px solid var(--line);padding:.12rem .45rem;border-radius:2px;color:var(--ink);font-weight:600}
-.traz-card{background:var(--raised);border:1px solid var(--line);padding:1rem 1.15rem;margin:.8rem 0;border-radius:2px}
+.traz-flow span{background:var(--paper);border:1px solid var(--line);padding:.12rem .55rem;border-radius:99px;color:var(--ink);font-weight:600}
+.traz-card{background:var(--raised);border:1px solid var(--line);padding:1rem 1.15rem;margin:.8rem 0;border-radius:16px}
 .traz-card.contra{border-left:4px solid var(--neg)}
 .traz-card.ok{border-left:4px solid var(--pos)}
 .traz-card.hist{border-left:4px solid var(--indigo)}
 .traz-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;align-items:flex-start}
 .traz-tags{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center}
 .traz-steps{display:grid;gap:.55rem;margin:.75rem 0 0;border-top:1px solid var(--line);padding-top:.7rem}
-.traz-step{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;border-radius:2px;font-size:.84rem;overflow-wrap:anywhere}
+.traz-step{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;border-radius:12px;font-size:.84rem;overflow-wrap:anywhere}
 .traz-step h4{margin:0 0 .25rem;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;color:var(--soft)}
-.traz-quote{border-left:3px solid var(--clay);padding:.25rem 0 .25rem .75rem;margin:.35rem 0;font:italic .95rem/1.4 Newsreader,Georgia,serif}
+.traz-quote{border-left:3px solid var(--clay);padding:.25rem 0 .25rem .75rem;margin:.35rem 0;font:italic .95rem/1.4 Inter,system-ui,sans-serif}
 .traz-quote.contra{border-left-color:var(--neg)}
-.traz-ficha{background:var(--raised);border:1px solid var(--ink);padding:1rem 1.15rem;margin:.75rem 0;border-radius:2px}
+.traz-ficha{background:var(--raised);border:1px solid var(--line);padding:1rem 1.15rem;margin:.75rem 0;border-radius:16px}
 .traz-ficha-head{display:flex;justify-content:space-between;gap:.6rem;align-items:flex-start;flex-wrap:wrap}
 .traz-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.45rem .9rem;margin:.6rem 0;font-size:.83rem}
 .traz-kv div{border-bottom:1px dashed var(--line);padding-bottom:.25rem}
 .traz-kv dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--soft)}
 .traz-kv dd{margin:0;font-weight:600;overflow-wrap:anywhere}
-.traz-btn{font:inherit;font-size:.78rem;padding:.24rem .6rem;border:1px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer;border-radius:2px;white-space:nowrap}
+.traz-btn{font:inherit;font-size:.78rem;padding:.24rem .6rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;border-radius:10px;white-space:nowrap}
 .traz-btn:hover{background:var(--raised);border-color:var(--clay)}
-.traz-btn.on{background:var(--indigo);color:var(--onind);border-color:var(--indigo)}
+.traz-btn.on{background:var(--btn-on,var(--indigo));color:var(--onind);border-color:var(--clay)}
 .traz-pills{display:flex;flex-wrap:wrap;gap:.35rem;margin:.7rem 0}
-.traz-tab{font:inherit;font-size:.82rem;padding:.3rem .7rem;border:1px solid var(--line);background:var(--raised);color:var(--ink);cursor:pointer;border-radius:99px}
-.traz-tab.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.traz-tab{font:inherit;font-size:.82rem;padding:.3rem .7rem;border:1px solid var(--line);background:var(--raised);color:var(--ink);cursor:pointer;border-radius:10px}
+.traz-tab.on{background:var(--btn-on,var(--indigo));color:var(--onind);border-color:var(--clay)}
 .traz-muni{border-top:1px solid var(--line);margin-top:1rem;padding-top:.8rem}
-.traz-mrow{border:1px solid var(--line);background:var(--paper);padding:.55rem .7rem;margin:.45rem 0;border-radius:2px;font-size:.84rem}
+.traz-mrow{border:1px solid var(--line);background:var(--paper);padding:.55rem .7rem;margin:.45rem 0;border-radius:12px;font-size:.84rem}
 .traz-mrow .nm{font-size:.9rem}
 .traz-sec{margin-top:1.25rem;padding-top:.85rem;border-top:1px solid var(--line)}
-.traz-empty{background:var(--raised);border:1px dashed var(--line);padding:1rem;margin:.8rem 0;font-size:.88rem}
+.traz-empty{background:var(--raised);border:1px dashed var(--line);padding:1rem;margin:.8rem 0;font-size:.88rem;border-radius:16px}
 .traz-prov{margin-top:.3rem;font-size:.78rem;color:var(--soft)}
 .tag.traz-rech{background:var(--neg);color:#fff}
 .tag.traz-acep{background:var(--pos);color:#fff}

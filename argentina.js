@@ -68,7 +68,7 @@ const CSS=`
 @media(min-width:861px){.ar-hud{margin-right:14rem}}
 @media(max-width:860px){.ar-hud{padding-top:3.6rem;margin-right:3.9rem}}
 .ar-leg i{border-color:rgba(128,128,128,.5)}
-#arl text.tl{fill:#211D1A;stroke:rgba(255,255,255,.88)}#arl text.td{fill:#fff;stroke:rgba(0,0,0,.62)}#arl text.e{fill:var(--soft);stroke:var(--paper)}
+#arl text.tl{fill:#17191D;stroke:rgba(255,255,255,.88)}#arl text.td{fill:#fff;stroke:rgba(0,0,0,.62)}#arl text.e{fill:var(--soft);stroke:var(--paper)}
 .ar-grid .ar-herrb{display:inline-block}.ar-herrb[aria-pressed=true]{background:var(--clay);color:var(--onclay,#fff)}
 .ar-grid:not(.fs):not(.herr) .ar-tb{display:none}
 .apg path{transition:fill .55s cubic-bezier(.4,0,.2,1),filter .25s,stroke .2s,stroke-width .2s}

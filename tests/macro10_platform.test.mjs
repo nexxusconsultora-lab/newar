@@ -3,12 +3,14 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
+import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const express = require('express');
 const platformCore = require('../platform_core.js');
 const { createPlatformService } = require('../platform_server.js');
+const ownerSecurity = require('../owner_security.js');
 
 const ROOT = process.cwd();
 
@@ -101,15 +103,17 @@ async function runTests() {
   // 4. Servidor real aislado: auth scrypt, RBAC, aislamiento multi-org, respaldos SHA-256 e integridad
   const tmpStore = fs.mkdtempSync(path.join(os.tmpdir(), 'newar-m10-test-'));
   const app = express();
-  const svc = createPlatformService({ rootDir: ROOT, storeDir: tmpStore });
+  const TEST_BOOTSTRAP_TOK = 'test-m10-bootstrap-token-998877665544332211';
+  const svc = createPlatformService({ rootDir: ROOT, storeDir: tmpStore, ownerBootstrapToken: TEST_BOOTSTRAP_TOK });
   svc.attachToExpress(app, express);
   const srv = await new Promise((resolve) => {
     const s = http.createServer(app);
     s.listen(0, '127.0.0.1', () => resolve(s));
   });
   const baseUrl = `http://127.0.0.1:${srv.address().port}`;
-  const ownerPass = 'ClaveOwner12!';
+  const ownerPass = 'ClaveMaestraSegura#26!';
   const userPass = 'ClaveUser12!';
+  let ownerTotpSecret = '';
 
   try {
     let ownerToken = '';
@@ -121,32 +125,63 @@ async function runTests() {
       assert.equal(JSON.stringify(r.data).includes('passwordHash'), false);
     });
 
-    await check('Reclamo único de NEWAR OWNER con scrypt y bloqueo de segundo reclamo (409)', async () => {
-      const bad = await httpReq(baseUrl, 'POST', '/api/auth/owner/claim', { email: 'own@test.org', passcode: 'corta' });
-      assert.equal(bad.status, 400);
-
-      const ok = await httpReq(baseUrl, 'POST', '/api/auth/owner/claim', {
+    await check('Bootstrap exclusivo por CLI crea OWNER único, bloquea ruta HTTP (404) y es idempotente', async () => {
+      const removedRoute = await httpReq(baseUrl, 'POST', '/api/auth/owner/claim', {
         email: 'owner@nexus.org',
-        nombre: 'Director',
-        passcode: ownerPass
+        passcode: ownerPass,
+        bootstrap_token: TEST_BOOTSTRAP_TOK
       });
-      assert.equal(ok.status, 201);
-      assert.ok(ok.data.token);
-      assert.equal(ok.data.user.role, 'owner');
-      ownerToken = ok.data.token;
+      assert.equal(removedRoute.status, 404);
 
-      const second = await httpReq(baseUrl, 'POST', '/api/auth/owner/claim', {
-        email: 'otro@test.org',
+      const envBoot = Object.assign({}, process.env, {
+        NEWAR_OWNER_BOOTSTRAP_TOKEN: TEST_BOOTSTRAP_TOK,
+        NEWAR_OWNER_INIT_PASSWORD: ownerPass
+      });
+      execFileSync(process.execPath, ['scripts/bootstrap_owner.js', '--email', 'owner@nexus.org', '--name', 'Director', '--store-dir', tmpStore], {
+        cwd: ROOT,
+        env: envBoot,
+        stdio: 'pipe'
+      });
+      const out2 = execFileSync(process.execPath, ['scripts/bootstrap_owner.js', '--email', 'otro@test.org', '--store-dir', tmpStore], {
+        cwd: ROOT,
+        env: envBoot,
+        encoding: 'utf8'
+      });
+      assert.match(out2, /Idempotente/i);
+
+      const loginPre = await httpReq(baseUrl, 'POST', '/api/auth/login', {
+        kind: 'owner',
+        email: 'owner@nexus.org',
         passcode: ownerPass
       });
-      assert.equal(second.status, 409);
+      assert.equal(loginPre.status, 200);
+      assert.ok(loginPre.data.token);
+      assert.equal(loginPre.data.user.role, 'owner');
+      ownerToken = loginPre.data.token;
+
+      // Enrolar MFA TOTP obligatorio
+      const mfaStart = await httpReq(baseUrl, 'POST', '/api/owner/mfa/enroll/start', {}, ownerToken);
+      assert.equal(mfaStart.status, 200);
+      ownerTotpSecret = mfaStart.data.manual_secret;
+      const stepNow = Math.floor(Date.now() / 1000 / ownerSecurity.TOTP_STEP_SECONDS);
+      const mfaConfirm = await httpReq(baseUrl, 'POST', '/api/owner/mfa/enroll/confirm', {
+        totp_code: ownerSecurity.computeTotp(ownerTotpSecret, stepNow)
+      }, ownerToken);
+      assert.equal(mfaConfirm.status, 200);
+      assert.equal(mfaConfirm.data.recovery_codes.length, 10);
     });
 
-    await check('Login Owner rechaza clave errónea (401), permite correcta y aplica rate limit (429)', async () => {
-      const wrong = await httpReq(baseUrl, 'POST', '/api/auth/login', { kind: 'owner', passcode: 'Incorrecta99' });
+    await check('Login Owner rechaza clave errónea (401), permite correcta con MFA y aplica rate limit (429)', async () => {
+      const wrong = await httpReq(baseUrl, 'POST', '/api/auth/login', { kind: 'owner', email: 'owner@nexus.org', passcode: 'Incorrecta99' });
       assert.equal(wrong.status, 401);
 
-      const good = await httpReq(baseUrl, 'POST', '/api/auth/login', { kind: 'owner', passcode: ownerPass });
+      const nextStep = Math.floor(Date.now() / 1000 / ownerSecurity.TOTP_STEP_SECONDS) + 1;
+      const good = await httpReq(baseUrl, 'POST', '/api/auth/login', {
+        kind: 'owner',
+        email: 'owner@nexus.org',
+        passcode: ownerPass,
+        totp_code: ownerSecurity.computeTotp(ownerTotpSecret, nextStep)
+      });
       assert.equal(good.status, 200);
       assert.ok(good.data.token);
       ownerToken = good.data.token;

@@ -1,0 +1,904 @@
+/* ===== NEWAR · Macro 14 — Sistema Visual Institucional Original (newar_design.css) =====
+   Fuente única de verdad visual sobre index.html y todos los módulos de NEWAR.
+   Identidad institucional oficial:
+   - Azul noche:            #142B49
+   - Naranja institucional: #F36B21
+   - Blanco:                #FFFFFF
+   - Grafito:               #17191D
+   Con derivados neutros funcionales para bordes, contraste tipográfico AA y estados semánticos. */
+
+:root[data-theme=light] {
+  color-scheme: light;
+  --paper: #FFFFFF;
+  --raised: #F4F7FA;
+  --bar: #142B49;
+  --ink: #17191D;
+  --soft: #4B5565;
+  --line: #D4DCE6;
+  --field: #8B96A6;
+  --clay: #F36B21;
+  --claytx: #B94A0F;
+  --onclay: #17191D;
+  --indigo: #142B49;
+  --indtx: #142B49;
+  --onind: #FFFFFF;
+  --btn-on: #142B49;
+  --pos: #1E6B47;
+  --postx: #18583A;
+  --neg: #B4232C;
+  --negtx: #9E1C24;
+  --neu: #5B6574;
+  --warn: #FFF4EC;
+  --gold: #F36B21;
+  --hov: #EBF0F6;
+  --sel: rgba(243, 107, 33, .12);
+  --glow: rgba(20, 43, 73, .16);
+}
+
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --paper: #17191D;
+  --raised: #1D2532;
+  --bar: #142B49;
+  --ink: #FFFFFF;
+  --soft: #B8C4D4;
+  --line: #2B3D56;
+  --field: #516888;
+  --clay: #F36B21;
+  --claytx: #F36B21;
+  --onclay: #17191D;
+  --indigo: #142B49;
+  --indtx: #9EC0EB;
+  --onind: #FFFFFF;
+  --btn-on: #1F4475;
+  --pos: #1E7E52;
+  --postx: #68D39B;
+  --neg: #C5303A;
+  --negtx: #F58990;
+  --neu: #7D899B;
+  --warn: #2C2119;
+  --gold: #F36B21;
+  --hov: #23334B;
+  --sel: rgba(243, 107, 33, .16);
+  --glow: rgba(243, 107, 33, .16);
+}
+
+html, body {
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+body:not(.hud) {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  font: 15px/1.5 Inter, system-ui, -apple-system, sans-serif !important;
+}
+
+/* Eliminar brillos excesivos, granulados, neón y velos decorativos */
+html::after, body::after,
+.card::before, .trust li::before, .person::before, .pnl::before, .box::before {
+  display: none !important;
+  content: none !important;
+}
+
+.wrap, .person, .card, .pnl, .pf-card, .pf-head, .mside, .banner, .trust li,
+.e10-card, .e10-dos-card, .ws-head, .ws-workbench, .ws-flow-out, .nw-hoy-card {
+  box-shadow: none !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Tipografía institucional limpia (Inter + monoespaciada tabular para cifras y fechas) */
+body:not(.hud) h1,
+body:not(.hud) h2,
+body:not(.hud) h3,
+body:not(.hud) .serif,
+body:not(.hud) .bn-t,
+body:not(.hud) .nw-hoy-title,
+body:not(.hud) .art .t,
+body:not(.hud) .hs .t,
+body:not(.hud) .person h2,
+body:not(.hud) .card .n,
+body:not(.hud) .box b,
+body:not(.hud) .pf-kpi b,
+body:not(.hud) .ws-kpi b,
+body:not(.hud) .e10-est-kpi b,
+body:not(.hud) .nw-demo-hero h2 {
+  font-family: Inter, system-ui, -apple-system, sans-serif !important;
+  text-shadow: none !important;
+  text-wrap: balance;
+}
+
+body:not(.hud) h2.sec {
+  font-size: 1.08rem !important;
+  font-weight: 700 !important;
+  letter-spacing: .04em !important;
+  text-transform: uppercase !important;
+  color: var(--ink) !important;
+  border-bottom: 1px solid var(--line) !important;
+  padding-bottom: .45rem !important;
+  margin: 1.75rem 0 .85rem !important;
+}
+
+body:not(.hud) h2.sec::before {
+  width: 6px !important;
+  height: 14px !important;
+  border-radius: 2px !important;
+  background: var(--clay) !important;
+}
+
+.card .n {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: var(--ink) !important;
+  font-weight: 800 !important;
+  font-size: 1.75rem !important;
+}
+
+@media (min-width: 960px) {
+  :root[data-theme=light] .grid.mosaic .card:nth-child(1),
+  :root[data-theme=dark] .grid.mosaic .card:nth-child(1) {
+    background: #142B49 !important;
+    background-image: none !important;
+    color: #FFFFFF !important;
+    border: 1px solid #264873 !important;
+    border-top: 3px solid #F36B21 !important;
+    min-height: 170px !important;
+    justify-content: center !important;
+  }
+  :root[data-theme=light] .grid.mosaic .card:nth-child(1) :is(.n, .l),
+  :root[data-theme=dark] .grid.mosaic .card:nth-child(1) :is(.n, .l) {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: currentColor !important;
+  }
+  :root[data-theme=light] .grid.mosaic .card:nth-child(1) .l,
+  :root[data-theme=dark] .grid.mosaic .card:nth-child(1) .l {
+    color: #C7D4E5 !important;
+  }
+  .grid.mosaic .card:nth-child(1)::after {
+    display: none !important;
+  }
+  .grid.mosaic .card:nth-child(1) .n {
+    font-size: 3rem !important;
+  }
+}
+
+/* Numerales tabulares uniformes */
+.card .n, .box b, .pf-num, .pf-kpi b, .ws-kpi b, .e10-est-kpi b,
+.kv, .pub, .rv, .hb .meta, table td, table th, nav .upd b, .nw-hoy-ts {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Navegación superior y barra lateral institucional (#142B49 + #FFFFFF + #F36B21) */
+nav.top {
+  background: var(--bar) !important;
+  color: #FFFFFF !important;
+  border-bottom: 2px solid #F36B21 !important;
+  box-shadow: none !important;
+}
+nav.top::after {
+  display: none !important;
+}
+
+nav h1 {
+  color: #FFFFFF !important;
+  font-family: Inter, system-ui, sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: .18em !important;
+}
+
+nav .upd, nav .upd #upd, nav .upd #live {
+  color: #C9D6E6 !important;
+}
+nav .upd b, nav #clock {
+  color: #FFFFFF !important;
+}
+
+nav .row .lv {
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, .26) !important;
+  background: rgba(255, 255, 255, .07) !important;
+  border-radius: 6px !important;
+}
+nav .row .lv:hover {
+  border-color: #F36B21 !important;
+  background: rgba(243, 107, 33, .2) !important;
+}
+
+:root[data-theme=light] nav h1::before,
+:root[data-theme=dark] nav h1::before {
+  width: 34px !important;
+  height: 34px !important;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23142B49' stroke='%23142B49' stroke-width='2.8' stroke-linecap='round'%3E%3Cpath d='M50 50L50 12M50 50L50 88M50 50L12 50M50 50L88 50M50 50L23 23M50 50L77 23M50 50L23 77M50 50L77 77'/%3E%3Cg stroke='none'%3E%3Ccircle cx='50' cy='12' r='6'/%3E%3Ccircle cx='50' cy='88' r='6'/%3E%3Ccircle cx='12' cy='50' r='6'/%3E%3Ccircle cx='88' cy='50' r='6'/%3E%3Ccircle cx='23' cy='23' r='6'/%3E%3Ccircle cx='77' cy='23' r='6'/%3E%3Ccircle cx='23' cy='77' r='6'/%3E%3Ccircle cx='77' cy='77' r='6'/%3E%3Ccircle cx='50' cy='50' r='8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") center/66% no-repeat, #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, .35) !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+}
+
+nav .tabs {
+  background: var(--bar) !important;
+  border-top-color: #24456E !important;
+  border-right-color: #24456E !important;
+}
+nav .tabs a {
+  border-radius: 6px !important;
+  padding: .46rem .8rem !important;
+  font-size: .84rem !important;
+  color: #DCE6F2 !important;
+  white-space: nowrap;
+}
+nav .tabs a::before {
+  display: none !important;
+  content: none !important;
+}
+nav .tabs a:hover {
+  color: #FFFFFF !important;
+  background: rgba(255, 255, 255, .1) !important;
+}
+nav .tabs a.on {
+  color: #FFFFFF !important;
+  background: rgba(243, 107, 33, .2) !important;
+  box-shadow: inset 3px 0 0 #F36B21 !important;
+  font-weight: 600 !important;
+}
+@media (min-width: 900px) {
+  nav .tabs {
+    border-right: 1px solid #24456E !important;
+  }
+  nav .tabs .tg {
+    color: #F36B21 !important;
+    font-size: .68rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: .09em !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Portada Hero institucional (#142B49 + #FFFFFF + #F36B21) */
+.banner {
+  background: #142B49 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #264873 !important;
+  border-top: 3px solid #F36B21 !important;
+  border-radius: 10px !important;
+  padding: 1.75rem clamp(1.1rem, 3vw, 2.2rem) !important;
+}
+.banner::after {
+  display: none !important;
+}
+.bn-k {
+  border: 0 !important;
+  padding: 0 !important;
+  color: #F36B21 !important;
+  font-size: .74rem !important;
+  font-weight: 700 !important;
+  letter-spacing: .12em !important;
+}
+.bn-t {
+  color: #FFFFFF !important;
+  font-size: clamp(2.2rem, 5vw, 3.4rem) !important;
+  letter-spacing: .08em !important;
+  font-weight: 800 !important;
+  margin: .35rem 0 .25rem !important;
+}
+.bn-s {
+  color: #D2DCE8 !important;
+  font-size: 1rem !important;
+  margin: 0 0 1rem !important;
+}
+.bn-lk {
+  border-top: 1px solid rgba(255, 255, 255, .16) !important;
+  padding-top: .9rem !important;
+  margin-top: 1rem !important;
+}
+.bn-tile,
+:root[data-theme=light] .bn-tile,
+:root[data-theme=dark] .bn-tile {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23142B49' stroke='%23142B49' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M50 50L50 10M50 50L50 90M50 50L10 50M50 50L90 50M50 50L21.7 21.7M50 50L78.3 21.7M50 50L21.7 78.3M50 50L78.3 78.3'/%3E%3Cg stroke='none'%3E%3Ccircle cx='50' cy='10' r='6.3'/%3E%3Ccircle cx='50' cy='90' r='6.3'/%3E%3Ccircle cx='10' cy='50' r='6.3'/%3E%3Ccircle cx='90' cy='50' r='6.3'/%3E%3Ccircle cx='21.7' cy='21.7' r='6.3'/%3E%3Ccircle cx='78.3' cy='21.7' r='6.3'/%3E%3Ccircle cx='21.7' cy='78.3' r='6.3'/%3E%3Ccircle cx='78.3' cy='78.3' r='6.3'/%3E%3Ccircle cx='50' cy='50' r='8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") center/62% no-repeat, #FFFFFF !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(255, 255, 255, .28) !important;
+  width: 44px !important;
+  height: 44px !important;
+}
+.bn-lt b {
+  color: #FFFFFF !important;
+}
+.bn-lt em, .bn-cap {
+  color: #C4D1E2 !important;
+}
+
+/* Nodo interactivo Hub institucional (#142B49 + #FFFFFF + #F36B21, sin neón) */
+.hub .hr { stroke: rgba(255, 255, 255, .18) !important; }
+.hub .h2 { stroke: rgba(255, 255, 255, .1) !important; }
+.hub .hl { stroke: rgba(255, 255, 255, .36) !important; stroke-width: 1.4 !important; }
+.hub .hp { fill: #F36B21 !important; filter: none !important; }
+.hub .hc { fill: #1A365C !important; stroke: rgba(255, 255, 255, .42) !important; }
+.hub .hn:hover .hc, .hub .hn:focus-visible .hc {
+  fill: #F36B21 !important;
+  stroke: #FFFFFF !important;
+  filter: none !important;
+}
+.hub .ht { fill: #E7EEF7 !important; }
+.hub .hn:hover .ht, .hub .hn:focus-visible .ht { fill: #FFFFFF !important; }
+.hub .hcc { fill: #F36B21 !important; stroke: rgba(255, 255, 255, .3) !important; }
+.hub .hcen line { stroke: #142B49 !important; }
+.hub .hcen circle:not(.hcc) { fill: #142B49 !important; }
+.hub .hb rect { fill: #F36B21 !important; }
+.hub .hb text { fill: #17191D !important; }
+
+/* Radii, botones y controles consistentes */
+.card, .mside, .pnl, .pf-card, .pf-head, .el-box, .el-card, .nw-hoy-card,
+.e10-card, .e10-dos-card, .ws-head, .ws-workbench, .ws-flow-out, .trust li,
+.person, .veredicto, .cs, .rx, .seg-w, .rsb, .vd-card, .kt, .e10-est-hub {
+  border-radius: 8px !important;
+  border-color: var(--line);
+}
+
+.box, .pf-kpi, .ws-kpi, .e10-est-kpi, .el-cand, .e10-tl-it, .e10-stmt {
+  border-radius: 6px !important;
+}
+
+.tag, .flag, .med, .dlt, .el-st {
+  border-radius: 4px !important;
+}
+
+.pill, .chips button, .esn button, .sh .x, .el-sub a, .el-fil,
+.e10-btn, .ws-role-btn, .pf-btn, .pf-tab, .ctl input, .ctl select, .ctl button {
+  border-radius: 6px !important;
+}
+
+.pill {
+  text-decoration: none;
+}
+
+.ctl :is(select, button, input:not([type=checkbox]):not([type=radio])),
+.e10-btn, .ws-role-btn, .pf-btn, .pf-tab, .nw-ficha-btn {
+  min-height: 2.35rem;
+}
+
+.e10-btn.on, .ws-role-btn.on, .pf-tab.on,
+.ctl button.on, .seg button.on, .el-sub a.on, .el-fil.on {
+  background: var(--btn-on) !important;
+  color: #FFFFFF !important;
+  border-color: var(--clay) !important;
+  box-shadow: none !important;
+}
+
+/* Contraste seguro en modo oscuro para enlaces/badges que usaban --indigo */
+:root[data-theme=dark] details summary {
+  color: var(--indtx);
+}
+:root[data-theme=dark] .e10-badge.ctr,
+:root[data-theme=dark] .mnd .tg.l,
+:root[data-theme=dark] .nxc .b.nac {
+  border-color: var(--indtx);
+  color: var(--indtx);
+}
+
+/* Contención de bordes izquierdos */
+.warn, .cargo, .quote, .med, .art.mc, .news .box, .mrow, .row2.sel, .el-cand {
+  border-left-width: 3px !important;
+}
+
+/* Barra discreta de entorno NEWAR PUBLIC */
+.pf-env-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .35rem .8rem;
+  padding: .42rem .8rem;
+  margin: 0 0 .9rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--clay);
+  border-radius: 8px;
+  background: var(--raised);
+  font-size: .78rem;
+  color: var(--soft);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* Portada Ciudadana: Salta y Argentina hoy */
+.nw-hoy-hdr {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .5rem 1rem;
+  margin: 1.4rem 0 .6rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: .35rem;
+}
+.nw-hoy-hdr h2 {
+  margin: 0 !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+.nw-hoy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.5rem), 1fr));
+  gap: .85rem;
+  margin: .75rem 0 1.25rem;
+}
+.nw-hoy-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .55rem;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--raised);
+  min-width: 0;
+}
+.nw-hoy-card:hover {
+  border-color: var(--clay);
+}
+.nw-hoy-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  font-size: .75rem;
+}
+.nw-hoy-title {
+  margin: 0;
+  font: 600 1.02rem/1.35 Inter, system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.nw-hoy-title a { text-decoration: none; }
+.nw-hoy-title a:hover { text-decoration: underline; }
+.nw-hoy-ts {
+  font-size: .76rem;
+  color: var(--soft);
+}
+.nw-hoy-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .4rem;
+  padding-top: .45rem;
+  border-top: 1px solid var(--line);
+}
+.nw-ficha-btn {
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 600;
+  padding: .3rem .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+}
+.nw-ficha-btn:hover {
+  border-color: var(--clay);
+  color: var(--claytx);
+}
+
+/* Destacado Electoral Salta 2027 */
+.nw-elec-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem 1.2rem;
+  padding: .85rem 1rem;
+  margin: .9rem 0 1.1rem;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--clay) !important;
+  border-radius: 8px;
+}
+
+/* Navegación ciudadana de 9 áreas */
+.nw-citizen-hub {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), 1fr));
+  gap: .7rem;
+  margin: .75rem 0 1.35rem;
+}
+.nw-area-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .35rem;
+  padding: .8rem .95rem;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--indigo);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .15s, background .15s;
+}
+.nw-area-card:hover {
+  border-color: var(--clay);
+  border-top-color: var(--clay);
+  background: var(--hov);
+}
+.nw-area-kicker {
+  font-size: .71rem;
+  font-weight: 700;
+  color: var(--claytx);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+.nw-area-title {
+  font: 700 1.01rem/1.28 Inter, system-ui, sans-serif;
+  color: var(--ink);
+}
+.nw-area-desc {
+  font-size: .79rem;
+  color: var(--soft);
+  line-height: 1.4;
+}
+
+/* Acciones portada (ciudadano / profesional / demo) */
+.nw-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: .75rem 0 0;
+}
+.nw-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .5rem .95rem;
+  border-radius: 6px;
+  background: var(--clay);
+  color: var(--onclay) !important;
+  border: 1px solid var(--clay);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .86rem;
+}
+.nw-cta-primary:hover {
+  opacity: .92;
+}
+.nw-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .5rem .9rem;
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink) !important;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .84rem;
+}
+.nw-cta-secondary:hover {
+  border-color: var(--clay);
+}
+.banner .nw-cta-secondary {
+  background: rgba(255, 255, 255, .1);
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, .3);
+}
+.banner .nw-cta-secondary:hover {
+  border-color: #F36B21;
+  background: rgba(243, 107, 33, .2);
+}
+
+/* Demo Guiada Profesional (#/demo) */
+.nw-demo-hero {
+  background: #142B49;
+  color: #FFFFFF;
+  border: 1px solid #264873;
+  border-top: 3px solid #F36B21;
+  border-radius: 8px;
+  padding: 1.15rem 1.25rem;
+  margin: .5rem 0 1rem;
+}
+.nw-demo-hero .lede,
+.nw-demo-hero .meta {
+  color: #D2DCE8 !important;
+}
+.nw-demo-hero .nw-cta-secondary {
+  background: rgba(255, 255, 255, .1);
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, .3);
+}
+.nw-demo-hero .nw-cta-secondary:hover {
+  border-color: #F36B21;
+}
+.nw-demo-badge {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  padding: .12rem .48rem;
+  border: 1px solid var(--clay);
+  color: var(--claytx);
+  background: var(--paper);
+  border-radius: 4px;
+}
+.nw-demo-hero .nw-demo-badge {
+  background: #F36B21;
+  color: #17191D;
+  border-color: #F36B21;
+}
+.nw-demo-tracks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .75rem;
+  margin: .85rem 0;
+}
+.nw-demo-track {
+  text-align: left;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+}
+.nw-demo-track:hover {
+  border-color: var(--clay);
+}
+.nw-demo-track.on {
+  border-color: var(--clay);
+  border-width: 2px;
+  background: var(--sel);
+}
+.nw-demo-step-list {
+  display: grid;
+  gap: .65rem;
+  margin: .85rem 0;
+}
+.nw-demo-step {
+  padding: .9rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+}
+.nw-demo-step.on {
+  border-color: var(--clay);
+  border-width: 2px;
+}
+
+.nw-more-tools {
+  margin: 1rem 0 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .65rem .9rem;
+  background: var(--raised);
+}
+.nw-more-tools > summary {
+  cursor: pointer;
+  color: var(--ink);
+  font-size: .9rem;
+}
+
+#nw-provenance {
+  margin: 1.2rem 0 .5rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .6rem .9rem;
+  background: var(--raised);
+  font-size: .82rem;
+}
+
+/* Ficha Ciudadana Modal */
+#nw-ficha-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  background: rgba(20, 43, 73, .72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+#nw-ficha-modal[hidden] { display: none; }
+.nw-modal-card {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--clay);
+  border-radius: 8px;
+  width: min(44rem, 100%);
+  max-height: 86vh;
+  overflow-y: auto;
+  padding: 1.1rem 1.25rem;
+}
+.nw-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .5rem;
+}
+.nw-modal-title {
+  margin: .2rem 0 .75rem;
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+.nw-modal-body {
+  display: grid;
+  gap: .7rem;
+}
+.nw-ficha-sec {
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--raised);
+  font-size: .86rem;
+}
+.nw-modal-close {
+  font: inherit;
+  font-size: .84rem;
+  font-weight: 600;
+  padding: .35rem .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--raised);
+  color: var(--ink);
+  cursor: pointer;
+}
+.nw-modal-close:hover { border-color: var(--clay); }
+
+/* Alineación institucional de sala de control (HUD), mapas fullscreen y comparador #nxcmp */
+:is(body.hud, .mgrid.mfs, .pzw.fs) {
+  --paper: #17191D;
+  --raised: #1D2532;
+  --bar: #142B49;
+  --line: #2B3D56;
+  --field: #516888;
+  --ink: #FFFFFF;
+  --soft: #B8C4D4;
+  --clay: #F36B21;
+  --onclay: #17191D;
+  --indigo: #142B49;
+  --onind: #FFFFFF;
+  --pos: #1E7E52;
+  --postx: #68D39B;
+  --neg: #C5303A;
+  --negtx: #F58990;
+  --neu: #7D899B;
+  --warn: #2C2119;
+  --hov: #23334B;
+  --sel: rgba(243, 107, 33, .18);
+  --glow: rgba(243, 107, 33, .24);
+  color-scheme: dark;
+}
+body.hud {
+  background: #17191D !important;
+  background-image: none !important;
+}
+body.hud::before, body.hud::after {
+  display: none !important;
+}
+body.hud nav.top {
+  background: #142B49 !important;
+  border-bottom: 2px solid #F36B21 !important;
+  box-shadow: none !important;
+}
+body.hud nav h1 {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  color: #FFFFFF !important;
+}
+body.hud #hudbar {
+  background: #142B49 !important;
+  border-top: 2px solid #F36B21 !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+}
+body.hud #hudbar .hl i {
+  background: #F36B21 !important;
+  box-shadow: none !important;
+}
+body.hud #hudrot.on {
+  background: #F36B21 !important;
+  color: #17191D !important;
+}
+body.hud :is(.card, .box, .person, .rx, .seg-w, .cs, .veredicto, .pnl, .pgrid .prow, .kt, .vd-card, .nxbx) {
+  background: #1D2532 !important;
+  background-image: none !important;
+  border: 1px solid #2B3D56 !important;
+  box-shadow: none !important;
+}
+body.hud :is(.card .n, .box b, .kv) {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  color: #FFFFFF !important;
+  text-shadow: none !important;
+}
+.mgrid.mfs, .pzw.fs {
+  background: #17191D !important;
+  background-image: none !important;
+}
+.mgrid.mfs .mside, .mgrid.mfs.mc .mcol > .ctl,
+:is(.mgrid.mfs, .pzw.fs) .pzt, .pzw.fs .pzh {
+  background: #1D2532 !important;
+  border-color: #2B3D56 !important;
+  box-shadow: none !important;
+}
+#nxcmp {
+  background: rgba(20, 43, 73, .82) !important;
+}
+#nxcmp .cmp-p {
+  background: #17191D !important;
+  border: 1px solid #2B3D56 !important;
+  border-top: 3px solid #F36B21 !important;
+  box-shadow: none !important;
+}
+#nxcmp .rsv {
+  background: #142B49 !important;
+  border-color: #2B3D56 !important;
+}
+
+/* Estabilidad responsiva 768px y 375px sin desborde horizontal */
+@media (max-width: 768px) {
+  .hero .ctl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+  }
+  .pf-env-bar {
+    font-size: .74rem;
+    padding: .38rem .65rem;
+  }
+  .nw-hoy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  nav.top .tbc {
+    padding: 0 .5rem;
+    gap: .3rem;
+  }
+  nav.top .tbr {
+    gap: .25rem;
+    flex-wrap: nowrap;
+  }
+  nav.top .tools {
+    gap: .22rem;
+  }
+  nav.top .tools button {
+    min-width: 1.78rem;
+    width: 1.78rem;
+    height: 1.78rem;
+    padding: 0;
+    font-size: .72rem;
+  }
+  nav.top h1 {
+    font-size: .92rem;
+    letter-spacing: .08em;
+    gap: .38rem;
+  }
+  .hero .ctl input[type=search], .hero .ctl button {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+  .nw-elec-banner {
+    padding: .75rem .85rem;
+  }
+  .wrap {
+    padding-left: .75rem;
+    padding-right: .75rem;
+  }
+}

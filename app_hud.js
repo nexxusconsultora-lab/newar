@@ -1,7 +1,7 @@
 /* ===== Sala de control (HUD): pantalla completa futurista, con barra de titulares en vivo y reloj ===== */
 (()=>{
 const HUD={on:false,how:'',noAuto:false,fse:false,iv:0,rt:0};
-const fsAhora=()=>!!document.fullscreenElement||(matchMedia('(hover:hover) and (pointer:fine)').matches&&innerWidth>=screen.width-1&&innerHeight>=screen.height-1);
+const fsAhora=()=>!!document.fullscreenElement;
 const reloj=()=>{const e=document.getElementById('hudclock');if(!e)return;const n=new Date(),o={timeZone:'America/Argentina/Salta'};e.innerHTML='<b>'+n.toLocaleTimeString('es-AR',Object.assign({hour12:false},o))+'</b><span>'+n.toLocaleDateString('es-AR',Object.assign({weekday:'short',day:'2-digit',month:'short'},o))+'</span>'};
 const kpis=()=>{const e=document.getElementById('hudk');if(!e)return;const T=window.NewarTemporalCore,now=Date.now(),n=(S.news||[]).filter(x=>{const d=T&&T.toMs?T.toMs(x.published_iso||x.published):pd(x.published_iso);return d&&now-d<864e5&&d<=now+36e5}),md=new Set(n.map(x=>medioKey(x.source))),mm=(typeof MEN!=='undefined'?MEN:[]).filter(m=>m._d&&now-m._d<864e5).length;e.innerHTML='<b>24 H</b>'+n.length+' notas · '+md.size+' medios · '+mm+' menciones'};
 const ticker=()=>{const el=document.getElementById('hudtk');if(!el)return;kpis();const T=window.NewarTemporalCore,l=(S.news||[]).slice().sort((a,b)=>T&&T.compareRecords?T.compareRecords(a,b,'desc'):((pd(b.published_iso)||0)-(pd(a.published_iso)||0))).slice(0,16);

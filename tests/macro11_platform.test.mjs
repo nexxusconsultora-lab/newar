@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
+import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
@@ -13,6 +14,7 @@ const clasificacionCore = require('../clasificacion_core.js');
 const electoralSaltaCore = require('../electoral_salta_core.js');
 const platformCore = require('../platform_core.js');
 const { createPlatformService } = require('../platform_server.js');
+const ownerSecurity = require('../owner_security.js');
 
 const ROOT = process.cwd();
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
@@ -211,7 +213,8 @@ test('Integración plataforma: platform_core y platform_server exponen módulos 
 
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'newar-m11-test-'));
   const app = express();
-  const svc = createPlatformService({ rootDir: ROOT, storeDir: tmpDir });
+  const TEST_BOOTSTRAP_TOK = 'test-m11-bootstrap-token-998877665544332211';
+  const svc = createPlatformService({ rootDir: ROOT, storeDir: tmpDir, ownerBootstrapToken: TEST_BOOTSTRAP_TOK });
   svc.attachToExpress(app, express);
 
   const server = http.createServer(app);
@@ -220,14 +223,41 @@ test('Integración plataforma: platform_core y platform_server exponen módulos 
   const baseUrl = `http://127.0.0.1:${port}`;
 
   try {
-    const claimRes = await fetch(`${baseUrl}/api/auth/owner/claim`, {
+    const removedRes = await fetch(`${baseUrl}/api/auth/owner/claim`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: 'owner@newar.local', nombre: 'Owner', passcode: 'ClaveOwner123!' })
+      body: JSON.stringify({ email: 'owner@newar.local', nombre: 'Owner', passcode: 'ClaveMaestraSegura#26!', bootstrap_token: TEST_BOOTSTRAP_TOK })
     });
-    const claimData = await claimRes.json();
-    assert.equal(claimRes.status, 201);
+    assert.equal(removedRes.status, 404);
+
+    execFileSync(process.execPath, ['scripts/bootstrap_owner.js', '--email', 'owner@newar.local', '--name', 'Owner', '--store-dir', tmpDir], {
+      cwd: ROOT,
+      env: Object.assign({}, process.env, {
+        NEWAR_OWNER_BOOTSTRAP_TOKEN: TEST_BOOTSTRAP_TOK,
+        NEWAR_OWNER_INIT_PASSWORD: 'ClaveMaestraSegura#26!'
+      }),
+      stdio: 'pipe'
+    });
+
+    const loginRes = await fetch(`${baseUrl}/api/auth/login`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ kind: 'owner', email: 'owner@newar.local', passcode: 'ClaveMaestraSegura#26!' })
+    });
+    const claimData = await loginRes.json();
+    assert.equal(loginRes.status, 200);
     assert.ok(claimData.token);
+
+    const mfaStart = await (await fetch(`${baseUrl}/api/owner/mfa/enroll/start`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${claimData.token}` }
+    })).json();
+    const stepNow = Math.floor(Date.now() / 1000 / ownerSecurity.TOTP_STEP_SECONDS);
+    await fetch(`${baseUrl}/api/owner/mfa/enroll/confirm`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${claimData.token}` },
+      body: JSON.stringify({ totp_code: ownerSecurity.computeTotp(mfaStart.manual_secret, stepNow) })
+    });
 
     const dashRes = await fetch(`${baseUrl}/api/owner/dashboard`, {
       headers: { Authorization: `Bearer ${claimData.token}` }

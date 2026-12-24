@@ -40,73 +40,74 @@
   css.id = 'etapa10-css';
   css.textContent = `
 .e10-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:.75rem;margin:.8rem 0}
-.e10-card{background:var(--raised);border:1px solid var(--line);padding:.9rem 1rem;border-radius:2px}
-.e10-card h4{margin:.15rem 0 .4rem;font-size:1rem}
+.e10-card{background:var(--raised);border:1px solid var(--line);padding:.9rem 1rem;border-radius:16px}
+.e10-card h4,.e10-dos-card h4,.ws-head h2,.ws-flow-out h4{font-family:Inter,system-ui,sans-serif}
+.e10-card h4{margin:.15rem 0 .4rem;font-size:1.04rem}
 .e10-subnav{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0 1rem}
-.e10-badge{display:inline-block;font-size:.72rem;font-weight:600;padding:.1rem .45rem;border:1px solid var(--line);background:var(--paper);border-radius:2px;margin-right:.25rem}
-.e10-badge.reg{border-color:var(--pos);color:var(--pos)}
-.e10-badge.ctr{border-color:var(--indigo);color:var(--indigo)}
-.e10-badge.ins{border-color:var(--clay);color:var(--clay)}
+.e10-badge{display:inline-block;font-size:.72rem;font-weight:600;padding:.12rem .55rem;border:1px solid var(--line);background:var(--paper);border-radius:99px;margin-right:.25rem}
+.e10-badge.reg{border-color:var(--pos);color:var(--postx,var(--pos))}
+.e10-badge.ctr{border-color:var(--indtx,var(--indigo));color:var(--indtx,var(--indigo))}
+.e10-badge.ins{border-color:var(--clay);color:var(--claytx,var(--clay))}
 .e10-badge.per{border-color:var(--soft);color:var(--soft)}
 .e10-tl{border-left:2px solid var(--line);margin:.75rem 0;padding-left:1rem}
-.e10-tl-it{position:relative;background:var(--raised);border:1px solid var(--line);padding:.65rem .85rem;margin-bottom:.6rem;border-radius:2px}
+.e10-tl-it{position:relative;background:var(--raised);border:1px solid var(--line);padding:.65rem .85rem;margin-bottom:.6rem;border-radius:12px}
 .e10-tl-it::before{content:'';position:absolute;left:-1.38rem;top:.85rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--clay);border:2px solid var(--paper)}
 .e10-cmp-wrap{overflow-x:auto;margin:.8rem 0}
 .e10-cmp{width:100%;border-collapse:collapse;font-size:.86rem;background:var(--raised)}
 .e10-cmp th,.e10-cmp td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top;min-width:12rem}
 .e10-cmp th{background:var(--paper);font-size:.76rem;text-transform:uppercase;letter-spacing:.04em;color:var(--soft);min-width:9rem}
-.e10-doc-box{background:var(--raised);border:1px solid var(--ink);padding:1rem 1.15rem;margin:.8rem 0;border-radius:2px}
-.e10-doc-tb{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;padding:.55rem .75rem;background:var(--paper);border:1px solid var(--line);margin:.6rem 0}
-.e10-doc-sec{background:var(--paper);border:1px solid var(--line);padding:.8rem .95rem;margin:.55rem 0;border-radius:2px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.e10-doc-box{background:var(--raised);border:1px solid var(--line);padding:1rem 1.15rem;margin:.8rem 0;border-radius:16px}
+.e10-doc-tb{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;padding:.55rem .75rem;background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:.6rem 0}
+.e10-doc-sec{background:var(--paper);border:1px solid var(--line);padding:.8rem .95rem;margin:.55rem 0;border-radius:12px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
 .e10-doc-sec mark{background:#f5d565;color:#111;padding:0 .12rem;border-radius:2px}
-.e10-btn{font:inherit;font-size:.8rem;padding:.3rem .65rem;border:1px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer;border-radius:2px;display:inline-flex;align-items:center;gap:.3rem;text-decoration:none}
+.e10-btn{font:inherit;font-size:.8rem;padding:.32rem .68rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;border-radius:10px;display:inline-flex;align-items:center;gap:.3rem;text-decoration:none}
 .e10-btn[hidden]{display:none!important}
-.e10-btn:hover{border-color:var(--clay);background:var(--raised)}
-.e10-btn.on{background:var(--indigo);color:var(--onind);border-color:var(--indigo)}
+.e10-btn:hover{border-color:var(--clay);background:var(--hov,var(--raised))}
+.e10-btn.on{background:var(--btn-on,var(--indigo));color:var(--onind);border-color:var(--clay)}
 .e10-chip-row{display:flex;flex-wrap:wrap;gap:.35rem;margin:.45rem 0}
 .e10-snippet{font-size:.82rem;color:var(--soft);background:var(--paper);border-left:2px solid var(--clay);padding:.25rem .55rem;margin:.35rem 0 0;overflow-wrap:anywhere}
-.e10-stmt{background:var(--raised);border:1px solid var(--line);padding:.75rem .9rem;margin:.55rem 0;border-radius:2px}
-.e10-quote{margin:.4rem 0;padding:.45rem .75rem;border-left:3px solid var(--clay);background:var(--paper);font-style:italic;font-size:.96rem}
+.e10-stmt{background:var(--raised);border:1px solid var(--line);padding:.75rem .9rem;margin:.55rem 0;border-radius:12px}
+.e10-quote{margin:.4rem 0;padding:.45rem .75rem;border-left:2px solid var(--clay);background:var(--paper);font-style:italic;font-size:.96rem}
 .e10-quote.warn{border-left-color:var(--neg)}
 .e10-cmp-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.65rem;margin:.5rem 0}
-.e10-cmp-col{background:var(--paper);border:1px solid var(--line);padding:.55rem .7rem;border-radius:2px}
-.e10-ep-confirmado{border-color:var(--pos);color:var(--pos)}
-.e10-ep-preliminar{border-color:var(--indigo);color:var(--indigo)}
-.e10-ep-posible_relacion{border-color:var(--clay);color:var(--clay)}
+.e10-cmp-col{background:var(--paper);border:1px solid var(--line);padding:.55rem .7rem;border-radius:12px}
+.e10-ep-confirmado{border-color:var(--pos);color:var(--postx,var(--pos))}
+.e10-ep-preliminar{border-color:var(--indtx,var(--indigo));color:var(--indtx,var(--indigo))}
+.e10-ep-posible_relacion{border-color:var(--clay);color:var(--claytx,var(--clay))}
 .e10-ep-pendiente_verificacion{border-color:var(--neg);color:var(--negtx)}
-.e10-graph-wrap{background:var(--raised);border:1px solid var(--line);border-radius:2px;padding:.75rem;margin:.75rem 0;overflow:hidden}
-.e10-graph-svg{width:100%;height:auto;max-height:520px;display:block;background:var(--paper);border:1px solid var(--line)}
+.e10-graph-wrap{background:var(--raised);border:1px solid var(--line);border-radius:16px;padding:.75rem;margin:.75rem 0;overflow:hidden}
+.e10-graph-svg{width:100%;height:auto;max-height:520px;display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px}
 .e10-dos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:.85rem;margin:.75rem 0}
-.e10-dos-card{background:var(--raised);border:1px solid var(--line);padding:.85rem 1rem;border-radius:2px}
-.e10-dos-card h4{margin:0 0 .45rem;font-size:.98rem}
+.e10-dos-card{background:var(--raised);border:1px solid var(--line);padding:.85rem 1rem;border-radius:16px}
+.e10-dos-card h4{margin:0 0 .45rem;font-size:1rem}
 .e10-dos-list{max-height:18rem;overflow-y:auto;margin:.4rem 0}
-.e10-est-hub{background:var(--raised);border:1px solid var(--ink);padding:1rem 1.15rem;margin:.65rem 0 1.25rem;border-radius:2px}
+.e10-est-hub{background:var(--raised);border:1px solid var(--line);border-top:3px solid var(--indigo);padding:1rem 1.15rem;margin:.65rem 0 1.25rem;border-radius:16px}
 .e10-est-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:.6rem;margin:.65rem 0}
-.e10-est-kpi{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;border-radius:2px}
+.e10-est-kpi{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;border-radius:12px}
 .e10-est-kpi b{display:block;font-size:1.3rem;font-variant-numeric:tabular-nums;line-height:1.2}
 .e10-est-kpi span{font-size:.76rem;color:var(--soft)}
-.e10-est-answer{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--indigo);padding:.8rem .95rem;margin:.7rem 0;border-radius:2px}
+.e10-est-answer{background:var(--paper);border:1px solid var(--line);border-left:2px solid var(--indigo);padding:.8rem .95rem;margin:.7rem 0;border-radius:12px}
 .e10-est-answer.gap{border-left-color:var(--clay)}
 .e10-est-meta{font-size:.78rem;color:var(--soft);font-variant-numeric:tabular-nums;margin:.25rem 0}
 .e10-est-num{font-variant-numeric:tabular-nums;font-weight:700}
 .e10-est-bar-row{display:grid;grid-template-columns:minmax(7.5rem,14rem) 1fr auto;gap:.5rem;align-items:center;padding:.25rem 0;font-size:.82rem}
-.e10-est-bar-track{height:.72rem;background:var(--paper);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.e10-est-bar-track{height:.72rem;background:var(--paper);border:1px solid var(--line);border-radius:99px;overflow:hidden}
 .e10-est-bar-fill{height:100%;background:var(--indigo);display:block}
-.e10-est-card24{background:var(--paper);border:1px solid var(--ink);padding:.85rem 1rem;margin:.65rem 0;border-radius:2px}
+.e10-est-card24{background:var(--paper);border:1px solid var(--line);padding:.85rem 1rem;margin:.65rem 0;border-radius:16px}
 .e10-est-grid24{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.45rem .8rem;margin:.55rem 0;font-size:.8rem}
 .e10-est-legacy{margin-top:1.1rem;border-top:2px solid var(--line);padding-top:.85rem}
 .ws-shell{display:block;margin:.5rem 0 1.4rem}
-.ws-head{background:var(--raised);border:1px solid var(--ink);padding:1rem 1.15rem;border-radius:2px;margin-bottom:.85rem}
+.ws-head{background:var(--raised);border:1px solid var(--line);border-top:3px solid var(--indigo);padding:1rem 1.15rem;border-radius:16px;margin-bottom:.85rem}
 .ws-role-strip{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}
-.ws-role-btn{font:inherit;font-size:.8rem;padding:.34rem .72rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;border-radius:2px;white-space:nowrap}
+.ws-role-btn{font:inherit;font-size:.8rem;padding:.34rem .72rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;border-radius:10px;white-space:nowrap}
 .ws-role-btn:hover{border-color:var(--indigo)}
 .ws-role-btn.on{background:var(--indigo);color:var(--onind);border-color:var(--indigo);font-weight:600}
 .ws-kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.55rem;margin:.65rem 0}
-.ws-kpi{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;border-radius:2px}
+.ws-kpi{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;border-radius:12px}
 .ws-kpi b{display:block;font-size:1.25rem;font-variant-numeric:tabular-nums;line-height:1.2}
 .ws-kpi span{font-size:.75rem;color:var(--soft)}
-.ws-workbench{background:var(--raised);border:1px solid var(--line);padding:1rem 1.1rem;border-radius:2px;margin:.75rem 0}
-.ws-flow-out{background:var(--paper);border:1px solid var(--ink);padding:.95rem 1.05rem;margin-top:.75rem;border-radius:2px}
+.ws-workbench{background:var(--raised);border:1px solid var(--line);padding:1rem 1.1rem;border-radius:16px;margin:.75rem 0}
+.ws-flow-out{background:var(--paper);border:1px solid var(--line);padding:.95rem 1.05rem;margin-top:.75rem;border-radius:16px}
 .ws-meta-sep{font-size:.78rem;color:var(--soft);font-variant-numeric:tabular-nums}
 .ws-table-num{font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:640px){
@@ -3987,7 +3988,7 @@
   const origInicio10 = V.inicio;
   V.inicio = function () {
     let html = origInicio10.apply(this, arguments);
-    const quickBar = `<a class="pill" href="#/workspace">Espacio de trabajo</a> <a class="pill" href="#/atlas">Atlas Global OSINT</a> <a class="pill" href="#/seguimientos">Seguimientos estratégicos</a> <a class="pill" href="#/casos">Espacio de Dossiers</a> <a class="pill" href="#/informes">Informes profesionales</a> <a class="pill" href="#/inteligencia/investigar">Investigar con fuentes</a> <a class="pill" href="#/instituciones">Instituciones</a> <a class="pill" href="#/radar">Radar de cambios</a> <a class="pill" href="#/grafo">Grafo verificable</a> <a class="pill" href="#/licitaciones">Licitaciones</a> <a class="pill" href="#/organizaciones">Organizaciones y consultoras</a> <a class="pill" href="#/comparar/temporal:autoridades">Comparador temporal</a> <a class="pill" href="#/elecciones">Elecciones</a> <a class="pill" href="#/elecciones/escenarios">Escenarios D’Hondt</a> <a class="pill" href="#/judicial">Judicial</a> <a class="pill" href="#/documento">Visor documental</a> <a class="pill" href="#/trazabilidad">Trazabilidad</a> `;
+    const quickBar = `<a class="pill" href="#/workspace">Espacio profesional</a> <a class="pill" href="#/demo">Demo guiada</a> <a class="pill" href="#/casos">Dossiers</a> <a class="pill" href="#/atlas">Atlas OSINT</a> <a class="pill" href="#/informes">Informes</a> `;
     const heroAnchor = '<a class="pill" href="#/ejecutivo">Poder Ejecutivo</a>';
     if (html.includes(heroAnchor)) {
       html = html.replace(heroAnchor, quickBar + heroAnchor);
@@ -4000,10 +4001,11 @@
           <span class="meta">Novedades al ingresar, indicadores reales trazables, investigaciones activas y radar temático · Perfil: <b>${hEsc(getPerfilUso())}</b></span>
         </div>
         <div class="e10-chip-row">
-          <a class="e10-btn on" href="#/workspace">🏢 Espacio de trabajo</a>
-          <a class="e10-btn" href="#/seguimientos">🧭 Seguimientos</a>
+          <a class="e10-btn on" href="#/workspace">Espacio profesional</a>
+          <a class="e10-btn" href="#/demo">Demo guiada</a>
+          <a class="e10-btn" href="#/seguimientos">Seguimientos</a>
           <a class="e10-btn" href="#/casos">+ Dossiers</a>
-          <a class="e10-btn" href="#/informes/briefing:general">📄 Briefing de novedades</a>
+          <a class="e10-btn" href="#/informes/briefing:general">Briefing</a>
           <button type="button" class="e10-btn" id="cmd-dl-bundle">⭳ Respaldo JSON</button>
         </div>
       </div>
@@ -4016,9 +4018,9 @@
       <div id="e10-cmd-body"><p class="note" role="status">Cargando cruces del Centro de Comando…</p></div>
     </section>`;
 
-    const areasAnchor = '<h2 class="sec">Explorá por área</h2>';
-    if (html.includes(areasAnchor)) {
-      html = html.replace(areasAnchor, cmdShell + areasAnchor);
+    const cmdAnchor = '<h2 class="sec">Últimas 24 horas</h2>';
+    if (html.includes(cmdAnchor)) {
+      html = html.replace(cmdAnchor, cmdShell + cmdAnchor);
     } else {
       html += cmdShell;
     }
@@ -6135,6 +6137,15 @@
         briefing: 'Ej. Salta, general, Salud, Orán…'
       };
 
+      const wsSvg = {
+        folder: '<svg class="ws-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>',
+        compass: '<svg class="ws-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9"/></svg>',
+        doc: '<svg class="ws-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>',
+        dl: '<svg class="ws-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
+        ext: '<svg class="ws-ic ws-ic-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>',
+        play: '<svg class="ws-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="10 8.5 16 12 10 15.5"/></svg>'
+      };
+
       const renderOperacion = () => `
         <section class="ws-workbench" aria-label="Ejecutor de 6 flujos profesionales completos">
           <div class="traz-ficha-head">
@@ -6148,14 +6159,14 @@
               <a class="e10-btn" href="#/estadisticas">Motor estadístico</a>
             </div>
           </div>
-          <div class="ws-role-strip" role="tablist" aria-label="Seleccionar flujo profesional">
-            ${Object.keys(flowLabels).map(fid => `<button type="button" class="ws-role-btn${WS_ST.flowId === fid ? ' on' : ''}" data-ws-flow="${hEsc(fid)}">${hEsc(flowLabels[fid])}</button>`).join('')}
+          <div class="ws-flow-strip" role="tablist" aria-label="Seleccionar flujo profesional">
+            ${Object.keys(flowLabels).map((fid, idx) => `<button type="button" class="ws-role-btn ws-flow-btn${WS_ST.flowId === fid ? ' on' : ''}" data-ws-flow="${hEsc(fid)}"><span class="ws-step-n">${idx + 1}</span><span>${hEsc(flowLabels[fid].replace(/^\d+\.\s*/, ''))}</span></button>`).join('')}
           </div>
-          <form class="ctl" id="ws-flow-form">
+          <form class="ctl ws-flow-form" id="ws-flow-form">
             <input type="text" id="ws-flow-target" value="${hEsc(WS_ST.target)}" placeholder="${hEsc(flowPlaceholders[WS_ST.flowId] || 'Objetivo del flujo…')}" aria-label="Objetivo del flujo" style="flex:1;min-width:14rem">
-            <button type="submit" class="e10-btn on" id="ws-run-flow">Ejecutar flujo completo</button>
+            <button type="submit" class="e10-btn ws-btn-primary" id="ws-run-flow">Ejecutar flujo completo</button>
           </form>
-          ${WS_ST.saveMsg ? `<p class="note" style="color:var(--pos);font-weight:600;margin:.3rem 0">${hEsc(WS_ST.saveMsg)}</p>` : ''}
+          ${WS_ST.saveMsg ? `<p class="note ws-save-msg">${hEsc(WS_ST.saveMsg)}</p>` : ''}
           <article class="ws-flow-out" id="ws-flow-output">
             <div class="traz-ficha-head">
               <div>
@@ -6163,13 +6174,13 @@
                 <h4 style="margin:.25rem 0;font-size:1.08rem">${hEsc(wf.titulo)}</h4>
                 <p class="meta" style="margin:.2rem 0">${hEsc(wf.resumen)}</p>
               </div>
-              <div class="e10-chip-row">
-                <button type="button" class="e10-btn on" id="ws-save-dos">📁 Guardar en Dossier</button>
-                <button type="button" class="e10-btn" id="ws-follow-obj">🧭 Seguir objeto</button>
-                <a class="e10-btn" href="${hEsc(wf.informe_href)}">📄 Abrir Informe</a>
-                <button type="button" class="e10-btn" id="ws-dl-md">⭳ .md</button>
-                <button type="button" class="e10-btn" id="ws-dl-csv">⭳ .csv</button>
-                <button type="button" class="e10-btn" id="ws-dl-json">⭳ .json</button>
+              <div class="e10-chip-row ws-out-actions">
+                <button type="button" class="e10-btn ws-btn-primary" id="ws-save-dos">${wsSvg.folder}<span>Guardar en Dossier</span></button>
+                <button type="button" class="e10-btn" id="ws-follow-obj">${wsSvg.compass}<span>Seguir objeto</span></button>
+                <a class="e10-btn" href="${hEsc(wf.informe_href)}">${wsSvg.doc}<span>Abrir Informe</span></a>
+                <button type="button" class="e10-btn" id="ws-dl-md">${wsSvg.dl}<span>.md</span></button>
+                <button type="button" class="e10-btn" id="ws-dl-csv">${wsSvg.dl}<span>.csv</span></button>
+                <button type="button" class="e10-btn" id="ws-dl-json">${wsSvg.dl}<span>.json</span></button>
               </div>
             </div>
             <div class="ws-kpi-row">
@@ -6329,31 +6340,54 @@
         ? renderPrimerUso()
         : (WS_ST.tab === 'nexus8' ? renderNexus8() : (WS_ST.tab === 'producto' ? renderProducto() : renderOperacion()));
 
+      const modLinksRaw = [
+        ...roleObj.acciones_rapidas,
+        { label: 'Cronología y comparador', href: '#/comparar' },
+        { label: 'Atlas OSINT', href: '#/atlas' }
+      ];
+      const seenModHref = new Set();
+      const modLinks = modLinksRaw.filter(ac => {
+        if (seenModHref.has(ac.href)) return false;
+        seenModHref.add(ac.href);
+        return true;
+      });
+
       mount.innerHTML = `<div class="ws-shell">
         <header class="ws-head">
-          <div class="traz-ficha-head">
+          <div class="ws-head-top">
             <div>
-              <div class="ws-meta-sep">NEWAR · Nexus Consultora · Costo operativo $0 · Enfoque: <b>${hEsc(roleObj.nombre)}</b> · Nivel conceptual: <b>${hEsc(perfilUso)}</b></div>
-              <h2 class="sec" style="margin:.2rem 0">Espacio de Trabajo de Inteligencia Institucional, Económica y Territorial</h2>
+              <div class="ws-meta-sep">NEWAR · Inteligencia institucional · Enfoque: <b>${hEsc(roleObj.nombre)}</b> · Nivel conceptual: <b>${hEsc(perfilUso)}</b></div>
+              <h2 class="sec ws-title">Espacio de Trabajo de Inteligencia Institucional, Económica y Territorial</h2>
               <p class="meta" style="margin:0">${hEsc(roleObj.subtitulo)}</p>
+              <p class="ws-meta-sep ws-storage-note"><b>Alcance de guardado actual:</b> tus dossiers, notas y seguimientos de esta vista se guardan solo en este navegador (<code>localStorage</code>, modo estático $0). Para cuentas multiusuario e historial aislado por organización usá <a href="#/espacio-clientes">Espacios Clientes (servidor)</a>.</p>
             </div>
-            <select id="ws-tier-sel" aria-label="Nivel conceptual de producto">
-              ${VALID_PERFILES_USO.map(pv => `<option value="${hEsc(pv)}"${perfilUso === pv ? ' selected' : ''}>${hEsc(pv)}</option>`).join('')}
-            </select>
+            <label class="ws-tier-wrap" for="ws-tier-sel">
+              <span class="ws-tier-kicker">Nivel conceptual</span>
+              <select id="ws-tier-sel" class="ws-tier-sel" aria-label="Nivel conceptual de producto">
+                ${VALID_PERFILES_USO.map(pv => `<option value="${hEsc(pv)}"${perfilUso === pv ? ' selected' : ''}>${hEsc(pv)}</option>`).join('')}
+              </select>
+            </label>
           </div>
-          <div class="ws-role-strip" role="group" aria-label="Perfil profesional">
-            ${wsMod.PROFESSIONAL_ROLES.map(r => `<button type="button" class="ws-role-btn${WS_ST.roleId === r.id ? ' on' : ''}" data-ws-role="${hEsc(r.id)}">${hEsc(r.nombre)}</button>`).join('')}
+          <div class="ws-group">
+            <span class="ws-group-label">Perfil profesional</span>
+            <div class="ws-role-strip" role="group" aria-label="Perfil profesional">
+              ${wsMod.PROFESSIONAL_ROLES.map(r => `<button type="button" class="ws-role-btn${WS_ST.roleId === r.id ? ' on' : ''}" data-ws-role="${hEsc(r.id)}" aria-pressed="${WS_ST.roleId === r.id}">${hEsc(r.nombre)}</button>`).join('')}
+            </div>
           </div>
-          <div class="e10-chip-row" aria-label="Accesos rápidos del perfil">
-            ${roleObj.acciones_rapidas.map(ac => `<a class="e10-btn" href="${hEsc(ac.href)}">${hEsc(ac.label)}</a>`).join('')}
+          <div class="ws-group">
+            <span class="ws-group-label">Módulos y accesos directos</span>
+            <div class="ws-mod-strip" aria-label="Accesos rápidos del perfil">
+              ${modLinks.map(ac => `<a class="ws-mod-link" href="${hEsc(ac.href)}"><span>${hEsc(ac.label)}</span>${wsSvg.ext}</a>`).join('')}
+              <a class="ws-mod-link ws-mod-demo" href="#/demo">${wsSvg.play}<span>Ver demo guiada</span></a>
+            </div>
           </div>
         </header>
 
-        <nav class="e10-subnav" role="tablist" aria-label="Vistas del Espacio de Trabajo">
-          <button type="button" class="e10-btn${WS_ST.tab === 'operacion' ? ' on' : ''}" data-ws-tab="operacion" role="tab" aria-selected="${WS_ST.tab === 'operacion'}">Flujos y operación diaria</button>
-          <button type="button" class="e10-btn${WS_ST.tab === 'primeruso' ? ' on' : ''}" data-ws-tab="primeruso" role="tab" aria-selected="${WS_ST.tab === 'primeruso'}">Primera experiencia (7 consultas)</button>
-          <button type="button" class="e10-btn${WS_ST.tab === 'nexus8' ? ' on' : ''}" data-ws-tab="nexus8" role="tab" aria-selected="${WS_ST.tab === 'nexus8'}">Validación 8 Casos Nexus (${nx.aprobados}/${nx.total})</button>
-          <button type="button" class="e10-btn${WS_ST.tab === 'producto' ? ' on' : ''}" data-ws-tab="producto" role="tab" aria-selected="${WS_ST.tab === 'producto'}">Producto, benchmark y validación</button>
+        <nav class="e10-subnav ws-tabs" role="tablist" aria-label="Vistas del Espacio de Trabajo">
+          <button type="button" class="ws-tab${WS_ST.tab === 'operacion' ? ' on' : ''}" data-ws-tab="operacion" role="tab" aria-selected="${WS_ST.tab === 'operacion'}">Flujos y operación diaria</button>
+          <button type="button" class="ws-tab${WS_ST.tab === 'primeruso' ? ' on' : ''}" data-ws-tab="primeruso" role="tab" aria-selected="${WS_ST.tab === 'primeruso'}">Primera experiencia (7 consultas)</button>
+          <button type="button" class="ws-tab${WS_ST.tab === 'nexus8' ? ' on' : ''}" data-ws-tab="nexus8" role="tab" aria-selected="${WS_ST.tab === 'nexus8'}">Validación 8 Casos Nexus (${nx.aprobados}/${nx.total})</button>
+          <button type="button" class="ws-tab${WS_ST.tab === 'producto' ? ' on' : ''}" data-ws-tab="producto" role="tab" aria-selected="${WS_ST.tab === 'producto'}">Producto, benchmark y validación</button>
         </nav>
 
         <div id="ws-tab-panel">${tabHtml}</div>

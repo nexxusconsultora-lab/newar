@@ -124,12 +124,12 @@
     if (document.getElementById("nxv-css")) return;
     var s = document.createElement("style"); s.id = "nxv-css";
     s.textContent =
-      ".nxv button{font:inherit;font-size:.92rem;padding:8px 13px;border-radius:999px;border:1px solid var(--line,#ccc);background:var(--raised,#fff);color:var(--ink,#222);cursor:pointer}" +
+      ".nxv button{font:inherit;font-size:.92rem;padding:8px 13px;border-radius:10px;border:1px solid var(--line,#D4DCE6);background:var(--raised,#F4F7FA);color:var(--ink,#17191D);cursor:pointer}" +
       ".nxv .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}" +
-      ".nxv .chips button[aria-pressed=true]{background:var(--indigo,#2B3A55);color:var(--onind,#fff);border-color:var(--indigo,#2B3A55)}" +
+      ".nxv .chips button[aria-pressed=true]{background:var(--btn-on,var(--indigo,#142B49));color:var(--onind,#fff);border-color:var(--clay,#F36B21)}" +
       ".nxv .barra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 12px}" +
       ".nxv .barra .der{margin-left:auto}" +
-      ".nxv .cuenta{font-size:.9rem;color:var(--soft,#666)}" +
+      ".nxv .cuenta{font-size:.9rem;color:var(--soft,#4B5565)}" +
       /* pared: partes iguales */
       ".nxv .rejilla{display:grid;grid-template-columns:1fr;gap:14px}" +
       "@media (min-width:900px){.nxv .rejilla.n2,.nxv .rejilla.n3,.nxv .rejilla.n4{grid-template-columns:1fr 1fr}.nxv .rejilla.n3 .cas:nth-child(3){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}}" +
@@ -138,10 +138,10 @@
       ".nxv .cab{display:flex;gap:8px;align-items:center;margin:0 0 6px}" +
       ".nxv .cab h3{margin:0;font-size:1rem;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
       ".nxv .cab button{padding:4px 10px;font-size:.85rem}" +
-      ".nxv .cab button[aria-pressed=true]{background:var(--indigo,#2B3A55);color:var(--onind,#fff);border-color:var(--indigo,#2B3A55)}" +
-      ".nxv .marco{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}" +
+      ".nxv .cab button[aria-pressed=true]{background:var(--btn-on,var(--indigo,#142B49));color:var(--onind,#fff);border-color:var(--clay,#F36B21)}" +
+      ".nxv .marco{position:relative;aspect-ratio:16/9;background:var(--raised,#F4F7FA);border-radius:16px;overflow:hidden;border:1px solid var(--line)}" +
       ".nxv .marco iframe{position:absolute;inset:0;width:100%;height:100%;border:0}" +
-      ".nxv .vacio{display:flex;align-items:center;justify-content:center;height:100%;color:#aab4c5;font-size:.9rem;text-align:center;padding:12px}" +
+      ".nxv .vacio{display:flex;align-items:center;justify-content:center;height:100%;color:var(--soft,#4B5565);font-size:.9rem;text-align:center;padding:16px}" +
       ".nxv .pie{margin:5px 2px 0;font-size:.85rem}" +
       /* pantalla completa = centro de mando (también funciona donde el navegador no tiene pantalla completa real, como el iPhone) */
       ".nxv .pared .cm{display:none}" +
@@ -177,18 +177,18 @@
       ".nxv .pared.pc .cm{transition:opacity .6s}.nxv .pared.pc.quieto .cm{opacity:.18}.nxv .pared.pc.quieto .cm:hover{opacity:1}" +
       ".nxv .escenas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}" +
       ".nxv .escenas .esc{display:inline-flex;align-items:center;gap:2px}.nxv .escenas .esc button:last-child{padding:6px 9px}" +
-      ".nxv .escenas select{padding:7px 10px;border-radius:8px;border:1px solid var(--line,#ccc);background:var(--paper,#fff);color:var(--ink,#222);font:inherit;font-size:.9rem}" +
-      ".nxv .escenas input{width:11rem;max-width:100%;padding:7px 10px;border-radius:8px;border:1px solid var(--line,#ccc);background:var(--paper,#fff);color:var(--ink,#222);font:inherit;font-size:.9rem}" +
+      ".nxv .escenas select{padding:7px 10px;border-radius:10px;border:1px solid var(--line,#ccc);background:var(--paper,#fff);color:var(--ink,#222);font:inherit;font-size:.9rem}" +
+      ".nxv .escenas input{width:11rem;max-width:100%;padding:7px 10px;border-radius:10px;border:1px solid var(--line,#ccc);background:var(--paper,#fff);color:var(--ink,#222);font:inherit;font-size:.9rem}" +
       ".nxv .salir{position:fixed;top:8px;right:8px;z-index:2147483001;background:rgba(0,0,0,.75);color:#fff;border-color:#888}" +
       /* al abrir la pantalla completa se guarda la barra superior y la lateral del panel, igual que hace el panel con sus mapas */
       "html:has(.nxv .pc){overflow:hidden}" +
       "html:has(.nxv .pc) body>*:not(#app):not(script):not(style):not(.toast){display:none!important}" +
       "html:has(.nxv .pc) #app,html:has(.nxv .pc) .wrap{z-index:auto!important;margin:0!important;padding:0!important;max-width:none!important;animation:none!important}" +
       /* administrar */
-      ".nxv details.ed{margin-top:18px;border:1px solid var(--line,#ccc);border-radius:10px;padding:10px 12px;background:var(--raised,#fff)}" +
+      ".nxv details.ed{margin-top:18px;border:1px solid var(--line,#ccc);border-radius:16px;padding:10px 12px;background:var(--raised,#fff)}" +
       ".nxv details.ed summary{cursor:pointer;font-weight:600}" +
       ".nxv .fila{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;align-items:center}" +
-      ".nxv .fila input{flex:1 1 150px;min-width:0;padding:9px 10px;border-radius:8px;border:1px solid var(--line,#ccc);background:var(--paper,#fff);color:var(--ink,#222);font:inherit;font-size:.92rem}" +
+      ".nxv .fila input{flex:1 1 150px;min-width:0;padding:9px 10px;border-radius:10px;border:1px solid var(--line,#ccc);background:var(--paper,#fff);color:var(--ink,#222);font:inherit;font-size:.92rem}" +
       ".nxv .fila input.nom{flex:0 1 170px}" +
       ".nxv .fila .oc{opacity:.55}" +
       ".nxv .aviso{min-height:1.2em;margin:6px 0;font-size:.9rem;color:var(--soft,#666)}" +
@@ -286,7 +286,7 @@
     if (!host) return;
     [].forEach.call(host.querySelectorAll(".cm .aud"), function (e) { e.textContent = textoAudio(); });
     [].forEach.call(host.querySelectorAll("button[data-audio]"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-audio") === audioId ? "true" : "false"); b.textContent = b.getAttribute("data-audio") === audioId ? "🔊 Seleccionado" : "🔇 Audio en YouTube"; });
-    if (audioId) { decir("La reproducción embebida está deshabilitada por política CSP estricta (frame-src 'none'). Abrí el canal en YouTube para escuchar su audio.", false); }
+    if (audioId) { decir("Por seguridad, cada transmisión se abre directamente en su señal oficial de YouTube para escuchar su audio.", false); }
   }
 
   function mismaSel(a, b) { return a.length === b.length && a.every(function (x, i) { return x === b[i]; }); }
@@ -368,12 +368,12 @@
       box.style.flexDirection = "column";
       box.style.gap = "8px";
       box.appendChild(crear("strong", "", c.n + (c.tipo ? " · " + c.tipo : "")));
-      box.appendChild(crear("span", "", "Reproducción embebida deshabilitada por CSP estricta (frame-src 'none')."));
+      box.appendChild(crear("span", "", "Por seguridad, esta transmisión se abre directamente en su señal oficial de YouTube."));
       var btnYt = crear("a", "", "▶ Abrir transmisión en YouTube ↗");
       btnYt.href = linkYT(c.v);
       btnYt.target = "_blank";
       btnYt.rel = "noopener noreferrer";
-      btnYt.style.cssText = "display:inline-block;padding:7px 14px;border-radius:999px;background:#2D72D2;color:#fff;text-decoration:none;font-weight:600";
+      btnYt.style.cssText = "display:inline-block;padding:8px 16px;border-radius:999px;background:var(--clay,#F36B21);color:var(--onclay,#17191D);text-decoration:none;font-weight:700;font-size:.86rem";
       box.appendChild(btnYt);
       m.appendChild(box);
     }
@@ -587,7 +587,7 @@
     [].slice.call(raiz.childNodes).forEach(function (n) { if (n !== slotEl) raiz.removeChild(n); });   /* todo menos la pared */
     function ant(n) { raiz.insertBefore(n, slotEl); }
     ant(crear("h2", "sec", "Monitor de señales TV"));
-    ant(crear("p", "lede", "Pared de TV de acceso directo: elegí de 1 a " + MAX + " canales para organizar tu tablero y abrir cada transmisión en YouTube (sin marcos externos bajo política CSP frame-src 'none')."));
+    ant(crear("p", "lede", "Pared de TV de acceso directo: elegí de 1 a " + MAX + " canales para organizar tu tablero y abrir cada transmisión oficial en YouTube."));
 
     var lista = todos(), sel = seleccion();
     if (!catalogoListo) {

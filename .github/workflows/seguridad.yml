@@ -37,15 +37,26 @@ jobs:
       - name: Compilar los scripts de Python
         run: python -m py_compile scripts/*.py
 
-      - name: Revisar la sintaxis de los scripts de index.html
+      - name: Revisar CSP sin scripts inline y sintaxis JS en index.html y servidor
         run: |
           python - <<'PY'
-          import re
+          import os, re, subprocess, sys
           t = open("index.html", encoding="utf-8").read()
-          for i, m in enumerate(re.finditer(r"<script>(.*?)</script>", t, re.S)):
-              open(f"/tmp/script{i}.js", "w", encoding="utf-8").write(m.group(1))
+          inlines = [m.group(1).strip() for m in re.finditer(r"<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>", t, re.S) if m.group(1).strip()]
+          if inlines:
+              print("ERROR: index.html contiene scripts inline no permitidos por CSP strict 'self'")
+              sys.exit(1)
+          srcs = [m.group(1).split("?")[0] for m in re.finditer(r'<script[^>]+src="([^"]+)"', t, re.I)]
+          extra = [p for p in ("server.js", "platform_server.js", "cloudflare-worker/newar-bot.js") if os.path.exists(p)]
+          for f in srcs + extra:
+              if f.startswith(("http://", "https://", "//")):
+                  continue
+              if not os.path.exists(f):
+                  print(f"ERROR: falta script referenciado {f}")
+                  sys.exit(1)
+              subprocess.check_call(["node", "--check", f])
+          print(f"OK: 0 scripts inline y {len(srcs) + len(extra)} scripts JS verificados.")
           PY
-          for f in /tmp/script*.js; do node --check "$f"; done
 
       - name: Auditoría de seguridad
         run: python scripts/auditoria_seguridad.py

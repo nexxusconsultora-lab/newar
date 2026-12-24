@@ -15,11 +15,25 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
 
+  var _CACHE_CAP = 4096;
+  var _foldCache = new Map();
+  var _hostCache = new Map();
+  var _fonCache = new Map();
+
+  function _cacheSet(map, k, v) {
+    if (map.size >= _CACHE_CAP) map.clear();
+    map.set(k, v);
+    return v;
+  }
+
   function foldTxt(s) {
-    return String(s == null ? '' : s)
+    var raw = String(s == null ? '' : s);
+    var cached = _foldCache.get(raw);
+    if (cached !== undefined) return cached;
+    return _cacheSet(_foldCache, raw, raw
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase();
+      .toLowerCase());
   }
 
   function safeUrl(u) {
@@ -30,11 +44,15 @@
   function getHost(u) {
     var su = safeUrl(u);
     if (!su) return '';
+    var cached = _hostCache.get(su);
+    if (cached !== undefined) return cached;
+    var host = '';
     try {
-      return new URL(su).hostname.replace(/^www\./i, '').toLowerCase();
+      host = new URL(su).hostname.replace(/^www\./i, '').toLowerCase();
     } catch (_) {
-      return '';
+      host = '';
     }
+    return _cacheSet(_hostCache, su, host);
   }
 
   var DEPTO_ALIASES = {
@@ -82,7 +100,10 @@
 
   /* ---------- Fonética y similitud aproximada ---------- */
   function fon(s) {
-    return foldTxt(s)
+    var raw = String(s == null ? '' : s);
+    var cached = _fonCache.get(raw);
+    if (cached !== undefined) return cached;
+    return _cacheSet(_fonCache, raw, foldTxt(raw)
       .replace(/ll/g, 'y')
       .replace(/qu/g, 'k')
       .replace(/c(?=[ei])/g, 's')
@@ -90,7 +111,7 @@
       .replace(/c/g, 'k')
       .replace(/v/g, 'b')
       .replace(/h/g, '')
-      .replace(/(.)\1+/g, '$1');
+      .replace(/(.)\1+/g, '$1'));
   }
 
   function lev(a, b) {
@@ -118,11 +139,11 @@
     return d[m][n];
   }
 
-  function tokenScore(qTok, targetTok) {
+  function tokenScore(qTok, targetTok, qFonOpt) {
     if (!qTok || !targetTok) return 0;
     if (targetTok === qTok) return 4;
     if (targetTok.indexOf(qTok) === 0) return 3;
-    var fa = fon(qTok);
+    var fa = qFonOpt !== undefined ? qFonOpt : fon(qTok);
     var fb = fon(targetTok);
     if (fa.length >= 3 && (fb === fa || fb.indexOf(fa) === 0)) return 2;
     var tol = fa.length >= 8 ? 2 : (fa.length >= 5 ? 1 : 0);
@@ -144,10 +165,15 @@
     var total = 0;
     var allExact = true;
     for (var i = 0; i < qToks.length; i++) {
+      var qt = qToks[i];
+      var qf = fon(qt);
       var best = 0;
       for (var j = 0; j < tToks.length; j++) {
-        var sc = tokenScore(qToks[i], tToks[j]);
-        if (sc > best) best = sc;
+        var sc = tokenScore(qt, tToks[j], qf);
+        if (sc > best) {
+          best = sc;
+          if (best === 4) break;
+        }
       }
       if (!best) return { matched: false, score: 0, exact: false };
       if (best < 3) allExact = false;

@@ -7,12 +7,12 @@
 const SEL='svg.ch, svg.hem, #gsvg, #gout svg, #brf';
 const CSS=`
 .vbar{display:flex;justify-content:flex-end;margin:.2rem 0 -.2rem}
-.vfsb{font:inherit;font-size:.78rem;letter-spacing:.04em;border:1px solid var(--line);background:var(--raised);color:var(--soft);padding:.25rem .65rem;cursor:pointer;min-height:2rem}
+.vfsb{font:inherit;font-size:.78rem;letter-spacing:.04em;border:1px solid var(--line);border-radius:10px;background:var(--raised);color:var(--soft);padding:.25rem .65rem;cursor:pointer;min-height:2rem}
 .vfs-on::before,.vfs-on::after{display:none!important}
 .vfsb:hover{color:var(--ink);border-color:var(--clay)}.vfsb:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
-.vfs-on{position:fixed!important;inset:0!important;z-index:2147483000!important;width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;margin:0!important;background:var(--paper,#0b0f14)!important;background-image:none!important;border:0!important;overflow:auto;padding:3.6rem 1rem 1rem;box-sizing:border-box}
+.vfs-on{position:fixed!important;inset:0!important;z-index:2147483000!important;width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;margin:0!important;background:var(--paper,#17191D)!important;background-image:none!important;border:0!important;overflow:auto;padding:3.6rem 1rem 1rem;box-sizing:border-box}
 svg.vfs-on{object-fit:contain}
-#vfsx{position:fixed;top:.7rem;right:.7rem;z-index:2147483600;font:inherit;border:1px solid var(--clay);background:var(--raised);color:var(--ink);padding:.5rem .9rem;cursor:pointer;min-height:2.6rem;font-weight:600}
+#vfsx{position:fixed;top:.7rem;right:.7rem;z-index:2147483600;font:inherit;border:1px solid var(--clay);border-radius:10px;background:var(--raised);color:var(--ink);padding:.5rem .9rem;cursor:pointer;min-height:2.6rem;font-weight:600}
 #vfsx:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
 svg.ch rect{rx:2px}svg.ch text{font-variant-numeric:tabular-nums}
 body.vfs-body :is(nav.top,#tabs,#up,#nbfab,#nvfab,#hudbar,#toast,#tip,#nxtip2,.ticker,#live){display:none!important}

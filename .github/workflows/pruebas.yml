@@ -6,6 +6,8 @@ name: Pruebas
 on:
   push:
     paths:
+      - "*.js"
+      - "*.css"
       - "scripts/**"
       - "cloudflare-worker/**"
       - "tests/**"
@@ -14,6 +16,8 @@ on:
       - ".github/workflows/pruebas.yml"
   pull_request:
     paths:
+      - "*.js"
+      - "*.css"
       - "scripts/**"
       - "cloudflare-worker/**"
       - "tests/**"
@@ -37,11 +41,18 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Pruebas del clasificador y de los avisos
+      - name: Pruebas del clasificador, trazabilidad y marca
         run: python -m unittest discover -s tests -v
 
-      - name: Pruebas del bot de Telegram (usa el Node que ya trae GitHub)
-        run: node --version && node --test tests/test_bot.test.mjs
+      - name: Pruebas Node de módulos, plataforma, cronología y bot
+        run: |
+          node --version
+          fallo=0
+          for t in tests/*.test.mjs; do
+            echo "== $t =="
+            node --test "$t" || fallo=1
+          done
+          exit $fallo
 
       - name: Pruebas de las elecciones (recolector, noticias, avisos, simulacro y alarma de módulos)
         if: always()

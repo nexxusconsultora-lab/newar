@@ -39,24 +39,24 @@ function estado(e,hoy){
  return'terminada'}
 
 const CSS=`
-.el-card{background:var(--raised);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0}
-.el-card h4{margin:0 0 .25rem;font-size:1rem}.el-card .meta{font-size:.82rem;color:var(--soft)}
-.el-st{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:.12rem .5rem;border-radius:3px;background:var(--neu);color:#fff;margin-right:.4rem}
-.el-st.on{background:var(--clay)}
-.el-grid{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
-.el-cand{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem}
+.el-card{background:var(--raised);border:1px solid var(--line);border-radius:16px;padding:.85rem 1rem;margin:.6rem 0}
+.el-card h4{margin:0 0 .25rem;font-size:1.05rem;font-family:Inter,system-ui,sans-serif}.el-card .meta{font-size:.82rem;color:var(--soft)}
+.el-st{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:.12rem .55rem;border-radius:99px;background:var(--neu);color:#fff;margin-right:.4rem}
+.el-st.on{background:var(--clay);color:var(--onclay,#17191D)}
+.el-grid{display:grid;gap:.65rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
+.el-cand{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:.65rem .85rem}
 .el-cand b{display:block}.el-cand .meta{font-size:.8rem;color:var(--soft);margin:.15rem 0}
 .el-nosrc{font-size:.78rem;color:var(--negtx);font-weight:600}
-.el-bar{height:.8rem;background:var(--line);border-radius:6px;overflow:hidden;margin:.2rem 0 .5rem}.el-bar i{display:block;height:100%;background:var(--indigo)}.el-bar i.l{background:var(--clay)}
+.el-bar{height:.75rem;background:var(--line);border-radius:99px;overflow:hidden;margin:.2rem 0 .5rem}.el-bar i{display:block;height:100%;background:var(--btn-on,var(--indigo))}.el-bar i.l{background:var(--clay)}
 .el-row{display:flex;justify-content:space-between;gap:.6rem;font-variant-numeric:tabular-nums}.el-row span:first-child{min-width:0;overflow-wrap:anywhere}
-.el-fr{font-size:.86rem;font-weight:600;margin:.3rem 0}.el-fr.ok{color:var(--pos)}.el-fr.mid{color:var(--clay)}.el-fr.bad{color:var(--negtx)}
-.el-sub{display:flex;gap:.4rem;flex-wrap:wrap;margin:.4rem 0 .9rem}.el-sub a{padding:.3rem .85rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:.9rem}.el-sub a.on{background:var(--clay);color:var(--onclay);border-color:var(--clay);font-weight:700}
-.el-cuenta{font-size:1.25rem;font-weight:800;margin:.1rem 0}.el-claves{margin:.4rem 0;padding-left:1.1rem;font-size:.88rem}
-.el-fil{padding:.3rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;font-size:.88rem;cursor:pointer;margin:0 .35rem .35rem 0}.el-fil.on{background:var(--clay);color:var(--onclay);border-color:var(--clay);font-weight:700}
+.el-fr{font-size:.86rem;font-weight:600;margin:.3rem 0}.el-fr.ok{color:var(--postx,var(--pos))}.el-fr.mid{color:var(--claytx,var(--clay))}.el-fr.bad{color:var(--negtx)}
+.el-sub{display:flex;gap:.4rem;flex-wrap:wrap;margin:.4rem 0 .9rem}.el-sub a{padding:.34rem .82rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-size:.88rem;background:var(--raised)}.el-sub a.on{background:var(--btn-on,var(--indigo));color:var(--onind);border-color:var(--clay);font-weight:600}
+.el-cuenta{font-size:1.25rem;font-weight:700;font-family:Inter,system-ui,sans-serif;margin:.1rem 0}.el-claves{margin:.4rem 0;padding-left:1.1rem;font-size:.88rem}
+.el-fil{padding:.32rem .75rem;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:.86rem;cursor:pointer;margin:0 .35rem .35rem 0}.el-fil.on{background:var(--btn-on,var(--indigo));color:var(--onind);border-color:var(--clay);font-weight:600}
 .el-item{border-bottom:1px solid var(--line);padding:.5rem 0}.el-item a{font-weight:600}.el-item .meta{margin:.15rem 0 0;font-size:.8rem;color:var(--soft)}
-.el-prog{height:1rem;background:var(--line);border-radius:6px;overflow:hidden;margin:.3rem 0}.el-prog i{display:block;height:100%;background:var(--pos)}
-.el-demo{background:var(--clay);color:var(--onclay);padding:.5rem .8rem;border-radius:8px;font-weight:700;margin:.5rem 0}
-.el-q{width:100%;max-width:24rem;padding:.45rem .6rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;margin:.3rem 0 .6rem}
+.el-prog{height:.9rem;background:var(--line);border-radius:99px;overflow:hidden;margin:.3rem 0}.el-prog i{display:block;height:100%;background:var(--pos)}
+.el-demo{background:var(--clay);color:var(--onclay,#fff);padding:.5rem .8rem;border-radius:12px;font-weight:700;margin:.5rem 0}
+.el-q{width:100%;max-width:24rem;padding:.45rem .6rem;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;margin:.3rem 0 .6rem}
 `;
 {const s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s)}
 
@@ -144,7 +144,7 @@ function centroSaltaHTML(){
  return`<section class="el-card" id="el-centro-salta" style="border-left:4px solid var(--clay)">
   <div class="meta"><span class="el-st on">Prioridad 1 · Elecciones Salta 2027</span><span>Fecha oficial verificada · Cero predicciones ni rankings</span></div>
   <h3 class="sh" style="margin:.35rem 0 .25rem">Centro Electoral Provincial y Municipal de Salta — 16 de mayo de 2027</h3>
-  <p class="el-cuenta">${c.dias_restantes!=null?('Faltan '+num(c.dias_restantes)+' días · Domingo '+esc(dia(c.fecha_oficial_conciliada))):'16 de mayo de 2027'}</p>
+  <p class="el-cuenta">${c.dias_restantes!=null?('Faltan '+num(c.dias_restantes)+' días · '+esc(dia(c.fecha_oficial_conciliada).replace(/^./,ch=>ch.toUpperCase()))):'16 de mayo de 2027'}</p>
   <p style="margin:.3rem 0"><b>Conciliación documental:</b> ${esc(c.resumen_conciliacion)}</p>
   <p class="meta"><b>Autoridad electoral:</b> ${esc(auth.organismo||'Tribunal Electoral de Salta')} (${esc(auth.periodo_integracion||'2026-2028')}) · <b>Sistema:</b> ${esc(auth.sistema_votacion||'Boleta Única Electrónica (BUE), sin PASO provinciales')} · ${auth.sitio_web?enlace(auth.sitio_web,'Portal Tribunal Electoral'):''}</p>
 
