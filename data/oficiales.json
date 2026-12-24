@@ -1,6 +1,103 @@
 {
-  "generated_at": "2026-12-23T20:40:28+00:00",
+  "generated_at": "2026-12-24T01:25:57+00:00",
   "items": [
+    {
+      "id": "municipalidadsalta-boletin-36c47aaaaa24",
+      "titulo": "BOLETIN OFICIAL MUNICIPAL N° 2.874 – CON FIRMA DIGITAL",
+      "url": "https://municipalidadsalta.gob.ar/boletin/boletin-oficial-municipal-n-2-874-con-firma-digital/",
+      "fuente": "Municipalidad de la Ciudad de Salta — Boletín Oficial Municipal",
+      "organismo": "Municipalidad de la Ciudad de Salta",
+      "jurisdiccion": "Salta Capital",
+      "tipo_acto": "Boletín Oficial Municipal",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-24T01:25:04+00:00",
+      "fecha_observacion": "2026-12-24T01:25:04+00:00",
+      "fuente_id": "MUN-CAP-EJ",
+      "recurso_id": "REC-MUN-CAP-BOLETIN",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "municipalidadsalta-boletin-4f45323a6afc",
+      "titulo": "BOLETIN OFICIAL MUNICIPAL N° 2.860 – EDICION ESPECIAL – CON FIRMA DIGITAL",
+      "url": "https://municipalidadsalta.gob.ar/boletin/boletin-oficial-municipal-n-2-860-edicion-especial-con-firma-digital/",
+      "fuente": "Municipalidad de la Ciudad de Salta — Boletín Oficial Municipal",
+      "organismo": "Municipalidad de la Ciudad de Salta",
+      "jurisdiccion": "Salta Capital",
+      "tipo_acto": "Boletín Oficial Municipal",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-24T01:25:05+00:00",
+      "fecha_observacion": "2026-12-24T01:25:05+00:00",
+      "fuente_id": "MUN-CAP-EJ",
+      "recurso_id": "REC-MUN-CAP-BOLETIN",
+      "confiabilidad_documental": "A"
+    },
+    {
+      "id": "gobsalta-prensa-d056f9f10797",
+      "titulo": "Sáenz exigió a Transener obras de infraestructura para garantizar el servicio eléctrico en el norte argentino",
+      "url": "https://www.salta.gob.ar/prensa/noticias/saenz-exigio-a-transener-obras-de-infraestructura-para-garantizar-el-servicio-electrico-en-el-norte-argentino-111742",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz"
+      ],
+      "contexto": "generalizado. Ante esta situación, el gobernador Gustavo Sáenz manifestó su preocupación e indignación y exigió",
+      "menciona_salta": false,
+      "first_seen": "2026-12-24T01:25:27+00:00",
+      "fecha_observacion": "2026-12-24T01:25:27+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
+    {
+      "id": "gobsalta-prensa-5d4ccec8d4ef",
+      "titulo": "Con la conectividad aérea como eje, el INPROTUR Salta proyectó su agenda de promoción para 2027",
+      "url": "https://www.salta.gob.ar/prensa/noticias/con-la-conectividad-aerea-como-eje-el-inprotur-salta-proyecto-su-agenda-de-promocion-para-2027-111741",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-24T01:25:29+00:00",
+      "fecha_observacion": "2026-12-24T01:25:29+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
+    {
+      "id": "gobsalta-prensa-a3c21b646b7b",
+      "titulo": "Desde esta noche se intensificarán los controles viales conjuntos por las fiestas de Navidad y Año Nuevo",
+      "url": "https://www.salta.gob.ar/prensa/noticias/desde-esta-noche-se-intensificaran-los-controles-viales-conjuntos-por-las-fiestas-de-navidad-y-anio-nuevo-111740",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-24T01:25:30+00:00",
+      "fecha_observacion": "2026-12-24T01:25:30+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
     {
       "id": "municipalidadsalta-boletin-8c3be7ddab88",
       "titulo": "BOLETIN OFICIAL MUNICIPAL N° 2.858 – EDICION ESPECIAL – CON FIRMA DIGITAL",
@@ -876,7 +973,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "bora-primera-2baec7a64409",
@@ -1841,7 +1938,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-CONTRAT",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-4a251454f4c9",
@@ -1861,7 +1958,7 @@
       "fuente_id": "MUN-CAP-EJ",
       "recurso_id": "REC-MUN-CAP-BOLETIN",
       "confiabilidad_documental": "A",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-c21fa3feda61",
@@ -1883,7 +1980,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-035e9bbefc36",
@@ -1903,7 +2000,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-119119769f89",
@@ -1925,7 +2022,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-819c04ba26e7",
@@ -1945,7 +2042,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-214332e1de81",
@@ -1965,7 +2062,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-5b06ce9c4d43",
@@ -1988,7 +2085,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-a0d7e2b6a44e",
@@ -2008,7 +2105,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-da79d68c27a4",
@@ -2028,7 +2125,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-b098112d522f",
@@ -2048,7 +2145,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "gobsalta-prensa-1b5dd16f9c6c",
@@ -2068,7 +2165,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "bora-primera-71d85f96cddf",
@@ -2344,7 +2441,8 @@
       "fecha_observacion": "2026-12-23T20:40:10+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-c7c78edef1bb",
@@ -2363,7 +2461,8 @@
       "fecha_observacion": "2026-12-23T20:40:11+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-96af0cea8f6b",
@@ -2382,7 +2481,8 @@
       "fecha_observacion": "2026-12-23T20:40:11+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-c2321e4eef8b",
@@ -2401,7 +2501,8 @@
       "fecha_observacion": "2026-12-23T20:40:12+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-7556285f5293",
@@ -2420,7 +2521,8 @@
       "fecha_observacion": "2026-12-23T20:40:13+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-5f96ad358f03",
@@ -2439,7 +2541,8 @@
       "fecha_observacion": "2026-12-23T20:40:14+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-d13946c2d77c",
@@ -2458,7 +2561,8 @@
       "fecha_observacion": "2026-12-23T20:40:15+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-604a0ca16058",
@@ -2477,7 +2581,28 @@
       "fecha_observacion": "2026-12-23T20:40:16+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "justicia-salta-prensa-bedbf28c6375",
+      "titulo": "Oralidad la corte de justicia analizo un planteo de inconstitucionalidad en una condena por abuso sexual",
+      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/oralidad-la-corte-de-justicia-analizo-un-planteo-de-inconstitucionalidad-en-una-condena-por-abuso-sexual",
+      "fuente": "Poder Judicial de Salta — noticias de prensa",
+      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia",
+      "resumen": null,
+      "fecha_publicacion": "2026-12-23",
+      "fecha_origen": "detalle",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-24T01:24:52+00:00",
+      "fecha_observacion": "2026-12-24T01:24:52+00:00",
+      "fuente_id": "SAL-JUD-PJ",
+      "recurso_id": "REC-SAL-JUD-PRENSA",
+      "confiabilidad_documental": "A"
     },
     {
       "id": "bo-salta-6d6740c3bcf9",
@@ -53209,106 +53334,6 @@
       "first_seen": "2026-11-06T06:49:35+00:00",
       "pdf_leido": true,
       "pdf_paginas": 41
-    },
-    {
-      "id": "gobsalta-prensa-fd93afb4ccda",
-      "titulo": "Sáenz reafirmó que el federalismo debe traducirse en progreso y oportunidades para todas las provincias",
-      "url": "https://www.salta.gob.ar/prensa/noticias/saenz-reafirmo-que-el-federalismo-debe-traducirse-en-progreso-y-oportunidades-para-todas-las-provincias-110976",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "gustavo-saenz"
-      ],
-      "contexto": "unidades para todas las provincias. El gobernador Gustavo Sáenz participó esta tarde como expositor de la clase a",
-      "menciona_salta": false,
-      "first_seen": "2026-11-06T06:49:56+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "gobsalta-prensa-e2051b083431",
-      "titulo": "Salta obtuvo siete nuevas medallas y avanza a las finales en los Juegos Evita",
-      "url": "https://www.salta.gob.ar/prensa/noticias/salta-obtuvo-siete-nuevas-medallas-y-avanza-a-las-finales-en-los-juegos-evita-110975",
-      "fuente": "Gobierno de Salta — Noticias de prensa",
-      "organismo": "Gobierno de la Provincia de Salta",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia oficial",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [
-        "eje-manuela-arancibia"
-      ],
-      "contexto": "1/2026 20:44 Con el acompañamiento de la ministra Manuela Arancibia en Mar del Plata, la delegación provincial atesor",
-      "menciona_salta": false,
-      "first_seen": "2026-11-06T06:49:58+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "csjn-buscador-c3aa5ca5a5d6",
-      "titulo": "6 de noviembre de 2026 Acuerdo del 5 de noviembre de 2026 Ya están publicadas las sentencias dictadas en el acuerdo de ministros.",
-      "url": "https://www.csjn.gov.ar/novedades/detalle/15542",
-      "fuente": "Corte Suprema de Justicia de la Nación — novedades",
-      "organismo": "Corte Suprema de Justicia de la Nación",
-      "jurisdiccion": "Nación",
-      "tipo_acto": "Otro",
-      "resumen": null,
-      "fecha_publicacion": "2026-11-06",
-      "fecha_origen": "titulo",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-06T15:04:45+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-66b8dc99caa3",
-      "titulo": "La corte de justicia recibio a alumnos del programa federalismo del siglo xxi de la universidad austral",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/la-corte-de-justicia-recibio-a-alumnos-del-programa-federalismo-del-siglo-xxi-de-la-universidad-austral",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-11-06",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-06T15:04:49+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-a2ec4b21a4fe",
-      "titulo": "Oran pagara setecientos mil pesos a su expareja para reparar el dano",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/oran-pagara-setecientos-mil-pesos-a-su-expareja-para-reparar-el-dano",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-11-06",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-06T15:04:50+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-fc1fc958386e",
-      "titulo": "Ganadores del concurso literario historias y relatos sobre mujeres y justicia",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/ganadores-del-concurso-literario-historias-y-relatos-sobre-mujeres-y-justicia",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-11-06",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-06T15:04:52+00:00"
     }
   ]
 }

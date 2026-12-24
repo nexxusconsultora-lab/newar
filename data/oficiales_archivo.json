@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:40:28+00:00",
+  "generated_at": "2026-12-24T01:25:57+00:00",
   "items": [
     {
       "id": "economiasalta-noticias-9a0f27f38c07",
@@ -33259,6 +33259,106 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-06T20:57:46+00:00"
+    },
+    {
+      "id": "gobsalta-prensa-fd93afb4ccda",
+      "titulo": "Sáenz reafirmó que el federalismo debe traducirse en progreso y oportunidades para todas las provincias",
+      "url": "https://www.salta.gob.ar/prensa/noticias/saenz-reafirmo-que-el-federalismo-debe-traducirse-en-progreso-y-oportunidades-para-todas-las-provincias-110976",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "gustavo-saenz"
+      ],
+      "contexto": "unidades para todas las provincias. El gobernador Gustavo Sáenz participó esta tarde como expositor de la clase a",
+      "menciona_salta": false,
+      "first_seen": "2026-11-06T06:49:56+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "gobsalta-prensa-e2051b083431",
+      "titulo": "Salta obtuvo siete nuevas medallas y avanza a las finales en los Juegos Evita",
+      "url": "https://www.salta.gob.ar/prensa/noticias/salta-obtuvo-siete-nuevas-medallas-y-avanza-a-las-finales-en-los-juegos-evita-110975",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "eje-manuela-arancibia"
+      ],
+      "contexto": "1/2026 20:44 Con el acompañamiento de la ministra Manuela Arancibia en Mar del Plata, la delegación provincial atesor",
+      "menciona_salta": false,
+      "first_seen": "2026-11-06T06:49:58+00:00",
+      "fecha_intentos": 3
+    },
+    {
+      "id": "csjn-buscador-c3aa5ca5a5d6",
+      "titulo": "6 de noviembre de 2026 Acuerdo del 5 de noviembre de 2026 Ya están publicadas las sentencias dictadas en el acuerdo de ministros.",
+      "url": "https://www.csjn.gov.ar/novedades/detalle/15542",
+      "fuente": "Corte Suprema de Justicia de la Nación — novedades",
+      "organismo": "Corte Suprema de Justicia de la Nación",
+      "jurisdiccion": "Nación",
+      "tipo_acto": "Otro",
+      "resumen": null,
+      "fecha_publicacion": "2026-11-06",
+      "fecha_origen": "titulo",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-06T15:04:45+00:00"
+    },
+    {
+      "id": "justicia-salta-prensa-66b8dc99caa3",
+      "titulo": "La corte de justicia recibio a alumnos del programa federalismo del siglo xxi de la universidad austral",
+      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/la-corte-de-justicia-recibio-a-alumnos-del-programa-federalismo-del-siglo-xxi-de-la-universidad-austral",
+      "fuente": "Poder Judicial de Salta — noticias de prensa",
+      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia",
+      "resumen": null,
+      "fecha_publicacion": "2026-11-06",
+      "fecha_origen": "detalle",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-06T15:04:49+00:00"
+    },
+    {
+      "id": "justicia-salta-prensa-a2ec4b21a4fe",
+      "titulo": "Oran pagara setecientos mil pesos a su expareja para reparar el dano",
+      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/oran-pagara-setecientos-mil-pesos-a-su-expareja-para-reparar-el-dano",
+      "fuente": "Poder Judicial de Salta — noticias de prensa",
+      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia",
+      "resumen": null,
+      "fecha_publicacion": "2026-11-06",
+      "fecha_origen": "detalle",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-06T15:04:50+00:00"
+    },
+    {
+      "id": "justicia-salta-prensa-fc1fc958386e",
+      "titulo": "Ganadores del concurso literario historias y relatos sobre mujeres y justicia",
+      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/ganadores-del-concurso-literario-historias-y-relatos-sobre-mujeres-y-justicia",
+      "fuente": "Poder Judicial de Salta — noticias de prensa",
+      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia",
+      "resumen": null,
+      "fecha_publicacion": "2026-11-06",
+      "fecha_origen": "detalle",
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-11-06T15:04:52+00:00"
     }
   ]
 }
