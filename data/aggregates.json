@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-25T08:02:41.248648+00:00",
+  "generated_at": "2026-12-25T15:41:09.249005+00:00",
   "by_politician": {
+    "eje-manuela-arancibia": {
+      "total": 29,
+      "positivo": 14,
+      "negativo": 0,
+      "neutral": 15,
+      "score_sum": 55
+    },
+    "eje-roberto-dib-ashur": {
+      "total": 126,
+      "positivo": 25,
+      "negativo": 11,
+      "neutral": 90,
+      "score_sum": 78
+    },
+    "concejal-rodrigo-alfredo-perez-quinteros": {
+      "total": 33,
+      "positivo": 1,
+      "negativo": 7,
+      "neutral": 25,
+      "score_sum": -9
+    },
+    "concejal-pablo-emanuel-lopez": {
+      "total": 77,
+      "positivo": 5,
+      "negativo": 30,
+      "neutral": 42,
+      "score_sum": -54
+    },
+    "dip-omar-exeni-arminana": {
+      "total": 48,
+      "positivo": 1,
+      "negativo": 3,
+      "neutral": 44,
+      "score_sum": -3
+    },
+    "dip-laura-deolinda-cartuccia": {
+      "total": 40,
+      "positivo": 2,
+      "negativo": 8,
+      "neutral": 30,
+      "score_sum": -9
+    },
+    "sen-mashur-lapad": {
+      "total": 19,
+      "positivo": 1,
+      "negativo": 2,
+      "neutral": 16,
+      "score_sum": -2
+    },
+    "gustavo-saenz": {
+      "total": 733,
+      "positivo": 215,
+      "negativo": 118,
+      "neutral": 400,
+      "score_sum": 287
+    },
     "snac-flavia-royon": {
       "total": 179,
       "positivo": 24,
@@ -28,27 +84,6 @@
       "negativo": 34,
       "neutral": 123,
       "score_sum": -46
-    },
-    "concejal-pablo-emanuel-lopez": {
-      "total": 76,
-      "positivo": 5,
-      "negativo": 30,
-      "neutral": 41,
-      "score_sum": -54
-    },
-    "gustavo-saenz": {
-      "total": 730,
-      "positivo": 215,
-      "negativo": 117,
-      "neutral": 398,
-      "score_sum": 289
-    },
-    "eje-roberto-dib-ashur": {
-      "total": 123,
-      "positivo": 25,
-      "negativo": 11,
-      "neutral": 87,
-      "score_sum": 78
     },
     "snac-gonzalo-guzman-coraita": {
       "total": 57,
@@ -169,13 +204,6 @@
       "neutral": 58,
       "score_sum": -28
     },
-    "dip-omar-exeni-arminana": {
-      "total": 47,
-      "positivo": 1,
-      "negativo": 3,
-      "neutral": 43,
-      "score_sum": -3
-    },
     "sen-walter-cruz": {
       "total": 10,
       "positivo": 2,
@@ -196,13 +224,6 @@
       "negativo": 14,
       "neutral": 42,
       "score_sum": 4
-    },
-    "concejal-rodrigo-alfredo-perez-quinteros": {
-      "total": 32,
-      "positivo": 1,
-      "negativo": 7,
-      "neutral": 24,
-      "score_sum": -9
     },
     "dip-juan-jose-esteban": {
       "total": 16,
@@ -260,13 +281,6 @@
       "neutral": 48,
       "score_sum": -8
     },
-    "sen-mashur-lapad": {
-      "total": 18,
-      "positivo": 1,
-      "negativo": 2,
-      "neutral": 15,
-      "score_sum": -2
-    },
     "eje-sergio-camacho": {
       "total": 53,
       "positivo": 18,
@@ -308,13 +322,6 @@
       "negativo": 2,
       "neutral": 8,
       "score_sum": 4
-    },
-    "eje-manuela-arancibia": {
-      "total": 28,
-      "positivo": 14,
-      "negativo": 0,
-      "neutral": 14,
-      "score_sum": 55
     },
     "concejal-dario-madile": {
       "total": 84,
@@ -462,13 +469,6 @@
       "negativo": 4,
       "neutral": 50,
       "score_sum": -3
-    },
-    "dip-laura-deolinda-cartuccia": {
-      "total": 39,
-      "positivo": 2,
-      "negativo": 8,
-      "neutral": 29,
-      "score_sum": -9
     },
     "eje-federico-mangione": {
       "total": 66,
@@ -667,10 +667,10 @@
       "score_sum": 0
     },
     "dip-jorge-miguel-restom": {
-      "total": 4,
+      "total": 3,
       "positivo": 0,
       "negativo": 1,
-      "neutral": 3,
+      "neutral": 2,
       "score_sum": -2
     },
     "sen-esteban-dandrea-cornejo": {
@@ -891,28 +891,126 @@
       "score_sum": 0
     },
     "dip-francisco-fabio-rodriguez": {
-      "total": 7,
+      "total": 4,
       "positivo": 0,
       "negativo": 1,
-      "neutral": 6,
-      "score_sum": -2
-    },
-    "dip-gustavo-javier-pantaleon": {
-      "total": 5,
-      "positivo": 0,
-      "negativo": 0,
-      "neutral": 5,
-      "score_sum": 0
-    },
-    "dip-ernesto-gerardo-guanca": {
-      "total": 3,
-      "positivo": 0,
-      "negativo": 0,
       "neutral": 3,
-      "score_sum": 0
+      "score_sum": -2
     }
   },
   "by_day": {
+    "2024-12-05": {
+      "eje-manuela-arancibia": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2014-08-29": {
+      "eje-roberto-dib-ashur": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2014-06-12": {
+      "eje-roberto-dib-ashur": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2013-12-26": {
+      "eje-roberto-dib-ashur": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-11-28": {
+      "concejal-rodrigo-alfredo-perez-quinteros": {
+        "total": 3,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 6,
+        "score_sum": 4
+      },
+      "eje-manuela-arancibia": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "dnac-bernardo-biella": {
+        "total": 1,
+        "score_sum": -1
+      }
+    },
+    "2014-09-30": {
+      "concejal-pablo-emanuel-lopez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-07-02": {
+      "dip-omar-exeni-arminana": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-guillermo-mario-durand-cornejo": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-juan-vilchez": {
+        "total": 4,
+        "score_sum": 0
+      },
+      "eje-nicolas-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-cristina-fiore": {
+        "total": 1,
+        "score_sum": -2
+      },
+      "dip-eduardo-jose-virgili": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2024-07-15": {
+      "dip-laura-deolinda-cartuccia": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-enrique-cornejo-saravia": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2013-11-24": {
+      "sen-mashur-lapad": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2020-10-29": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2021-06-08": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-12-25": {
+      "gustavo-saenz": {
+        "total": 2,
+        "score_sum": -1
+      }
+    },
     "2025-10-06": {
       "snac-flavia-royon": {
         "total": 1,
@@ -3063,10 +3161,6 @@
       "dip-jose-miguel-gauffin": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-gustavo-javier-pantaleon": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2026-12-14": {
@@ -4665,24 +4759,6 @@
         "score_sum": 0
       }
     },
-    "2026-11-28": {
-      "gustavo-saenz": {
-        "total": 6,
-        "score_sum": 4
-      },
-      "concejal-rodrigo-alfredo-perez-quinteros": {
-        "total": 2,
-        "score_sum": 0
-      },
-      "eje-manuela-arancibia": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "dnac-bernardo-biella": {
-        "total": 1,
-        "score_sum": -1
-      }
-    },
     "2026-11-30": {
       "dip-omar-exeni-arminana": {
         "total": 1,
@@ -5737,10 +5813,6 @@
         "score_sum": 0
       },
       "concejal-malvina-gareca": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gustavo-javier-pantaleon": {
         "total": 1,
         "score_sum": 0
       }
@@ -7227,10 +7299,6 @@
       "concejal-malvina-gareca": {
         "total": 1,
         "score_sum": 2
-      },
-      "dip-francisco-fabio-rodriguez": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2022-08-31": {
@@ -7903,12 +7971,6 @@
       "concejal-gustavo-farquharson": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2026-12-25": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 1
       }
     },
     "2025-03-24": {
@@ -8691,32 +8753,6 @@
       "sen-roque-cornejo-avellaneda": {
         "total": 1,
         "score_sum": 1
-      }
-    },
-    "2026-07-02": {
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-guillermo-mario-durand-cornejo": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-juan-vilchez": {
-        "total": 4,
-        "score_sum": 0
-      },
-      "eje-nicolas-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "dip-eduardo-jose-virgili": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-09-11": {
@@ -9747,12 +9783,6 @@
         "score_sum": 0
       },
       "dip-esteban-amat-lacroix": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2024-07-15": {
-      "sen-enrique-cornejo-saravia": {
         "total": 1,
         "score_sum": 0
       }
@@ -11923,10 +11953,6 @@
       "eje-cristina-fiore": {
         "total": 1,
         "score_sum": -2
-      },
-      "dip-francisco-fabio-rodriguez": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2023-03-28": {
@@ -12429,14 +12455,6 @@
         "score_sum": 0
       },
       "dip-francisco-fabio-rodriguez": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gustavo-javier-pantaleon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-ernesto-gerardo-guanca": {
         "total": 1,
         "score_sum": 0
       }
@@ -13215,14 +13233,6 @@
         "score_sum": 0
       },
       "dip-gustavo-bernardo-dantur": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gustavo-javier-pantaleon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-jorge-miguel-restom": {
         "total": 1,
         "score_sum": 0
       }
@@ -15213,18 +15223,6 @@
       "dip-roberto-angel-bonifacio": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-francisco-fabio-rodriguez": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-gustavo-javier-pantaleon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-ernesto-gerardo-guanca": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2023-08-02": {
@@ -15401,12 +15399,6 @@
     },
     "2015-08-01": {
       "dip-esteban-amat-lacroix": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2014-04-24": {
-      "dip-ernesto-gerardo-guanca": {
         "total": 1,
         "score_sum": 0
       }
@@ -19263,11 +19255,11 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 25
+      "count": 26
     },
     {
       "term": "pasa",
-      "count": 16
+      "count": 25
     },
     {
       "term": "gustavo",
@@ -19279,6 +19271,14 @@
     },
     {
       "term": "elintra",
+      "count": 8
+    },
+    {
+      "term": "ashur",
+      "count": 6
+    },
+    {
+      "term": "pablo",
       "count": 6
     },
     {
@@ -19286,16 +19286,20 @@
       "count": 6
     },
     {
-      "term": "orozco",
+      "term": "apagones",
       "count": 5
     },
     {
-      "term": "pablo",
+      "term": "orozco",
       "count": 5
     },
     {
       "term": "eliana",
       "count": 5
+    },
+    {
+      "term": "lópez",
+      "count": 4
     },
     {
       "term": "apuntó",
@@ -19307,18 +19311,6 @@
     },
     {
       "term": "pidió",
-      "count": 4
-    },
-    {
-      "term": "apagones",
-      "count": 4
-    },
-    {
-      "term": "bruno",
-      "count": 4
-    },
-    {
-      "term": "inauguró",
       "count": 4
     }
   ],
