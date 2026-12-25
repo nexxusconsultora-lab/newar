@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-24T21:15:34.955604+00:00",
+  "generated_at": "2026-12-25T01:29:20.711607+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 932,
+      "total_mentions": 934,
       "sentiment_breakdown": {
         "positivo": 79,
         "negativo": 85,
-        "neutral": 768
+        "neutral": 770
       },
       "sentiment_by_day": {
+        "2026-12-20": {
+          "total": 5,
+          "score_sum": 0
+        },
+        "2013-12-18": {
+          "total": 1,
+          "score_sum": 0
+        },
         "2018-03-20": {
           "total": 1,
           "score_sum": 0
@@ -63,10 +71,6 @@
         "2026-12-17": {
           "total": 13,
           "score_sum": 2
-        },
-        "2026-12-20": {
-          "total": 4,
-          "score_sum": 0
         },
         "2026-09-19": {
           "total": 23,
@@ -500,11 +504,11 @@
         },
         {
           "term": "tribuno",
-          "count": 133
+          "count": 132
         },
         {
           "term": "pasa",
-          "count": 68
+          "count": 70
         },
         {
           "term": "informate",
@@ -512,7 +516,7 @@
         },
         {
           "term": "intransigente",
-          "count": 48
+          "count": 46
         },
         {
           "term": "diputados",
@@ -542,6 +546,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "El presupuesto provincial termina siendo una ficción",
+          "source": "Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGRWM1BtYzNqOU4xVDd6MjFZb0VBRHd4eENoMjA1ZUZqTmhsV0lvUkhFTmtvRnVwWEdSbXExWlBhV3RXU0taYjJWQ0h5bVZ4X0VHekxtYnhRZkRNOGswdEN2VXhSZTNPM19jYzdBdFBLbXF1clUyX21WVF9HcHVPVnF3bkdkVzNVa2o4ZTNMcGhsZkpfY2FJSWZMaTFuODh3cWFTdm54cFNLdWNYaGZaVVd6Z09VeG96S2p4ZUl0V0ZqSmxmaWlCUy1JOS0?oc=5",
+          "date": "Wed, 18 Dec 2013 08:00:00 GMT"
+        },
         {
           "quote": "destina fondos a cuestiones innecesarias",
           "source": "Qué Pasa Salta",
@@ -625,15 +635,23 @@
           "source": "El Tribuno",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWjc0YzBHNTRVYVpJdFdLVDZpRU5UOHJrTkJSamtNb2c2T2pkV1lueDcwZ1pvc1VOUTR1ODlzVnFJTzdvSDJzTTNfdnpkbFFJYnh3SS1qSUlPVjU0V0hwcV9CNGJtLW9QbE80YkZ2X1dpQTZJZDhiQ0tYWmJjbmktMFFlaHRkSlNael92Qi1FbENIRVdlNjZqOUNjOGFaNzNVbmZOQW5oRHA0S1NPTUJqLXVwTjBFQVk3ZWtCcEpMeERSdXBRelk1RGlTVGVZZDJYYkVKRWhIZ3JRQnpUWHdiZDZJckLSAeoBQVVfeXFMUEZzN1hjX0cwb0pMWWRPdEpkZHllT242YU81Qk50cDdYcHpZRnNxUzY5VGh4TV9RTzlfRGJiSDNkVE82Y2pDZ2JOZVB2dW1xUlAxM25GUTF2X3JISDBIaG02cDZENWhFQnJ4N3Nnci1JcGhxM1BiUzRpN19ZU19FS09KeE5NVkVTOUFyR3ozNVJua2dsN2M1TVJhbmZmQ2RkMThCS3FMbkVncktKX24zMkhOaUp0OGJVcS1wcjRSaFhaakpSbDE5QmJFWkdveWhIaGNCLUdkbUs3MU43WXJpMkZ0SlNQU0dVazhn?oc=5",
           "date": "Wed, 09 Dec 2026 23:03:00 GMT"
-        },
-        {
-          "quote": "Si Milei dice que va a vetar, yo le creo",
-          "source": "Informate Salta",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWUhIYW9tMFI0VlBTVm8wYVY5M3didnRPcVRJU2szVHVoX2xsVU9RMm1DZjZBNVZaS3JxRjNFa3dZWDNRbnJkT2lrYjJaS1VDR2NYYUdZMG5pMHRFLUN1WHAtMmxmRTVJbHpucXA1MWY1VTNqNXdDSUJHNHZENlYySFI3YVBwWUxiSlA5cU80OG15VnR5NkZyZUlVTzRjMkV5LXhRa1hBU3I0SFFKZVlLU3Y5NFMwQlNEUndwTmc3VVBsSGRZQVdOVWNONU1SeDY0dDdWSTRtcVNRQkFBMVBfM3ZvUVlQa29XcjRueDBwejNlVE13aEJjNGdjSFBCQTVj0gGPAkFVX3lxTE90c0VDNXpaNThoSXNNWTdBZkdPZmtOZ2pCWmtBUUtjYlUyWG8yMFhVYlRvMVV6MkZyRFo4bFktekxoanBOTXNXZHlzeXBhbWRveFltZ3hHcXdiOFR0U1g0Ri14UUpvM3B1MzFtdDVfRmE5REdMQVA3TVhiVGpLTlh2NW5NNjJ0Z0VmTTcyWGVDVU1Wd3JKenN6cDJQelZiWVEyUFNlY1dvNm9POVpaSl9DSllJaS0taVdXanIyYjlEbzRjRmpoSEhyT2t3X2tLMmZSaGRRZC02c1ludEk3WUo1N1NWQlBqVEQ2RFdYYW52N2swRFVpdWZEaGxmemF0THZIdkFzN1ozU1Q5ZFdpTVU?oc=5",
-          "date": "Tue, 08 Dec 2026 00:00:00 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "¿Más recursos para la UNSa? Diputados definirá el futuro del presupuesto universitario - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUTU4clBmUHUzWUJTeHNyYkNpVGNjMWhTNzM0RGpIMFQ1Y1JXYnFtRjJHbmctRFlHd0thU3BKTXNlQzhyN2p3MHc0ajltcEhtVWJwNFQzcW83QzU5UDJmaEE0am5VRjczbWttcDAwQVlhc2pvYU55aUFRVW15WnBsdkVybkd1cDZyR01uTlBBODFuZFYzWFhKajZ4TDdrQWUwTlRsM2hNMmZuaHZDQnRZVGMxeTUzTEtMQUFldVdJMUNQNlB1QjFXMzU5cG15bUp3dy1zazJ3ank1SW9hdll3cXR3?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Sun, 20 Dec 2026 19:26:25 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Senadora Cerrano: “El presupuesto provincial termina siendo una ficción” - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGRWM1BtYzNqOU4xVDd6MjFZb0VBRHd4eENoMjA1ZUZqTmhsV0lvUkhFTmtvRnVwWEdSbXExWlBhV3RXU0taYjJWQ0h5bVZ4X0VHekxtYnhRZkRNOGswdEN2VXhSZTNPM19jYzdBdFBLbXF1clUyX21WVF9HcHVPVnF3bkdkVzNVa2o4ZTNMcGhsZkpfY2FJSWZMaTFuODh3cWFTdm54cFNLdWNYaGZaVVd6Z09VeG96S2p4ZUl0V0ZqSmxmaWlCUy1JOS0?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Wed, 18 Dec 2013 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Preocupado por los fondos de coparticipación, Sáenz recibió a dos intendentes del interior - Qué Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWGJCS0dwdlE1ZmRuSmNfUVE5eXJ2RC0tcFl0d3VCRkE5a0Y2dXVCSTJMSERWcUVSUUtWcDlIa3owWlFEMzhnbS1WdHdjSXNWVFlYYzJCSmZRbThid18xTEVxMGFOckstNVB1dFp2NTNoazRkQ2JXblRmeHYtbk1BSHVkdnZuSkFoaUxHWXBvVE04VEM2UEM0Zk44YUpiSXR6dGQxY2V3NnlUdnFQSjkwWEtxS3pRSGh4M2RXZGRseWM4MGhSMllIN2dUakNlSU1TSzBrU1pyajNZZ0U0Mmo4RGpUblc5RU0?oc=5",
@@ -828,20 +846,6 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVFXSXNkaVo5dmY4RlF2ck42Sy14R256aVRZZExtTERoNkpRSmMzd1VYYjRoVVZjbkxCVlV2WHpuTERCLWphUk5wNlVsbHNyM0hxRE5oNHRBMkN1YnREbHVLSnBqSTc4VE9mdlJCWWhXUWpvZWZyaVZUbEQwamRKWUU3TG1IOG80Y3pkY0xUUjlNcTlUeXdBT2RFMA?oc=5",
           "source": "Qué Pasa Salta",
           "date": "Mon, 21 Sep 2026 07:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Uno de cada tres pesos a obras públicas: así es el Presupuesto 2027 de la Municipalidad de Salta - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNakstQnZSbnNfUU1nQkF4aDUwNFE1MVh1QkRoWC1zTjh0V2w3Y2ZWSmlHR2NxTlhJNUk3bms4anFaQ1U1WS1BakZpaTZxQWN5RHRqR1otWTM4X3p1dnFYWG1sM2JwTXhXbC1ERXhXektYTWZGTHpLU2RLYnFhbEFTdGk5ZGhEaUN4R1FIUjB1UHdkWE5XVWRydXFuX3RWcVQ5emhEcU1KVzRXSXdPRk5aZm53a3dhbk83bnk5RWxieU5tcU0yNnlsbTRfNm5LZ25CR2oteGFkZ0lOQ3o0VWFGNUhCOWNkYlAwS3E0?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Presupuesto 2027 en Salta: media sanción de $5,2 billones tras casi 10 horas de debate - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVi04alJ5aFVFR1BjTTlXMHFaY3lQb1Ftams4Zi0wNmZiSm1zQ0xGOFUyVklSOTBDSWhrbXhpS29xYkpZVnFmMS1IWG85VXA2T1M1QjBBMFBWcnVfVUZoUTRvN09iMnRDN0ptRW52QzJGLTUtYjFObXQxcDZadnVTY2doZUd0VExROW5tbjQ2dS1wZ3Iybk1SVzlMVVBJR0dfS1pMSzQ5TC03UTF0SnhodFA1clIwLWo0NF9TMDZMWDBuc0FhZlFaWUlxRktxT0t3STNTZDhEbDJnVHAyaVQ1S0hB?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Wed, 16 Dec 2026 00:21:34 GMT",
           "sentiment_label": "neutral"
         }
       ]

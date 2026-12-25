@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-24T21:15:33.992889+00:00",
+  "generated_at": "2026-12-25T01:29:19.738033+00:00",
   "by_politician": {
+    "snac-emilia-orozco": {
+      "total": 168,
+      "positivo": 11,
+      "negativo": 34,
+      "neutral": 123,
+      "score_sum": -46
+    },
+    "concejal-pablo-emanuel-lopez": {
+      "total": 76,
+      "positivo": 5,
+      "negativo": 30,
+      "neutral": 41,
+      "score_sum": -54
+    },
+    "gustavo-saenz": {
+      "total": 730,
+      "positivo": 215,
+      "negativo": 117,
+      "neutral": 398,
+      "score_sum": 289
+    },
     "eje-roberto-dib-ashur": {
       "total": 123,
       "positivo": 25,
@@ -36,13 +57,6 @@
       "neutral": 8,
       "score_sum": 8
     },
-    "gustavo-saenz": {
-      "total": 728,
-      "positivo": 215,
-      "negativo": 117,
-      "neutral": 396,
-      "score_sum": 289
-    },
     "dnac-maria-gabriela-flores": {
       "total": 40,
       "positivo": 2,
@@ -56,13 +70,6 @@
       "negativo": 5,
       "neutral": 17,
       "score_sum": -7
-    },
-    "snac-emilia-orozco": {
-      "total": 167,
-      "positivo": 11,
-      "negativo": 34,
-      "neutral": 122,
-      "score_sum": -46
     },
     "eje-ana-paula-benavides": {
       "total": 32,
@@ -93,11 +100,11 @@
       "score_sum": -28
     },
     "dip-matias-monteagudo": {
-      "total": 12,
+      "total": 8,
       "positivo": 0,
-      "negativo": 3,
-      "neutral": 9,
-      "score_sum": -6
+      "negativo": 2,
+      "neutral": 6,
+      "score_sum": -4
     },
     "eje-ignacio-jarsun": {
       "total": 72,
@@ -105,13 +112,6 @@
       "negativo": 14,
       "neutral": 45,
       "score_sum": 2
-    },
-    "concejal-pablo-emanuel-lopez": {
-      "total": 75,
-      "positivo": 5,
-      "negativo": 30,
-      "neutral": 40,
-      "score_sum": -54
     },
     "dnac-yolanda-vega": {
       "total": 36,
@@ -913,6 +913,52 @@
     }
   },
   "by_day": {
+    "2026-12-24": {
+      "snac-emilia-orozco": {
+        "total": 2,
+        "score_sum": -1
+      },
+      "gustavo-saenz": {
+        "total": 14,
+        "score_sum": -8
+      },
+      "dnac-maria-gabriela-flores": {
+        "total": 1,
+        "score_sum": -1
+      },
+      "dnac-eliana-bruno": {
+        "total": 1,
+        "score_sum": -1
+      },
+      "eje-ana-paula-benavides": {
+        "total": 1,
+        "score_sum": 2
+      },
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 3
+      },
+      "eje-ignacio-jarsun": {
+        "total": 1,
+        "score_sum": -1
+      }
+    },
+    "2025-07-18": {
+      "concejal-pablo-emanuel-lopez": {
+        "total": 6,
+        "score_sum": -12
+      },
+      "concejal-gustavo-farquharson": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2022-03-22": {
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2023-01-25": {
       "eje-roberto-dib-ashur": {
         "total": 1,
@@ -975,36 +1021,6 @@
       "gustavo-saenz": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2026-12-24": {
-      "gustavo-saenz": {
-        "total": 13,
-        "score_sum": -8
-      },
-      "dnac-maria-gabriela-flores": {
-        "total": 1,
-        "score_sum": -1
-      },
-      "dnac-eliana-bruno": {
-        "total": 1,
-        "score_sum": -1
-      },
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": -1
-      },
-      "eje-ana-paula-benavides": {
-        "total": 1,
-        "score_sum": 2
-      },
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": 3
-      },
-      "eje-ignacio-jarsun": {
-        "total": 1,
-        "score_sum": -1
       }
     },
     "2022-03-13": {
@@ -10421,10 +10437,6 @@
       "dip-gaston-guillermo-galindez": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-matias-monteagudo": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "2026-09-03": {
@@ -13219,10 +13231,6 @@
       "dip-monica-gabriela-juarez": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-matias-monteagudo": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2025-10-13": {
@@ -13345,16 +13353,6 @@
       "concejal-jose-garcia-alcazar": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2025-07-18": {
-      "concejal-pablo-emanuel-lopez": {
-        "total": 5,
-        "score_sum": -12
-      },
-      "concejal-gustavo-farquharson": {
-        "total": 1,
-        "score_sum": -2
       }
     },
     "2023-05-29": {
@@ -15413,18 +15411,6 @@
     },
     "2014-04-24": {
       "dip-ernesto-gerardo-guanca": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2017-07-21": {
-      "dip-matias-monteagudo": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2022-08-10": {
-      "dip-matias-monteagudo": {
         "total": 1,
         "score_sum": 0
       }
@@ -19281,30 +19267,34 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 30
-    },
-    {
-      "term": "gustavo",
-      "count": 18
+      "count": 27
     },
     {
       "term": "pasa",
       "count": 16
     },
     {
-      "term": "contra",
-      "count": 10
+      "term": "gustavo",
+      "count": 16
     },
     {
-      "term": "inauguró",
-      "count": 6
+      "term": "contra",
+      "count": 9
     },
     {
       "term": "transener",
       "count": 6
     },
     {
+      "term": "orozco",
+      "count": 5
+    },
+    {
       "term": "elintra",
+      "count": 5
+    },
+    {
+      "term": "pablo",
       "count": 5
     },
     {
@@ -19312,16 +19302,12 @@
       "count": 5
     },
     {
-      "term": "madres",
+      "term": "inauguró",
       "count": 5
     },
     {
-      "term": "adolescentes",
-      "count": 5
-    },
-    {
-      "term": "pablo",
-      "count": 5
+      "term": "navidad",
+      "count": 4
     },
     {
       "term": "ashur",
