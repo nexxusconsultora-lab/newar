@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-25T01:29:19.738033+00:00",
+  "generated_at": "2026-12-25T08:02:41.248648+00:00",
   "by_politician": {
+    "snac-flavia-royon": {
+      "total": 179,
+      "positivo": 24,
+      "negativo": 22,
+      "neutral": 133,
+      "score_sum": 16
+    },
+    "concejal-jose-garcia-alcazar": {
+      "total": 57,
+      "positivo": 2,
+      "negativo": 17,
+      "neutral": 38,
+      "score_sum": -39
+    },
+    "sen-gonzalo-caro-davalos": {
+      "total": 14,
+      "positivo": 4,
+      "negativo": 2,
+      "neutral": 8,
+      "score_sum": 10
+    },
     "snac-emilia-orozco": {
       "total": 168,
       "positivo": 11,
@@ -50,13 +71,6 @@
       "neutral": 8,
       "score_sum": 7
     },
-    "sen-gonzalo-caro-davalos": {
-      "total": 13,
-      "positivo": 3,
-      "negativo": 2,
-      "neutral": 8,
-      "score_sum": 8
-    },
     "dnac-maria-gabriela-flores": {
       "total": 40,
       "positivo": 2,
@@ -77,13 +91,6 @@
       "negativo": 3,
       "neutral": 27,
       "score_sum": -10
-    },
-    "snac-flavia-royon": {
-      "total": 178,
-      "positivo": 24,
-      "negativo": 22,
-      "neutral": 132,
-      "score_sum": 16
     },
     "dip-guillermo-alejandro-kripper": {
       "total": 24,
@@ -224,13 +231,6 @@
       "negativo": 8,
       "neutral": 34,
       "score_sum": -10
-    },
-    "concejal-jose-garcia-alcazar": {
-      "total": 56,
-      "positivo": 2,
-      "negativo": 17,
-      "neutral": 37,
-      "score_sum": -39
     },
     "concejal-ines-bennassar": {
       "total": 31,
@@ -667,10 +667,10 @@
       "score_sum": 0
     },
     "dip-jorge-miguel-restom": {
-      "total": 7,
+      "total": 4,
       "positivo": 0,
       "negativo": 1,
-      "neutral": 6,
+      "neutral": 3,
       "score_sum": -2
     },
     "sen-esteban-dandrea-cornejo": {
@@ -913,6 +913,52 @@
     }
   },
   "by_day": {
+    "2025-10-06": {
+      "snac-flavia-royon": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "eje-oriana-nevora": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-08-13": {
+      "concejal-jose-garcia-alcazar": {
+        "total": 4,
+        "score_sum": -4
+      },
+      "snac-emilia-orozco": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "gustavo-saenz": {
+        "total": 1,
+        "score_sum": -2
+      }
+    },
+    "2023-11-24": {
+      "sen-gonzalo-caro-davalos": {
+        "total": 2,
+        "score_sum": 2
+      },
+      "dip-monica-gabriela-juarez": {
+        "total": 3,
+        "score_sum": 0
+      },
+      "dip-griselda-edith-galleguillos": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-enzo-gabriel-alabi": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2026-12-24": {
       "snac-emilia-orozco": {
         "total": 2,
@@ -1933,10 +1979,6 @@
         "score_sum": 0
       },
       "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-jorge-miguel-restom": {
         "total": 1,
         "score_sum": 0
       }
@@ -4153,24 +4195,6 @@
         "score_sum": -2
       }
     },
-    "2023-11-24": {
-      "dip-monica-gabriela-juarez": {
-        "total": 3,
-        "score_sum": 0
-      },
-      "sen-gonzalo-caro-davalos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-griselda-edith-galleguillos": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-enzo-gabriel-alabi": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
     "2026-05-22": {
       "sen-mashur-lapad": {
         "total": 1,
@@ -4389,16 +4413,6 @@
         "score_sum": 0
       },
       "concejal-ines-bennassar": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2025-10-06": {
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "eje-oriana-nevora": {
         "total": 1,
         "score_sum": 0
       }
@@ -7347,20 +7361,6 @@
       "eje-oriana-nevora": {
         "total": 1,
         "score_sum": 0
-      }
-    },
-    "2026-08-13": {
-      "snac-emilia-orozco": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "gustavo-saenz": {
-        "total": 1,
-        "score_sum": -2
-      },
-      "concejal-jose-garcia-alcazar": {
-        "total": 3,
-        "score_sum": -4
       }
     },
     "2026-11-11": {
@@ -14297,10 +14297,6 @@
       "dip-esteban-amat-lacroix": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-jorge-miguel-restom": {
-        "total": 2,
-        "score_sum": 0
       }
     },
     "2025-07-05": {
@@ -19267,7 +19263,7 @@
   "trending_terms": [
     {
       "term": "sáenz",
-      "count": 27
+      "count": 25
     },
     {
       "term": "pasa",
@@ -19275,11 +19271,15 @@
     },
     {
       "term": "gustavo",
-      "count": 16
+      "count": 14
     },
     {
       "term": "contra",
-      "count": 9
+      "count": 10
+    },
+    {
+      "term": "elintra",
+      "count": 6
     },
     {
       "term": "transener",
@@ -19287,10 +19287,6 @@
     },
     {
       "term": "orozco",
-      "count": 5
-    },
-    {
-      "term": "elintra",
       "count": 5
     },
     {
@@ -19302,15 +19298,11 @@
       "count": 5
     },
     {
-      "term": "inauguró",
-      "count": 5
-    },
-    {
-      "term": "navidad",
+      "term": "apuntó",
       "count": 4
     },
     {
-      "term": "ashur",
+      "term": "navidad",
       "count": 4
     },
     {
@@ -19323,6 +19315,10 @@
     },
     {
       "term": "bruno",
+      "count": 4
+    },
+    {
+      "term": "inauguró",
       "count": 4
     }
   ],
