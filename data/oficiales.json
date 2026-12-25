@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:45:30+00:00",
+  "generated_at": "2026-12-25T22:50:20+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-c14cacf637c9",
@@ -18,7 +18,8 @@
       "fecha_observacion": "2026-12-25T17:45:28+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "municipalidadsalta-boletin-36c47aaaaa24",
