@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-25T10:25:12+00:00",
+  "generated_at": "2026-12-25T17:45:30+00:00",
   "items": [
+    {
+      "id": "gobsalta-prensa-c14cacf637c9",
+      "titulo": "Sistema público de salud garantizó la atención de emergencias durante los festejos de Nochebuena y Navidad",
+      "url": "https://www.salta.gob.ar/prensa/noticias/sistema-publico-de-salud-garantizo-la-atencion-de-emergencias-durante-los-festejos-de-nochebuena-y-navidad-111749",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-25T17:45:28+00:00",
+      "fecha_observacion": "2026-12-25T17:45:28+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
     {
       "id": "municipalidadsalta-boletin-36c47aaaaa24",
       "titulo": "BOLETIN OFICIAL MUNICIPAL N° 2.874 – CON FIRMA DIGITAL",
@@ -1303,7 +1322,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-1e31a65d4496",
@@ -1323,7 +1342,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-8c3be7ddab88",
@@ -53523,22 +53542,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-10T17:52:45+00:00",
-      "fecha_intentos": 3
-    },
-    {
-      "id": "municipalidadsalta-contrataciones-774334a5f473",
-      "titulo": "LP. N° 04/26 – 2° LLAMADO – DIRECCIÓN GENERAL DE CONTRATACIONES DE BIENES Y SERVICIOS – EXPTE. N° 8993-SO-26 ADQUISICIÓN DE EQUIPOS VIALES E INSUMOS INDUSTRIALES",
-      "url": "https://municipalidadsalta.gob.ar/contrataciones/lp-n-04-26-2-llamado-direccion-general-de-contrataciones-de-bienes-y-servicios-expte-n-8993-so-26-adquisicion-de-equipos-viales-e-insumos-industriales/",
-      "fuente": "Municipalidad de la Ciudad de Salta — Contrataciones y licitaciones",
-      "organismo": "Municipalidad de la Ciudad de Salta",
-      "jurisdiccion": "Salta Capital",
-      "tipo_acto": "Contratación municipal",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-10T17:52:46+00:00",
       "fecha_intentos": 3
     }
   ]
