@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:57:56+00:00",
+  "generated_at": "2026-12-26T09:51:49+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-fabcadd32300",
@@ -18,7 +18,8 @@
       "fecha_observacion": "2026-12-26T02:57:55+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
-      "confiabilidad_documental": "C"
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
     },
     {
       "id": "gobsalta-prensa-c14cacf637c9",
@@ -38,7 +39,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "municipalidadsalta-boletin-36c47aaaaa24",
