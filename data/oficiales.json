@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:51:49+00:00",
+  "generated_at": "2026-12-26T16:20:10+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-fabcadd32300",
@@ -19,7 +19,26 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
+    },
+    {
+      "id": "gobsalta-prensa-d6dbdbb9d7a2",
+      "titulo": "Vuelve PreSalta: última oportunidad para acceder al reintegro del 50 % en el verano",
+      "url": "https://www.salta.gob.ar/prensa/noticias/vuelve-presalta-ultima-oportunidad-para-acceder-al-reintegro-del-50-en-el-verano-111751",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-26T16:20:09+00:00",
+      "fecha_observacion": "2026-12-26T16:20:09+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
     },
     {
       "id": "gobsalta-prensa-c14cacf637c9",
@@ -53532,22 +53551,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-10T17:52:36+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-7e409d0a5a18",
-      "titulo": "Juzgan a un hombre imputado por delitos de abuso sexual en perjuicio de su pareja",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/juzgan-a-un-hombre-imputado-por-delitos-de-abuso-sexual-en-perjuicio-de-su-pareja",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-11-10",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-10T17:52:37+00:00"
     }
   ]
 }
