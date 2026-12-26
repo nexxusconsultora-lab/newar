@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-26T00:59:49.100169+00:00",
+  "generated_at": "2026-12-26T07:11:16.362721+00:00",
   "by_politician": {
+    "eje-sergio-camacho": {
+      "total": 54,
+      "positivo": 18,
+      "negativo": 6,
+      "neutral": 30,
+      "score_sum": 50
+    },
     "eje-cristina-fiore": {
       "total": 98,
       "positivo": 12,
@@ -322,13 +329,6 @@
       "negativo": 3,
       "neutral": 13,
       "score_sum": -2
-    },
-    "eje-sergio-camacho": {
-      "total": 53,
-      "positivo": 18,
-      "negativo": 6,
-      "neutral": 29,
-      "score_sum": 50
     },
     "dip-griselda-edith-galleguillos": {
       "total": 37,
@@ -861,16 +861,27 @@
       "negativo": 0,
       "neutral": 2,
       "score_sum": 0
-    },
-    "dip-carolina-rosana-ceaglio": {
-      "total": 1,
-      "positivo": 0,
-      "negativo": 0,
-      "neutral": 1,
-      "score_sum": 0
     }
   },
   "by_day": {
+    "2025-04-24": {
+      "eje-sergio-camacho": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-roque-cornejo-avellaneda": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "sen-enrique-cornejo-saravia": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "concejal-ines-bennassar": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2013-04-25": {
       "eje-cristina-fiore": {
         "total": 1,
@@ -4776,20 +4787,6 @@
     "2024-02-12": {
       "eje-roberto-dib-ashur": {
         "total": 3,
-        "score_sum": 0
-      }
-    },
-    "2025-04-24": {
-      "sen-roque-cornejo-avellaneda": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "sen-enrique-cornejo-saravia": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "concejal-ines-bennassar": {
-        "total": 1,
         "score_sum": 0
       }
     },
@@ -13405,10 +13402,6 @@
       "dip-gustavo-orlando-orozco": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-carolina-rosana-ceaglio": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2023-05-09": {
@@ -19267,19 +19260,19 @@
   "trending_terms": [
     {
       "term": "pasa",
-      "count": 73
+      "count": 72
     },
     {
       "term": "sáenz",
-      "count": 23
+      "count": 21
     },
     {
       "term": "pablo",
-      "count": 21
+      "count": 20
     },
     {
       "term": "lópez",
-      "count": 21
+      "count": 20
     },
     {
       "term": "ashur",
@@ -19303,19 +19296,15 @@
     },
     {
       "term": "contra",
-      "count": 10
-    },
-    {
-      "term": "diputado",
-      "count": 6
+      "count": 9
     },
     {
       "term": "apagones",
       "count": 6
     },
     {
-      "term": "transener",
-      "count": 6
+      "term": "ministro",
+      "count": 5
     },
     {
       "term": "partido",
@@ -19323,6 +19312,10 @@
     },
     {
       "term": "dijo",
+      "count": 5
+    },
+    {
+      "term": "docentes",
       "count": 5
     }
   ],

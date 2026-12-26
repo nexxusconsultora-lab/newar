@@ -862,11 +862,11 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 91
+        "count": 90
       },
       {
         "term": "pasa",
-        "count": 58
+        "count": 57
       },
       {
         "term": "gustavo",
@@ -9128,30 +9128,17 @@
     "id": "dip-carolina-rosana-ceaglio",
     "name": "Carolina Rosana Ceaglio",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 1,
+    "total_mentions": 0,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 0,
-      "neutral": 1
+      "neutral": 0
     },
-    "sentiment_by_day": {
-      "2025-03-23": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
+    "sentiment_by_day": {},
     "top_topics": [],
     "quotes": [],
     "legal_mentions": [],
-    "recent_articles": [
-      {
-        "title": "Elecciones legislativas en Salta 2025: conocé a los candidatos del interior - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2V4dWpLSmpJWW55ZUZMRXRZMWtQSHE0U2pqRmNISkxhZXlXaDBLaWVfY1lnQ0lTYzhLU0xZaXd5b2ZBb2t1bks2N1IyMExtbjd0WU5wLTE3Z0ROTDd0eG5USGJUZV9XNEZFUXVZdTJ5VDJoelpxS1VJbWJGQkF3TlgtcncwYUpETk9aVEltTkJHdjNDb2YzX005dmo0V2JjQ2lfb1pMeVRaaVh5eHd1QXluQm94ZDVmRUZoeEpmNHJySEJNT2MtUA?oc=5",
-        "source": "El Tribuno",
-        "date": "Sun, 23 Mar 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      }
-    ]
+    "recent_articles": []
   },
   "dip-patricia-del-carmen-hucena": {
     "id": "dip-patricia-del-carmen-hucena",
@@ -28221,13 +28208,17 @@
     "id": "eje-sergio-camacho",
     "name": "Sergio Darío Camacho",
     "role": "Jefe de Gabinete de Ministros",
-    "total_mentions": 53,
+    "total_mentions": 54,
     "sentiment_breakdown": {
       "positivo": 18,
       "negativo": 6,
-      "neutral": 29
+      "neutral": 30
     },
     "sentiment_by_day": {
+      "2025-04-24": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2023-12-19": {
         "total": 1,
         "score_sum": 0
@@ -28373,7 +28364,20 @@
         "score_sum": 0
       }
     },
-    "top_topics": [],
+    "top_topics": [
+      {
+        "term": "ministro",
+        "count": 2
+      },
+      {
+        "term": "sergio",
+        "count": 2
+      },
+      {
+        "term": "camacho",
+        "count": 2
+      }
+    ],
     "quotes": [
       {
         "quote": "No tenía capacidad de gestión",
@@ -28426,6 +28430,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Video: Dialogos GOB: Entrevista al Ministro Sergio Camacho por Marcela Jesús y Moisés Koss - Gobierno de la Provincia de Salta, Argentina",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbDZSWXdUVXN0SDZHeVRzRmxPemRtY1A2TlgxY1gzZXlFVVREZFgwUF9teV8zLTJ4b0tHRkFUY3FIanY4TmtObDhGMVl5cXNlWUVNaHN6TjRtWHpOa3lYbGlJU2tWT24yLXNESjdwTWoxOFVTbVZ5MUprR1RIZjZDUDlEQmxmOW5xRFZIZDNibmQyekFGM0ZvVDd1dlJZTWdlVmxxWTM2dUZmVVlBaWlaZW44M0VoTHlIZS1QMVdXYzV6Sm5wYThja21fQ1JOWl9KeGMzLVJwa1Q?oc=5",
+        "source": "Gobierno de la Provincia de Salta, Argentina",
+        "date": "Thu, 24 Apr 2025 20:10:44 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Pedirán la prórroga del presupuesto 2023: lo anunció el ministro Sergio Camacho - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1pRbndEYXA1OV9oaGhBRjhyTi1HNmpKblhPc3ZKY013T3NPLTlWeEJuWWRJQWFtNHJMT0ZRSUhsSEJpUlJyLUJFUkcxcWdyMkJDQ1dfOGFrNlJvZjdGekNaeThEeml5SjFNNWNFTFFzS2FoeE9BSWhsLXZRaFRHck1iYTN1bHRwdXFQaW5GeXZKb0VIWmNrUA?oc=5",
@@ -28628,13 +28639,6 @@
         "source": "El Intra",
         "date": "Sat, 24 Oct 2026 16:12:00 +0000",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Continúa el armado del presupuesto 2027, esta vez en el Valle de Lerma",
-        "link": "https://informatesalta.com.ar/gobierno/continua-el-armado-del-presupuesto-2027--esta-vez-en-el-valle-de-lerma_a6adbb95ebf5b0cd3a079f291",
-        "source": "Informate Salta",
-        "date": "Fri, 23 Oct 2026 22:00:00 GMT",
-        "sentiment_label": "positivo"
       }
     ]
   },

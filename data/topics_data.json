@@ -1,17 +1,25 @@
 {
-  "generated_at": "2026-12-26T00:59:50.110370+00:00",
+  "generated_at": "2026-12-26T07:11:17.216294+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 952,
+      "total_mentions": 954,
       "sentiment_breakdown": {
         "positivo": 80,
         "negativo": 85,
-        "neutral": 787
+        "neutral": 789
       },
       "sentiment_by_day": {
+        "2016-11-29": {
+          "total": 1,
+          "score_sum": 0
+        },
+        "2021-12-14": {
+          "total": 1,
+          "score_sum": 0
+        },
         "2017-03-01": {
           "total": 1,
           "score_sum": 2
@@ -556,27 +564,27 @@
       "top_topics": [
         {
           "term": "presupuesto",
-          "count": 164
+          "count": 166
         },
         {
           "term": "tribuno",
-          "count": 130
+          "count": 129
         },
         {
           "term": "pasa",
-          "count": 87
+          "count": 89
         },
         {
           "term": "informate",
-          "count": 66
+          "count": 65
         },
         {
           "term": "intransigente",
-          "count": 44
+          "count": 43
         },
         {
           "term": "diputados",
-          "count": 40
+          "count": 41
         },
         {
           "term": "senado",
@@ -694,6 +702,20 @@
         }
       ],
       "recent_articles": [
+        {
+          "title": "En detalle, el presupuesto que presentó el ministro Gomeza en la Legislatura - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ3lBMzVGZ0JZYWlWN1lzZ25WZkhuM25xY0IxOGh5Z1c2X2RUTnNhazFNZExJbmEzazNocVV5aU5CZW5XSF9mSHl1cU5FZ1ktaGZyRGpoNUNvWFB1TnpZZnBCOGtnS29Rc0RTdnBWeEN6bTg1bjUzTW95RnRwckdPYUQ3UXRsOGk5UFFmaEtTN1JGN0xXaTNHRnJqbUZ2cmdfNlVYdlo3VlpUd1VmLVhZM21Nd3hPMmFRbFJSUUppcklMZWZsbXNYZkxnZllwenk3NkllRl9n?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Tue, 29 Nov 2016 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Última sesión: Diputados salteños tratarán el Presupuesto 2022 - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlNlVUNvWkpMeHVpVHBqbzJSU2NfT0kwb2F3UGpjX2t2UmNySFBGT0N0TXI5U2hKQlp4dkc2OHZnbzFPajNvdVQzUGJvbWxON1I1OV9qdE5tamNVR3MxcE9PM01pbmdBMDgxRkJld2hKVGpkS0t2NUE3Y01IbDRpemxvT3BDMXR2d0gzaWhqeGFFY052RDhqT2xEcTRMbVhIOGozUUplVkhBNjVLWXM1WA?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Tue, 14 Dec 2021 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "El ministro Rodríguez destacó que será un año importante en obra pública para Capital - Qué Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcS0xbEFzQ2RxbEdlV0NJQTV5SFpDLVNYNVgwemdPeGRaaVppdzFHanliRDRLMk1rZWFlUWU3MmE4R2ZaNlBKVm55VGpLMjZzZU5GaEkwd1VFZlNFeXlhMXZLZHcyZDR4cVJ1X1prMUYwOE4weG1BRnVyUkpRcWFMeWQ1czNLSTlKOEQxUzNObGQ4LWV1YXFDMTVLVFhfbHNOVXdLcjlwSmY5Y3puMkpMa0RpMDI4N3EzX3ZIdjB2MFpHNVJwUE1jSUUtZGUxbkVzbXFiWW9YMlpPSWIyUkVPZA?oc=5",
@@ -889,20 +911,6 @@
           "source": "El Intransigente",
           "date": "Tue, 22 Dec 2026 18:54:16 GMT",
           "sentiment_label": "positivo"
-        },
-        {
-          "title": "Diputados aprobó el Presupuesto 2027 con cambios en los fondos universitarios y el súper RIGI - El Tribuno",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblYwMGxqc3IzRXpkVTJHMXFkY2xKblhsM214VUF5ak82TGxkWXN6M1lBQnRQWFYyZVdzUWltT3FoYVY2UFRkRVgzRHdVTjkzSGMwc2I0SWRiaDhKNFFPUTRPcFdseEt1T1RGLWNBRHM2Rl8yM1p4bDRkeGwyWHI4Qm9QVXJfVFBpaV9EVVNFcmJTb0hUMjdETWxjd0pxU0JqcVctUkZZUlY4UlZXSDEyd2dLc0N6OExUcTZJRlI0QWxKUEpidEx1b2VrUFFzQ1E0YlF3Sk9zcjhGRFRFQVdpRFNTZ9IB6AFBVV95cUxOWjVFX2wzUFA1cXVaTll5WWp0NHlxMUdVbUoxX050NEE3Qk5wbjNOTzVsMjhZUlgwYThuUU1kNk15WEk0UmludlFRYUtSOTg0cnJOQVBBVEpOYlNOSjQ4NzdLRDZBV1dIY0ZiNzA2czd0RENsMFAwdkc4U1BqdDBWV0JGUS1zQXVFWXVqeUdnS1UydVVPYWFLZWJaR3VJSHJaR0cxajZTSlZKQlVCbnZUajhDOW1PZmU2X0ZPYmU1bFdiSUJIMVZSZGpvT214ZDlqaFloenlEd2xXNWZWZ0pVaEtXMmlXR0c2?oc=5",
-          "source": "El Tribuno",
-          "date": "Tue, 22 Dec 2026 18:15:00 GMT",
-          "sentiment_label": "positivo"
-        },
-        {
-          "title": "Una semana clave para Salta: el martes se debatirá cómo se invertirán $5,2 billones - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYld4TmhMajBnSDg5eXRBdm9Xc1VjaXB3UExUVDJxck9YT1JjaDJjNGNpNjFHbngzWnF6SWIxTUJxejE1S1JxeVRVeEtmY2xRZTZ1X2NyX01DZElzX2xaSkpRd3FkMmZNSmE3dWdUeVVDRjNPS1FoamV5RUM0UU9NcFVHaS1maWNlT2g0VmNEZk0tb0dKZnhLQWhQcHZEajl0dXd4eGgwdDEzUS0zLVp1a1NvWjl1QQ?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Sun, 13 Dec 2026 12:59:17 GMT",
-          "sentiment_label": "neutral"
         }
       ]
     },
