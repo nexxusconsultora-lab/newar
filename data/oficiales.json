@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-25T22:50:20+00:00",
+  "generated_at": "2026-12-26T02:57:56+00:00",
   "items": [
+    {
+      "id": "gobsalta-prensa-fabcadd32300",
+      "titulo": "Rige una alerta roja por tormentas intensas en Capital y gran parte de la provincia",
+      "url": "https://www.salta.gob.ar/prensa/noticias/rige-una-alerta-roja-por-tormentas-intensas-en-capital-y-gran-parte-de-la-provincia-111750",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-26T02:57:55+00:00",
+      "fecha_observacion": "2026-12-26T02:57:55+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
     {
       "id": "gobsalta-prensa-c14cacf637c9",
       "titulo": "Sistema público de salud garantizó la atención de emergencias durante los festejos de Nochebuena y Navidad",
@@ -19,7 +38,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 1
+      "fecha_intentos": 2
     },
     {
       "id": "municipalidadsalta-boletin-36c47aaaaa24",
@@ -53528,22 +53547,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-10T17:52:37+00:00"
-    },
-    {
-      "id": "municipalidadsalta-contrataciones-34de3068cf86",
-      "titulo": "LP. N° 16/26 – DIRECCIÓN GENERAL DE CONTRATACIONES DE BIENES Y SERVICIOS – EXPTE. N° 63590-SG-26 – CONTRATACIÓN DE COBERTURA DE SEGURO ANUAL DESTINADO A LA FLOTA DEL PARQUE AUTOMOTOR",
-      "url": "https://municipalidadsalta.gob.ar/contrataciones/lp-n-16-26-direccion-general-de-contrataciones-de-bienes-y-servicios-expte-n-63590-sg-26-contratacion-de-cobertura-de-seguro-anual-destinado-a-la-flota-del-parque-automotor/",
-      "fuente": "Municipalidad de la Ciudad de Salta — Contrataciones y licitaciones",
-      "organismo": "Municipalidad de la Ciudad de Salta",
-      "jurisdiccion": "Salta Capital",
-      "tipo_acto": "Contratación municipal",
-      "resumen": null,
-      "fecha_publicacion": null,
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-10T17:52:45+00:00",
-      "fecha_intentos": 3
     }
   ]
 }
