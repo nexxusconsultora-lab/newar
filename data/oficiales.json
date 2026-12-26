@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:20:10+00:00",
+  "generated_at": "2026-12-26T20:51:07+00:00",
   "items": [
     {
       "id": "gobsalta-prensa-fabcadd32300",
@@ -19,7 +19,7 @@
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C",
-      "fecha_intentos": 2
+      "fecha_intentos": 3
     },
     {
       "id": "gobsalta-prensa-d6dbdbb9d7a2",
@@ -36,6 +36,66 @@
       "menciona_salta": false,
       "first_seen": "2026-12-26T16:20:09+00:00",
       "fecha_observacion": "2026-12-26T16:20:09+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C",
+      "fecha_intentos": 1
+    },
+    {
+      "id": "gobsalta-prensa-93ce18e6a64d",
+      "titulo": "Defensa Civil intervino por caída de árboles, ramas de gran porte y postes en sectores afectados",
+      "url": "https://www.salta.gob.ar/prensa/noticias/defensa-civil-intervino-por-caida-de-arboles-ramas-de-gran-porte-y-postes-en-sectores-afectados-111754",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-26T20:51:01+00:00",
+      "fecha_observacion": "2026-12-26T20:51:01+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
+    {
+      "id": "gobsalta-prensa-f209adbbcb36",
+      "titulo": "Alerta por tormentas: atención por WhatsApp en Lengua de Señas Argentina para personas Sordas",
+      "url": "https://www.salta.gob.ar/prensa/noticias/alerta-por-tormentas-atencion-por-whatsapp-en-lengua-de-senias-argentina-para-personas-sordas-111753",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [],
+      "contexto": null,
+      "menciona_salta": false,
+      "first_seen": "2026-12-26T20:51:02+00:00",
+      "fecha_observacion": "2026-12-26T20:51:02+00:00",
+      "fuente_id": "SAL-EJ-PORTAL",
+      "recurso_id": "REC-SAL-EJ-NOTICIAS",
+      "confiabilidad_documental": "C"
+    },
+    {
+      "id": "gobsalta-prensa-437071442ed6",
+      "titulo": "Temporal: distintas áreas de Seguridad realizaron relevamientos y primera asistencia en sectores afectados",
+      "url": "https://www.salta.gob.ar/prensa/noticias/temporal-distintas-areas-de-seguridad-realizaron-relevamientos-y-primera-asistencia-en-sectores-afectados-111752",
+      "fuente": "Gobierno de Salta — Noticias de prensa",
+      "organismo": "Gobierno de la Provincia de Salta",
+      "jurisdiccion": "Salta",
+      "tipo_acto": "Noticia oficial",
+      "resumen": null,
+      "fecha_publicacion": null,
+      "personas": [
+        "eje-nicolas-avellaneda"
+      ],
+      "contexto": "Bajo las instrucciones del ministro de Seguridad, Nicolás Avellaneda , personal de la Policía de la Provincia realizó",
+      "menciona_salta": false,
+      "first_seen": "2026-12-26T20:51:04+00:00",
+      "fecha_observacion": "2026-12-26T20:51:04+00:00",
       "fuente_id": "SAL-EJ-PORTAL",
       "recurso_id": "REC-SAL-EJ-NOTICIAS",
       "confiabilidad_documental": "C"
@@ -53503,54 +53563,6 @@
       "contexto": null,
       "menciona_salta": false,
       "first_seen": "2026-11-10T17:52:34+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-5e3da56c1e89",
-      "titulo": "Suspension del juicio a prueba tras ser acusado de agredir a su pareja",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/suspension-del-juicio-a-prueba-tras-ser-acusado-de-agredir-a-su-pareja",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-11-10",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-10T17:52:35+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-56d1e7c09aa1",
-      "titulo": "Oran prision preventiva para seis acusados de un robo de 50 millones de pesos",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/oran-prision-preventiva-para-seis-acusados-de-un-robo-de-50-millones-de-pesos",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-11-10",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-10T17:52:36+00:00"
-    },
-    {
-      "id": "justicia-salta-prensa-1028aefbc877",
-      "titulo": "Rechazaron un acuerdo de juicio abreviado",
-      "url": "https://www.justiciasalta.gov.ar/es/prensa-detalle/rechazaron-un-acuerdo-de-juicio-abreviado",
-      "fuente": "Poder Judicial de Salta — noticias de prensa",
-      "organismo": "Poder Judicial de Salta (Corte de Justicia)",
-      "jurisdiccion": "Salta",
-      "tipo_acto": "Noticia",
-      "resumen": null,
-      "fecha_publicacion": "2026-11-10",
-      "fecha_origen": "detalle",
-      "personas": [],
-      "contexto": null,
-      "menciona_salta": false,
-      "first_seen": "2026-11-10T17:52:36+00:00"
     }
   ]
 }
