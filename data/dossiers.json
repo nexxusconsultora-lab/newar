@@ -3,13 +3,17 @@
     "id": "gustavo-saenz",
     "name": "Gustavo Sáenz",
     "role": "Gobernador de Salta",
-    "total_mentions": 740,
+    "total_mentions": 747,
     "sentiment_breakdown": {
-      "positivo": 215,
+      "positivo": 216,
       "negativo": 119,
-      "neutral": 406
+      "neutral": 412
     },
     "sentiment_by_day": {
+      "2026-12-26": {
+        "total": 7,
+        "score_sum": 1
+      },
       "2023-10-24": {
         "total": 1,
         "score_sum": 0
@@ -862,7 +866,7 @@
     "top_topics": [
       {
         "term": "sáenz",
-        "count": 90
+        "count": 95
       },
       {
         "term": "pasa",
@@ -870,19 +874,19 @@
       },
       {
         "term": "gustavo",
-        "count": 30
+        "count": 32
       },
       {
         "term": "contra",
         "count": 9
       },
       {
-        "term": "pidió",
+        "term": "reelección",
         "count": 8
       },
       {
-        "term": "reelección",
-        "count": 7
+        "term": "pidió",
+        "count": 8
       },
       {
         "term": "transener",
@@ -1006,6 +1010,55 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "El temporal golpeó con fuerza a Villa San Antonio: Gustavo Sáenz y Emiliano Durand recorrieron la zona inundada",
+        "link": "https://www.vocescriticas.com/noticias/2026/12/26/232146-el-temporal-golpeo-con-fuerza-a-villa-san-antonio-gustavo-saenz-y-emiliano-durand-recorrieron-la-zona-inundada",
+        "source": "Voces Críticas",
+        "date": "Sat, 26 Dec 2026 14:53:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Durand recorre la ciudad y pide a los salteños que le envíen imágenes de las zonas afectadas",
+        "link": "https://informatesalta.com.ar/municipal/durand-recorre-la-ciudad-y-pide-a-los-saltenos-que-le-envien-imagenes-de-las-zonas-afectadas_a6b2fcd2581a76202173fd9b3",
+        "source": "Informate Salta",
+        "date": "Sat, 26 Dec 2026 14:01:09 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Temporal en Salta: Sáenz y Durand recorren las zonas afectadas y piden la colaboración de los vecinos",
+        "link": "https://informatesalta.com.ar/sociedad/temporal-en-salta--saenz-y-durand-recorren-las-zonas-afectadas-y-piden-la-colaboracion-de-los-vecinos_a6b2ff0d581a762021743ef4b",
+        "source": "Informate Salta",
+        "date": "Sat, 26 Dec 2026 17:01:18 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Cuando las papas queman, Emiliano Durand quiere compartir las culpas con Gustavo Sáenz",
+        "link": "https://elintra.com.ar/2026/12/26/cuando-las-papas-queman-emiliano-durand-quiere-compartir-las-culpas-con-gustavo-saenz/",
+        "source": "El Intra",
+        "date": "Sat, 26 Dec 2026 17:05:20 +0000",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "¿Quién es Verónica Caliva, la exdiputada kirchnerista que cuestiona la reelección de Sáenz?",
+        "link": "https://elintra.com.ar/2026/12/26/quien-es-veronica-caliva-la-exdiputada-kirchnerista-que-cuestiona-la-reeleccion-de-saenz/",
+        "source": "El Intra",
+        "date": "Sat, 26 Dec 2026 18:19:42 +0000",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "VIDEO. Temporal en Salta: desbordó el canal de Villa San Antonio y se inundó gran parte de la zona",
+        "link": "https://www.eltribuno.com/salta/2026-12-26-11-28-0-oral-en-salta-saenz-y-durand-recorrieron-villa-san-antonio-tras-el-desborde-del-canal",
+        "source": "El Tribuno - Salta",
+        "date": "Sat, 26 Dec 2026 14:28:00 GMT",
+        "sentiment_label": "neutral"
+      },
+      {
+        "title": "Tras el fuerte temporal, Sáenz y Durand recorrieron las zonas afectadas y brindaron detalles de la situación",
+        "link": "https://www.eltribuno.com/salta/2026-12-26-12-10-0-tras-el-fuerte-temporal-saenz-y-durand-recorrieron-las-zonas-afectadas-y-brindaron-detalles-de-la-situacion",
+        "source": "El Tribuno - Salta",
+        "date": "Sat, 26 Dec 2026 15:10:00 GMT",
+        "sentiment_label": "positivo"
+      },
       {
         "title": "Sáenz recibió a Yolanda Vega y Outes: \"Trabajar para el desarrollo y progreso\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGZqc2hZRVI3c2R2LXhFckszZXd1aGh6VDhtR2hJVS1CRWhKVkFBbV9BdzVuNVlkUVgteVRINVpaY2xnOG9XQlVRWVdDaENHMm8xYXU1cHVsdm03LWdmcGxjNDdMNERjUmJ4OURiVkEwTzNJLUlQZnJ3UUI2bWh0cHJ1S3Uxbl95SmZnWHVTWmJremhCeDFkRmlHV0pQWFJ2V3FPOFRn?oc=5",
@@ -1165,55 +1218,6 @@
         "link": "https://elintra.com.ar/2026/12/24/quienes-son-los-duenos-de-transener-a-los-que-saenz-invito-a-vivir-en-oran/",
         "source": "El Intra",
         "date": "Thu, 24 Dec 2026 13:16:00 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz apunta contra los dueños de Transener que llegaron con la ley que votó su tropa",
-        "link": "https://elintra.com.ar/2026/12/24/saenz-apunta-contra-los-duenos-de-transener-que-llegaron-con-la-ley-que-voto-su-tropa/",
-        "source": "El Intra",
-        "date": "Thu, 24 Dec 2026 14:20:10 +0000",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Sáenz ya es gobernador de Salta - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONXVyQTJFMTN0RFVpcVRERHVZV2RSa2hKODdvUzh2UnM5NTdsRk92Wjgwb2xwQWZfaGN0QVl2aUdjVmlRTUNvYzJNMWo3MlF5SHpvWVZrUGktNnl1YWxYOGl2R2ZFSVQ3TEcwNWVGOHdlMXc2Tlp5bkZrR3RTNV9WSEJHbEg0d1hJSmhfcXNDX0F3djhSVkRLV0VGUQ?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Sun, 10 Nov 2019 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Gustavo Sáenz estalló contra las transportistas de energía: “Háganse cargo”",
-        "link": "https://elintra.com.ar/2026/12/23/gustavo-saenz-estallo-contra-transportistas-energia-haganse-cargo/",
-        "source": "El Intra",
-        "date": "Thu, 24 Dec 2026 02:35:11 +0000",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "''Háganse cargo'': tras el apagón masivo, Sáenz disparó fuerte y pidió soluciones a la empresa Transener - Qué Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObkNUaW5aUWRZMVZKZWpTVXhZS1VLLXU5b1Q5VDdIOGFTdHNaVTNjZGJueG5Yb0IyTlNVYkFPY2dkYklwQ29aRktUWThlanFRSy1UYjlmQjBXeDR6MER5QVNLdVJqc2ZzUTZQV2Rlck9lWF9BX2l1UFp1dnZXZm5fMkd1UmFlRDJ1V2VOckN0SmJvX0N1MDBZT1lsWU5ScFlYUjMyUWZkSzl0X09DMTV6NDNSdEpmaTFybGpoLW1CdGh1T3RkeW54Mw?oc=5",
-        "source": "Qué Pasa Salta",
-        "date": "Thu, 24 Dec 2026 00:50:54 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Navidad sin estruendos: por qué las familias de personas con autismo piden más conciencia",
-        "link": "https://informatesalta.com.ar/sociedad/navidad-sin-estruendos--por-que-las-familias-de-personas-con-autismo-piden-mas-conciencia_a6b2c32cee3dc44542e1d3dc2",
-        "source": "Informate Salta",
-        "date": "Wed, 23 Dec 2026 23:00:00 GMT",
-        "sentiment_label": "positivo"
-      },
-      {
-        "title": "Sáenz apuntó contra Transener tras el nuevo apagón en el norte: “Exigimos soluciones”",
-        "link": "https://www.eltribuno.com/salta/2026-12-23-21-57-0-saenz-apunto-contra-transener-tras-el-nuevo-apagon-en-el-norte-exigimos-soluciones",
-        "source": "El Tribuno - Salta",
-        "date": "Thu, 24 Dec 2026 00:57:00 GMT",
-        "sentiment_label": "negativo"
-      },
-      {
-        "title": "Gustavo Sáenz apareció junto a su perro y lanzó un contundente mensaje antes de Navidad",
-        "link": "https://www.vocescriticas.com/noticias/2026/12/23/231865-gustavo-saenz-aparecio-junto-a-su-perro-y-lanzo-un-contundente-mensaje-antes-de-navidad",
-        "source": "Voces Críticas",
-        "date": "Wed, 23 Dec 2026 17:01:12 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -9380,30 +9384,17 @@
     "id": "dip-claudia-gloria-seco",
     "name": "Claudia Gloria Seco",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 1,
+    "total_mentions": 0,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 0,
-      "neutral": 1
+      "neutral": 0
     },
-    "sentiment_by_day": {
-      "2023-06-02": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
+    "sentiment_by_day": {},
     "top_topics": [],
     "quotes": [],
     "legal_mentions": [],
-    "recent_articles": [
-      {
-        "title": "Salta: por un voto el Senado aprobó la ley antipiquetes para desactivar las masivas protestas de docentes y salud - anred.org",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWWRvYklLRzZ1M3g2U1dSLXRVeU5odFRoeWFJbzJaTDNrd19WQ3prN043bEVHZkpZRGtQZldGZU5VLU5qcVpmTno3OHUwN2VYbEx0V1ZCVWMwOXU1dmctdHQ4UnhnX2NRXzBuVnZjZ09QMnUxd04wbzhwRXRmdGJuanUxblNnVGRLUkJNRWF4dDdHVUY3S21xWThJN3Bma0xJT0lZTnJ0VWxyMGtRRTl2cXNHanNOUEhWVXpwQWs4ZFEyUWxra0E0bEZRMGE?oc=5",
-        "source": "anred.org",
-        "date": "Fri, 02 Jun 2023 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      }
-    ]
+    "recent_articles": []
   },
   "dip-moises-justiniano-balderrama": {
     "id": "dip-moises-justiniano-balderrama",
@@ -9425,11 +9416,11 @@
     "id": "dip-rogelio-guaipo-segundo",
     "name": "Rogelio Guaipo Segundo",
     "role": "Diputado/a provincial por Rivadavia",
-    "total_mentions": 13,
+    "total_mentions": 9,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 3,
-      "neutral": 10
+      "neutral": 6
     },
     "sentiment_by_day": {
       "2026-11-17": {
@@ -9453,7 +9444,7 @@
         "score_sum": -1
       },
       "2025-03-23": {
-        "total": 2,
+        "total": 1,
         "score_sum": 0
       },
       "2023-06-28": {
@@ -9461,7 +9452,7 @@
         "score_sum": -2
       },
       "2025-07-03": {
-        "total": 4,
+        "total": 1,
         "score_sum": 0
       },
       "2025-06-26": {
@@ -9542,34 +9533,6 @@
         "source": "saltacomparativa.com.ar",
         "date": "Thu, 26 Jun 2025 07:00:00 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Proclamaron a los legisladores electos y ya delinean sus prioridades - Página|12",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdGd4ZVBPWUI3bXg5d0pTcG5ObkRNMW5NU1BwWVdDZUhNUG5kRUVPVjhRc3h3amg3SEJ0VzNtcUZraWprbUc0NFdnMllXM2tURUxoMnFITVc5LXZncFg1M3h5MVhyc3V3LTVvVnBXaHhHVmFiaV9mWk96NERsdkwzOEZUNlFIb0ZKWDVJeXExVFN3TnZXaVNjSXVrNGk?oc=5",
-        "source": "Página|12",
-        "date": "Thu, 03 Jul 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Elecciones legislativas en Salta 2025: conocé a los candidatos del interior - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2V4dWpLSmpJWW55ZUZMRXRZMWtQSHE0U2pqRmNISkxhZXlXaDBLaWVfY1lnQ0lTYzhLU0xZaXd5b2ZBb2t1bks2N1IyMExtbjd0WU5wLTE3Z0ROTDd0eG5USGJUZV9XNEZFUXVZdTJ5VDJoelpxS1VJbWJGQkF3TlgtcncwYUpETk9aVEltTkJHdjNDb2YzX005dmo0V2JjQ2lfb1pMeVRaaVh5eHd1QXluQm94ZDVmRUZoeEpmNHJySEJNT2MtUA?oc=5",
-        "source": "El Tribuno",
-        "date": "Sun, 23 Mar 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Proclamaron a los legisladores electos en Salta: 11 senadores y 30 diputados recibieron sus diplomas - El Tribuno",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN2ZSRnpWM2hBcDUtZlE1aUJOeEg4ekZvaWNmY0VMbmZjdEdOXzFnRFc1TDhMTlFyeGtITUhMMkFta1VhcjFmOTFfTlVBNnJnSTF6d2NXdzAxOHo5T2tVN2hsbDczbTlxVW1nVWplS1VMT1RCcWw2dTY3QUh1VEp2SFJwTXJPb3dpc1c3NjhKcEZLVkRvU1FtR3lSX0YtLWFNQV9NbnNNM3Q0ZnllbVpzb1d1Q3VfV2ZmNlhGSm9HUEpJLUd0dDBadENhV19FWUpCOTZpTGFMZjYyTk01Y05WcTNR0gHnAUFVX3lxTE5DQkVsRFdXYlludVJMWDE2MTdFUWpueEpHN3Jub0wtZl9Zem5ySk5aY0tUdFEwMEZNQ25OSmZjY1c3TXlmYWpER2gtdFNBc0UxeHRYU3dkMGhuM0hxcmRidF9TWmFPZUJNY09LYUdXUDFvTjEzajdRMV96QlJhckgzS3JrVVEwVTRvbUx5aGlHOFhnY1ExWU1lQ2J3ckk2VzFFMmlxNVlHcTF2ck95Q1BTeUoyM0NhNjlXME00NGhTYzdQZmV5Tl9qbDlpSmdaODNuNFBNWHJacmF2YTBJOXZwZWZQNnhIRQ?oc=5",
-        "source": "El Tribuno",
-        "date": "Thu, 03 Jul 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "El Tribunal Electoral de la Provincia entregó diplomas a los legisladores electos - Radio Salta",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcG5hNlhfd2JSTnU0S2lrbDNCNnU2dWk4cWZfZ2laMTdWM2Nob19iWXZMVWYwVHBoLWQ5eFpKUzBjbnM1YWFOczlESE1RMjh4cnYyYV93ajVydTYwLUFwTUU1ZU5COGhqcnpGbXdXeG4xVHFaVlRXWEREX2diOE4yS0cyNk1veEpBN2hRdTA4Ukh4YTBWVlppOXVlNENxellQWkQ3dmcyT1VhRnhCdjF1U0VBNlBVVUNtdFFBZGlDUncxdmplZXUzcG54NDLSAdIBQVVfeXFMTWIyeXlMS1diMjAxZWtiNWZTamxyZDZsYTJQQlcxRGx5Q21iU25mQTc4YXZQckRSdHByczVyR0k5enZNZlZtZWRFVXJSejBTOXV0SGpGWEUzMFA2SFZzRUpkMy1ZUmJWVUpoN1NDb05TbTNNdk9BTUQzQWRvcEtxakx0M2ZmZm1ha2ZPV3ZnM3hnSjRrSWEwV3ZFWW1EbS1kTEoyaVpDc294YVlIaElfejRwb2pUNkcwdDh3RDJDSGxmcExRckpJWXF2MnFCTFB3VHZB?oc=5",
-        "source": "Radio Salta",
-        "date": "Thu, 03 Jul 2025 07:00:00 GMT",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -9593,11 +9556,11 @@
     "id": "dip-gustavo-orlando-orozco",
     "name": "Gustavo Orlando Orozco",
     "role": "Diputado/a provincial por R. de la Frontera",
-    "total_mentions": 60,
+    "total_mentions": 57,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 16,
-      "neutral": 42
+      "neutral": 39
     },
     "sentiment_by_day": {
       "2024-07-03": {
@@ -9797,7 +9760,7 @@
         "score_sum": 0
       },
       "2025-07-03": {
-        "total": 3,
+        "total": 1,
         "score_sum": 0
       },
       "2022-05-02": {
@@ -9813,10 +9776,6 @@
         "score_sum": 0
       },
       "2025-03-23": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2025-05-11": {
         "total": 1,
         "score_sum": 0
       }
@@ -17669,23 +17628,23 @@
     "id": "concejal-rodrigo-alfredo-perez-quinteros",
     "name": "Rodrigo Alfredo Pérez Quinteros",
     "role": "Concejal/a de la Ciudad de Salta",
-    "total_mentions": 33,
+    "total_mentions": 34,
     "sentiment_breakdown": {
       "positivo": 1,
       "negativo": 7,
-      "neutral": 25
+      "neutral": 26
     },
     "sentiment_by_day": {
+      "2026-12-21": {
+        "total": 4,
+        "score_sum": 0
+      },
       "2026-11-28": {
         "total": 3,
         "score_sum": 0
       },
       "2026-12-22": {
         "total": 1,
-        "score_sum": 0
-      },
-      "2026-12-21": {
-        "total": 3,
         "score_sum": 0
       },
       "2026-06-11": {
@@ -17792,27 +17751,27 @@
       },
       {
         "term": "libertad",
-        "count": 3
+        "count": 4
       },
       {
         "term": "avanza",
-        "count": 3
-      },
-      {
-        "term": "pasa",
-        "count": 2
-      },
-      {
-        "term": "contra",
-        "count": 2
+        "count": 4
       },
       {
         "term": "aplicaron",
-        "count": 2
+        "count": 3
       },
       {
         "term": "derecho",
-        "count": 2
+        "count": 3
+      },
+      {
+        "term": "admisión",
+        "count": 3
+      },
+      {
+        "term": "acto",
+        "count": 3
       }
     ],
     "quotes": [
@@ -17880,6 +17839,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Le aplicaron el derecho de admisión a Rodrigo Quinteros en el acto de La Libertad Avanza - Voces Criticas - Salta",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSWtoYXJZdDNZeWZ3dkI3NDF2NFJweXpQWGNqd2I3bXFzTkxKdHBNd0QzS1ExYk1Gb0E5ekxWSmExekZjc2M4YzVPOFdIT3RaNTBuTDlVYTEwQjMwQTFKaDBuY3VOVW45WmQ5bjB3SXVqb1hzYlYwZTdadVJYb084MHlYdnltNFB6bWhhVW9pMDlnUTRtbDBFM2VRbHFpWlpwMWEtUXZ2OW9mQ0tJY20xT1dYcmlrbVNqQ0JTbUVCQ3NNTnRUTXBOZmZGajFMcnJVWng1LWRRZjBuSjdweHfSAeMBQVVfeXFMUFZmeHRYRTc0OUJ2WHFNbjV6Zkh5ZWVELVNReC1laU4yOGh2ME5KZnBKWHZpVzljY25pemZxQUtDUm1Od3AzcDRlY2w4LU5KVW1OMmpTMkZ5eW9jX3ZwSlpKS1I4UlRLOWZWUlVSdmVlTWxuVkpFdXc5ejdEbVZHSEVDTWtVQVhEaV9YbWVNcWYyQXczbmtmZEZ2cEVaUmlLbU5zNWJPMzFoTXZuZlI0SFpKNTNRN3VhMkdxWWd0T2NjZUsyX1VqODI0Y052QWtWUDdhTlFvdUlHZGpPZ0EycjJkQnM?oc=5",
+        "source": "Voces Criticas - Salta",
+        "date": "Mon, 21 Dec 2026 23:33:24 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Rodrigo Quinteros se lanzó para intendente de Salta: el candidato de La Libertad Avanza - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVRZbENrNGVxdDRndmliQ3R4ZnNkOUxnUV94SFF6UWJXZjJwd2dFNC1mNzVZdTBNVDFLOUc1R0xpUFN1OFJvNVRlcXRubGlnNDJ4V1J1SEdpVjNEYUc0dlNDTEw5X2lOLWY3V01XcDMzSGZrX05mc3N5d1AzWHlndmJqbmNkdXRSQ2lmU19ROVQxb01hQXlwZTVSNnpaYW8zdVg4cjNHa1kwRHhBQjFxLVNCaWIwcHVGMlpj?oc=5",
@@ -18082,13 +18048,6 @@
         "source": "El Intra",
         "date": "Fri, 02 Oct 2026 12:27:00 +0000",
         "sentiment_label": "negativo"
-      },
-      {
-        "title": "Rodrigo Quinteros cada vez más alejado de la dirigencia local: su postal en solitario en la Casa Rosada",
-        "link": "https://elintra.com.ar/2026/09/22/rodrigo-quinteros-cada-vez-mas-alejado-de-la-dirigencia-local-su-postal-en-solitario-en-la-casa-rosada/",
-        "source": "El Intra",
-        "date": "Tue, 22 Sep 2026 14:20:01 +0000",
-        "sentiment_label": "neutral"
       }
     ]
   },
@@ -18779,11 +18738,11 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 4
+        "count": 3
       },
       {
         "term": "royón",
-        "count": 3
+        "count": 2
       }
     ],
     "quotes": [
@@ -19684,11 +19643,11 @@
     "top_topics": [
       {
         "term": "orozco",
-        "count": 7
+        "count": 6
       },
       {
         "term": "emilia",
-        "count": 6
+        "count": 5
       },
       {
         "term": "pasa",
