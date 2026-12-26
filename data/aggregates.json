@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-26T07:11:16.362721+00:00",
+  "generated_at": "2026-12-26T14:14:07.606263+00:00",
   "by_politician": {
+    "eje-ana-paula-benavides": {
+      "total": 33,
+      "positivo": 2,
+      "negativo": 3,
+      "neutral": 28,
+      "score_sum": -10
+    },
+    "eje-javier-monico": {
+      "total": 17,
+      "positivo": 2,
+      "negativo": 0,
+      "neutral": 15,
+      "score_sum": 8
+    },
+    "snac-flavia-royon": {
+      "total": 180,
+      "positivo": 24,
+      "negativo": 22,
+      "neutral": 134,
+      "score_sum": 16
+    },
     "eje-sergio-camacho": {
       "total": 54,
       "positivo": 18,
@@ -155,13 +176,6 @@
       "neutral": 16,
       "score_sum": -2
     },
-    "snac-flavia-royon": {
-      "total": 179,
-      "positivo": 24,
-      "negativo": 22,
-      "neutral": 133,
-      "score_sum": 16
-    },
     "concejal-jose-garcia-alcazar": {
       "total": 57,
       "positivo": 2,
@@ -210,13 +224,6 @@
       "negativo": 5,
       "neutral": 17,
       "score_sum": -7
-    },
-    "eje-ana-paula-benavides": {
-      "total": 32,
-      "positivo": 2,
-      "negativo": 3,
-      "neutral": 27,
-      "score_sum": -10
     },
     "dip-guillermo-alejandro-kripper": {
       "total": 24,
@@ -561,13 +568,6 @@
       "neutral": 0,
       "score_sum": -8
     },
-    "eje-javier-monico": {
-      "total": 16,
-      "positivo": 2,
-      "negativo": 0,
-      "neutral": 14,
-      "score_sum": 8
-    },
     "dip-patricio-penalba-arias": {
       "total": 14,
       "positivo": 1,
@@ -849,21 +849,40 @@
       "score_sum": 2
     },
     "dip-claudia-gloria-seco": {
-      "total": 2,
+      "total": 1,
       "positivo": 0,
       "negativo": 0,
-      "neutral": 2,
-      "score_sum": 0
-    },
-    "dip-martin-miguel-perez": {
-      "total": 2,
-      "positivo": 0,
-      "negativo": 0,
-      "neutral": 2,
+      "neutral": 1,
       "score_sum": 0
     }
   },
   "by_day": {
+    "2024-12-03": {
+      "eje-ana-paula-benavides": {
+        "total": 4,
+        "score_sum": 0
+      }
+    },
+    "2023-06-02": {
+      "eje-javier-monico": {
+        "total": 1,
+        "score_sum": 0
+      },
+      "dip-claudia-gloria-seco": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
+    "2026-05-13": {
+      "snac-flavia-royon": {
+        "total": 2,
+        "score_sum": 0
+      },
+      "dip-monica-gabriela-juarez": {
+        "total": 1,
+        "score_sum": 0
+      }
+    },
     "2025-04-24": {
       "eje-sergio-camacho": {
         "total": 1,
@@ -11080,12 +11099,6 @@
         "score_sum": 0
       }
     },
-    "2024-12-03": {
-      "eje-ana-paula-benavides": {
-        "total": 3,
-        "score_sum": 0
-      }
-    },
     "2022-12-07": {
       "eje-roberto-dib-ashur": {
         "total": 1,
@@ -11310,16 +11323,6 @@
     },
     "2023-09-27": {
       "eje-cristina-fiore": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2026-05-13": {
-      "snac-flavia-royon": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-monica-gabriela-juarez": {
         "total": 1,
         "score_sum": 0
       }
@@ -12642,10 +12645,6 @@
         "score_sum": 0
       },
       "dip-lino-fernando-yonar": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "dip-martin-miguel-perez": {
         "total": 1,
         "score_sum": 0
       }
@@ -15348,10 +15347,6 @@
       "dip-lino-fernando-yonar": {
         "total": 1,
         "score_sum": 0
-      },
-      "dip-martin-miguel-perez": {
-        "total": 1,
-        "score_sum": 0
       }
     },
     "2023-08-02": {
@@ -15392,18 +15387,6 @@
     },
     "2022-04-14": {
       "dip-gustavo-orlando-orozco": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2023-06-02": {
-      "dip-claudia-gloria-seco": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
-    "2021-08-16": {
-      "dip-claudia-gloria-seco": {
         "total": 1,
         "score_sum": 0
       }
@@ -19260,11 +19243,7 @@
   "trending_terms": [
     {
       "term": "pasa",
-      "count": 72
-    },
-    {
-      "term": "sáenz",
-      "count": 21
+      "count": 71
     },
     {
       "term": "pablo",
@@ -19275,16 +19254,20 @@
       "count": 20
     },
     {
+      "term": "sáenz",
+      "count": 19
+    },
+    {
       "term": "ashur",
       "count": 14
     },
     {
       "term": "gustavo",
-      "count": 14
+      "count": 13
     },
     {
       "term": "elintra",
-      "count": 11
+      "count": 12
     },
     {
       "term": "cristina",
@@ -19296,7 +19279,7 @@
     },
     {
       "term": "contra",
-      "count": 9
+      "count": 8
     },
     {
       "term": "apagones",

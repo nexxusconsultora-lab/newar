@@ -9348,41 +9348,17 @@
     "id": "dip-martin-miguel-perez",
     "name": "Martín Miguel Pérez",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 2,
+    "total_mentions": 0,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 0,
-      "neutral": 2
+      "neutral": 0
     },
-    "sentiment_by_day": {
-      "2019-11-24": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2019-11-21": {
-        "total": 1,
-        "score_sum": 0
-      }
-    },
+    "sentiment_by_day": {},
     "top_topics": [],
     "quotes": [],
     "legal_mentions": [],
-    "recent_articles": [
-      {
-        "title": "Noticia: Prestaron juramento los 30 diputados electos por la Provincia - Gobierno de la Provincia de Salta, Argentina",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkl5Z3NCaEhicDFNRGhqYzdQR1g5Wkt2VnUtZ3NGYjRQYWFMMksydTNOQ3BubDZnaGNkZXBzMjBLS0JMSFlHMk9VWjRlR2F5cEIwOVdxd0hzdEJQcHIwRFJObTJjU21mVnc2UnZENHMxX2JzQ29rT0JTT2pRR3hOTVB4Y0p3TEtXa0lKLWxLWkpGRGprdWlzTXNPSDlUbGIwS1piVWtNcHhrdjBR?oc=5",
-        "source": "Gobierno de la Provincia de Salta, Argentina",
-        "date": "Sun, 24 Nov 2019 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Urtubey participó en la entrega de diplomas a los ciudadanos electos en los últimos comicios - Gobierno de la Provincia de Salta, Argentina",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORDFEek1XT25WZGdUN1pTWG1wM2VSVWZyT1NKTWwtZjV6LXpMdUlmSnM3WjN1WVBzcjd1eWRPTERhYmktWVdYaTFzMXo5VllrbXN2a1VQZWQ1NmRCTWlMN3kwMmtBN2F4b043MnZDbll3NGVweHN0cmRCLXd2dkJuUlVscmdiSFNMZE0yUUJVcC1MRVYyWndQaE0wRU1peGtpRE1aSmJ4ZTd6OGNqQTMtUkhZNm9TTTVKRF9ncUZWck9lekFoaG9BeUIzaTJYeUM0d2JZOUVn?oc=5",
-        "source": "Gobierno de la Provincia de Salta, Argentina",
-        "date": "Thu, 21 Nov 2019 08:00:00 GMT",
-        "sentiment_label": "neutral"
-      }
-    ]
+    "recent_articles": []
   },
   "dip-teodora-ramona-riquelme": {
     "id": "dip-teodora-ramona-riquelme",
@@ -9404,18 +9380,14 @@
     "id": "dip-claudia-gloria-seco",
     "name": "Claudia Gloria Seco",
     "role": "Ex diputado/a provincial (ya no figura en la nómina oficial)",
-    "total_mentions": 2,
+    "total_mentions": 1,
     "sentiment_breakdown": {
       "positivo": 0,
       "negativo": 0,
-      "neutral": 2
+      "neutral": 1
     },
     "sentiment_by_day": {
       "2023-06-02": {
-        "total": 1,
-        "score_sum": 0
-      },
-      "2021-08-16": {
         "total": 1,
         "score_sum": 0
       }
@@ -9429,13 +9401,6 @@
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWWRvYklLRzZ1M3g2U1dSLXRVeU5odFRoeWFJbzJaTDNrd19WQ3prN043bEVHZkpZRGtQZldGZU5VLU5qcVpmTno3OHUwN2VYbEx0V1ZCVWMwOXU1dmctdHQ4UnhnX2NRXzBuVnZjZ09QMnUxd04wbzhwRXRmdGJuanUxblNnVGRLUkJNRWF4dDdHVUY3S21xWThJN3Bma0xJT0lZTnJ0VWxyMGtRRTl2cXNHanNOUEhWVXpwQWs4ZFEyUWxra0E0bEZRMGE?oc=5",
         "source": "anred.org",
         "date": "Fri, 02 Jun 2023 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Elecciones en Salta: En Orán, las mujeres fueron las ganadoras en diputados - Que Pasa Salta",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EWFB1SlM4QXo4MGo2MW11ZXJtck92OXl2QldlenR6WnpQcEdIV2l1a3FVQWVqdnAzakI4WHVDaEVUM2M0U1IwcERVVDJBWTRkaEJqUkhPa3l1cjduLTB4NHZrOEtDczNXVlE3bTlOcm9tVWYz?oc=5",
-        "source": "Que Pasa Salta",
-        "date": "Mon, 16 Aug 2021 07:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
@@ -18307,13 +18272,17 @@
     "id": "snac-flavia-royon",
     "name": "Flavia Gabriela Royón",
     "role": "Senador/a nacional por Salta",
-    "total_mentions": 179,
+    "total_mentions": 180,
     "sentiment_breakdown": {
       "positivo": 24,
       "negativo": 22,
-      "neutral": 133
+      "neutral": 134
     },
     "sentiment_by_day": {
+      "2026-05-13": {
+        "total": 2,
+        "score_sum": 0
+      },
       "2025-10-06": {
         "total": 1,
         "score_sum": 0
@@ -18598,10 +18567,6 @@
         "total": 1,
         "score_sum": 0
       },
-      "2026-05-13": {
-        "total": 1,
-        "score_sum": 0
-      },
       "2025-10-17": {
         "total": 1,
         "score_sum": 0
@@ -18814,11 +18779,11 @@
     "top_topics": [
       {
         "term": "flavia",
-        "count": 3
+        "count": 4
       },
       {
         "term": "royón",
-        "count": 2
+        "count": 3
       }
     ],
     "quotes": [
@@ -18940,6 +18905,13 @@
       }
     ],
     "recent_articles": [
+      {
+        "title": "Flavia Royón apoyó la universidad pública pese a votar a favor de los recortes - Elintra.com.ar",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajVtLVppOTc4Wk1hMExwbE4yYnpRblUwemx2cWpQb3Q5enZsUThzMHJHNGZuTkE3T3ZVU2N1YWRLUWxxODY0RVJtYU5rVDRzd3A3T0lSMFExd3llVzY1WDNWbjRWWFJQQV9JaFM5V1hUY2VVVVAza1J0M2t2OWtYVFpPSlcwem9WVTQ3dk53UW8yekJfdVhva3kwUUtzNWsxYXJxNlB1UlRQSENPVTJDWGFWdw?oc=5",
+        "source": "Elintra.com.ar",
+        "date": "Wed, 13 May 2026 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Flavia Royon: \"No se puede construir un país si se abandona el interior\" - Qué Pasa Salta",
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnc3NEplc2JtSk1McEdfUEJaWFYtNXMwMGFzNkd4TEZDSXIwNnBLYk1rYmdwQ3F3d3hzUDBfV25zOE1BUU5Hd1lFQmFkTnFqN24zenNIWkFZX2hJbjJjUmZGSlFteXJhSzZXOXExaDZsYWc3bjJFN1pKVVJleWNnb250STRfU1UtVGh6S1J4ZUpQWUdVNERlOXFlU2hmNEFWbXZuZUM1ZC1PeFUwY2l1a2FpVm9KY1FPbjdQTHRzT2V5VjJYMjdkSGpZdk4?oc=5",
@@ -19142,13 +19114,6 @@
         "source": "Voces Críticas",
         "date": "Wed, 02 Dec 2026 16:26:33 GMT",
         "sentiment_label": "neutral"
-      },
-      {
-        "title": "Flavia Royón respaldó la reelección de Sáenz: “Es un gobernador que pelea por el desarrollo de Salta”",
-        "link": "https://elintra.com.ar/2026/12/02/flavia-royon-respaldo-la-reeleccion-de-saenz-es-un-gobernador-que-pelea-por-el-desarrollo-de-salta/",
-        "source": "El Intra",
-        "date": "Wed, 02 Dec 2026 20:00:00 +0000",
-        "sentiment_label": "positivo"
       }
     ]
   },
@@ -33128,13 +33093,17 @@
     "id": "eje-javier-monico",
     "name": "Javier Mónico Graciano",
     "role": "Secretario de Justicia",
-    "total_mentions": 16,
+    "total_mentions": 17,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 0,
-      "neutral": 14
+      "neutral": 15
     },
     "sentiment_by_day": {
+      "2023-06-02": {
+        "total": 1,
+        "score_sum": 0
+      },
       "2026-08-25": {
         "total": 1,
         "score_sum": 0
@@ -33223,6 +33192,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Javier Mónico, el legislador salteño que no podrá volver a mirar a los ojos a los ciudadanos de su municipio - Agencia NOVA",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObzlGNlZiU180d2ZDMGM5T0FyRWlEZzBRcTFVZnpoQjd0MGpLR1VYbDZ2TDU0QjNOZlV4YXhYMl9zcDl1SlJnRjFIMnZ5WGgwSUswbktvODRqRVR0UldLYWU3a29hZDFoaHhvYTQzUVFSa240YmFKanFzMWVvVlRFeUpVYUJ2TkZfS2ZuYkNoOWczenhJbUdfMnl2bDJaalhaQTIydlZGcms4MXJ1S3VxeDhPMzNucEItdmZLekU4QmpDV2kyMk5yRlRES0lTRnJZTDNHdWwybkw0d1BrazVOVUJKX3dLMUFBRndtd1d2dEVKR1c3X2h0d01fa2pCemRYaFE?oc=5",
+        "source": "Agencia NOVA",
+        "date": "Fri, 02 Jun 2023 07:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Javier Mónico Graciano sobre el caso Figueroa: \"No tenemos registros de que haya intentado atentar contra su vida\" - Voces Criticas - Salta",
         "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdXZkMm1faGR4Mlo5c0xTNVhqUjlUbEZlOXl3WE9RMDN5UTFab3J2QnMxLW5PcUJpcEdwNkY1bUY2WGNVXzhzalJVQ3lLQXRMekRMX3REZWJNSG1FaGl3X1ptZkZBTVZfU2hYc2RxY2ozMFVQZFo5NUM1Z3ZJZk0tZ1d3cGgtWVRuVjhkTzZ0bzRPQXh4RHY2dUJ0VWxHYXA5YWxaZFZSTTB6ZWNyZ29MM2N1ZUR6dDhDdmVSN1R0ZVlRMzM0MXlTbUxPbU5SZ1I5WjBxQk1qdzQySEFqa2JvRlp5ZE1IR1lTRDd0LXJZTGNiQ00zWTBGMV9tYXPSAYICQVVfeXFMUFdMSFV5MlEzMENTZHhxcEI1cFJnMXNZaVQtUlNwYWZjblVRLTl4SUJ1MzBDeDczYlViNU45Y3pZZXdCbHlqYV9rWC1ScDkzMVFzUzN1Tkp5MVRpNUxYUUNiZC1helZRRWVJNzl2ZlVVbmNSZVhuQnNGYnp4WE0tbHJXbFFFYnlBamF5NVU3dzBiMjI4dkJZNk9Tam1CWUx6RE54LXVHTlRFSFgwazJJU2FIS19VNDZqdmJlQzVtczVmRExndEhRZmRWa1p4bWJSUEJ0SWl0RmNkeEYtc2hEeUFyNHcxbURmbVIyYndHcFpnQmVlaFJPZ2pfTzBOT210a3p3?oc=5",
@@ -33555,13 +33531,17 @@
     "id": "eje-ana-paula-benavides",
     "name": "Ana Paula Benavides",
     "role": "Subsecretaria de Vocería y Comunicación",
-    "total_mentions": 32,
+    "total_mentions": 33,
     "sentiment_breakdown": {
       "positivo": 2,
       "negativo": 3,
-      "neutral": 27
+      "neutral": 28
     },
     "sentiment_by_day": {
+      "2024-12-03": {
+        "total": 4,
+        "score_sum": 0
+      },
       "2026-12-24": {
         "total": 1,
         "score_sum": 2
@@ -33630,10 +33610,6 @@
         "total": 1,
         "score_sum": 0
       },
-      "2024-12-03": {
-        "total": 3,
-        "score_sum": 0
-      },
       "2022-12-22": {
         "total": 1,
         "score_sum": 0
@@ -33680,6 +33656,14 @@
       }
     },
     "top_topics": [
+      {
+        "term": "paula",
+        "count": 2
+      },
+      {
+        "term": "benavides",
+        "count": 2
+      },
       {
         "term": "continuidad",
         "count": 2
@@ -33753,6 +33737,13 @@
     ],
     "legal_mentions": [],
     "recent_articles": [
+      {
+        "title": "Paula Benavides será la nueva secretaria del Gobierno Provincial - Salta Sur",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXRwWjZEYXlXeVJVSlBUZlNIOVNkVDNQNWR1aHM0dk5vTzV2TjZyQ25pWGEtT2dldHZ0UHM1VDZ2SXZKTkJDSE1sMmVWa3lJTjVtYUpZZGVlcld3azN2MVlLWXZ0aldpWGlnNy15SXkzVFhmRXlIZVVuNmhzSVI0NlAyTFBldk1DeFJFRXJRbENBZjjSAZgBQVVfeXFMUDFZMWtrZWpYM3FDUndCVGpReXllZ1VUeWpBcU5hdGI4UjlpdE9vT3otOGY0ekNKV3QtcnU3OTVTY2VQck1kRXRBc0JsaXRNUG1zUHY1YW1kUUluSXFiV3V1bVdLdjhCbk1vVXNobUNadWpzMWo2cWJBdUhGNF9nT3Zoc2RZSXlZWF93bkhPVkFYMnB4bHlITkY?oc=5",
+        "source": "Salta Sur",
+        "date": "Tue, 03 Dec 2024 08:00:00 GMT",
+        "sentiment_label": "neutral"
+      },
       {
         "title": "Paula Benavides respalda la continuidad de Gustavo Sáenz sin definición electoral en Salta",
         "link": "https://elintra.com.ar/2026/12/24/paula-benavides-respalda-continuidad-gustavo-saenz-sin-definicion-electoral-salta/",
@@ -33954,13 +33945,6 @@
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFVUNUJqOFpsVjZKRlEybUxzYVNUVjhOSW91Z3N3WGpWanV6dFpNYjRPeFNpYnhPTUEza0NRVDJXZHpIZjZBak44YmRBSzFUZ0JXcG1NV3NqTXNiZ1ROTTFISHlKR1lGbTJiZm9KTjAwRHlEZjJQcnFoeXJsMTVBeXMybkdQaDd1Q3psalRn?oc=5",
         "source": "Elintra.com.ar",
         "date": "Wed, 19 Oct 2022 07:00:00 GMT",
-        "sentiment_label": "neutral"
-      },
-      {
-        "title": "Paula Benavides desmintió acusaciones de Carlos Zapata contra el Gobierno provincial - Elintra.com.ar",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFlyc1c5NGg2RmFQWnh4cE1uZHVYV2p3dVBGSVNRWHdzZWFSa3dQX0ZiNDQxeVUwTnliaGtVc2tncTZYVXY2SEpVaGswUWRCR0RuOUxaeUVlTC1OX1F6SThMUkRXR3FPQXdpX21fVTN1eFF1THJnelNZblc1Q1RQMFRYYzZ6SzB1YUdtNW1oTDRnSXBPWnZDandrcmFGaVRsMk5VRlpleFpzTV96ZTNUWlVBNkpsY1VyS3Jr?oc=5",
-        "source": "Elintra.com.ar",
-        "date": "Fri, 26 Dec 2025 08:00:00 GMT",
         "sentiment_label": "neutral"
       }
     ]
