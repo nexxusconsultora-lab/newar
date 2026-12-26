@@ -1,17 +1,49 @@
 {
-  "generated_at": "2026-12-25T20:56:08.210105+00:00",
+  "generated_at": "2026-12-26T00:59:50.110370+00:00",
   "topics": {
     "presupuesto-2027": {
       "id": "presupuesto-2027",
       "name": "Presupuesto 2027",
       "role": "",
-      "total_mentions": 944,
+      "total_mentions": 952,
       "sentiment_breakdown": {
-        "positivo": 79,
+        "positivo": 80,
         "negativo": 85,
-        "neutral": 780
+        "neutral": 787
       },
       "sentiment_by_day": {
+        "2017-03-01": {
+          "total": 1,
+          "score_sum": 2
+        },
+        "2014-05-08": {
+          "total": 1,
+          "score_sum": 0
+        },
+        "2013-11-27": {
+          "total": 2,
+          "score_sum": 0
+        },
+        "2013-11-26": {
+          "total": 1,
+          "score_sum": 0
+        },
+        "2013-12-05": {
+          "total": 1,
+          "score_sum": 0
+        },
+        "2013-12-19": {
+          "total": 1,
+          "score_sum": 0
+        },
+        "2016-12-15": {
+          "total": 1,
+          "score_sum": 0
+        },
+        "2013-10-22": {
+          "total": 1,
+          "score_sum": 0
+        },
         "2014-09-19": {
           "total": 1,
           "score_sum": 0
@@ -21,10 +53,6 @@
           "score_sum": 0
         },
         "2014-03-19": {
-          "total": 1,
-          "score_sum": 0
-        },
-        "2013-11-27": {
           "total": 1,
           "score_sum": 0
         },
@@ -528,7 +556,7 @@
       "top_topics": [
         {
           "term": "presupuesto",
-          "count": 158
+          "count": 164
         },
         {
           "term": "tribuno",
@@ -536,7 +564,7 @@
         },
         {
           "term": "pasa",
-          "count": 79
+          "count": 87
         },
         {
           "term": "informate",
@@ -548,7 +576,7 @@
         },
         {
           "term": "diputados",
-          "count": 39
+          "count": 40
         },
         {
           "term": "senado",
@@ -574,6 +602,12 @@
         }
       ],
       "quotes": [
+        {
+          "quote": "perdió efecto",
+          "source": "Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ2xGZ3g0ZFZTa3VHcGoxWFVfaVJBcjBkZjNTX0VJLTRYdHkxZGtCMUo4WDZOQTlremdjY1h0S1l6VnZ5RTREdFlGVGJXVnpHcmplTXozMXd2dUdTSVg5OG9QTmtWR0tXdVJYYk41YldUQkxMaFpacDdTcm8xUm0xSnpJLXI4REdYQzV0ZW0wVTNQREFNZTJhLWNwVEdYWFJFbldkZXdoX0pCclNaTW9DbWR6a0VKcmRUODNNallCUkJpUUpYZDA5aWFwUElIV293Nl9pR1NWMmVYMGRfUWd0NUlmb29JLVU?oc=5",
+          "date": "Thu, 19 Dec 2013 08:00:00 GMT"
+        },
         {
           "quote": "Libertad Atrasa",
           "source": "Qué Pasa Salta",
@@ -657,15 +691,65 @@
           "source": "El Intransigente",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOVZ4Z3g5ZE5DOUZoNVhIYXR6czVmejhIQXgxRlZkUG11dVEyU0ZRbmg3Q0s3V0VOV3VQaU1HVno3OFBGSzRoYzdnVnpIYTN5NXpHLUpzbVd6V0xlbG1WeHY1aDB2Nm9naTVTTWdJNTFoVFZvY3daYk01ZG4yX1loSktKaG5GUC1QUl90N09hLXM1OVhXLVdZUkxUcGdhOTBOSGF0bHlLZ1lPdFcyblVmX1RGc3M?oc=5",
           "date": "Thu, 10 Dec 2026 05:12:06 GMT"
-        },
-        {
-          "quote": "No es el que necesitamos, pero cubre los sueldos",
-          "source": "El Intransigente",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZjZLaUo2b0pfQnFHMXkyOF9jWUtVRTFhVUMybk51eldFamdwalk2c1h3ZnFlSzJkQmhDUlpJakFPYXdtcVd6Y1RYdVVocDFHSC0tNXF5Xy1fa1JnZVFoY0tobW00cE0xTFpseGNRblBKMWV0Z0pxSGg0em5GZnFRZmRYbEZULV9LVGttbG5OTlVTUVZfU1d5SmlNakdkaUx1anlFekVzWkU3NVVOU3lHeThYQkRqLUItaGUzeGV0Q05XVFB0ZDMzNE55LUo3cklqTXc?oc=5",
-          "date": "Sat, 12 Dec 2026 21:34:44 GMT"
         }
       ],
       "recent_articles": [
+        {
+          "title": "El ministro Rodríguez destacó que será un año importante en obra pública para Capital - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcS0xbEFzQ2RxbEdlV0NJQTV5SFpDLVNYNVgwemdPeGRaaVppdzFHanliRDRLMk1rZWFlUWU3MmE4R2ZaNlBKVm55VGpLMjZzZU5GaEkwd1VFZlNFeXlhMXZLZHcyZDR4cVJ1X1prMUYwOE4weG1BRnVyUkpRcWFMeWQ1czNLSTlKOEQxUzNObGQ4LWV1YXFDMTVLVFhfbHNOVXdLcjlwSmY5Y3puMkpMa0RpMDI4N3EzX3ZIdjB2MFpHNVJwUE1jSUUtZGUxbkVzbXFiWW9YMlpPSWIyUkVPZA?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Wed, 01 Mar 2017 08:00:00 GMT",
+          "sentiment_label": "positivo"
+        },
+        {
+          "title": "La ciudad participa del 3º Encuentro Regional de Presupuesto Participativo - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUx2NEg5UXNzVkpwZXBPOU5zVml4MVdxYWx2NkxCN1B3VzZjMjV2VWVBay1oU3JKN2FWXzBKUkR5S2V4cVlVc3hkbDBaYkNWYUt3bkRxTjRsMGdPS0xESWpNMzdKUHprbnY1cEFYOTI1d2xzbWNabVRPM3kxa1JaQ1hjY2pBWDBWNkRHd2dhVGQ2WE03Wm4zNE9UVVUzMzh5NnUxQU1OeDA5RWc5TjNvQ1BMY3Y4M05BcHJWLTgtdTBLTFNDd0ZHanBKWk1WN1E?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Thu, 08 May 2014 07:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El presupuesto provincial 2014 será de $15 mil millones - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQm5MVmN5a3RyVDhrSEVrakYxdjROUVBNQ0MwVnJYdnEzbTF1QTFwcXlXQ2ZvRi1rSnI1OUU3NTV3T2twWEV4dHJHZVl3bVByRmdlTVVLaG9vLUl0SmFHSzdSMXh4V1c1RVQtSTdJWGpueG9xVGRiMkJFZkhMQXA3V1RNUTVuVnBEZmUyenEwb1BoTnFubTV5UENqNHJudlA1WFpHekpYSFU3YWhXZXJBQ1ZZbkd2VVlW?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Wed, 27 Nov 2013 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "El ministro Parodi presentará mañana el presupuesto provincial - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN05yYW9IR2wzbEpyV19TNGZocnZOTHJFZU9paDFhcFlUZWVIVEVZX1NiSHRFR1RkMG5QOVM4dkMwTXpxUGhiREVXR2N1OEpUbHRyX3VBRE5idjNuaV9kTmx5ckVUYmtsSVV6anFFV1FLQnU3Q19oaGxSZlZ3NkY0V2dRNHFiczRHOU5WODRCYUJ6cmRYeDVObWl3Y0FTUEp1YzI2c2YwZjRLX2lvNHByMlZTUnRHVG9wcFV5bTJraDR2WGs?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Tue, 26 Nov 2013 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Salta es desde 2008 una provincia fiscalmente ordenada - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTVqNXEtbnFaMy05Tmdrcld4bHNidXVieHNnTzFxdkl0VUR3ZzZQXzE3WHBxekQ5aUJFVVUtSDY2M21UdlE3R3BBemV6aWdXM2JnT3BEOXhSQy1XaHJZVDUwUHBkYzdmci1OeGEzNktqQjdrRW1ESTg5M0xjN3MzN3ljbGNjRENKenY1TU5XNWNJZnlQeTBNb2FXcndDYmRLVFNTNEthaW9TTTdwWW1Eb3UtR3cyM2c?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Thu, 05 Dec 2013 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Para la senadora Cerrano, hay que redebatir el presupuesto provincial porque \"perdió efecto\" - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ2xGZ3g0ZFZTa3VHcGoxWFVfaVJBcjBkZjNTX0VJLTRYdHkxZGtCMUo4WDZOQTlremdjY1h0S1l6VnZ5RTREdFlGVGJXVnpHcmplTXozMXd2dUdTSVg5OG9QTmtWR0tXdVJYYk41YldUQkxMaFpacDdTcm8xUm0xSnpJLXI4REdYQzV0ZW0wVTNQREFNZTJhLWNwVEdYWFJFbldkZXdoX0pCclNaTW9DbWR6a0VKcmRUODNNallCUkJpUUpYZDA5aWFwUElIV293Nl9pR1NWMmVYMGRfUWd0NUlmb29JLVU?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Thu, 19 Dec 2013 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Diputados dio media sanción al Presupuesto provincial - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNDdRRUpXVXo1OFpKVC1FakpaSkY3OGlaa3lCQkJMdnFKMzd2cEhsWHJnenpCWWo1aENfS1FXZTQzcjlqN1U2djdhR1o4djFCU2l6bG5TV3ZrRGZMdjVkeGRTdUJTU3VUdEpEUFJKWWR4VC1fQU1mWm94SnBfVVJxV2F6aUNBcXJtQjMwcld5RkJUbzR6QUdNQkhuVzJzdTI2SkxrdjdQbzVsTDJTNS0tNjFfbm9ILW04?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Thu, 15 Dec 2016 08:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
+        {
+          "title": "Tratarán el presupuesto provincial el 26 de noviembre - Qué Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0x5M0pGNy1MTDF6UmRZSVRBeGdxRWpHVE5iVkZKU29hdkNBYzRaSTdIQVQ0VF9KM3ZKcHl3ejZ4MzhhUTEwdkdyeE5tbzFuLVlsZzFGckJPTGlFSnBlX0V5SFYySWgxSUI0Y2FsS1FyRUFBTE95cEFxM2R6Q2UzdXBKTzNFcG82NTduUmpWMUNwOC1TNk5DMWpOZTFtRWhXYVliOTU3MXFwVlcwdF91MDlHUV9iNlk?oc=5",
+          "source": "Qué Pasa Salta",
+          "date": "Tue, 22 Oct 2013 07:00:00 GMT",
+          "sentiment_label": "neutral"
+        },
         {
           "title": "Buscan fondos para red de cloacas en El Quebrachal - Qué Pasa Salta",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYlNaal9sRHRUZHhZeF80MDV6LTliOUhFN0NVbXJlaDRTLXhOeUxzdUtvVDdreUJUWEtUWGJlOW9ldHA1blJ1bnVXbGJkRUs3d0RBRGIwYmlOcnZuVHdfRFlVSkNheUdibURlakJOeXMxazlkMEYtLWlPVUoxM1FSRC1XSld2b1BMM0h6UXlackQwX3luZDMtWEFYczVaNHdXQW0xRjdqaFlwc1FNUmc?oc=5",
@@ -818,62 +902,6 @@
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYld4TmhMajBnSDg5eXRBdm9Xc1VjaXB3UExUVDJxck9YT1JjaDJjNGNpNjFHbngzWnF6SWIxTUJxejE1S1JxeVRVeEtmY2xRZTZ1X2NyX01DZElzX2xaSkpRd3FkMmZNSmE3dWdUeVVDRjNPS1FoamV5RUM0UU9NcFVHaS1maWNlT2g0VmNEZk0tb0dKZnhLQWhQcHZEajl0dXd4eGgwdDEzUS0zLVp1a1NvWjl1QQ?oc=5",
           "source": "Qué Pasa Salta",
           "date": "Sun, 13 Dec 2026 12:59:17 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Antes de Navidad, Diputados buscará convertir en ley el Presupuesto 2027 - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZnZGU1BXaElMbzJubzdnSVpuaGVXNHJCRDU2VmVoWWxCTFBzYldlXzVtVUlSel9Xa3hsajc5U3NTZEZEYVFzbEctQ3d6OERqWnBIbHZSZlFiOFQxbGRYa21vdkxuU3RsZ3VDbExxVjRVNGVfeTZBM2RTRWZRNzI0S1ZPR3FFOUxlUHhCaVpyYzV6emh4WDB1Nms4R3VRdXJWd0Z0YzBTeXdfMFd5QW11dl8tMGhKQ2JSNmRzY3dYU29IeldiOXBuX3VFcXZXUFlG?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Tue, 22 Dec 2026 11:01:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Funcionarios provinciales se reúnen con intendentes para definir el presupuesto 2025 - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaWo0RnQtVzNMTHFBRXZwMEQwZGJpSG1YQ3NvM3BMT2l3OUw5N1dLREN4ek9yS3c3LU5MYkhMT0hnZWwwM2J1MXZjLS1lU3Fna05vV1BOZFJBb1BVdFdmTTJtMm1ZU0xaRWFaVFBJeDg4XzU5dkM2Tlo0dFlMTGJySHhMQU1mbWRZcmgwelczN3pKbERKbDZOdnA1LWlVYVVZdHRvU1F1SmEzaU1NUzN4QzVqT2lKUWFJdHI5YXE3N1Y2a3ZxRkFzdHBZZXdlYzVVczBRcC1OQUJLWEJFenBHWVln?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Wed, 13 Nov 2024 08:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Advierten que Milei podría aplicar nuevos recortes en 2027: las áreas en alerta - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1SUnVwT2RQZFE5azhWa3QwVnptS3V2c1h4OWFSVkVXWHdKZnk5OHVjNjJHNUx5NllNVzBtSW5SS1ZYSVhabzE0WVg0aWtZVk81SkJhelRBajVUN2tMVGt0eC1PX1ROOENGcUprYWw1dTJmaGxBd0V0Zm1JQWFTVi13NHFBSnEzcmRJSjlhQVE5RkJKZ3dUWkdTZ2o2RUN1TEZ2OWxraU9GY3JlOUE?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Thu, 12 Nov 2026 08:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El 40% de los salteños pide mantener la actualización automática de la AUH - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRk1FbWp3OGIzVU42RmExanM0Y1A0TDY5b3Q5MWx0d09MeC1GUFQ0b0lJVFMwdjdpYWsxVlVVLWZ6VUQ5SVhSU2xYQk1JdVloUjJ0eEV5TlBmUHQ2Y2gtd1NMZklLLTQyZkR1RnFqSGZjT0VkWUZqWEdTUFNrSFI4NW5rSEswTnUxSTZLSlB2Unp5aTdKalc2Wmx4QmIwNU83dGc?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Fri, 18 Sep 2026 07:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "El Presupuesto provincial 2013 registrará un aumento de $ 3 mil millones - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR242TVZJaWRxa0h3YzR5bEowbzRIUFdjVWhZbnFRM2RaajNtQ0ZRUExCX29iYm1QZ2hIaUtrNXNlZ210WDgxNWNaMmN5bFRPQ0dxaXZXWUNpMUFERTBKdi02OWd5STc5WGpvR1BVdnBPWVlYb0taYjhEUWs0eWdLcEx2WHhCQlNuX1NrR0lBY2FDRkk3Q2xJX25GUkM5NUNfQ2FrY01wdUw4dUJkS3puWEd4Y0dkV1NmaUdzM0pacVY4WmIyMlZ0cUxRc2lUNUxWZEowOA?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Fri, 16 Nov 2012 08:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Senado - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01NTJ6R3RwUnhlQkd3eEJDbXM0OS02Rk5NSWlVQ0l2Rm5jNFJ5OFdjQmFIci1CSHE1V1ZCRkYwUGlmc0h6cXVXaHpNZWlXS25vZ3dJZzFDalRMNkN5LXl4eg?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Fri, 18 Dec 2026 12:28:28 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Para la senadora Cerrano el presupuesto provincial “destina fondos a cuestiones innecesarias” - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaUFKQ2kxNlJmbEVHYkJLaUpBU0VMVkxhYjVBYzVGUThQcjhlTk9RWnU5dDFUR0czNlRuVU45Q0FwTFJuREplSzdmYWtZcU53MTgzTEdqcC1TSlJDVzFwTEs4cVd6ZHA2T29QNm9QbTVtcjB3QUNaWUNhOC0tM194VjRyMkJOOVNrdzVKbXBZc0xBRU5aOHFUV0x4S1BGeXVMd1hWUU1US3NyNkhVSjZybUxjdURaWTZUdmpiYXRJR1R5bkRBMDZObFVxWXdpSFEzV1JYWGk0S2NYTG1aRF9jNlkxVEZtQQ?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Fri, 05 Dec 2014 08:00:00 GMT",
-          "sentiment_label": "neutral"
-        },
-        {
-          "title": "Convocaron a Diputados nacionales a debatir el Presupuesto 2027 y la reforma del BCRA - Qué Pasa Salta",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcDZOU3hVTzM4cGVFbFRMUTcxLWlHbGo2b29MY2lnc1RXOW9qVlZoNW1BZmMxWEttbTRvU0ktdnJOODNYU2RJZVE5ZG56UUtkSmJDdk5ONnBoWng4TnM5cFlXcmpLT3ZoZGJXclVPNnIyS2Z5YjQ1Rl8wM2hMNmJfU0ZfS2NXY2tuQlFxM09uQ083clRLTVNyNEJZaFdjaVUxTW9vLWY5TWlvZXZJeTZnbDZ4aV9LWjNpVFFMemtqX19LZw?oc=5",
-          "source": "Qué Pasa Salta",
-          "date": "Tue, 24 Nov 2026 08:00:00 GMT",
           "sentiment_label": "neutral"
         }
       ]
